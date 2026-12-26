@@ -1,0 +1,242 @@
+[
+ {
+  "word": "projector",
+  "band": "mid",
+  "pos": "n",
+  "cn": "投影仪；探照灯",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "prominent",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "adj. 突出的；著名的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "promising",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "adj. 有希望的；有前途的",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "promote",
+  "band": "mid",
+  "pos": "v / vt",
+  "cn": "v. 促进；提升；推销",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "prone",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "易于…的， 很有可能…的； 俯卧的",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "propaganda",
+  "band": "mid",
+  "pos": "n",
+  "cn": "宣传",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "prophecy",
+  "band": "mid",
+  "pos": "n",
+  "cn": "预言；预言能力",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "prophet",
+  "band": "mid",
+  "pos": "n",
+  "cn": "预言家，先知；先知； 预言者",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "proposition",
+  "band": "mid",
+  "pos": "n",
+  "cn": "提议，主题；命题，主题；提议；论点， 主张； 建议， 提案； 命题",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "prosecute",
+  "band": "mid",
+  "pos": "vi / vt",
+  "cn": "起诉， 告发；对…提起公诉，告发，检举；继续从事",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "prospect",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 前景；可能性",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "prosperity",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 繁荣；兴旺",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "prosperous",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "adj. 繁荣的",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "protein",
+  "band": "mid",
+  "pos": "n",
+  "cn": "蛋白质",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "prototype",
+  "band": "mid",
+  "pos": "n",
+  "cn": "原型；典型，范例；原型",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "province",
+  "band": "mid",
+  "pos": "n",
+  "cn": "领域，范围，职权",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "provoke",
+  "band": "mid",
+  "pos": "v / vt",
+  "cn": "激怒；对…挑衅；激发；对…挑衅， 激怒； 激起， 引起",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "proximity",
+  "band": "mid",
+  "pos": "n",
+  "cn": "接近， 邻近",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "psychiatrist",
+  "band": "mid",
+  "pos": "n",
+  "cn": "精神科医生， 精神病专家",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "psychological",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "adj. 心理的",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "psychology",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 心理学；心理",
+  "lvl": "c6",
+  "tier": "often"
+ },
+ {
+  "word": "publicity",
+  "band": "mid",
+  "pos": "n",
+  "cn": "宣传",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "pudding",
+  "band": "mid",
+  "pos": "n",
+  "cn": "布丁",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "puff",
+  "band": "mid",
+  "pos": "v",
+  "cn": "喘气；喷（烟等）",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "pumpkin",
+  "band": "mid",
+  "pos": "n",
+  "cn": "南瓜",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "purchase",
+  "band": "mid",
+  "pos": "n / vt",
+  "cn": "购买；买，购买；购买； 购买的物品",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "purity",
+  "band": "mid",
+  "pos": "n",
+  "cn": "纯净， 纯洁， 纯正",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "pursue",
+  "band": "mid",
+  "pos": "v / vt",
+  "cn": "v. 追求；继续从事",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "pursuit",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 追求；事业",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "puzzle",
+  "band": "mid",
+  "pos": "v",
+  "cn": "迷惑",
+  "lvl": "c4",
+  "tier": "seen"
+ }
+]

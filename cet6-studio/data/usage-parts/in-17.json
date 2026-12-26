@@ -1,0 +1,242 @@
+[
+ {
+  "word": "jerk",
+  "band": "high",
+  "pos": "v / n",
+  "cn": "v. 猛地一拉；n. 猝然一动",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "Jesus",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 耶稣",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "jungle",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 丛林，密林",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "junior",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 年少者；晚辈；三年级学生；adj. 年少的；资历浅的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "junk",
+  "band": "high",
+  "pos": "n / vt",
+  "cn": "n. 废旧物品，破烂；vt. 丢弃",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "jury",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 陪审团；评奖团",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "justice",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 公正；司法",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "keen",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 敏锐的；热心的；浓厚的；激烈的",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "kit",
+  "band": "high",
+  "pos": "n / vt",
+  "cn": "n. 成套工具；用具包；vt. 装备",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "knight",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 骑士，武士；爵士",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "lack",
+  "band": "high",
+  "pos": "v",
+  "cn": "n. 缺少；v. 缺乏",
+  "lvl": "c4",
+  "tier": "hot"
+ },
+ {
+  "word": "lame",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 跛的；站不住脚的，蹩脚的",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "lane",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 小路；跑道；航道，航线",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "late",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 晚的；已故的；adv. 迟",
+  "lvl": "c4",
+  "tier": "hot"
+ },
+ {
+  "word": "launch",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 发射；发起，推出；n. 投放",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "laundry",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 待洗（或洗好）的衣服；洗衣店",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "leather",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 皮革；皮革制品",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "legal",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 法律的；合法的",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "legend",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 传说，传奇故事；传奇人物；图例",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "lieutenant",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 陆军中尉；海军上尉",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "lighter",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 打火机，引燃器",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "lily",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 百合，百合花",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "line",
+  "band": "high",
+  "pos": "v",
+  "cn": "n. 线；排；线路；v. 排队",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "literally",
+  "band": "high",
+  "pos": "adv",
+  "cn": "adv. 照字义，逐字地；确实，实际上",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "location",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 位置；定位，拍摄地点",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "log",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 航海日志；飞行日志；原木；v. 记录",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "loyal",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 忠诚的，忠心的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "loyalty",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 忠诚，忠心",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "luggage",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 行李",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "magnificent",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 壮丽的，华丽的；极好的",
+  "lvl": "c4",
+  "tier": ""
+ }
+]

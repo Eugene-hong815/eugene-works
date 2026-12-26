@@ -1,0 +1,407 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="dash-fitness">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>暖色运动风 · 训练日志</title>
+<link rel="stylesheet" href="../tokens.css">
+<link rel="stylesheet" href="../patterns.css">
+<style>
+  .fit-shell { background: var(--bg); }
+
+  .app { display: grid; grid-template-columns: 232px minmax(0, 1fr) 330px;
+         gap: 18px; padding: 18px; max-width: var(--container); margin: 0 auto; }
+
+  /* ---------- 深色导航 ---------- */
+  .rail { position: sticky; top: 18px; height: calc(100vh - 36px);
+          background: var(--rail); color: var(--rail-text); border-radius: var(--radius);
+          padding: 24px 16px; display: flex; flex-direction: column; gap: 26px; }
+  .who { display: flex; align-items: center; gap: 10px; }
+  .who .ava { width: 36px; height: 36px; border-radius: 50%; background: var(--accent);
+              color: var(--on-accent); display: grid; place-items: center; font-size: 13px; font-weight: 700; }
+  .who b { display: block; font-size: 13px; font-weight: 600; }
+  .who span { display: block; font-size: 10px; color: var(--rail-muted); letter-spacing: .08em; margin-top: 2px; }
+
+  .nav { display: flex; flex-direction: column; gap: 2px; }
+  .nav a { display: flex; align-items: center; gap: 10px; min-height: 42px; padding: 0 12px;
+           border-radius: 14px; color: var(--rail-muted); font-size: 13px;
+           transition: background var(--dur-fast) var(--ease), color var(--dur-fast) var(--ease); }
+  .nav a:hover { color: var(--rail-text); background: rgba(255,255,255,.05); }
+  .nav a[aria-current="page"] { background: rgba(255,255,255,.09); color: #fff; font-weight: 600; }
+  .nav svg { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 1.5;
+             stroke-linecap: round; stroke-linejoin: round; flex: none; }
+  .nav a[aria-current="page"] svg { stroke: var(--accent); }
+
+  .rail-foot { margin-top: auto; padding: 14px 12px; border-radius: 16px;
+               background: rgba(255,255,255,.05); }
+  .rail-foot p { font-size: 10px; letter-spacing: .1em; color: var(--rail-muted); }
+  .rail-foot b { display: block; font-size: 20px; font-weight: 600; margin-top: 4px;
+                 font-variant-numeric: tabular-nums; }
+  .rail-foot small { font-size: 10px; color: var(--rail-muted); }
+
+  /* ---------- 中栏 ---------- */
+  .center { display: flex; flex-direction: column; gap: 18px; min-width: 0; }
+  .greet { padding: 8px 4px 0; }
+  .greet h1 { font-size: 26px; font-weight: 600; letter-spacing: -.035em; }
+  .greet p { font-size: 12.5px; color: var(--text-muted); margin-top: 6px; }
+
+  .hero { position: relative; height: 356px; border-radius: var(--radius); overflow: hidden;
+          background: linear-gradient(140deg, #C4663F, #6E3A26); }
+  .hero img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .hero::after { content: ""; position: absolute; inset: 0;
+                 background: linear-gradient(90deg, rgba(28,18,12,.82) 0%, rgba(28,18,12,.42) 52%, rgba(28,18,12,.12) 100%); }
+  .hero-body { position: absolute; inset: 0; z-index: 1; padding: 28px 30px;
+               display: flex; align-items: center; justify-content: space-between; gap: 24px; color: #fff; }
+  .hero-copy { max-width: 400px; }
+  .hero .label { color: rgba(255,255,255,.7); }
+  .hero-num { font-size: 40px; font-weight: 600; letter-spacing: -.04em; margin-top: 10px; }
+  .hero-num span { font-size: 15px; font-weight: 400; color: rgba(255,255,255,.7); letter-spacing: 0; }
+  .hero-sub { font-size: 12px; color: rgba(255,255,255,.78); margin-top: 8px; }
+  .hero-chips { display: flex; gap: 8px; margin-top: 20px; flex-wrap: wrap; }
+  .hero-chips span { font-size: 11px; padding: 6px 11px; border-radius: 999px;
+                     background: rgba(255,255,255,.16); border: 1px solid rgba(255,255,255,.22);
+                     font-variant-numeric: tabular-nums; }
+
+  .ring { position: relative; width: 136px; height: 136px; flex: none; }
+  .ring svg { width: 100%; height: 100%; transform: rotate(-90deg); }
+  .ring .track { fill: none; stroke: rgba(255,255,255,.24); stroke-width: 9; }
+  .ring .val { fill: none; stroke: var(--accent); stroke-width: 9; stroke-linecap: round;
+               stroke-dasharray: 339.3; stroke-dashoffset: 59.7; }
+  .ring b { position: absolute; inset: 0; display: grid; place-items: center;
+            font-size: 22px; font-weight: 600; letter-spacing: -.03em; }
+
+  /* ---------- 运动记录 ---------- */
+  .records { background: var(--surface); border-radius: var(--radius); padding: 22px 24px 8px;
+             box-shadow: var(--shadow); }
+  .rec-head { display: flex; align-items: baseline; justify-content: space-between; }
+  .rec-head h2 { font-size: 14px; font-weight: 600; }
+  .rec-head a { font-size: 11px; color: var(--text-muted); }
+  .rec-head a:hover { color: var(--accent); }
+  .rec { display: grid; grid-template-columns: 40px minmax(0, 1fr) auto; align-items: center;
+         gap: 14px; padding: 14px 0; border-bottom: 1px solid var(--border); }
+  .rec:last-child { border-bottom: 0; }
+  .rec-ico { width: 40px; height: 40px; border-radius: 14px; background: var(--accent-soft);
+             display: grid; place-items: center; }
+  .rec-ico svg { width: 18px; height: 18px; fill: none; stroke: var(--accent);
+                 stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+  .rec b { font-size: 13px; font-weight: 600; display: block; }
+  .rec p { font-size: 11.5px; color: var(--text-muted); margin-top: 3px; }
+  .rec .t { font-size: 12px; color: var(--text-muted); font-variant-numeric: tabular-nums; }
+
+  /* ---------- 右侧助手 ---------- */
+  .assistant { display: flex; flex-direction: column; gap: 16px; }
+  .assistant h2 { font-size: 11px; letter-spacing: .16em; text-transform: uppercase;
+                  color: var(--text-muted); font-weight: 600; padding: 8px 4px 0; }
+
+  .water { background: var(--surface); border-radius: var(--radius); padding: 22px;
+           box-shadow: var(--shadow); }
+  .water-head { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; }
+  .water-head b { font-size: 13px; font-weight: 600; }
+  .water-head span { font-size: 11.5px; color: var(--text-muted); font-variant-numeric: tabular-nums; }
+  .water-total { display: flex; align-items: baseline; gap: 4px; margin: 12px 0 4px; }
+  .water-total b { font-size: 34px; font-weight: 600; letter-spacing: -.045em;
+                   font-variant-numeric: tabular-nums; }
+  .water-total small { font-size: 12px; color: var(--text-muted); }
+  .water-meter { height: 6px; border-radius: 3px; background: var(--accent-soft); overflow: hidden; }
+  .water-meter i { display: block; height: 100%; width: 60%; border-radius: 3px;
+                   background: var(--accent); transition: width var(--dur-slow) var(--ease); }
+  .cups { display: flex; gap: 5px; margin: 16px 0 18px; }
+  .cups span { flex: 1; height: 28px; border-radius: 4px 4px 7px 7px;
+               border: 1px solid var(--accent-soft); background: #FFF9F5;
+               transition: background var(--dur-base) var(--ease), border-color var(--dur-base) var(--ease); }
+  .cups span.on { background: var(--accent); border-color: var(--accent); }
+  .water .btn-primary { width: 100%; min-height: 44px; }
+
+  .quick { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .quick button { background: var(--surface); border-radius: 18px; padding: 13px 14px;
+                  text-align: left; box-shadow: 0 6px 18px rgba(84,48,28,.06);
+                  transition: transform var(--dur-fast) var(--ease); }
+  .quick button:hover { transform: translateY(-2px); }
+  .quick span { display: block; font-size: 10.5px; color: var(--text-muted); letter-spacing: .04em; }
+  .quick b { display: block; font-size: 15px; font-weight: 600; margin-top: 5px;
+             font-variant-numeric: tabular-nums; }
+
+  .week { background: var(--surface); border-radius: var(--radius); padding: 8px 22px;
+          box-shadow: var(--shadow); }
+  .week div { display: flex; justify-content: space-between; align-items: baseline;
+              padding: 13px 0; border-bottom: 1px solid var(--border); font-size: 12px; }
+  .week div:last-child { border-bottom: 0; }
+  .week span { color: var(--text-muted); }
+  .week b { font-weight: 600; font-variant-numeric: tabular-nums; }
+
+  /* ---------- 弹层 ---------- */
+  .dlg-head { display: flex; align-items: flex-start; justify-content: space-between;
+              padding: 22px 22px 0; }
+  .dlg-head h2 { font-size: 17px; font-weight: 600; margin-top: 4px; letter-spacing: -.02em; }
+  .dlg-head .x { width: 32px; height: 32px; border-radius: 50%; font-size: 18px;
+                 line-height: 1; color: #7B6B5E; background: #F7EFE9; }
+  .dlg-body { padding: 18px 22px 22px; }
+  .field label { font-size: 11px; letter-spacing: .1em; color: #7B6B5E; }
+  .input-row { display: flex; align-items: baseline; gap: 8px; margin-top: 8px;
+               border-bottom: 1.5px solid #241D17; padding-bottom: 8px; }
+  .input-row input { flex: 1; min-width: 0; border: 0; background: none; outline: none;
+                     font-size: 34px; font-weight: 600; letter-spacing: -.04em;
+                     font-variant-numeric: tabular-nums; appearance: textfield; }
+  .input-row input::-webkit-outer-spin-button,
+  .input-row input::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+  .input-row span { font-size: 12px; color: #7B6B5E; }
+  .presets { display: flex; gap: 8px; margin-top: 14px; }
+  .presets button { flex: 1; min-height: 36px; border-radius: 999px; border: 1px solid #EFDFD3;
+                    font-size: 12px; font-variant-numeric: tabular-nums; }
+  .presets button[aria-pressed="true"] { background: var(--accent-soft); border-color: #F5B79F;
+                                         color: #B03D1E; font-weight: 600; }
+  .dlg-hint { font-size: 10.5px; color: #9A8878; margin-top: 14px; line-height: 1.7; }
+  .dlg-foot { display: flex; gap: 10px; margin-top: 18px; }
+  .dlg-foot .btn { flex: 1; min-height: 44px; border-color: #EFDFD3; color: #241D17; }
+  .dlg-foot .btn-primary { border-color: var(--accent); }
+
+  @media (max-width: 1240px) {
+    .app { grid-template-columns: 210px minmax(0, 1fr); }
+    .assistant { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr;
+                 gap: 16px; align-items: start; }
+    .assistant h2 { grid-column: 1 / -1; }
+    .quick { grid-template-columns: repeat(4, 1fr); }
+  }
+  @media (max-width: 880px) {
+    .app { grid-template-columns: 1fr; padding: 12px; }
+    .rail { position: static; height: auto; flex-direction: row; align-items: center;
+            gap: 14px; padding: 12px 14px; border-radius: 20px; overflow-x: auto; }
+    .who { flex: none; }
+    .who b, .who span { white-space: nowrap; }
+    .nav { flex-direction: row; gap: 3px; margin-left: auto; }
+    .nav a { min-height: 38px; padding: 0 7px; white-space: nowrap; }
+    .who span { font-size: 9px; }
+    .nav a span { display: none; }
+    .rail-foot { display: none; }
+    .assistant { grid-template-columns: 1fr; }
+    .quick { grid-template-columns: 1fr 1fr; }
+    .hero { height: 300px; }
+    .hero-body { padding: 22px; }
+    .ring { display: none; }
+  }
+  @media (max-width: 480px) {
+    .hero-num { font-size: 32px; }
+    .greet h1 { font-size: 22px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .cups span, .water-meter i, .quick button { transition: none; }
+  }
+</style>
+<link rel="icon" href="../../cet6-studio/favicon.ico">
+</head>
+<body class="fit-shell">
+  <div class="app">
+    <aside class="rail">
+      <div class="who">
+        <span class="ava" aria-hidden="true">野</span>
+        <div><b>林野</b><span>训练日志 · 第 47 周</span></div>
+      </div>
+
+      <nav class="nav" aria-label="主导航">
+        <a href="#" aria-current="page">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg>
+          <span>今日</span>
+        </a>
+        <a href="#">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h3M17 12h3M9 8v8M15 8v8M7 12h10"/></svg>
+          <span>训练</span>
+        </a>
+        <a href="#">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4c3 4 5 6.6 5 9a5 5 0 0 1-10 0c0-2.4 2-5 5-9z"/></svg>
+          <span>饮水</span>
+        </a>
+        <a href="#">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V9M10 19V5M16 19v-7M22 19H2"/></svg>
+          <span>周报</span>
+        </a>
+      </nav>
+
+      <div class="rail-foot">
+        <p>本周目标</p>
+        <b>4 / 5 <small>次训练</small></b>
+      </div>
+    </aside>
+
+    <main class="center">
+      <header class="greet">
+        <h1>周六，林野</h1>
+        <p>今天已运动 46 分钟，比上周六多 12 分钟。</p>
+      </header>
+
+      <section class="hero">
+        <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1400&q=80" alt="健身房中的杠铃训练">
+        <div class="hero-body">
+          <div class="hero-copy">
+            <p class="label">今日目标</p>
+            <p class="hero-num num"><span id="steps">8,240</span> <span>/ 10,000 步</span></p>
+            <p class="hero-sub">还差 1,760 步，大约再走 22 分钟。</p>
+            <div class="hero-chips">
+              <span>静息心率 58</span><span>睡眠 7h 12m</span><span>训练 46 min</span>
+            </div>
+          </div>
+          <div class="ring" role="img" aria-label="今日步数完成 82%">
+            <svg viewBox="0 0 120 120" aria-hidden="true">
+              <circle class="track" cx="60" cy="60" r="54"/>
+              <circle class="val" cx="60" cy="60" r="54"/>
+            </svg>
+            <b>82%</b>
+          </div>
+        </div>
+      </section>
+
+      <section class="records">
+        <header class="rec-head">
+          <h2>运动记录</h2>
+          <a href="#">全部记录 ↗</a>
+        </header>
+        <div class="rec">
+          <span class="rec-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg></span>
+          <div><b>晨跑</b><p>滨河绿道 · 配速 6'12"</p></div>
+          <span class="t">5.2 km · 32:10</span>
+        </div>
+        <div class="rec">
+          <span class="rec-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h3M17 12h3M9 8v8M15 8v8M7 12h10"/></svg></span>
+          <div><b>力量训练</b><p>上肢 · 卧推 4 组</p></div>
+          <span class="t">45 min</span>
+        </div>
+        <div class="rec">
+          <span class="rec-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14M8 8l8 8"/></svg></span>
+          <div><b>拉伸</b><p>髋部与腘绳肌</p></div>
+          <span class="t">12 min</span>
+        </div>
+        <div class="rec">
+          <span class="rec-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="7" cy="17" r="3"/><circle cx="17" cy="17" r="3"/><path d="M7 17l4-7h4M13 6h3"/></svg></span>
+          <div><b>通勤骑行</b><p>沙河 — 学院南路</p></div>
+          <span class="t">8.4 km · 26:40</span>
+        </div>
+      </section>
+    </main>
+
+    <aside class="assistant">
+      <h2>活动助手</h2>
+
+      <section class="water">
+        <div class="water-head"><b>饮水</b><span>目标 2,000 ml</span></div>
+        <p class="water-total"><b id="waterTotal">1,200</b><small>/ 2,000 ml</small></p>
+        <div class="water-meter" aria-hidden="true"><i id="waterMeter"></i></div>
+        <div class="cups" id="cups" aria-hidden="true">
+          <span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span>
+          <span></span><span></span><span></span>
+        </div>
+        <button class="btn btn-primary" id="openWater" type="button">＋ 记录饮水</button>
+      </section>
+
+      <div class="quick">
+        <button type="button"><span>饮水次数</span><b id="quickWater">5 次</b></button>
+        <button type="button"><span>体重</span><b>71.2 kg</b></button>
+        <button type="button"><span>拉伸</span><b>2 组</b></button>
+        <button type="button"><span>睡眠</span><b>7h 12m</b></button>
+      </div>
+
+      <section class="week">
+        <div><span>本周训练</span><b>4 次</b></div>
+        <div><span>平均步数</span><b>7,860</b></div>
+        <div><span>日均饮水</span><b id="weekWater">1,180 ml</b></div>
+      </section>
+    </aside>
+  </div>
+
+  <dialog id="waterDialog" aria-labelledby="waterTitle">
+    <form method="dialog" id="waterForm">
+      <div class="dlg-head">
+        <div>
+          <p class="label" style="color:#9A8878">今日饮水</p>
+          <h2 id="waterTitle">记录一次饮水</h2>
+        </div>
+        <button class="x" type="button" id="closeDialog" aria-label="关闭">×</button>
+      </div>
+      <div class="dlg-body">
+        <div class="field">
+          <label for="ml">饮水量</label>
+          <div class="input-row">
+            <input id="ml" name="ml" type="number" inputmode="numeric" min="50" max="2000" step="50" value="300" required>
+            <span>毫升</span>
+          </div>
+        </div>
+        <div class="presets" role="group" aria-label="快捷份量">
+          <button type="button" data-ml="200" aria-pressed="false">200</button>
+          <button type="button" data-ml="300" aria-pressed="true">300</button>
+          <button type="button" data-ml="500" aria-pressed="false">500</button>
+        </div>
+        <p class="dlg-hint">保存后同步更新今日总量、杯数与本周日均；输入范围 50–2000 ml。</p>
+        <div class="dlg-foot">
+          <button class="btn" type="button" id="cancelWater">取消</button>
+          <button class="btn btn-primary" type="submit">保存</button>
+        </div>
+      </div>
+    </form>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    const TARGET = 2000;
+    let total = 1200, count = 5, weekAvg = 1180, weekDays = 6;
+
+    const waterTotal = document.getElementById('waterTotal');
+    const waterMeter = document.getElementById('waterMeter');
+    const cups = [...document.querySelectorAll('#cups span')];
+    const quickWater = document.getElementById('quickWater');
+    const weekWater = document.getElementById('weekWater');
+    const dialog = document.getElementById('waterDialog');
+    const form = document.getElementById('waterForm');
+    const ml = document.getElementById('ml');
+    const toastEl = document.getElementById('toast');
+
+    function paint() {
+      waterTotal.textContent = total.toLocaleString('en-US');
+      waterMeter.style.width = Math.min(100, total / TARGET * 100) + '%';
+      const filled = Math.round(total / 250);
+      cups.forEach((c, i) => c.classList.toggle('on', i < filled));
+      quickWater.textContent = count + ' 次';
+      weekWater.textContent = Math.round((weekAvg * weekDays + total) / (weekDays + 1)).toLocaleString('en-US') + ' ml';
+    }
+
+    let toastTimer;
+    function toast(msg) {
+      toastEl.textContent = msg;
+      toastEl.classList.add('is-on');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toastEl.classList.remove('is-on'), 2200);
+    }
+
+    document.getElementById('openWater').addEventListener('click', () => {
+      dialog.showModal();
+      ml.focus();
+      ml.select();
+    });
+    document.getElementById('closeDialog').addEventListener('click', () => dialog.close());
+    document.getElementById('cancelWater').addEventListener('click', () => dialog.close());
+
+    document.querySelectorAll('.presets button').forEach(btn => {
+      btn.addEventListener('click', () => {
+        ml.value = btn.dataset.ml;
+        document.querySelectorAll('.presets button').forEach(b =>
+          b.setAttribute('aria-pressed', String(b === btn)));
+      });
+    });
+
+    form.addEventListener('submit', e => {
+      e.preventDefault();
+      const value = Math.round(Number(ml.value));
+      if (!Number.isFinite(value) || value < 50 || value > 2000) {
+        toast('请输入 50–2000 ml 之间的数值');
+        ml.focus();
+        return;
+      }
+      total += value;
+      count += 1;
+      paint();
+      dialog.close();
+      toast(`已记录 ${value} ml，今日共 ${total.toLocaleString('en-US')} ml`);
+    });
+
+    paint();
+  </script>
+</body>
+</html>

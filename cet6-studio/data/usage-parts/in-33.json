@@ -1,0 +1,242 @@
+[
+ {
+  "word": "acknowledge",
+  "band": "mid",
+  "pos": "v / vt",
+  "cn": "v. 承认；告知收到；感谢",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "acquaintance",
+  "band": "mid",
+  "pos": "n",
+  "cn": "熟人；认识， 了解； 熟人",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "acquire",
+  "band": "mid",
+  "pos": "vt",
+  "cn": "vt. 取得；获得；学到",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "activate",
+  "band": "mid",
+  "pos": "v / vt",
+  "cn": "激活；使活动起来； 使开始作用",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "acute",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "严重的； 急性的； 灵敏的， 敏锐的； 精明的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "adapt",
+  "band": "mid",
+  "pos": "vt",
+  "cn": "vt. 使适应；改编",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "addict",
+  "band": "mid",
+  "pos": "v / n / vt",
+  "cn": "上瘾，沉溺；有瘾的人； 入迷的人；使成瘾， 使入迷",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "additional",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "附加的， 追加的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "adequate",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "adj. 足够的；胜任的",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "adjust",
+  "band": "mid",
+  "pos": "vi / vt",
+  "cn": "vi./vt. 调整；适应",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "administration",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 政府；管理层；行政",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "admiration",
+  "band": "mid",
+  "pos": "n",
+  "cn": "钦佩；赞美，羡慕",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "adopt",
+  "band": "mid",
+  "pos": "v / vt",
+  "cn": "v. 采用；收养",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "adoption",
+  "band": "mid",
+  "pos": "n",
+  "cn": "收养；采纳，采取",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "adore",
+  "band": "mid",
+  "pos": "v / vt",
+  "cn": "崇拜，爱慕；很喜欢；崇拜， 敬慕； 爱慕， 热爱； 非常喜欢",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "advertise",
+  "band": "mid",
+  "pos": "v",
+  "cn": "登广告",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "advocate",
+  "band": "mid",
+  "pos": "v / n / vt",
+  "cn": "v. 提倡；主张  n. 提倡者；律师",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "aerial",
+  "band": "mid",
+  "pos": "adj / n",
+  "cn": "空气的；航空的；飞机的，航空的；空中的，架空的；天线",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "affection",
+  "band": "mid",
+  "pos": "n",
+  "cn": "喜爱；感情； 爱， 爱慕",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "agenda",
+  "band": "mid",
+  "pos": "n",
+  "cn": "议程",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "agony",
+  "band": "mid",
+  "pos": "n",
+  "cn": "痛苦；痛苦， 苦恼",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "aisle",
+  "band": "mid",
+  "pos": "n",
+  "cn": "过道， 通道",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "alas",
+  "band": "mid",
+  "pos": "int",
+  "cn": "唉，哎呀",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "allegedly",
+  "band": "mid",
+  "pos": "adv",
+  "cn": "据说",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "allergic",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "过敏的",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "allied",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "联合的；联姻的",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "allowance",
+  "band": "mid",
+  "pos": "n",
+  "cn": "津贴，补助费；津贴， 补贴； 零用钱",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "alongside",
+  "band": "mid",
+  "pos": "prep",
+  "cn": "在…旁边",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "alter",
+  "band": "mid",
+  "pos": "vt",
+  "cn": "vt. 改变；改动",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "alternate",
+  "band": "mid",
+  "pos": "v / adj",
+  "cn": "使交替；交替的；交替的， 轮流的； 间隔的；轮流， 交替",
+  "lvl": "c6",
+  "tier": ""
+ }
+]

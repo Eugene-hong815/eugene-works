@@ -1,0 +1,242 @@
+[
+ {
+  "word": "climax",
+  "band": "mid",
+  "pos": "n",
+  "cn": "顶点；高潮， 最令人兴奋的部分",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "cling",
+  "band": "mid",
+  "pos": "v / vi",
+  "cn": "粘住；依附；坚持；紧紧抓住； 黏着， 挨近； 依附， 依恋； 坚持， 墨守， 忠实于",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "clip",
+  "band": "mid",
+  "pos": "v / n / vt",
+  "cn": "剪；剪辑报刊；夹子，回形针，别针；弹夹，弹仓；剪，修剪；剪报，电影片断；夹住， 扣住； 剪， 修剪",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "cloak",
+  "band": "mid",
+  "pos": "v",
+  "cn": "掩盖，掩饰；覆盖，笼罩",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "clone",
+  "band": "mid",
+  "pos": "v / n",
+  "cn": "无性繁殖， 克隆；无性繁殖系，克隆；复制品，翻版",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "cloudy",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "混浊的；模糊不清的",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "cluster",
+  "band": "mid",
+  "pos": "n / v / vi / vt",
+  "cn": "串，束，簇；群，组；群聚；聚集；群集，丛生；串，簇；群，组；使群集， 集中",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "clutch",
+  "band": "mid",
+  "pos": "v / vi / vt / n",
+  "cn": "抓住，掌握，攫；企图抓住；抓紧，紧握；离合器； 掌握， 控制； 把握， 抓紧",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "coalition",
+  "band": "mid",
+  "pos": "n",
+  "cn": "结合体， 同盟； 结合， 联合",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "cocktail",
+  "band": "mid",
+  "pos": "n",
+  "cn": "鸡尾酒； 餐前开胃小吃； 混合物",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "collaboration",
+  "band": "mid",
+  "pos": "n",
+  "cn": "合作， 协作； 勾结",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "collapse",
+  "band": "mid",
+  "pos": "v / n&vi",
+  "cn": "坍塌，崩塌；倒坍， 瓦解； 崩溃， 突然失败",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "collective",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "共同的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "collision",
+  "band": "mid",
+  "pos": "n",
+  "cn": "碰撞； 冲突， 抵触",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "colonial",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "殖民地的，殖民的；殖民地的",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "column",
+  "band": "mid",
+  "pos": "n",
+  "cn": "专栏",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "combine",
+  "band": "mid",
+  "pos": "v / n",
+  "cn": "v. 结合，联合",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "comet",
+  "band": "mid",
+  "pos": "n",
+  "cn": "彗星",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "commence",
+  "band": "mid",
+  "pos": "v",
+  "cn": "开始；获得学位；开始",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "commentator",
+  "band": "mid",
+  "pos": "n",
+  "cn": "评论员",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "commerce",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 商业，贸易",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "commonwealth",
+  "band": "mid",
+  "pos": "n",
+  "cn": "联邦；[C-]英联邦； 联邦， 联合体",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "companion",
+  "band": "mid",
+  "pos": "n",
+  "cn": "同伴， 共事者； 伴侣",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "comparison",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 比较，对照",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "compartment",
+  "band": "mid",
+  "pos": "n",
+  "cn": "车厢, 隔间；卧车包房， 隔间； 分隔的空间",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "compatible",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "兼容的；兼容的； 能和睦相处的， 合得来的",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "compelling",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "adj. 引人注目的；令人信服的",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "compensate",
+  "band": "mid",
+  "pos": "v",
+  "cn": "弥补；补偿，赔偿；补偿， 弥补； 抵消",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "compensation",
+  "band": "mid",
+  "pos": "n",
+  "cn": "补偿，赔偿，赔偿费",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "compete",
+  "band": "mid",
+  "pos": "vi",
+  "cn": "vi. 竞争；争夺",
+  "lvl": "c4",
+  "tier": "often"
+ }
+]

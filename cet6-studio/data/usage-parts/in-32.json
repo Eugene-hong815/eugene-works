@@ -1,0 +1,242 @@
+[
+ {
+  "word": "what",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 所…的；pron. 什么",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "white",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 白色的；白种人的；n. 白色",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "whoever",
+  "band": "high",
+  "pos": "pron",
+  "cn": "pron. 无论谁；究竟是谁",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "wind",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 风；v. 缠绕",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "wisdom",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 智慧；明智",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "witness",
+  "band": "high",
+  "pos": "n / vt",
+  "cn": "n. 目击者；证人；证据；vt. 目击",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "wonder",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 想知道；n. 惊奇；奇迹",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "worthy",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 有价值的；值得的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "wreck",
+  "band": "high",
+  "pos": "n / vt",
+  "cn": "n. 残骸；失事；vt. 破坏",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "yell",
+  "band": "high",
+  "pos": "n&vi",
+  "cn": "v./n. 号叫，喊叫",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "abide",
+  "band": "mid",
+  "pos": "v",
+  "cn": "忍受；遵守",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "abnormal",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "反常的， 异常的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "abortion",
+  "band": "mid",
+  "pos": "n",
+  "cn": "流产， 堕胎",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "absence",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 缺席；缺乏",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "absent",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "不在的",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "absorb",
+  "band": "mid",
+  "pos": "vt",
+  "cn": "吸收； 吸引…的注意， 使全神贯注； 把…并入， 同化",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "abstract",
+  "band": "mid",
+  "pos": "adj / n",
+  "cn": "adj. 抽象的；n. 摘要；抽象派作品",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "academic",
+  "band": "mid",
+  "pos": "adj / n",
+  "cn": "adj. 学术的；大学的；n. 大学教师",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "acceptance",
+  "band": "mid",
+  "pos": "n",
+  "cn": "接受， 承认； 容忍",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "accessory",
+  "band": "mid",
+  "pos": "n / adj",
+  "cn": "同谋，帮凶；附属的；附件， 零件， 配件； 装饰品； 同谋， 帮凶， 包庇犯",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "accommodate",
+  "band": "mid",
+  "pos": "v / vt",
+  "cn": "适应，容纳；容纳； 向…提供住处； 使适应， 顺应",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "accompany",
+  "band": "mid",
+  "pos": "v",
+  "cn": "陪同， 伴随； 为…伴奏",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "accomplish",
+  "band": "mid",
+  "pos": "v / vt",
+  "cn": "实现；达到， 完成",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "accord",
+  "band": "mid",
+  "pos": "n / v",
+  "cn": "n. 协议；一致；v. 符合",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "accountable",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "应负责的，有责任的",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "accountant",
+  "band": "mid",
+  "pos": "n",
+  "cn": "会计",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "accurate",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "adj. 精确的，准确的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "accuse",
+  "band": "mid",
+  "pos": "v / vt",
+  "cn": "指控；指责， 归咎于",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "accustomed",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "惯常的， 习惯的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "achievement",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 成就；达成",
+  "lvl": "c4",
+  "tier": "often"
+ }
+]

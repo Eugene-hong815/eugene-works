@@ -1,0 +1,242 @@
+[
+ {
+  "word": "entry",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 进入；条目；入口",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "environment",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 环境；外界；围绕",
+  "lvl": "c4",
+  "tier": "hot"
+ },
+ {
+  "word": "episode",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. （人生的）一段经历；插曲；一集",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "escort",
+  "band": "high",
+  "pos": "v / n / vt",
+  "cn": "v./n. 护卫，护送；护送者",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "estate",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 财产，产业；房地产",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "eternal",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 永久的；永恒的；无休止的",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "even",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adv. 甚至，即使；adj. 平的；偶数的",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "evidence",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 证据；根据",
+  "lvl": "c4",
+  "tier": "hot"
+ },
+ {
+  "word": "evil",
+  "band": "high",
+  "pos": "n / adj",
+  "cn": "adj. 坏的，邪恶的；n. 邪恶，祸害",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "except",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 把…除外；prep. 除…之外",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "exchange",
+  "band": "high",
+  "pos": "n&vt",
+  "cn": "n. 交换；交流；v. 兑换",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "excuse",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 为…辩解；免除；n. 借口；理由",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "executive",
+  "band": "high",
+  "pos": "n / adj",
+  "cn": "n. 主管；经理；adj. 行政的",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "existence",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 存在，生存",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "expect",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 期待；预料；要求",
+  "lvl": "c4",
+  "tier": "hot"
+ },
+ {
+  "word": "expert",
+  "band": "high",
+  "pos": "adj / n",
+  "cn": "n. 专家；adj. 熟练的",
+  "lvl": "c4",
+  "tier": "hot"
+ },
+ {
+  "word": "expression",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 词语，表达；表情；表达",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "extra",
+  "band": "high",
+  "pos": "n",
+  "cn": "adj. 额外的；n. 附加物，额外东西",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "extraordinary",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 非同寻常的，特别的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "extreme",
+  "band": "high",
+  "pos": "adj / n",
+  "cn": "adj. 极端的；n. 极端",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "facility",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 设施，设备；才能",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "fair",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 公平的；合理的；n. 集市",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "faith",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 信任，信心；信仰，信条",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "fake",
+  "band": "high",
+  "pos": "n / adj / vt",
+  "cn": "adj. 假的，伪造的；n. 假货；骗子；vt. 伪造",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "fall",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 落下；变成，陷入；n. 秋天；跌倒",
+  "lvl": "c4",
+  "tier": "hot"
+ },
+ {
+  "word": "fantastic",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 极好的；奇异的；不切实际的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "fantasy",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 想象，幻想；想象的产物",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "fault",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 过失；缺点；（地质）断层",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "favor",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 偏爱；有利于；n. 恩惠；赞同",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "feast",
+  "band": "high",
+  "pos": "vi / n",
+  "cn": "n. 盛宴，筵席；节日；vi. 尽情地吃",
+  "lvl": "c4",
+  "tier": ""
+ }
+]

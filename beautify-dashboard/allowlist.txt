@@ -1,0 +1,3 @@
+# Dashboard 静态校验白名单（只豁免明确列出的误报）
+# 04 demo 的饮水弹层用 <dialog><form>，submit 有真实 handler，静态检查无法识别表单接线
+F4-FORM

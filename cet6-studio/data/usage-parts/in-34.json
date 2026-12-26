@@ -1,0 +1,242 @@
+[
+ {
+  "word": "amateur",
+  "band": "mid",
+  "pos": "adj / n",
+  "cn": "业余的；业余爱好者",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "ambition",
+  "band": "mid",
+  "pos": "n",
+  "cn": "野心，报复；雄心， 抱负， 野心； 期望得到的东西",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "ambitious",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "有雄心的；热望的；有抱负的， 雄心勃勃的； 有野心的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "ammunition",
+  "band": "mid",
+  "pos": "n",
+  "cn": "弹药， 军火",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "amusement",
+  "band": "mid",
+  "pos": "n",
+  "cn": "乐趣；娱乐，消遣",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "ancestor",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 祖先；原型",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "ankle",
+  "band": "mid",
+  "pos": "n",
+  "cn": "脚踝",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "annoy",
+  "band": "mid",
+  "pos": "vt",
+  "cn": "使恼怒； 打搅",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "annual",
+  "band": "mid",
+  "pos": "adj / n",
+  "cn": "每年的，一年一次的；年报， 年鉴； 一年生的植物",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "antenna",
+  "band": "mid",
+  "pos": "n",
+  "cn": "触角；天线",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "anticipate",
+  "band": "mid",
+  "pos": "v / vt",
+  "cn": "期望，预期；预料， 预期， 期望； 先于…行动， 提前使用",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "antique",
+  "band": "mid",
+  "pos": "adj / n",
+  "cn": "古代的；古物；古时的，古老的；古物， 古玩， 古董",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "anxiety",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 焦虑，忧虑；渴望",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "apparatus",
+  "band": "mid",
+  "pos": "n",
+  "cn": "器械， 器具， 仪器； 机构， 组织",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "apparent",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "显然的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "appendix",
+  "band": "mid",
+  "pos": "n",
+  "cn": "附录；阑尾；阑尾； 附录",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "applaud",
+  "band": "mid",
+  "pos": "v / vi / vt",
+  "cn": "鼓掌；喝彩；鼓掌，喝彩；向…鼓掌， 向…喝彩； 称赞， 赞许",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "appoint",
+  "band": "mid",
+  "pos": "v",
+  "cn": "任命",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "appreciation",
+  "band": "mid",
+  "pos": "n",
+  "cn": "欣赏；感激",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "approval",
+  "band": "mid",
+  "pos": "n",
+  "cn": "赞成， 同意； 认可， 批准",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "approximately",
+  "band": "mid",
+  "pos": "adv",
+  "cn": "大约",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "arc",
+  "band": "mid",
+  "pos": "n",
+  "cn": "弧，弓形物；弧光；弧形； 弧； 电弧， 弧光",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "arch",
+  "band": "mid",
+  "pos": "n / v",
+  "cn": "拱门；（使）拱起",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "architect",
+  "band": "mid",
+  "pos": "n",
+  "cn": "建筑师；创造者",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "arctic",
+  "band": "mid",
+  "pos": "adj / n",
+  "cn": "北极的；北极",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "arena",
+  "band": "mid",
+  "pos": "n",
+  "cn": "表演场地， 竞技场； 活动场所",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "arise",
+  "band": "mid",
+  "pos": "v",
+  "cn": "出现",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "armor",
+  "band": "mid",
+  "pos": "n",
+  "cn": "盔甲， 装甲； 保护物",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "arrangement",
+  "band": "mid",
+  "pos": "n",
+  "cn": "整理， 排列； 安排； 准备工作",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "array",
+  "band": "mid",
+  "pos": "v / n",
+  "cn": "n. 排列；一系列",
+  "lvl": "c6",
+  "tier": "often"
+ }
+]

@@ -1,0 +1,242 @@
+[
+ {
+  "word": "expedition",
+  "band": "mid",
+  "pos": "n",
+  "cn": "探险，远征；探险；探险队；旅行， 远征； 远征队， 探险队， 考察队； 迅速， 动作敏捷",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "expel",
+  "band": "mid",
+  "pos": "v / vt",
+  "cn": "开除，驱逐；开除；驱逐；排出；把…除名， 把…开除； 驱逐， 赶走， 放逐； 排出， 喷出",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "expense",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 费用；开支",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "expertise",
+  "band": "mid",
+  "pos": "n",
+  "cn": "专业知识；专门知识， 专长",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "exploit",
+  "band": "mid",
+  "pos": "v / vt / n",
+  "cn": "开发，开采；剥削； 利用； 开拓；业绩， 功绩",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "exploration",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 探索；考察",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "explore",
+  "band": "mid",
+  "pos": "v",
+  "cn": "v. 探索；仔细查阅",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "expose",
+  "band": "mid",
+  "pos": "vt",
+  "cn": "使暴露， 揭露",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "exquisite",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "精美的， 精致的； 敏锐的， 有高度鉴赏力的； 剧烈的， 感觉强烈的",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "extend",
+  "band": "mid",
+  "pos": "v",
+  "cn": "v. 延伸；延长",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "extensive",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "广阔的； 广泛的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "extent",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 程度；范围",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "external",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "外部的， 外面的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "extinct",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "绝种的；灭绝的， 绝种的； 不再活跃的， 熄灭了的， 已废弃的",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "extinction",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 灭绝；消失",
+  "lvl": "c6",
+  "tier": "often"
+ },
+ {
+  "word": "extract",
+  "band": "mid",
+  "pos": "v / n / vt",
+  "cn": "取出；提取；摘录；取出，抽出；采掘，提炼，榨取；获得，索取；摘录['3kstrækt]；摘录， 选段； 提出物， 精， 汁",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "extraction",
+  "band": "mid",
+  "pos": "n",
+  "cn": "抽出；提取法",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "eyewitness",
+  "band": "mid",
+  "pos": "n",
+  "cn": "目击者",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "fabric",
+  "band": "mid",
+  "pos": "n",
+  "cn": "布料；织物， 纺织品； 结构",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "factor",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 因素；系数",
+  "lvl": "c4",
+  "tier": "hot"
+ },
+ {
+  "word": "faculty",
+  "band": "mid",
+  "pos": "n",
+  "cn": "教工，教员；才能， 能力； 系， 科； 全体教员",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "fade",
+  "band": "mid",
+  "pos": "v",
+  "cn": "褪色",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "famine",
+  "band": "mid",
+  "pos": "n",
+  "cn": "饥荒； 严重的缺乏",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "fatal",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "致命的；致命的， 灾难性的， 毁灭性的； 重大的， 决定性的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "fatigue",
+  "band": "mid",
+  "pos": "n / v",
+  "cn": "疲惫；疲劳；疲劳，劳累",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "fearless",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "无畏的，大胆的",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "feature",
+  "band": "mid",
+  "pos": "n / vt",
+  "cn": "n. 特征；特写  vt. 以…为特色",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "federation",
+  "band": "mid",
+  "pos": "n",
+  "cn": "联合会； 联邦",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "fellowship",
+  "band": "mid",
+  "pos": "n",
+  "cn": "伙伴关系；联谊会；伙伴关系， 交情， 友谊； 团体， 协会， 联谊会； 奖学金， 研究员职位",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "feminine",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "女性的；女子气的；女性的， 女子的； 女子气的",
+  "lvl": "c6",
+  "tier": ""
+ }
+]

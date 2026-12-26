@@ -1,0 +1,242 @@
+[
+ {
+  "word": "complicated",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 复杂的，难懂的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "concentrate",
+  "band": "high",
+  "pos": "v / n",
+  "cn": "v. 全神贯注；集中；浓缩",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "concept",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 概念，观念；设想",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "concern",
+  "band": "high",
+  "pos": "n / vt",
+  "cn": "n. 关切的事；关心；v. 涉及，使担心",
+  "lvl": "c4",
+  "tier": "hot"
+ },
+ {
+  "word": "concert",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 音乐会；一齐，协作",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "conduct",
+  "band": "high",
+  "pos": "v / n / vt",
+  "cn": "v. 进行，实施；指挥；n. 行为",
+  "lvl": "c4",
+  "tier": "hot"
+ },
+ {
+  "word": "conference",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 会议，讨论会",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "confess",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 承认；坦白",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "confidence",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 信心；信任；机密",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "confident",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 确信的，肯定的；自信的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "confirm",
+  "band": "high",
+  "pos": "vt",
+  "cn": "vt. 证实，确认；批准",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "conflict",
+  "band": "high",
+  "pos": "n / vi",
+  "cn": "n. 冲突，抵触；争论；vi. 冲突",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "congress",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 代表大会；国会，议会",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "connection",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 连接；联系；换乘；亲戚",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "constant",
+  "band": "high",
+  "pos": "adj / n",
+  "cn": "adj. 不断的；经常的；忠实的；n. 常数",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "construction",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 建筑，施工；建筑物",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "contact",
+  "band": "high",
+  "pos": "n / vt",
+  "cn": "n. 联系；接触；v. 与……联系",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "content",
+  "band": "high",
+  "pos": "adj",
+  "cn": "n. 内容；目录；adj. 满足的",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "contest",
+  "band": "high",
+  "pos": "n / vt",
+  "cn": "n. 竞赛；争夺；v. 争辩",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "contract",
+  "band": "high",
+  "pos": "v / n",
+  "cn": "n. 合同；v. 订合同；感染；收缩",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "contrary",
+  "band": "high",
+  "pos": "adj / n",
+  "cn": "adj. 相反的；n. 相反",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "convince",
+  "band": "high",
+  "pos": "v / vt",
+  "cn": "v. 使相信，说服",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "corporate",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 公司的；法人的；全体的",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "corpse",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 死尸，尸体",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "costume",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 服装；戏装",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "couch",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 睡椅，长沙发椅",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "council",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 理事会，委员会",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "counsel",
+  "band": "high",
+  "pos": "v / n / vt",
+  "cn": "v. 建议，忠告；n. 忠告；律师",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "counselor",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 咨询顾问；辅导员",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "count",
+  "band": "high",
+  "pos": "n",
+  "cn": "v. 数，计算；重要；n. 计数",
+  "lvl": "c4",
+  "tier": "often"
+ }
+]

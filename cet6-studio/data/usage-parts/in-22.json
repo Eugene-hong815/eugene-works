@@ -1,0 +1,242 @@
+[
+ {
+  "word": "practical",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 实践的；实用的；实际的",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "practice",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 练习；做法；惯例",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "precious",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 珍贵的，宝贵的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "pregnant",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 怀孕的；意义深长的",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "present",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 呈现；提出；介绍；adj. 目前的",
+  "lvl": "c4",
+  "tier": "hot"
+ },
+ {
+  "word": "press",
+  "band": "high",
+  "pos": "n",
+  "cn": "v. 按；压；催促；n. 报刊；出版社",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "pressure",
+  "band": "high",
+  "pos": "n / vt",
+  "cn": "n. 压力；压强；vt. 施压",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "previous",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 之前的，先的",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "prick",
+  "band": "high",
+  "pos": "v / n",
+  "cn": "v. 刺（穿）；刺痛；n. 刺孔",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "priest",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 神父，牧师",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "primary",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 首要的；初级的；基本的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "prime",
+  "band": "high",
+  "pos": "adj / n / vt",
+  "cn": "adj. 首要的；最好的；n. 全盛时期；v. 使准备好",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "principal",
+  "band": "high",
+  "pos": "adj / n",
+  "cn": "adj. 最重要的；n. 校长；本金；主角",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "priority",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 优先，重点；优先考虑的事",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "privacy",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 隐私，私生活；个人自由",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "private",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 私人的；私立的；秘密的",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "procedure",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 程序；手续；步骤",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "process",
+  "band": "high",
+  "pos": "n / vt",
+  "cn": "n. 过程；流程；v. 处理",
+  "lvl": "c4",
+  "tier": "hot"
+ },
+ {
+  "word": "producer",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 生产者；制片人；舞台监督",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "profession",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 职业；行业；公开表示",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "professional",
+  "band": "high",
+  "pos": "adj / n",
+  "cn": "adj. 职业的，专业的；n. 专业人员",
+  "lvl": "c4",
+  "tier": "hot"
+ },
+ {
+  "word": "program",
+  "band": "high",
+  "pos": "v",
+  "cn": "n. 课程；程序；节目；v. 规划",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "project",
+  "band": "high",
+  "pos": "v / n",
+  "cn": "n. 项目；工程；v. 投射；预测",
+  "lvl": "c4",
+  "tier": "hot"
+ },
+ {
+  "word": "promotion",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 促销；促进；提升",
+  "lvl": "c6",
+  "tier": "often"
+ },
+ {
+  "word": "proof",
+  "band": "high",
+  "pos": "adj / n",
+  "cn": "n. 证据；证明；校样；adj. 防…的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "proper",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 适当的；正确的；合乎体统的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "property",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 房产；财产；性质",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "propose",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 提议；建议；求婚",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "protest",
+  "band": "high",
+  "pos": "v / n",
+  "cn": "v./n. 抗议，反对",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "provided",
+  "band": "high",
+  "pos": "conj",
+  "cn": "conj. 假如，若是",
+  "lvl": "c4",
+  "tier": "often"
+ }
+]

@@ -1,0 +1,126 @@
+/* ============================================================
+   Dashboard 四风格 Token（配合 dashboard/patterns.css 使用）
+   用法：<html data-theme="dash-glass"> + 引入本文件
+   与 themes/themes.css 同构：只放 token，不放组件样式
+   ============================================================ */
+
+/* ---------- 1. 通透协作型（照片 + 玻璃面板） ---------- */
+[data-theme="dash-glass"] {
+  --font-display: "Segoe UI", "Helvetica Neue", "PingFang SC", sans-serif;
+  --font-body: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  --type-scale: 11, 12, 13, 15, 18, 24, 34, 52;
+  --leading-body: 1.6; --leading-head: 1.08; --tracking-head: -.02em;
+
+  --bg: #0E1A21;
+  --surface: rgba(255, 255, 255, .10);
+  --glass-bg: rgba(255, 255, 255, .13);
+  --glass-bg-strong: rgba(255, 255, 255, .22);
+  --glass-border: rgba(255, 255, 255, .30);
+  --glass-blur: 22px;
+  --scrim: linear-gradient(180deg, rgba(6, 16, 22, .32), rgba(6, 16, 22, .56));
+
+  --text: #F6FBFC;
+  --text-muted: rgba(246, 251, 252, .74);
+  --border: rgba(255, 255, 255, .18);
+  --accent: #7DE3C2;
+  --on-accent: #07231C;
+
+  /* 数据色板：分类色，不是强调色，见 rules/anti-slop.md D3 */
+  --data-1: #7DE3C2; --data-2: #FFC777; --data-3: #93B4FF; --data-4: #FFA0AC;
+
+  --space-1: 6px; --space-2: 12px; --space-3: 18px;
+  --space-4: 26px; --space-5: 40px; --space-6: 64px;
+  --container: 1440px;
+  --radius: 20px; --radius-sm: 12px; --radius-pill: 999px;
+  --shadow: 0 20px 60px rgba(4, 14, 20, .38);
+  --ease: cubic-bezier(.22, 1, .36, 1);
+  --dur-fast: 140ms; --dur-base: 260ms; --dur-slow: 420ms;
+  --print-bg: #FFFFFF;
+}
+
+/* ---------- 2. 清透分析型（三栏 · 大数字 · 细线图） ---------- */
+[data-theme="dash-clear"] {
+  --font-display: "Segoe UI", "Helvetica Neue", "PingFang SC", sans-serif;
+  --font-body: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  --type-scale: 11, 12, 14, 16, 20, 28, 40, 64, 88;
+  --leading-body: 1.7; --leading-head: 1.02; --tracking-head: -.045em;
+
+  --bg: #F4F2EB;
+  --surface: #FBFAF5;
+  --text: #17150F;
+  --text-muted: #6B6759;
+  --border: #E2DED1;
+  --accent: #1D1B14;          /* 界面强调色 = 墨色，字号即层级 */
+  --on-accent: #F7F5EE;
+
+  /* 数据色板：暖黄 + 珊瑚 + 橄榄，只用于图表与指标状态 */
+  --data-warm: #E2A32C; --data-coral: #D25E3C; --data-olive: #8C8F5B;
+
+  --space-1: 8px; --space-2: 14px; --space-3: 22px;
+  --space-4: 36px; --space-5: 56px; --space-6: 88px;
+  --container: 1560px;
+  --radius: 2px; --radius-sm: 2px; --radius-pill: 999px;
+  --shadow: none;
+  --ease: cubic-bezier(.22, 1, .36, 1);
+  --dur-fast: 130ms; --dur-base: 260ms; --dur-slow: 480ms;
+  --print-bg: #FFFFFF;
+}
+
+/* ---------- 3. 编辑分栏型（杂志 · 鼠尾草绿 · 渐变详情） ---------- */
+[data-theme="dash-editorial"] {
+  --font-display: "Songti SC", "Noto Serif SC", "STSong", "SimSun", Georgia, serif;
+  --font-body: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  --type-scale: 11, 12, 14, 16, 19, 24, 32, 44, 72, 96;
+  --leading-body: 1.75; --leading-head: 1.02; --tracking-head: -.03em;
+
+  --bg: #E5E9DB;
+  --surface: #F3F5EA;
+  --text: #1D2419;
+  --text-muted: #5A6650;
+  --border: #C9D2B9;
+  --accent: #2F4032;
+  --on-accent: #F3F5EA;
+
+  /* 渐变详情面板 */
+  --grad-a: #D3DEC4; --grad-b: #A9BFA2; --grad-c: #E4D3BC;
+
+  --space-1: 8px; --space-2: 16px; --space-3: 26px;
+  --space-4: 40px; --space-5: 64px; --space-6: 100px;
+  --container: 1240px;
+  --radius: 2px; --radius-sm: 2px; --radius-pill: 999px;
+  --shadow: none;
+  --ease: cubic-bezier(.16, 1, .3, 1);
+  --dur-fast: 150ms; --dur-base: 300ms; --dur-slow: 520ms;
+  --print-bg: #FFFFFF;
+}
+
+/* ---------- 4. 暖色运动风（照片 · 珊瑚橙 · 圆润卡片） ---------- */
+[data-theme="dash-fitness"] {
+  --font-display: "Segoe UI", "PingFang SC", sans-serif;
+  --font-body: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  --type-scale: 11, 12, 14, 16, 20, 26, 34, 44;
+  --leading-body: 1.65; --leading-head: 1.1; --tracking-head: -.025em;
+
+  --bg: #FAF0E9;
+  --surface: #FFFFFF;
+  --text: #241D17;
+  --text-muted: #7B6B5E;
+  --border: #EFDFD3;
+  --accent: #F0663F;
+  --on-accent: #2E130A;   /* 深棕而非纯白：白字在珊瑚底仅 3.1:1 */
+  --accent-soft: #FFE3D6;
+
+  /* 深色导航（与主背景不是同一明暗系统，需有过渡，见 D8） */
+  --rail: #201C18;
+  --rail-text: #F6EEE7;
+  --rail-muted: rgba(246, 238, 231, .58);
+
+  --space-1: 8px; --space-2: 14px; --space-3: 20px;
+  --space-4: 28px; --space-5: 40px; --space-6: 64px;
+  --container: 1520px;
+  --radius: 26px; --radius-sm: 16px; --radius-pill: 999px;
+  --shadow: 0 12px 34px rgba(84, 48, 28, .10);
+  --ease: cubic-bezier(.22, 1, .36, 1);
+  --dur-fast: 150ms; --dur-base: 280ms; --dur-slow: 460ms;
+  --print-bg: #FFFFFF;
+}

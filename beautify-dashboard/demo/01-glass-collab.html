@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="dash-glass">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>通透协作型 · 项目协作台</title>
+<link rel="stylesheet" href="../tokens.css">
+<link rel="stylesheet" href="../patterns.css">
+<style>
+  .glass-shell { position: relative; min-height: 100vh; overflow-x: hidden; }
+
+  .backdrop { position: fixed; inset: 0; z-index: 0; background:
+      radial-gradient(1100px 560px at 12% -8%, #2E4C53, transparent 62%),
+      radial-gradient(900px 520px at 88% 18%, #40544F, transparent 58%),
+      linear-gradient(165deg, #0D181E, #17282D 58%, #101C22); }
+  .backdrop img { width: 100%; height: 100%; object-fit: cover; opacity: .8; }
+  .backdrop::after { content: ""; position: absolute; inset: 0; background: var(--scrim); }
+
+  .dash { position: relative; z-index: 1; max-width: var(--container); margin: 0 auto;
+          padding: 20px 24px 26px; display: flex; flex-direction: column; gap: 14px; }
+
+  /* ---------- 顶栏 ---------- */
+  .topbar { display: flex; align-items: center; justify-content: space-between; gap: 16px;
+            padding: 10px 10px 10px 14px; border-radius: var(--radius-pill); }
+  .brand { display: flex; align-items: center; gap: 10px; }
+  .mark { width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center;
+          background: var(--accent); color: var(--on-accent);
+          font-family: var(--font-display); font-size: 15px; font-weight: 700; }
+  .brand strong { display: block; font-size: 14px; letter-spacing: -.01em; }
+  .brand .label { display: block; font-size: 10px; letter-spacing: .16em; margin-top: 1px; }
+
+  .top-meta { display: flex; align-items: center; gap: 16px; }
+  .avatars { display: flex; }
+  .avatars span { width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center;
+                  font-size: 11px; margin-left: -7px; border: 1px solid var(--glass-border);
+                  background: var(--glass-bg-strong); }
+  .avatars span:first-child { margin-left: 0; }
+  .avatars .more { color: var(--text-muted); font-size: 10px; }
+  .today { font-size: 12px; color: var(--text-muted); }
+  .btn-primary { min-height: 36px; font-size: 12px; padding: 0 16px; }
+
+  /* ---------- 栅格 ---------- */
+  .grid { display: grid; grid-template-columns: repeat(12, 1fr); gap: 14px; }
+  .span-4 { grid-column: span 4; }
+  .span-5 { grid-column: span 5; }
+  .span-3 { grid-column: span 3; }
+  .span-12 { grid-column: span 12; }
+
+  .pane { padding: 18px 20px 20px; display: flex; flex-direction: column; }
+
+  /* ---------- 项目概览 ---------- */
+  .kpi-main { display: flex; align-items: baseline; gap: 2px; margin-top: 14px; }
+  .kpi-main strong { font-size: 48px; line-height: 1; font-weight: 600; letter-spacing: -.05em; }
+  .kpi-main em { font-style: normal; font-size: 18px; color: var(--text-muted); }
+  .kpi-main p { margin-left: 10px; font-size: 12px; color: var(--text-muted); }
+
+  .meter { height: 6px; border-radius: 3px; background: rgba(255,255,255,.14); margin-top: 14px; overflow: hidden; }
+  .meter i { display: block; height: 100%; border-radius: 3px;
+             background: linear-gradient(90deg, var(--accent), #CFF7E7); }
+
+  .kpi-list { display: grid; grid-template-columns: repeat(3, 1fr); margin-top: 16px; }
+  .kpi-list li { padding: 0 12px; border-left: 1px solid var(--border); }
+  .kpi-list li:first-child { padding-left: 0; border-left: 0; }
+  .kpi-list span { display: block; font-size: 11px; color: var(--text-muted); letter-spacing: .04em; }
+  .kpi-list b { display: block; font-size: 22px; font-weight: 600; margin-top: 4px; letter-spacing: -.03em; }
+
+  .flag { margin-top: 16px; padding: 9px 12px; border-left: 2px solid var(--data-4);
+          background: rgba(255,255,255,.06); border-radius: 0 10px 10px 0; }
+  .flag span { font-size: 9.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--text-muted); }
+  .flag p { font-size: 11.5px; margin-top: 4px; }
+
+  .kpi-trigger { margin-top: auto; padding-top: 16px; display: flex; align-items: center; gap: 8px;
+                 font-size: 12px; color: var(--accent); }
+  .kpi-trigger[aria-pressed="true"] { color: var(--text); }
+  .kpi-trigger .dot { width: 5px; height: 5px; border-radius: 50%; background: currentColor; }
+  .kpi-trigger:hover { text-decoration: underline; text-underline-offset: 4px; }
+
+  /* ---------- 趋势 ---------- */
+  .trend-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+  .trend-value { font-size: 30px; font-weight: 600; letter-spacing: -.04em; margin-top: 8px; }
+  .trend-value small { font-size: 12px; font-weight: 400; color: var(--text-muted); margin-left: 6px; letter-spacing: 0; }
+  .delta { font-size: 12px; color: var(--accent); }
+  .chart { width: 100%; height: 132px; margin-top: 10px; }
+  .axis { display: flex; justify-content: space-between; font-size: 10px; color: var(--text-muted);
+          margin-top: 6px; letter-spacing: .04em; }
+
+  /* ---------- 日历 ---------- */
+  .cal-head { display: flex; align-items: baseline; justify-content: space-between; }
+  .cal-head strong { font-size: 13px; font-weight: 600; }
+  .cal-grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 3px; margin-top: 12px; }
+  .cal-grid span { aspect-ratio: 1; display: grid; place-items: center; font-size: 10.5px;
+                   border-radius: 7px; color: var(--text-muted); font-variant-numeric: tabular-nums; }
+  .cal-grid .wd { font-size: 9px; letter-spacing: .08em; aspect-ratio: auto; padding-bottom: 2px; }
+  .cal-grid .has { color: var(--text); background: rgba(255,255,255,.10); }
+  .cal-grid .now { background: var(--accent); color: var(--on-accent); font-weight: 700; }
+  .cal-note { margin-top: 10px; font-size: 11px; color: var(--text-muted); }
+
+  /* ---------- 时间轴 ---------- */
+  .tl-head { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+  .tl-head h2 { font-size: 14px; font-weight: 600; }
+  .tl-tools { display: flex; align-items: center; gap: 12px; }
+  .tl-hint { font-size: 11px; color: var(--text-muted); font-variant-numeric: tabular-nums; }
+
+  .legend { display: flex; gap: 18px; flex-wrap: wrap; margin: 12px 0 4px; font-size: 11px; color: var(--text-muted); }
+  .legend span { display: inline-flex; align-items: center; gap: 6px; }
+
+  .tl-row { display: grid; grid-template-columns: 118px minmax(0, 1fr); align-items: center;
+            gap: 12px; padding: 7px 0; border-top: 1px solid rgba(255,255,255,.10); }
+  .tl-row:first-child { border-top: 0; }
+  .tl-name { font-size: 12px; color: var(--text); display: flex; align-items: center; gap: 7px; }
+  .tl-name .swatch { background: var(--bar); }
+  .tl-track { display: grid; grid-template-columns: repeat(12, 1fr); gap: 6px; height: 34px; align-items: center; }
+
+  .bar { grid-row: 1; display: flex; align-items: center; justify-content: space-between; gap: 6px;
+         height: 34px; padding: 0 11px; border-radius: 999px; background: var(--bar);
+         color: #0B2A22; font-size: 10.5px; font-weight: 600; white-space: nowrap; overflow: hidden;
+         transition: opacity var(--dur-base) var(--ease), transform var(--dur-base) var(--ease);
+         transform-origin: left center; }
+  .bar .pct { font-variant-numeric: tabular-nums; opacity: .72; }
+  .bar.is-out { opacity: .07; transform: scaleX(.94); pointer-events: none; }
+
+  .foot { display: flex; justify-content: space-between; gap: 16px; font-size: 10.5px;
+          color: var(--text-muted); padding: 2px 4px 0; }
+
+  @media (max-width: 1180px) {
+    .span-4, .span-5 { grid-column: span 6; }
+    .span-3 { grid-column: span 12; }
+    .cal-grid span { aspect-ratio: auto; min-height: 32px; }
+  }
+  @media (max-width: 760px) {
+    .dash { padding: 14px; }
+    .span-4, .span-5 { grid-column: span 12; }
+    .avatars, .today { display: none; }
+    .tl-row { grid-template-columns: 1fr; gap: 6px; }
+    .tl-track { height: auto; }
+    .bar { height: 30px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .bar, .btn, .chip { transition: none; }
+  }
+</style>
+<link rel="icon" href="../../cet6-studio/favicon.ico">
+</head>
+<body class="glass-shell">
+  <div class="backdrop" aria-hidden="true">
+    <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1920&q=80" alt="">
+  </div>
+
+  <main class="dash">
+    <header class="topbar glass">
+      <div class="brand">
+        <span class="mark">北</span>
+        <div>
+          <strong>北纬三十</strong>
+          <span class="label">项目协作台</span>
+        </div>
+      </div>
+      <div class="top-meta">
+        <div class="avatars" aria-hidden="true">
+          <span>陈</span><span>林</span><span>周</span><span class="more">+4</span>
+        </div>
+        <span class="today">11 月 22 日 · 周六</span>
+        <button class="btn btn-primary" type="button">新建任务</button>
+      </div>
+    </header>
+
+    <section class="grid">
+      <article class="pane glass span-4">
+        <h2 class="label">项目概览</h2>
+        <div class="kpi-main">
+          <strong class="num">68</strong><em>%</em>
+          <p>整体完成度</p>
+        </div>
+        <div class="meter" role="img" aria-label="整体完成度 68%"><i style="width:68%"></i></div>
+        <ul class="kpi-list">
+          <li><span>进行中</span><b class="num">12</b></li>
+          <li><span>本周完成</span><b class="num">38</b></li>
+          <li><span>逾期</span><b class="num">2</b></li>
+        </ul>
+        <div class="flag">
+          <span>需要关注</span>
+          <p>客户门户 · 原型评审已滞后 3 天</p>
+        </div>
+        <button class="kpi-trigger" id="kpiTrigger" type="button" aria-pressed="false">
+          <span class="dot" aria-hidden="true"></span>
+          <span id="kpiTriggerText">只看完成度 ≥ 80% 的任务</span>
+        </button>
+      </article>
+
+      <article class="pane glass span-5">
+        <div class="trend-head">
+          <div>
+            <h2 class="label">活动趋势 · 近 14 天</h2>
+            <p class="trend-value num">1,284<small>次提交</small></p>
+          </div>
+          <span class="delta">↑ 18.6%</span>
+        </div>
+        <svg class="chart" viewBox="0 0 1000 200" preserveAspectRatio="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="area" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#7DE3C2" stop-opacity=".34"/>
+              <stop offset="100%" stop-color="#7DE3C2" stop-opacity="0"/>
+            </linearGradient>
+          </defs>
+          <path d="M0,145 L77,124 L154,133 L231,106 L308,114 L385,90 L462,120 L538,76 L615,85 L692,103 L769,67 L846,75 L923,46 L1000,38 L1000,200 L0,200 Z"
+                fill="url(#area)"/>
+          <path d="M0,145 L77,124 L154,133 L231,106 L308,114 L385,90 L462,120 L538,76 L615,85 L692,103 L769,67 L846,75 L923,46 L1000,38"
+                fill="none" stroke="#7DE3C2" stroke-width="2" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+          <circle cx="923" cy="46" r="3.5" fill="#7DE3C2"/>
+        </svg>
+        <div class="axis"><span>11.09</span><span>11.13</span><span>11.17</span><span>11.22</span></div>
+      </article>
+
+      <article class="pane glass span-3">
+        <div class="cal-head">
+          <strong>2026 年 11 月</strong>
+          <span class="label">第 47 周</span>
+        </div>
+        <div class="cal-grid" aria-hidden="true">
+          <span class="wd">一</span><span class="wd">二</span><span class="wd">三</span><span class="wd">四</span>
+          <span class="wd">五</span><span class="wd">六</span><span class="wd">日</span>
+          <span></span><span></span><span></span><span></span><span></span><span></span>
+          <span>1</span>
+          <span class="has">2</span><span>3</span><span>4</span><span class="has">5</span><span>6</span><span class="has">7</span><span>8</span>
+          <span>9</span><span class="has">10</span><span>11</span><span class="has">12</span><span>13</span><span>14</span><span>15</span>
+          <span class="has">16</span><span>17</span><span class="has">18</span><span>19</span><span class="has">20</span><span>21</span>
+          <span class="now">22</span>
+          <span>23</span><span class="has">24</span><span>25</span><span>26</span><span class="has">27</span><span>28</span><span>29</span>
+          <span>30</span>
+        </div>
+        <p class="cal-note">6 个交付节点本月到期</p>
+      </article>
+
+      <article class="pane glass span-12">
+        <header class="tl-head">
+          <h2>任务时间轴</h2>
+          <div class="tl-tools">
+            <span class="tl-hint" id="tlHint">共 11 项任务</span>
+            <button class="chip" id="filterChip" type="button" aria-pressed="false">完成度 ≥ 80%</button>
+          </div>
+        </header>
+        <div class="legend">
+          <span><i class="swatch" style="--bar:#7DE3C2"></i>官网改版</span>
+          <span><i class="swatch" style="--bar:#FFC777"></i>秋季 campaign</span>
+          <span><i class="swatch" style="--bar:#93B4FF"></i>数据看板</span>
+          <span><i class="swatch" style="--bar:#FFA0AC"></i>客户门户</span>
+        </div>
+
+        <div class="tl-body" id="tlBody" data-demo="示例数据">
+          <div class="tl-row" style="--bar:#7DE3C2">
+            <span class="tl-name"><i class="swatch"></i>官网改版</span>
+            <div class="tl-track">
+              <div class="bar" data-progress="92" style="grid-column:1 / span 3;--bar:#7DE3C2"><span>品牌首页重构</span><span class="pct">92%</span></div>
+              <div class="bar" data-progress="76" style="grid-column:4 / span 3;--bar:#7DE3C2"><span>组件库迁移</span><span class="pct">76%</span></div>
+              <div class="bar" data-progress="64" style="grid-column:7 / span 3;--bar:#7DE3C2"><span>移动端适配</span><span class="pct">64%</span></div>
+            </div>
+          </div>
+
+          <div class="tl-row" style="--bar:#FFC777">
+            <span class="tl-name"><i class="swatch"></i>秋季 campaign</span>
+            <div class="tl-track">
+              <div class="bar" data-progress="100" style="grid-column:2 / span 2;--bar:#FFC777"><span>主视觉</span><span class="pct">100%</span></div>
+              <div class="bar" data-progress="88" style="grid-column:4 / span 3;--bar:#FFC777"><span>投放素材</span><span class="pct">88%</span></div>
+              <div class="bar" data-progress="54" style="grid-column:7 / span 2;--bar:#FFC777"><span>落地页 AB</span><span class="pct">54%</span></div>
+            </div>
+          </div>
+
+          <div class="tl-row" style="--bar:#93B4FF">
+            <span class="tl-name"><i class="swatch"></i>数据看板</span>
+            <div class="tl-track">
+              <div class="bar" data-progress="95" style="grid-column:1 / span 2;--bar:#93B4FF"><span>指标体系</span><span class="pct">95%</span></div>
+              <div class="bar" data-progress="82" style="grid-column:3 / span 2;--bar:#93B4FF"><span>埋点校验</span><span class="pct">82%</span></div>
+              <div class="bar" data-progress="71" style="grid-column:5 / span 3;--bar:#93B4FF"><span>看板 v1</span><span class="pct">71%</span></div>
+            </div>
+          </div>
+
+          <div class="tl-row" style="--bar:#FFA0AC">
+            <span class="tl-name"><i class="swatch"></i>客户门户</span>
+            <div class="tl-track">
+              <div class="bar" data-progress="90" style="grid-column:4 / span 2;--bar:#FFA0AC"><span>需求梳理</span><span class="pct">90%</span></div>
+              <div class="bar" data-progress="58" style="grid-column:6 / span 3;--bar:#FFA0AC"><span>原型评审</span><span class="pct">58%</span></div>
+            </div>
+          </div>
+        </div>
+
+        <p class="sr-only" id="liveStatus" aria-live="polite">显示全部 11 项任务</p>
+      </article>
+    </section>
+
+    <p class="foot"><span>数据为演示用示例，接入真实接口前先替换 data-demo 区块</span><span>11.22 · 14:20 更新</span></p>
+  </main>
+
+  <script>
+    const bars = [...document.querySelectorAll('.bar')];
+    const chip = document.getElementById('filterChip');
+    const trigger = document.getElementById('kpiTrigger');
+    const triggerText = document.getElementById('kpiTriggerText');
+    const hint = document.getElementById('tlHint');
+    const live = document.getElementById('liveStatus');
+    let filtered = false;
+
+    function setFilter(on) {
+      filtered = on;
+      let shown = 0;
+      bars.forEach(bar => {
+        const hide = on && Number(bar.dataset.progress) < 80;
+        bar.classList.toggle('is-out', hide);
+        bar.setAttribute('aria-hidden', hide ? 'true' : 'false');
+        if (!hide) shown += 1;
+      });
+      chip.setAttribute('aria-pressed', String(on));
+      trigger.setAttribute('aria-pressed', String(on));
+      triggerText.textContent = on ? '恢复显示全部任务' : '只看完成度 ≥ 80% 的任务';
+      hint.textContent = on ? `仅显示 ≥80% · ${shown}/${bars.length} 项` : `共 ${bars.length} 项任务`;
+      live.textContent = on ? `已筛选，显示 ${shown} 项完成度 80% 以上的任务` : '已恢复显示全部 11 项任务';
+    }
+
+    chip.addEventListener('click', () => setFilter(!filtered));
+    trigger.addEventListener('click', () => setFilter(!filtered));
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape' && filtered) setFilter(false);
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,242 @@
+[
+ {
+  "word": "ruby",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 红宝石",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "ruin",
+  "band": "high",
+  "pos": "v / n",
+  "cn": "v. 毁坏；n. 毁灭；废墟",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "rule",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 裁决，裁定；n. 规则",
+  "lvl": "c6",
+  "tier": "often"
+ },
+ {
+  "word": "sacred",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 神圣的；宗教的",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "sacrifice",
+  "band": "high",
+  "pos": "n&v",
+  "cn": "n./v. 牺牲，舍身；供奉；祭品",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "sake",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 缘故，理由",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "sample",
+  "band": "high",
+  "pos": "n / vt",
+  "cn": "n. 样本，样品；vt. 抽样；品尝",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "sandwich",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 夹入，挤进；n. 三明治",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "satellite",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 卫星；附属国",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "scale",
+  "band": "high",
+  "pos": "n / vt",
+  "cn": "n. 规模；等级；刻度；天平",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "scan",
+  "band": "high",
+  "pos": "n / vt",
+  "cn": "vt. 浏览；细看；扫描；n. 检查",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "scandal",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 丑闻；耻辱；流言",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "scar",
+  "band": "high",
+  "pos": "n / v",
+  "cn": "n. 伤疤；创伤；v. 留下伤痕",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "scare",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 惊恐，恐吓；v. 使害怕",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "scary",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 可怕的；惊慌的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "schedule",
+  "band": "high",
+  "pos": "n / vt",
+  "cn": "n. 日程表；vt. 安排",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "score",
+  "band": "high",
+  "pos": "n / vt",
+  "cn": "n. 得分；二十；v. 打分；获得",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "scout",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 搜索，侦察；n. 侦察员；童子军",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "scratch",
+  "band": "high",
+  "pos": "n / v",
+  "cn": "n. 划痕；v. 抓，搔；刮擦",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "screw",
+  "band": "high",
+  "pos": "n / vt",
+  "cn": "n. 螺丝；vt. 拧，固定",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "script",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 脚本，剧本；文字；手稿",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "second",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 支持，附议；n. 秒；第二名",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "section",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 部分；章节；部门",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "security",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 安全；保障；证券",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "senator",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 参议员",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "sensitive",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 敏感的；灵敏的；易受伤害的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "sergeant",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 中士；警官",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "serial",
+  "band": "high",
+  "pos": "adj / n",
+  "cn": "adj. 连续的；n. 连续剧，连载",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "series",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 一系列；连续；丛书",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "session",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 会议；学期；一段时间",
+  "lvl": "c4",
+  "tier": "seen"
+ }
+]

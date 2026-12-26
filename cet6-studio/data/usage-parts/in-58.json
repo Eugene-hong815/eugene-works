@@ -1,0 +1,242 @@
+[
+ {
+  "word": "independence",
+  "band": "mid",
+  "pos": "n",
+  "cn": "独立； 自主； 自立",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "index",
+  "band": "mid",
+  "pos": "n",
+  "cn": "指数",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "indicate",
+  "band": "mid",
+  "pos": "v",
+  "cn": "表明",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "indication",
+  "band": "mid",
+  "pos": "n",
+  "cn": "指出， 指示； 迹象， 暗示",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "indifferent",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "冷漠的；冷漠的， 不积极的； 一般的， 平平的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "indulge",
+  "band": "mid",
+  "pos": "v / vi / vt",
+  "cn": "放纵；放纵（感情），纵情；沉溺， 纵容自己， 肆意从事；使沉溺于，满足；纵容，迁就",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "industrial",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "工业的， 产业的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "inevitable",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "不可避免的；不可避免的， 必然的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "inevitably",
+  "band": "mid",
+  "pos": "adv",
+  "cn": "不可避免地",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "infant",
+  "band": "mid",
+  "pos": "n / adj",
+  "cn": "婴儿；婴儿的， 幼稚的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "inferior",
+  "band": "mid",
+  "pos": "adj / n",
+  "cn": "比……差；下级；晚辈；次品；下等的，劣等的；下级， 下属",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "infinite",
+  "band": "mid",
+  "pos": "n / adj",
+  "cn": "adj. 无限的；n. 无限",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "infinity",
+  "band": "mid",
+  "pos": "n",
+  "cn": "无穷大",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "inflation",
+  "band": "mid",
+  "pos": "n",
+  "cn": "通货膨胀；通货膨胀，物价飞涨",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "influential",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "adj. 有影响力的",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "ingenious",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "精巧制成的；机灵的；设计独特的， 别致的， 巧妙的； 灵巧的， 善于创造发明的",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "ingredient",
+  "band": "mid",
+  "pos": "n",
+  "cn": "配料，成分；组成部分， 原料； 要素",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "inhale",
+  "band": "mid",
+  "pos": "v",
+  "cn": "吸入",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "inherit",
+  "band": "mid",
+  "pos": "v / vt",
+  "cn": "v. 继承；经遗传得到",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "inheritance",
+  "band": "mid",
+  "pos": "n",
+  "cn": "继承；遗产",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "initial",
+  "band": "mid",
+  "pos": "adj / n",
+  "cn": "adj. 最初的；开始的",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "initially",
+  "band": "mid",
+  "pos": "adv",
+  "cn": "最初，开始",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "initiate",
+  "band": "mid",
+  "pos": "v / vt / n",
+  "cn": "开始，创始；启蒙；开始， 创造， 发起； 使初步了解； 接纳， 让…加入；新加入组织的人",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "initiative",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 倡议；新方案；主动性",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "inject",
+  "band": "mid",
+  "pos": "v / vt",
+  "cn": "vt. 注射；注入，引入",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "injustice",
+  "band": "mid",
+  "pos": "n",
+  "cn": "不公正",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "inland",
+  "band": "mid",
+  "pos": "adj / adv",
+  "cn": "国内的；内地的；在内地， 向内地；内陆的， 内地的",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "innovation",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 创新，革新；新事物",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "input",
+  "band": "mid",
+  "pos": "v / n / vt",
+  "cn": "输入；输入；投入的资金，输入的数据；把…输入计算机",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "inquire",
+  "band": "mid",
+  "pos": "v",
+  "cn": "询问",
+  "lvl": "c4",
+  "tier": "seen"
+ }
+]

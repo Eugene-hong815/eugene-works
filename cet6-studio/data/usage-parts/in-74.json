@@ -1,0 +1,242 @@
+[
+ {
+  "word": "receiver",
+  "band": "mid",
+  "pos": "n",
+  "cn": "接待者；收受者",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "receptionist",
+  "band": "mid",
+  "pos": "n",
+  "cn": "接待员",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "recipe",
+  "band": "mid",
+  "pos": "n",
+  "cn": "秘方，食谱；菜谱，烹饪法；烹饪法， 食谱； 方法， 秘诀， 诀窍",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "recite",
+  "band": "mid",
+  "pos": "v",
+  "cn": "背诵， 朗诵； 列举， 一一说出",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "reckless",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "鲁莽的；粗心大意的；鲁莽的；鲁莽的， 不考虑后果的",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "reclaim",
+  "band": "mid",
+  "pos": "v / vt",
+  "cn": "开垦，开拓；回收；要回； 开垦； 回收",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "recognition",
+  "band": "mid",
+  "pos": "n",
+  "cn": "认出，识别；认出， 识别； 承认， 确认， 认可； 赏识， 表彰， 报偿",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "recommendation",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 建议；推荐",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "recruit",
+  "band": "mid",
+  "pos": "v / vt",
+  "cn": "招聘；招募， 吸收",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "reed",
+  "band": "mid",
+  "pos": "n",
+  "cn": "芦笛，牧笛",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "reef",
+  "band": "mid",
+  "pos": "n",
+  "cn": "礁，礁石，暗礁",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "reel",
+  "band": "mid",
+  "pos": "v / vi / n / vt",
+  "cn": "卷，绕；摇摇晃晃地移动，蹒跚；眩晕，发昏；卷轴，卷筒，卷盘；卷， 绕",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "referee",
+  "band": "mid",
+  "pos": "n / vi",
+  "cn": "（足球等）裁判员；当裁判；裁判员；证明人，推荐人；仲裁者，调解者",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "reference",
+  "band": "mid",
+  "pos": "n",
+  "cn": "参考文献；参照物；提到， 论及； 参考， 查阅； 引文； 参考书目； 证明书， 推荐信",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "reflect",
+  "band": "mid",
+  "pos": "v",
+  "cn": "v. 反映，显示；反射；深思",
+  "lvl": "c4",
+  "tier": "hot"
+ },
+ {
+  "word": "reform",
+  "band": "mid",
+  "pos": "n&v",
+  "cn": "改革， 改良， 改造； 改正， 改过自新",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "refrain",
+  "band": "mid",
+  "pos": "v / vi / n",
+  "cn": "抑制，避免；抑制，制止，忍住；抑制，克制，戒除；叠句， 副歌",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "refresh",
+  "band": "mid",
+  "pos": "v",
+  "cn": "振作精神， 恢复活力",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "refreshing",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "新鲜的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "refuge",
+  "band": "mid",
+  "pos": "n",
+  "cn": "庇护所， 避难处； 庇护",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "refugee",
+  "band": "mid",
+  "pos": "n",
+  "cn": "难民，流亡者",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "refund",
+  "band": "mid",
+  "pos": "n / vt",
+  "cn": "退款；退还",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "regain",
+  "band": "mid",
+  "pos": "v",
+  "cn": "重新获得",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "regardless",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "adj./adv. 不管，不顾",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "regime",
+  "band": "mid",
+  "pos": "n",
+  "cn": "制度，管理体制；政权，政体；制度；政治制度， 政权",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "regiment",
+  "band": "mid",
+  "pos": "n / vt",
+  "cn": "团，军团；一大群；团；大量；严格地管制， 严密地编组",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "registration",
+  "band": "mid",
+  "pos": "n",
+  "cn": "注册，登记",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "regulation",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 规章；管理；调节",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "reign",
+  "band": "mid",
+  "pos": "n / vi",
+  "cn": "（某君主的）统治时期；当政， 统治； 占主导地位；君主的统治，君主的统治时期",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "reject",
+  "band": "mid",
+  "pos": "v / vt / n",
+  "cn": "舍弃，抛弃；排斥；拒绝； 拒纳， 退回， 摈弃；被拒货品， 不合格产品",
+  "lvl": "c4",
+  "tier": "seen"
+ }
+]

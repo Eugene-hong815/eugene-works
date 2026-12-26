@@ -1,0 +1,242 @@
+[
+ {
+  "word": "offensive",
+  "band": "mid",
+  "pos": "adj / n",
+  "cn": "冒犯的；进攻的；冒犯的，无礼的，使人不快的；进攻的，攻击性的；进攻， 攻势",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "offspring",
+  "band": "mid",
+  "pos": "n",
+  "cn": "儿女，子孙，后代；子女， 子孙， 后代； 崽",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "olive",
+  "band": "mid",
+  "pos": "n",
+  "cn": "橄榄；橄榄树；橄榄， 橄榄树",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "ongoing",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "持续的，不间断的；持续的， 继续的",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "opium",
+  "band": "mid",
+  "pos": "n",
+  "cn": "鸦片；麻醉剂",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "opponent",
+  "band": "mid",
+  "pos": "n",
+  "cn": "反对者；对手； 敌手， 对抗者",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "oppose",
+  "band": "mid",
+  "pos": "v / vt",
+  "cn": "反对；反对， 反抗",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "opposition",
+  "band": "mid",
+  "pos": "n",
+  "cn": "反对",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "optimism",
+  "band": "mid",
+  "pos": "n",
+  "cn": "乐观；乐观，乐观主义；乐观， 乐观主义",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "optimistic",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "乐观的；乐观的， 乐观主义的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "orbit",
+  "band": "mid",
+  "pos": "n / vt",
+  "cn": "轨道；作轨道运行",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "orchard",
+  "band": "mid",
+  "pos": "n",
+  "cn": "果园",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "orchestra",
+  "band": "mid",
+  "pos": "n",
+  "cn": "管弦乐队",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "ore",
+  "band": "mid",
+  "pos": "n",
+  "cn": "矿， 矿石",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "organic",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "有机的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "oriental",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "东方的； 东方人的； 东方文化的",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "orientation",
+  "band": "mid",
+  "pos": "n",
+  "cn": "定位；方向；方向， 目标， 方位； 熟悉情况， 适应， 情况介绍",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "origin",
+  "band": "mid",
+  "pos": "n",
+  "cn": "起源， 起因； 出身， 血统",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "outbreak",
+  "band": "mid",
+  "pos": "n",
+  "cn": "（战争、愤怒等）爆发；爆发， 突然发生",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "outcome",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 结果；后果",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "outlaw",
+  "band": "mid",
+  "pos": "n",
+  "cn": "逃犯，歹徒",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "outlet",
+  "band": "mid",
+  "pos": "n",
+  "cn": "发泄（感情等）的方法",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "output",
+  "band": "mid",
+  "pos": "n / vt",
+  "cn": "产量；输出，输出功率；输出",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "outrage",
+  "band": "mid",
+  "pos": "n / vt",
+  "cn": "义愤，愤慨；暴行，骇人听闻的事件；激起…的义愤， 激怒",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "overall",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "adj. 总体的；adv. 总的来说",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "overcome",
+  "band": "mid",
+  "pos": "vt",
+  "cn": "战胜， 克服； 压倒， 使受不了",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "overhead",
+  "band": "mid",
+  "pos": "adv / adj / n",
+  "cn": "在头顶上；在头顶上的；架空的；经常费用， 管理费用",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "overload",
+  "band": "mid",
+  "pos": "v",
+  "cn": "使超载",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "overlook",
+  "band": "mid",
+  "pos": "v / vt",
+  "cn": "v. 忽视；俯瞰；宽容",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "overseas",
+  "band": "mid",
+  "pos": "adv",
+  "cn": "adv. 在海外  adj. 海外的",
+  "lvl": "c4",
+  "tier": "often"
+ }
+]

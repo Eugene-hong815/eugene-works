@@ -1,0 +1,242 @@
+[
+ {
+  "word": "kidnap",
+  "band": "mid",
+  "pos": "v / n",
+  "cn": "绑架；诱拐，绑架；绑架， 诱拐",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "kidney",
+  "band": "mid",
+  "pos": "n",
+  "cn": "肾，腰子；肾， 肾脏",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "knit",
+  "band": "mid",
+  "pos": "vi / vt",
+  "cn": "编结， 编织； 愈合；编结，编织；使紧密地结合，使紧凑；皱紧，皱",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "knob",
+  "band": "mid",
+  "pos": "n",
+  "cn": "球形把手， 球形柄； 旋钮； 小块",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "label",
+  "band": "mid",
+  "pos": "n / vt",
+  "cn": "n. 标签；v. 贴标签",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "lace",
+  "band": "mid",
+  "pos": "v / n / vt",
+  "cn": "系带，用带子束紧；网眼花边，透孔织品；鞋带，系带；用系带束紧",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "landscape",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 风景；地貌；格局",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "largely",
+  "band": "mid",
+  "pos": "adv",
+  "cn": "adv. 主要地，很大程度上",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "lawn",
+  "band": "mid",
+  "pos": "n",
+  "cn": "草坪",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "lawsuit",
+  "band": "mid",
+  "pos": "n",
+  "cn": "诉讼",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "layer",
+  "band": "mid",
+  "pos": "n",
+  "cn": "层， 层次",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "layout",
+  "band": "mid",
+  "pos": "n",
+  "cn": "陈列",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "lease",
+  "band": "mid",
+  "pos": "n / vt",
+  "cn": "租约，契约，租契；租约，租契；出租； 租得， 租有",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "legislation",
+  "band": "mid",
+  "pos": "n",
+  "cn": "立法；立法；法规；法律， 法规； 立法， 法律的制定",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "legitimate",
+  "band": "mid",
+  "pos": "adj / vt",
+  "cn": "adj. 合理的；合法的",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "leisure",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 空闲时间；悠闲",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "length",
+  "band": "mid",
+  "pos": "n",
+  "cn": "长度",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "lens",
+  "band": "mid",
+  "pos": "n",
+  "cn": "透镜， 镜片； 镜头",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "leopard",
+  "band": "mid",
+  "pos": "n",
+  "cn": "豹",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "lest",
+  "band": "mid",
+  "pos": "conj",
+  "cn": "以免",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "lever",
+  "band": "mid",
+  "pos": "n / vt",
+  "cn": "途径，工具，手段；杠，杠杆；途径，手段，工具；撬动， 撬起",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "liability",
+  "band": "mid",
+  "pos": "n",
+  "cn": "责任；债务；责任； 负债， 债务； 不利条件， 起妨碍作用的人",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "liable",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "有（法律）责任的；易于…的， 可能的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "liberal",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "心胸宽大的， 慷慨的； 自由的， 自由主义的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "liberation",
+  "band": "mid",
+  "pos": "n",
+  "cn": "解放",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "limb",
+  "band": "mid",
+  "pos": "n",
+  "cn": "肢；手臂；腿；肢， 臂， 腿； 树枝",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "limp",
+  "band": "mid",
+  "pos": "v / n / vi / adj",
+  "cn": "蹒跚，跛行；跛行；一瘸一拐地走，蹒跚；软弱的，无生气的，无精神的；软的，松沓的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "linen",
+  "band": "mid",
+  "pos": "n",
+  "cn": "日用织品； 亚麻织品， 亚麻布",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "lining",
+  "band": "mid",
+  "pos": "n",
+  "cn": "（衣服里的）衬里",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "lipstick",
+  "band": "mid",
+  "pos": "n",
+  "cn": "唇膏，口红",
+  "lvl": "c6",
+  "tier": ""
+ }
+]

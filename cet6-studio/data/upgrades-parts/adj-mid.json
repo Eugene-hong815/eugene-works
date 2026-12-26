@@ -1,0 +1,1374 @@
+{
+  "abnormal": {
+    "to": [
+      [
+        "anomalous",
+        "反常的（正式）"
+      ],
+      [
+        "atypical",
+        "不典型的"
+      ]
+    ]
+  },
+  "accurate": {
+    "to": [
+      [
+        "precise",
+        "精确的"
+      ],
+      [
+        "exact",
+        "准确的"
+      ]
+    ]
+  },
+  "acute": {
+    "to": [
+      [
+        "severe",
+        "严重的"
+      ],
+      [
+        "sharp",
+        "剧烈的；敏锐的"
+      ]
+    ]
+  },
+  "additional": {
+    "to": [
+      [
+        "supplementary",
+        "补充的"
+      ],
+      [
+        "extra",
+        "额外的"
+      ]
+    ]
+  },
+  "adequate": {
+    "to": [
+      [
+        "sufficient",
+        "充足的"
+      ],
+      [
+        "satisfactory",
+        "令人满意的"
+      ]
+    ]
+  },
+  "ambitious": {
+    "to": [
+      [
+        "aspiring",
+        "有抱负的"
+      ],
+      [
+        "driven",
+        "有驱动力的"
+      ]
+    ]
+  },
+  "apparent": {
+    "to": [
+      [
+        "evident",
+        "明显的"
+      ],
+      [
+        "obvious",
+        "显而易见的"
+      ]
+    ]
+  },
+  "arrogant": {
+    "to": [
+      [
+        "haughty",
+        "傲慢的"
+      ],
+      [
+        "conceited",
+        "自负的"
+      ]
+    ]
+  },
+  "artificial": {
+    "to": [
+      [
+        "synthetic",
+        "合成的"
+      ],
+      [
+        "man-made",
+        "人造的"
+      ]
+    ]
+  },
+  "automatic": {
+    "to": [
+      [
+        "automated",
+        "自动化的"
+      ],
+      [
+        "mechanical",
+        "机械的"
+      ]
+    ]
+  },
+  "bankrupt": {
+    "to": [
+      [
+        "insolvent",
+        "无力偿债的"
+      ]
+    ]
+  },
+  "barren": {
+    "to": [
+      [
+        "infertile",
+        "贫瘠的"
+      ],
+      [
+        "desolate",
+        "荒凉的"
+      ]
+    ]
+  },
+  "bleak": {
+    "to": [
+      [
+        "dismal",
+        "阴沉的"
+      ],
+      [
+        "desolate",
+        "荒凉的"
+      ]
+    ]
+  },
+  "blunt": {
+    "to": [
+      [
+        "straightforward",
+        "直率的"
+      ],
+      [
+        "abrupt",
+        "生硬的"
+      ]
+    ],
+    "n": "blunt 指说话直；straightforward 偏中性，abrupt 偏生硬。"
+  },
+  "brutal": {
+    "to": [
+      [
+        "savage",
+        "野蛮的"
+      ],
+      [
+        "ferocious",
+        "凶猛的"
+      ]
+    ]
+  },
+  "captive": {
+    "to": [
+      [
+        "confined",
+        "被关押的"
+      ],
+      [
+        "imprisoned",
+        "被监禁的"
+      ]
+    ]
+  },
+  "casual": {
+    "to": [
+      [
+        "informal",
+        "非正式的"
+      ],
+      [
+        "relaxed",
+        "放松的"
+      ]
+    ]
+  },
+  "cautious": {
+    "to": [
+      [
+        "prudent",
+        "审慎的"
+      ],
+      [
+        "wary",
+        "警惕的"
+      ]
+    ]
+  },
+  "chronic": {
+    "to": [
+      [
+        "persistent",
+        "持续存在的"
+      ],
+      [
+        "long-standing",
+        "长期存在的"
+      ]
+    ]
+  },
+  "collective": {
+    "to": [
+      [
+        "joint",
+        "共同的"
+      ],
+      [
+        "communal",
+        "公共的"
+      ]
+    ]
+  },
+  "compatible": {
+    "to": [
+      [
+        "harmonious",
+        "和谐的"
+      ],
+      [
+        "consistent",
+        "相容的"
+      ]
+    ]
+  },
+  "compelling": {
+    "to": [
+      [
+        "persuasive",
+        "有说服力的"
+      ],
+      [
+        "gripping",
+        "引人入胜的"
+      ]
+    ]
+  },
+  "competent": {
+    "to": [
+      [
+        "capable",
+        "有能力的"
+      ],
+      [
+        "proficient",
+        "熟练的"
+      ]
+    ]
+  },
+  "concrete": {
+    "to": [
+      [
+        "specific",
+        "具体的"
+      ],
+      [
+        "tangible",
+        "有形的"
+      ]
+    ]
+  },
+  "confidential": {
+    "to": [
+      [
+        "secret",
+        "秘密的"
+      ],
+      [
+        "private",
+        "私密的"
+      ]
+    ]
+  },
+  "conservative": {
+    "to": [
+      [
+        "traditional",
+        "传统的"
+      ],
+      [
+        "cautious",
+        "保守谨慎的"
+      ]
+    ]
+  },
+  "considerable": {
+    "to": [
+      [
+        "substantial",
+        "相当大的"
+      ],
+      [
+        "significant",
+        "显著的"
+      ]
+    ]
+  },
+  "considerate": {
+    "to": [
+      [
+        "thoughtful",
+        "体贴的"
+      ],
+      [
+        "attentive",
+        "周到的"
+      ]
+    ]
+  },
+  "consistent": {
+    "to": [
+      [
+        "coherent",
+        "连贯一致的"
+      ],
+      [
+        "steady",
+        "稳定的"
+      ]
+    ]
+  },
+  "contemporary": {
+    "to": [
+      [
+        "modern",
+        "现代的"
+      ],
+      [
+        "current",
+        "当代的"
+      ]
+    ]
+  },
+  "controversial": {
+    "to": [
+      [
+        "contentious",
+        "有争议的"
+      ],
+      [
+        "disputed",
+        "受质疑的"
+      ]
+    ]
+  },
+  "conventional": {
+    "to": [
+      [
+        "traditional",
+        "传统的"
+      ],
+      [
+        "customary",
+        "惯常的"
+      ]
+    ]
+  },
+  "convincing": {
+    "to": [
+      [
+        "persuasive",
+        "有说服力的"
+      ],
+      [
+        "compelling",
+        "令人信服的"
+      ]
+    ]
+  },
+  "cooperative": {
+    "to": [
+      [
+        "collaborative",
+        "合作的"
+      ]
+    ]
+  },
+  "credible": {
+    "to": [
+      [
+        "believable",
+        "可信的"
+      ],
+      [
+        "reliable",
+        "可靠的"
+      ]
+    ]
+  },
+  "crucial": {
+    "to": [
+      [
+        "vital",
+        "至关重要的"
+      ],
+      [
+        "essential",
+        "必不可少的"
+      ]
+    ]
+  },
+  "cynical": {
+    "to": [
+      [
+        "skeptical",
+        "怀疑的"
+      ],
+      [
+        "distrustful",
+        "不信任的"
+      ]
+    ]
+  },
+  "decisive": {
+    "to": [
+      [
+        "resolute",
+        "果断的"
+      ],
+      [
+        "conclusive",
+        "决定性的"
+      ]
+    ]
+  },
+  "definite": {
+    "to": [
+      [
+        "certain",
+        "确定的"
+      ],
+      [
+        "explicit",
+        "明确的"
+      ]
+    ]
+  },
+  "deliberate": {
+    "to": [
+      [
+        "intentional",
+        "有意的"
+      ],
+      [
+        "calculated",
+        "蓄意的"
+      ]
+    ]
+  },
+  "desirable": {
+    "to": [
+      [
+        "attractive",
+        "有吸引力的"
+      ],
+      [
+        "advisable",
+        "可取的"
+      ]
+    ]
+  },
+  "destructive": {
+    "to": [
+      [
+        "damaging",
+        "有破坏性的"
+      ],
+      [
+        "devastating",
+        "毁灭性的"
+      ]
+    ]
+  },
+  "distinct": {
+    "to": [
+      [
+        "separate",
+        "分开的"
+      ],
+      [
+        "clear",
+        "清晰的"
+      ]
+    ]
+  },
+  "dominant": {
+    "to": [
+      [
+        "predominant",
+        "占主导的"
+      ],
+      [
+        "leading",
+        "领先的"
+      ]
+    ]
+  },
+  "drastic": {
+    "to": [
+      [
+        "severe",
+        "剧烈的"
+      ],
+      [
+        "extreme",
+        "极端的"
+      ]
+    ]
+  },
+  "dynamic": {
+    "to": [
+      [
+        "energetic",
+        "有活力的"
+      ],
+      [
+        "active",
+        "活跃的"
+      ]
+    ]
+  },
+  "elaborate": {
+    "to": [
+      [
+        "intricate",
+        "精细复杂的"
+      ],
+      [
+        "detailed",
+        "详尽的"
+      ]
+    ]
+  },
+  "elegant": {
+    "to": [
+      [
+        "graceful",
+        "优雅的"
+      ],
+      [
+        "refined",
+        "精致的"
+      ]
+    ]
+  },
+  "eligible": {
+    "to": [
+      [
+        "qualified",
+        "合格的"
+      ],
+      [
+        "entitled",
+        "有资格的"
+      ]
+    ]
+  },
+  "excessive": {
+    "to": [
+      [
+        "undue",
+        "过度的"
+      ],
+      [
+        "immoderate",
+        "无节制的"
+      ]
+    ]
+  },
+  "exclusive": {
+    "to": [
+      [
+        "sole",
+        "独有的"
+      ],
+      [
+        "restricted",
+        "限定的"
+      ]
+    ],
+    "n": "exclusive 表「独有的、排他的」；表「高级的」不换。"
+  },
+  "exotic": {
+    "to": [
+      [
+        "foreign",
+        "外来的"
+      ],
+      [
+        "unusual",
+        "异乎寻常的"
+      ]
+    ]
+  },
+  "extensive": {
+    "to": [
+      [
+        "wide-ranging",
+        "广泛的"
+      ],
+      [
+        "comprehensive",
+        "全面的"
+      ]
+    ]
+  },
+  "external": {
+    "to": [
+      [
+        "outer",
+        "外部的"
+      ],
+      [
+        "outside",
+        "外界的"
+      ]
+    ]
+  },
+  "fierce": {
+    "to": [
+      [
+        "intense",
+        "激烈的"
+      ],
+      [
+        "violent",
+        "猛烈的"
+      ]
+    ]
+  },
+  "flexible": {
+    "to": [
+      [
+        "adaptable",
+        "适应性强的"
+      ],
+      [
+        "pliable",
+        "易变通的"
+      ]
+    ]
+  },
+  "formal": {
+    "to": [
+      [
+        "official",
+        "正式的"
+      ],
+      [
+        "ceremonial",
+        "礼仪性的"
+      ]
+    ]
+  },
+  "fragile": {
+    "to": [
+      [
+        "delicate",
+        "易碎的"
+      ],
+      [
+        "vulnerable",
+        "脆弱的"
+      ]
+    ]
+  },
+  "fundamental": {
+    "to": [
+      [
+        "basic",
+        "基本的"
+      ],
+      [
+        "essential",
+        "根本的"
+      ]
+    ]
+  },
+  "genuine": {
+    "to": [
+      [
+        "authentic",
+        "真正的"
+      ],
+      [
+        "sincere",
+        "真诚的"
+      ]
+    ],
+    "n": "genuine 表「真正的」用 authentic；表「真诚的」用 sincere。"
+  },
+  "hostile": {
+    "to": [
+      [
+        "antagonistic",
+        "对抗的"
+      ],
+      [
+        "unfriendly",
+        "不友好的"
+      ]
+    ]
+  },
+  "identical": {
+    "to": [
+      [
+        "same",
+        "相同的"
+      ],
+      [
+        "exact",
+        "完全一致的"
+      ]
+    ]
+  },
+  "immense": {
+    "to": [
+      [
+        "huge",
+        "巨大的"
+      ],
+      [
+        "vast",
+        "广阔的"
+      ]
+    ]
+  },
+  "immune": {
+    "to": [
+      [
+        "resistant",
+        "有抵抗力的"
+      ],
+      [
+        "protected",
+        "受保护的"
+      ]
+    ]
+  },
+  "indifferent": {
+    "to": [
+      [
+        "unconcerned",
+        "漠不关心的"
+      ],
+      [
+        "apathetic",
+        "冷淡的"
+      ]
+    ]
+  },
+  "inevitable": {
+    "to": [
+      [
+        "unavoidable",
+        "不可避免的"
+      ],
+      [
+        "certain",
+        "必然的"
+      ]
+    ]
+  },
+  "inferior": {
+    "to": [
+      [
+        "subordinate",
+        "次级的"
+      ],
+      [
+        "lower",
+        "较低的"
+      ]
+    ]
+  },
+  "influential": {
+    "to": [
+      [
+        "powerful",
+        "有影响力的"
+      ],
+      [
+        "significant",
+        "重要的"
+      ]
+    ]
+  },
+  "initial": {
+    "to": [
+      [
+        "first",
+        "最初的"
+      ],
+      [
+        "preliminary",
+        "初步的"
+      ]
+    ]
+  },
+  "intimate": {
+    "to": [
+      [
+        "close",
+        "亲密的"
+      ],
+      [
+        "personal",
+        "私人的"
+      ]
+    ]
+  },
+  "irrelevant": {
+    "to": [
+      [
+        "unrelated",
+        "无关的"
+      ],
+      [
+        "immaterial",
+        "不重要的"
+      ]
+    ]
+  },
+  "legitimate": {
+    "to": [
+      [
+        "lawful",
+        "合法的"
+      ],
+      [
+        "valid",
+        "正当的"
+      ]
+    ]
+  },
+  "liberal": {
+    "to": [
+      [
+        "progressive",
+        "开明的"
+      ],
+      [
+        "open",
+        "开放的"
+      ]
+    ]
+  },
+  "literary": {
+    "to": [
+      [
+        "scholarly",
+        "学术的"
+      ],
+      [
+        "artistic",
+        "文学的"
+      ]
+    ]
+  },
+  "logical": {
+    "to": [
+      [
+        "rational",
+        "理性的"
+      ],
+      [
+        "coherent",
+        "连贯的"
+      ]
+    ]
+  },
+  "mature": {
+    "to": [
+      [
+        "developed",
+        "成熟的"
+      ],
+      [
+        "ripe",
+        "成熟的"
+      ]
+    ]
+  },
+  "mechanical": {
+    "to": [
+      [
+        "automated",
+        "自动化的"
+      ],
+      [
+        "routine",
+        "机械重复的"
+      ]
+    ]
+  },
+  "minimal": {
+    "to": [
+      [
+        "least",
+        "最小的"
+      ],
+      [
+        "slight",
+        "极小的"
+      ]
+    ]
+  },
+  "modest": {
+    "to": [
+      [
+        "humble",
+        "谦逊的"
+      ],
+      [
+        "unassuming",
+        "不张扬的"
+      ]
+    ]
+  },
+  "mutual": {
+    "to": [
+      [
+        "reciprocal",
+        "相互的"
+      ],
+      [
+        "shared",
+        "共同的"
+      ]
+    ]
+  },
+  "naive": {
+    "to": [
+      [
+        "inexperienced",
+        "缺乏经验的"
+      ],
+      [
+        "gullible",
+        "轻信的"
+      ]
+    ]
+  },
+  "neutral": {
+    "to": [
+      [
+        "impartial",
+        "中立的"
+      ],
+      [
+        "unbiased",
+        "无偏见的"
+      ]
+    ]
+  },
+  "numerous": {
+    "to": [
+      [
+        "many",
+        "许多的"
+      ],
+      [
+        "countless",
+        "无数的"
+      ]
+    ]
+  },
+  "objective": {
+    "to": [
+      [
+        "impartial",
+        "客观公正的"
+      ],
+      [
+        "factual",
+        "基于事实的"
+      ]
+    ]
+  },
+  "optimistic": {
+    "to": [
+      [
+        "hopeful",
+        "抱有希望的"
+      ],
+      [
+        "positive",
+        "积极的"
+      ]
+    ]
+  },
+  "organic": {
+    "to": [
+      [
+        "natural",
+        "天然的"
+      ],
+      [
+        "biological",
+        "生物的"
+      ]
+    ]
+  },
+  "parallel": {
+    "to": [
+      [
+        "similar",
+        "类似的"
+      ],
+      [
+        "analogous",
+        "可类比的"
+      ]
+    ]
+  },
+  "partial": {
+    "to": [
+      [
+        "incomplete",
+        "不完整的"
+      ],
+      [
+        "biased",
+        "偏袒的"
+      ]
+    ]
+  },
+  "passive": {
+    "to": [
+      [
+        "inactive",
+        "不活跃的"
+      ],
+      [
+        "submissive",
+        "顺从的"
+      ]
+    ]
+  },
+  "peculiar": {
+    "to": [
+      [
+        "strange",
+        "奇怪的"
+      ],
+      [
+        "odd",
+        "古怪的"
+      ]
+    ]
+  },
+  "persistent": {
+    "to": [
+      [
+        "continual",
+        "持续的"
+      ],
+      [
+        "tenacious",
+        "顽强的"
+      ]
+    ]
+  },
+  "plausible": {
+    "to": [
+      [
+        "believable",
+        "可信的"
+      ],
+      [
+        "reasonable",
+        "合理的"
+      ]
+    ]
+  },
+  "precise": {
+    "to": [
+      [
+        "exact",
+        "精确的"
+      ],
+      [
+        "accurate",
+        "准确的"
+      ]
+    ]
+  },
+  "preliminary": {
+    "to": [
+      [
+        "initial",
+        "初步的"
+      ],
+      [
+        "preparatory",
+        "准备性的"
+      ]
+    ]
+  },
+  "productive": {
+    "to": [
+      [
+        "fruitful",
+        "富有成果的"
+      ],
+      [
+        "efficient",
+        "高效的"
+      ]
+    ]
+  },
+  "profound": {
+    "to": [
+      [
+        "deep",
+        "深刻的"
+      ],
+      [
+        "intense",
+        "强烈的"
+      ]
+    ]
+  },
+  "prominent": {
+    "to": [
+      [
+        "notable",
+        "著名的"
+      ],
+      [
+        "leading",
+        "领先的"
+      ]
+    ]
+  },
+  "prosperous": {
+    "to": [
+      [
+        "affluent",
+        "富裕的"
+      ],
+      [
+        "thriving",
+        "繁荣的"
+      ]
+    ]
+  },
+  "radical": {
+    "to": [
+      [
+        "extreme",
+        "极端的"
+      ],
+      [
+        "fundamental",
+        "根本性的"
+      ]
+    ]
+  },
+  "rational": {
+    "to": [
+      [
+        "logical",
+        "合乎逻辑的"
+      ],
+      [
+        "reasonable",
+        "合理的"
+      ]
+    ]
+  },
+  "realistic": {
+    "to": [
+      [
+        "practical",
+        "实际的"
+      ],
+      [
+        "pragmatic",
+        "务实的"
+      ]
+    ]
+  },
+  "reluctant": {
+    "to": [
+      [
+        "unwilling",
+        "不情愿的"
+      ],
+      [
+        "hesitant",
+        "犹豫的"
+      ]
+    ]
+  },
+  "representative": {
+    "to": [
+      [
+        "typical",
+        "典型的"
+      ]
+    ],
+    "n": "representative 作形容词表「有代表性的」；作名词是「代表」。"
+  },
+  "sophisticated": {
+    "to": [
+      [
+        "advanced",
+        "先进的"
+      ],
+      [
+        "refined",
+        "精致的"
+      ]
+    ]
+  },
+  "striking": {
+    "to": [
+      [
+        "remarkable",
+        "显著的"
+      ],
+      [
+        "noticeable",
+        "明显的"
+      ]
+    ]
+  },
+  "subtle": {
+    "to": [
+      [
+        "delicate",
+        "微妙的"
+      ],
+      [
+        "nuanced",
+        "有细微差别的"
+      ]
+    ]
+  },
+  "sufficient": {
+    "to": [
+      [
+        "adequate",
+        "足够的"
+      ],
+      [
+        "enough",
+        "充足的"
+      ]
+    ]
+  },
+  "thorough": {
+    "to": [
+      [
+        "comprehensive",
+        "全面的"
+      ],
+      [
+        "meticulous",
+        "一丝不苟的"
+      ]
+    ]
+  },
+  "tremendous": {
+    "to": [
+      [
+        "enormous",
+        "巨大的"
+      ],
+      [
+        "immense",
+        "极大的"
+      ]
+    ]
+  },
+  "vacant": {
+    "to": [
+      [
+        "empty",
+        "空的"
+      ],
+      [
+        "unoccupied",
+        "无人占用的"
+      ]
+    ]
+  },
+  "vague": {
+    "to": [
+      [
+        "ambiguous",
+        "模棱两可的"
+      ],
+      [
+        "unclear",
+        "不清楚的"
+      ]
+    ]
+  },
+  "valid": {
+    "to": [
+      [
+        "legitimate",
+        "正当的"
+      ],
+      [
+        "sound",
+        "合理的"
+      ]
+    ]
+  },
+  "virtual": {
+    "to": [
+      [
+        "online",
+        "在线的"
+      ],
+      [
+        "simulated",
+        "模拟的"
+      ]
+    ]
+  },
+  "vivid": {
+    "to": [
+      [
+        "graphic",
+        "生动的"
+      ],
+      [
+        "lively",
+        "鲜活的"
+      ]
+    ]
+  },
+  "voluntary": {
+    "to": [
+      [
+        "optional",
+        "自愿的"
+      ],
+      [
+        "unpaid",
+        "无偿的"
+      ]
+    ]
+  }
+}

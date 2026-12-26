@@ -1,0 +1,242 @@
+[
+ {
+  "word": "monstrous",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "极大的；可怕的",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "moor",
+  "band": "mid",
+  "pos": "v",
+  "cn": "使停泊；使固定",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "mop",
+  "band": "mid",
+  "pos": "n",
+  "cn": "拖把，墩布；洗碗刷",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "morality",
+  "band": "mid",
+  "pos": "n",
+  "cn": "道德，美德，品行；道德， 道德性； 德行， 品行； 道德观， 道德规则",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "moreover",
+  "band": "mid",
+  "pos": "adv",
+  "cn": "adv. 而且，此外",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "mortal",
+  "band": "mid",
+  "pos": "adj / n",
+  "cn": "终有一死的；致命的；你死我活的，不共戴天的；凡人， 人类",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "mortgage",
+  "band": "mid",
+  "pos": "n / v / vt",
+  "cn": "抵押贷款；抵押；抵押，抵押借款",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "mosque",
+  "band": "mid",
+  "pos": "n",
+  "cn": "清真寺",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "moss",
+  "band": "mid",
+  "pos": "n",
+  "cn": "苔藓，地衣",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "motivation",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 动机；激励",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "mourn",
+  "band": "mid",
+  "pos": "v",
+  "cn": "哀悼；哀悼； 感到痛心",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "muddy",
+  "band": "mid",
+  "pos": "adj / vt",
+  "cn": "泥泞的，沾满烂泥的；灰暗的，暗淡的；模糊的，糊涂的；使沾上烂泥； 使显得扑朔迷离",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "multiply",
+  "band": "mid",
+  "pos": "v",
+  "cn": "增加， 繁殖； 乘",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "municipal",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "政府的；市的，市立的；市的， 市政的",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "muscular",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "肌肉发达的，强健的；肌肉发达的， 强壮的； 肌肉的",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "muse",
+  "band": "mid",
+  "pos": "v",
+  "cn": "沉思，默想，冥想",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "mustard",
+  "band": "mid",
+  "pos": "n",
+  "cn": "芥子，芥末",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "mute",
+  "band": "mid",
+  "pos": "n / adj / vt",
+  "cn": "弱音器；缄默的，无声的；哑的，不会说话的；不发音的；消除， 减轻",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "mutual",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "adj. 相互的；共同的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "myth",
+  "band": "mid",
+  "pos": "n",
+  "cn": "杜撰出来的人； 神话",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "naive",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "幼稚的； 天真的； 轻信的",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "napkin",
+  "band": "mid",
+  "pos": "n",
+  "cn": "餐巾（纸）；餐巾",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "narrative",
+  "band": "mid",
+  "pos": "n",
+  "cn": "叙述文， 故事； 叙述， 讲述",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "navigate",
+  "band": "mid",
+  "pos": "v",
+  "cn": "v. 导航；浏览；应付",
+  "lvl": "c6",
+  "tier": "often"
+ },
+ {
+  "word": "navigation",
+  "band": "mid",
+  "pos": "n",
+  "cn": "航行， 航海， 航空； 导航， 领航",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "necessity",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 必须，必要性；必需品",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "needy",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "贫穷的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "neglect",
+  "band": "mid",
+  "pos": "v / n&vt",
+  "cn": "v. 忽视；n. 疏忽",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "negotiate",
+  "band": "mid",
+  "pos": "v",
+  "cn": "谈判，交涉，议定；洽谈， 协商， 谈判； 顺利通过， 成功越过",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "negotiation",
+  "band": "mid",
+  "pos": "n",
+  "cn": "协商",
+  "lvl": "c6",
+  "tier": ""
+ }
+]

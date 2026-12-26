@@ -1,0 +1,242 @@
+[
+ {
+  "word": "stone",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 石头；果核；v. 去核",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "storage",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 贮藏；保管；存储",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "storm",
+  "band": "high",
+  "pos": "n / v",
+  "cn": "n. 暴风雨；v. 猛攻；大发脾气",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "strange",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 奇怪的；陌生的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "strategy",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 策略；战略",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "strength",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 力量；强度；长处",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "stress",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 强调；n. 压力；重音",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "strike",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 罢工；v. 打；击中；突然想到",
+  "lvl": "c6",
+  "tier": "often"
+ },
+ {
+  "word": "string",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 线，细绳；一串；v. 用线串",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "strip",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 狭长的一块；窄条；v. 剥去",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "stroke",
+  "band": "high",
+  "pos": "n / vt",
+  "cn": "n. 一笔；中风；划水；v. 抚摸",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "stubborn",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 顽固的；难克服的",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "studio",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 播音室；工作室；照相馆",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "stuff",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 材料，东西；v. 塞满",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "subject",
+  "band": "high",
+  "pos": "v",
+  "cn": "n. 主题；科目；v. 使隶属；adj. 易于…的",
+  "lvl": "c4",
+  "tier": "hot"
+ },
+ {
+  "word": "sue",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 控告，起诉；要求",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "suicide",
+  "band": "high",
+  "pos": "n / v",
+  "cn": "n. 自杀",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "suit",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 使配合，合适；n. 套装；诉讼",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "suitcase",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 手提箱，衣箱",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "suite",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 套间；一套；系列",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "superior",
+  "band": "high",
+  "pos": "adj / n",
+  "cn": "adj. 上级的；优越的；高傲的；n. 上级",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "support",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 支持；承受；n. 支撑",
+  "lvl": "c4",
+  "tier": "hot"
+ },
+ {
+  "word": "supreme",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 最高的；最重要的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "surgeon",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 外科医生",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "surgery",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 外科手术；外科；手术室",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "survival",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 幸存；残存；幸存者",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "survive",
+  "band": "high",
+  "pos": "vi / vt",
+  "cn": "vi./vt. 活下来；幸免于；比…活得长",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "suspect",
+  "band": "high",
+  "pos": "v / n",
+  "cn": "v. 怀疑；n. 嫌疑犯",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "suspicious",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 可疑的；疑心的",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "sweep",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 扫除；清除；席卷",
+  "lvl": "c4",
+  "tier": "seen"
+ }
+]

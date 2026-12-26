@@ -1,0 +1,242 @@
+[
+ {
+  "word": "competent",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "能胜任的，有能力的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "competitive",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "adj. 竞争的；好竞争的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "competitor",
+  "band": "mid",
+  "pos": "n",
+  "cn": "竞争者，敌手",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "complexion",
+  "band": "mid",
+  "pos": "n",
+  "cn": "肤色， 面色； 局面； 性质",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "compliment",
+  "band": "mid",
+  "pos": "n / v / vt",
+  "cn": "致意，问候；赞美，祝贺；赞美，恭维；致意，问候；赞美， 恭维",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "comply",
+  "band": "mid",
+  "pos": "v / vi",
+  "cn": "应允，遵照，照做；遵从， 依从， 服从",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "component",
+  "band": "mid",
+  "pos": "adj / n",
+  "cn": "n. 组成部分；部件",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "composer",
+  "band": "mid",
+  "pos": "n",
+  "cn": "作曲家",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "composition",
+  "band": "mid",
+  "pos": "n",
+  "cn": "作文；组成，构成，结构",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "compound",
+  "band": "mid",
+  "pos": "adj / n / vt",
+  "cn": "n. 化合物；v. 加剧",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "comprehend",
+  "band": "mid",
+  "pos": "v",
+  "cn": "了解，理解，领会",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "compromise",
+  "band": "mid",
+  "pos": "v / n",
+  "cn": "妥协；危害；妥协； 危及； 放弃；妥协，和解；折中办法",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "conceive",
+  "band": "mid",
+  "pos": "v / vi / vt",
+  "cn": "设想，以为；怀孕；构想出， 设想； 怀孕；想出，认为；怀",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "concentration",
+  "band": "mid",
+  "pos": "n",
+  "cn": "集中； 专注， 专心； 浓缩； 浓度",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "conception",
+  "band": "mid",
+  "pos": "n",
+  "cn": "概念，观念，想法；思想， 观念， 概念； 构想， 设想； 怀孕",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "conclude",
+  "band": "mid",
+  "pos": "vi / vt",
+  "cn": "结束， 终了；推断出，推论出；缔结，议定",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "concrete",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "adj. 具体的；n. 混凝土",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "condemn",
+  "band": "mid",
+  "pos": "vt",
+  "cn": "谴责， 指责； 判…刑， 宣告…有罪",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "confidential",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "机密的；秘密的；亲信的；秘密的， 机密的； 表示信任的； 担任机密工作的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "confirmation",
+  "band": "mid",
+  "pos": "n",
+  "cn": "证实，确定；确认",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "confront",
+  "band": "mid",
+  "pos": "v / vt",
+  "cn": "vt. 面对；正视",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "confusion",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 困惑；混乱",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "conquer",
+  "band": "mid",
+  "pos": "v",
+  "cn": "征服",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "conscious",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "意识到的， 自觉的； 神志清醒的； 有意的， 存心的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "consciousness",
+  "band": "mid",
+  "pos": "n",
+  "cn": "意识；知觉",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "consent",
+  "band": "mid",
+  "pos": "n / n&vi",
+  "cn": "同意；同意， 赞成",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "consequence",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 结果，后果；重要性",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "conservative",
+  "band": "mid",
+  "pos": "adj / n",
+  "cn": "保守的；保守的，守旧的；保守的，守旧的；不时兴的，传统的；保守的人",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "considerable",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "相当多的；相当大的； 重要的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "considerate",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "考虑周到的， 体贴的， 体谅的",
+  "lvl": "c4",
+  "tier": ""
+ }
+]

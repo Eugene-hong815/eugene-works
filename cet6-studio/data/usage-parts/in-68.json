@@ -1,0 +1,242 @@
+[
+ {
+  "word": "overthrow",
+  "band": "mid",
+  "pos": "v / n / vt",
+  "cn": "推翻；推翻，瓦解；推翻，打倒；使终止，摒弃；推翻， 终止， 结束",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "overwhelming",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "压倒性的；压倒的，势不可挡的；势不可挡的， 压倒的； 巨大的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "owl",
+  "band": "mid",
+  "pos": "n",
+  "cn": "猫头鹰",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "oyster",
+  "band": "mid",
+  "pos": "n",
+  "cn": "牡蛎",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "pace",
+  "band": "mid",
+  "pos": "v",
+  "cn": "v. 踱步；n. 速度",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "pact",
+  "band": "mid",
+  "pos": "n",
+  "cn": "契约， 协定， 条约",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "panel",
+  "band": "mid",
+  "pos": "n",
+  "cn": "（选定的）专门小组",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "panther",
+  "band": "mid",
+  "pos": "n",
+  "cn": "豹，黑豹；美洲狮",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "pantry",
+  "band": "mid",
+  "pos": "n",
+  "cn": "食品柜，餐具室",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "parachute",
+  "band": "mid",
+  "pos": "n",
+  "cn": "降落伞",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "paradox",
+  "band": "mid",
+  "pos": "n",
+  "cn": "悖论；似乎矛盾而正确的说法； 自相矛盾的人",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "paragraph",
+  "band": "mid",
+  "pos": "n",
+  "cn": "（文章的）段，段落；段， 节",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "parallel",
+  "band": "mid",
+  "pos": "adj / n / vt",
+  "cn": "并列的，平行的；类似的；对应的；并联的；可相比拟的事物，相似处；平行线，平行面；纬线；与…相似， 与… 相当， 比得上",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "paralysis",
+  "band": "mid",
+  "pos": "n",
+  "cn": "麻痹， 瘫痪， 中风； 无能， 无力",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "parasite",
+  "band": "mid",
+  "pos": "n",
+  "cn": "寄生生物； 寄生虫",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "partial",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "部分的； 不公平的； 偏爱的， 偏袒的",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "participate",
+  "band": "mid",
+  "pos": "v",
+  "cn": "v. 参与，参加",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "particle",
+  "band": "mid",
+  "pos": "n",
+  "cn": "粒子，微粒",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "passive",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "adj. 被动的，消极的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "pastry",
+  "band": "mid",
+  "pos": "n",
+  "cn": "油酥面团， 酥皮糕点",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "patent",
+  "band": "mid",
+  "pos": "adj / n / vt",
+  "cn": "专利的；专利；专利的，受专利保护的；专利，专利权；得到…的专利权",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "patriot",
+  "band": "mid",
+  "pos": "n",
+  "cn": "爱国者，爱国主义者；爱国者， 爱国主义者",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "patriotic",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "爱国的；爱国的， 有爱国心的， 显示爱国精神的",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "patron",
+  "band": "mid",
+  "pos": "n",
+  "cn": "庇护人；赞助人；资助人， 赞助人； 老主顾， 顾客",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "pause",
+  "band": "mid",
+  "pos": "n",
+  "cn": "暂停，迟疑",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "payroll",
+  "band": "mid",
+  "pos": "n",
+  "cn": "工资总额",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "peacock",
+  "band": "mid",
+  "pos": "n",
+  "cn": "孔雀",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "peak",
+  "band": "mid",
+  "pos": "n / vi / adj",
+  "cn": "（物体的）尖端；达到高峰； 达到最大值；最大值的；高峰的；山顶，顶点，顶峰",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "peck",
+  "band": "mid",
+  "pos": "v",
+  "cn": "啄，啄起",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "peculiar",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "特有的，奇怪的；奇怪的， 古怪的； 特有的",
+  "lvl": "c4",
+  "tier": "seen"
+ }
+]

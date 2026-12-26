@@ -1,0 +1,148 @@
+{
+  "absolutely": {
+    "to": [
+      [
+        "utterly",
+        "完全地"
+      ],
+      [
+        "entirely",
+        "彻底地"
+      ]
+    ]
+  },
+  "accidentally": {
+    "to": [
+      [
+        "unintentionally",
+        "无意地"
+      ],
+      [
+        "by mistake",
+        "错误地"
+      ]
+    ]
+  },
+  "barely": {
+    "to": [
+      [
+        "scarcely",
+        "几乎不"
+      ],
+      [
+        "hardly",
+        "几乎不"
+      ]
+    ]
+  },
+  "currently": {
+    "to": [
+      [
+        "presently",
+        "目前"
+      ],
+      [
+        "at present",
+        "当前"
+      ]
+    ]
+  },
+  "definitely": {
+    "to": [
+      [
+        "certainly",
+        "确实"
+      ],
+      [
+        "undoubtedly",
+        "毫无疑问地"
+      ]
+    ]
+  },
+  "frankly": {
+    "to": [
+      [
+        "candidly",
+        "坦率地"
+      ],
+      [
+        "honestly",
+        "诚实地"
+      ]
+    ]
+  },
+  "literally": {
+    "to": [
+      [
+        "verbatim",
+        "逐字地"
+      ],
+      [
+        "precisely",
+        "确切地"
+      ]
+    ],
+    "n": "literally 口语里常被用作强调（「简直」）；正式文表「字面上」时才换 verbatim / precisely。"
+  },
+  "merely": {
+    "to": [
+      [
+        "simply",
+        "仅仅"
+      ],
+      [
+        "solely",
+        "仅仅"
+      ]
+    ]
+  },
+  "otherwise": {
+    "to": [
+      [
+        "alternatively",
+        "或者"
+      ],
+      [
+        "in other respects",
+        "在其他方面"
+      ]
+    ],
+    "n": "otherwise 表「否则」时不换；表「在其他方面」时可用 in other respects。"
+  },
+  "physically": {
+    "to": [
+      [
+        "bodily",
+        "身体上"
+      ],
+      [
+        "materially",
+        "物质上"
+      ]
+    ]
+  },
+  "slightly": {
+    "to": [
+      [
+        "marginally",
+        "轻微地"
+      ],
+      [
+        "somewhat",
+        "有点"
+      ]
+    ]
+  },
+  "therefore": {
+    "to": [
+      [
+        "consequently",
+        "因此"
+      ],
+      [
+        "accordingly",
+        "相应地"
+      ]
+    ]
+  }
+}

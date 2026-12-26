@@ -1,0 +1,242 @@
+[
+ {
+  "word": "disposal",
+  "band": "mid",
+  "pos": "n",
+  "cn": "支配；处理；丢掉， 销毁； 处理； 排列， 布置",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "dispose",
+  "band": "mid",
+  "pos": "v",
+  "cn": "去掉， 销毁； 处理， 解决； 使倾向于",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "disposition",
+  "band": "mid",
+  "pos": "n",
+  "cn": "性情， 性格； 意向， 倾向； 排列， 部署",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "disregard",
+  "band": "mid",
+  "pos": "v / n / vt",
+  "cn": "不管，不顾；忽视；不理会，漠视；忽视， 漠视",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "disrupt",
+  "band": "mid",
+  "pos": "vt",
+  "cn": "使中断； 扰乱",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "dissolve",
+  "band": "mid",
+  "pos": "v",
+  "cn": "解除（婚约等）",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "distinct",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "清楚的；与其他不同的； 清楚的， 明确的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "distinction",
+  "band": "mid",
+  "pos": "n",
+  "cn": "区分",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "distinctive",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "adj. 与众不同的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "distinguish",
+  "band": "mid",
+  "pos": "v / vt",
+  "cn": "v. 区分；识别",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "distract",
+  "band": "mid",
+  "pos": "v / vt",
+  "cn": "vt. 使分心；分散（注意力）",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "distribution",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 分配；分布；配送",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "disturbance",
+  "band": "mid",
+  "pos": "n",
+  "cn": "动乱；干扰；扰乱， 打扰； 骚乱， 混乱； 心神不安， 烦恼",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "diversion",
+  "band": "mid",
+  "pos": "n",
+  "cn": "转移；娱乐；转移；改道；娱乐；转移， 转向； 消遣， 娱乐； 临时绕行路",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "diversity",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 多样性",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "divert",
+  "band": "mid",
+  "pos": "v / vt",
+  "cn": "转移；使转向；转移；使转向， 使改道； 转移， 转移…的注意力； 使娱乐， 使消遣",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "dizzy",
+  "band": "mid",
+  "pos": "adj / vt",
+  "cn": "头晕眼花的，眩晕的；头晕目眩的，眩晕的；头晕的；令人发晕",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "dock",
+  "band": "mid",
+  "pos": "v / vi / n / vt",
+  "cn": "把…引入船坞；靠码头， 进港；码头，船埠；被告席；使靠码头；扣",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "documentary",
+  "band": "mid",
+  "pos": "n / adj",
+  "cn": "纪录片；纪录的；文献的",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "dodge",
+  "band": "mid",
+  "pos": "vi / vt / n",
+  "cn": "闪身躲开；回避，逃避；托辞， 伎俩； 躲闪， 躲避",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "dolphin",
+  "band": "mid",
+  "pos": "n",
+  "cn": "海豚",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "domain",
+  "band": "mid",
+  "pos": "n",
+  "cn": "领域；领域， 范围； 领地， 势力范围",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "dome",
+  "band": "mid",
+  "pos": "n",
+  "cn": "圆屋顶，拱顶；圆屋顶， 穹顶",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "domestic",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "adj. 国内的；家庭的；驯养的",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "dominant",
+  "band": "mid",
+  "pos": "adj / n",
+  "cn": "统治的；主因；占优势的， 支配的， 统治的； 居高临下的， 高耸的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "dominate",
+  "band": "mid",
+  "pos": "v",
+  "cn": "主导，主宰；统治，支配，控制；在…中占首要地位； 支配， 统治； 耸立于， 俯视； 拥有优势",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "donate",
+  "band": "mid",
+  "pos": "vt",
+  "cn": "捐赠， 赠送",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "donation",
+  "band": "mid",
+  "pos": "n",
+  "cn": "捐款， 捐赠物； 捐赠， 赠送",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "donor",
+  "band": "mid",
+  "pos": "n",
+  "cn": "捐赠者",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "doom",
+  "band": "mid",
+  "pos": "n / v / vt",
+  "cn": "厄运，毁灭；注定；注定，命定；厄运， 劫数",
+  "lvl": "c6",
+  "tier": ""
+ }
+]

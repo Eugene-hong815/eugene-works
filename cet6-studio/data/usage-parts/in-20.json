@@ -1,0 +1,242 @@
+[
+ {
+  "word": "object",
+  "band": "high",
+  "pos": "vi / n",
+  "cn": "n. 物体；目标；宾语；vi. 反对",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "objection",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 反对，异议；反对的理由",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "observe",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 观察；遵守；评论",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "odds",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 可能性；几率；不利条件",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "offense",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 冒犯；犯规，违法行为",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "offer",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 提供；主动提出；n. 出价",
+  "lvl": "c4",
+  "tier": "hot"
+ },
+ {
+  "word": "operation",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 手术；运转；操作",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "option",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 选择；选项；选课权",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "original",
+  "band": "high",
+  "pos": "adj / n",
+  "cn": "adj. 最初的；新颖的；n. 原件，原作",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "otherwise",
+  "band": "high",
+  "pos": "adv",
+  "cn": "adv. 否则；在其他方面",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "ought",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 早应该，本应",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "outfit",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 全套服装；全套装备；一组人",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "outside",
+  "band": "high",
+  "pos": "prep",
+  "cn": "prep. 在…外；n. 外部；adv. 在外面",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "over",
+  "band": "high",
+  "pos": "prep",
+  "cn": "prep. 在…上方；在…期间；adv. 结束",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "owe",
+  "band": "high",
+  "pos": "v / vt",
+  "cn": "v. 欠（钱）；应归功于；感激",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "oxygen",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 氧，氧气",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "pacific",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 性情温和的；（P-）太平洋的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "package",
+  "band": "high",
+  "pos": "n / vt",
+  "cn": "n. 包裹；一揽子交易；vt. 打包",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "pal",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 好朋友；（俚）同伙",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "panic",
+  "band": "high",
+  "pos": "adj / n / v",
+  "cn": "n./v. 恐慌，惊慌；adj. 恐慌的",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "pants",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 裤子；男用短衬裤",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "paper",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 贴壁纸；n. 纸；论文；报纸",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "parade",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 夸耀；n. 游行；一连串",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "paradise",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 天堂，乐园",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "particular",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 特别的；讲究的；n. 细节",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "passion",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 激情，热情；酷爱",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "passport",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 护照；达到目的的手段",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "pathetic",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 可怜的；差劲的",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "patrol",
+  "band": "high",
+  "pos": "n / v",
+  "cn": "n./v. 巡逻，巡查；巡逻队",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "pattern",
+  "band": "high",
+  "pos": "n / v / vt",
+  "cn": "n. 模式；花样；v. 模仿",
+  "lvl": "c4",
+  "tier": "often"
+ }
+]

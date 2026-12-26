@@ -1,0 +1,242 @@
+[
+ {
+  "word": "stem",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 茎；柄  vi. 起源于（stem from）",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "stereo",
+  "band": "mid",
+  "pos": "n / adj",
+  "cn": "立体声；立体声的；立体的；立体声的",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "stern",
+  "band": "mid",
+  "pos": "n / adj",
+  "cn": "艉，船尾；臀部；严厉的，严格的，严峻的；船尾",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "stew",
+  "band": "mid",
+  "pos": "v / n",
+  "cn": "炖；炖菜",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "sticky",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "黏性的， 胶粘的； 湿热的",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "stiff",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "生硬的",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "sting",
+  "band": "mid",
+  "pos": "n / v",
+  "cn": "剧痛；刺痛；刺",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "stitch",
+  "band": "mid",
+  "pos": "n / v",
+  "cn": "一针，缝线；缝；缝， 绣；一针，线迹；缝法，针法，编结法；突然剧痛",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "stove",
+  "band": "mid",
+  "pos": "n",
+  "cn": "炉子",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "straighten",
+  "band": "mid",
+  "pos": "v",
+  "cn": "把…弄直；挺起来",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "straightforward",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "直接的；老实的，坦率的；正直的， 坦率的； 易懂的， 简单的",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "strain",
+  "band": "mid",
+  "pos": "n / v",
+  "cn": "压力；扭伤， 拉伤； 尽力使用， 紧张； 拉紧； 尽力；拉紧；过劳，极度紧张；张力；扭伤，拉伤；旋律；品种，家系；气质，个性特点",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "strand",
+  "band": "mid",
+  "pos": "n / vt",
+  "cn": "股，缕；一个组成部分；使搁浅",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "strap",
+  "band": "mid",
+  "pos": "v",
+  "cn": "用带帮助",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "stray",
+  "band": "mid",
+  "pos": "n / v / adj / vi",
+  "cn": "迷路，流浪；迷路；迷路的；走失，迷路；分心，走神；离题；迷路的，走失的；孤立的，零星的；走失的家畜",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "streak",
+  "band": "mid",
+  "pos": "vi / n / vt",
+  "cn": "飞跑，疾驶；条纹，条痕；个性特征；一阵子，一连串；在…上加条纹",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "stream",
+  "band": "mid",
+  "pos": "v / n",
+  "cn": "流出， 涌出；河，溪流；一股，一串",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "striking",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "显著的，惊人的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "strive",
+  "band": "mid",
+  "pos": "v / vi",
+  "cn": "努力，奋斗，力求；努力， 奋斗， 力求",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "stroll",
+  "band": "mid",
+  "pos": "n / n&vi",
+  "cn": "n./vi. 散步，溜达",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "stuffy",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "不透气的，闷热的",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "stumble",
+  "band": "mid",
+  "pos": "vi",
+  "cn": "绊脚， 绊倒； 跌跌撞撞地走； 结结巴巴",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "stump",
+  "band": "mid",
+  "pos": "vi / n / vt",
+  "cn": "脚步沉重地走；树桩；残根，残余部分；把…难住，使为难；在…做巡回演说",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "stun",
+  "band": "mid",
+  "pos": "vt",
+  "cn": "使震惊， 使目瞪口呆； 把…打昏， 使昏迷",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "subconscious",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "下意识的，潜意识的",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "submarine",
+  "band": "mid",
+  "pos": "adj / n",
+  "cn": "水底的， 海底的；潜水艇",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "submit",
+  "band": "mid",
+  "pos": "v / vi / vt",
+  "cn": "提交；屈从， 听从； 忍受； 甘心；屈从，听从，服从；呈送，提交；主张，建议",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "substance",
+  "band": "mid",
+  "pos": "n",
+  "cn": "物质；内容，本旨；财产；物质； 实质； 大意， 要旨； 根据， 理由",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "substantial",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "大而坚固的；可观的， 大量的； 物质的， 坚固的； 实质的， 真实的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "substitute",
+  "band": "mid",
+  "pos": "n / vt",
+  "cn": "代替人，代用品；用…代替",
+  "lvl": "c4",
+  "tier": ""
+ }
+]

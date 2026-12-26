@@ -1,0 +1,242 @@
+[
+ {
+  "word": "literary",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "文学的；文学的； 文人的， 书卷气的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "literature",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 文学；文献；资料",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "litter",
+  "band": "mid",
+  "pos": "n / v / vi / vt",
+  "cn": "废物；杂乱；乱扔；乱扔废弃物；乱扔东西；废弃物， 被胡乱扔掉的东西； 一窝； 杂乱的东西",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "lobby",
+  "band": "mid",
+  "pos": "n",
+  "cn": "游说；前厅，（剧院的）门廊",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "logical",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "逻辑的， 合乎常理的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "longing",
+  "band": "mid",
+  "pos": "n / adj",
+  "cn": "n. 渴望；adj. 渴望的",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "loosen",
+  "band": "mid",
+  "pos": "v",
+  "cn": "变松",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "lounge",
+  "band": "mid",
+  "pos": "n / vi",
+  "cn": "休息室；（旅馆等的）休息室；倚，躺；闲逛，闲荡；休息厅， 休息室",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "lump",
+  "band": "mid",
+  "pos": "v",
+  "cn": "（使）成团，结块",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "lunar",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "adj. 月亮的；阴历的",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "luncheon",
+  "band": "mid",
+  "pos": "n",
+  "cn": "午宴，午餐，便宴",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "lure",
+  "band": "mid",
+  "pos": "vt / n",
+  "cn": "吸引，引诱，诱惑；吸引力， 诱惑物； 诱饵， 鱼饵",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "luxurious",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "奢侈的，豪华的；爱好奢侈的，豪华的",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "luxury",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 奢侈；奢侈品",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "machinery",
+  "band": "mid",
+  "pos": "n",
+  "cn": "机器， 机械",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "magician",
+  "band": "mid",
+  "pos": "n",
+  "cn": "魔法师；变戏法的人",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "magistrate",
+  "band": "mid",
+  "pos": "n",
+  "cn": "地方法官；地方行政官， 地方法官； 治安官",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "magnet",
+  "band": "mid",
+  "pos": "n",
+  "cn": "有吸引力的人（或物）；磁铁， 磁体； 有吸引力的人和事物",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "magnetic",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "磁的； 有吸引力的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "maiden",
+  "band": "mid",
+  "pos": "n",
+  "cn": "少女，未婚女子",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "maintenance",
+  "band": "mid",
+  "pos": "n",
+  "cn": "维修；扶养费；维持",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "majority",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 大多数；多数",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "maneuver",
+  "band": "mid",
+  "pos": "vi / n / vt",
+  "cn": "设法变动位置； 用策略， 耍花招；谨慎而熟练的动作；策略，花招；演习；设法使变动位置；操纵，控制",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "manifest",
+  "band": "mid",
+  "pos": "v / adj / vt",
+  "cn": "表明；明显的；明显的，显然的，明了的；显示， 表明， 证明； 使显现， 使显露",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "manipulate",
+  "band": "mid",
+  "pos": "v / vt",
+  "cn": "操纵；操作；操纵，控制；操纵， 控制； 影响； 操作， 使用",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "mansion",
+  "band": "mid",
+  "pos": "n",
+  "cn": "大厦，大楼；宅第；大厦， 宅邸",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "manual",
+  "band": "mid",
+  "pos": "adj / n",
+  "cn": "手工的；体力的；用手的，手工做的；手册， 指南",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "manufacture",
+  "band": "mid",
+  "pos": "v / vt / n",
+  "cn": "v. 制造；生产  n. 制造业",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "manufacturer",
+  "band": "mid",
+  "pos": "n",
+  "cn": "制造商， 制造厂",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "manuscript",
+  "band": "mid",
+  "pos": "n",
+  "cn": "手稿；手稿，底稿，原稿；手稿， 原稿， 底稿； 手写本",
+  "lvl": "c6",
+  "tier": "seen"
+ }
+]

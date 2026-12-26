@@ -1,0 +1,242 @@
+[
+ {
+  "word": "plea",
+  "band": "mid",
+  "pos": "n",
+  "cn": "请愿，请求，恳求；恳求， 请求； 抗辩， 答辩， 辩护； 借口， 托辞",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "plead",
+  "band": "mid",
+  "pos": "v / vi / vt",
+  "cn": "为…辩护，抗辩；恳求，请求；申诉，答辩，辩护；为…辩护， 提出…为理由",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "pledge",
+  "band": "mid",
+  "pos": "n / v / vt",
+  "cn": "誓言；使发誓；保证，誓言；保证， 许诺",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "pluck",
+  "band": "mid",
+  "pos": "v",
+  "cn": "鼓起（勇气），振作",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "plunge",
+  "band": "mid",
+  "pos": "n&v",
+  "cn": "纵身投入， 猛冲， 猛跌",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "poisonous",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "有毒的； 恶毒的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "poke",
+  "band": "mid",
+  "pos": "v / vi / vt / n",
+  "cn": "戳，刺；伸（头等）；伸出，突出；戳，捅；用…戳，把…戳向；伸出，突出；戳， 捅",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "polar",
+  "band": "mid",
+  "pos": "n / adj",
+  "cn": "（南、北）极；南（北）极的；极性的；地极的， 近地极的； 磁极的； 正好相反的， 截然对立的",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "poll",
+  "band": "mid",
+  "pos": "n / v",
+  "cn": "民意测验；投票；对…进行民意测验（调查）",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "popularity",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 普及；受欢迎",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "porch",
+  "band": "mid",
+  "pos": "n",
+  "cn": "门廊",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "portable",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "adj. 可移动的，便携的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "portion",
+  "band": "mid",
+  "pos": "n",
+  "cn": "部分",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "pose",
+  "band": "mid",
+  "pos": "v / n",
+  "cn": "vt. 造成（威胁、问题）  n. 姿势",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "positively",
+  "band": "mid",
+  "pos": "adv",
+  "cn": "确定的，断然",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "possess",
+  "band": "mid",
+  "pos": "vt",
+  "cn": "占用， 拥有",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "postal",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "邮政的，邮局的",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "posture",
+  "band": "mid",
+  "pos": "vi / n",
+  "cn": "摆出姿势， 装模作样；姿势，姿态；看法，态度",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "potentially",
+  "band": "mid",
+  "pos": "adv",
+  "cn": "潜在地",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "poverty",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 贫穷，贫困",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "prairie",
+  "band": "mid",
+  "pos": "n",
+  "cn": "大草原，牧场",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "preach",
+  "band": "mid",
+  "pos": "v / vi / vt",
+  "cn": "说教，布道；鼓吹；布道， 说教；宣讲，布道；竭力鼓吹，宣传",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "precedent",
+  "band": "mid",
+  "pos": "n",
+  "cn": "先例；先例， 范例； 【法】 判例； 惯例",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "precise",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "精确的， 准确的； 严谨的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "precision",
+  "band": "mid",
+  "pos": "n",
+  "cn": "精确性",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "predict",
+  "band": "mid",
+  "pos": "v / vt",
+  "cn": "v. 预测；预言",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "prediction",
+  "band": "mid",
+  "pos": "n",
+  "cn": "预言，预告；预报",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "preference",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 偏好；优先选择",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "pregnancy",
+  "band": "mid",
+  "pos": "n",
+  "cn": "怀孕",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "prejudice",
+  "band": "mid",
+  "pos": "n / vt",
+  "cn": "偏见；偏见，成见；损害；偏见，成见；使有偏见； 对…不利， 损害",
+  "lvl": "c4",
+  "tier": "seen"
+ }
+]

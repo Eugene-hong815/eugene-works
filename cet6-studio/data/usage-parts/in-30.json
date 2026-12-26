@@ -1,0 +1,242 @@
+[
+ {
+  "word": "tough",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 困难的；坚韧的；粗暴的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "towards",
+  "band": "high",
+  "pos": "prep",
+  "cn": "prep. 朝，向；有助于；接近",
+  "lvl": "c6",
+  "tier": "often"
+ },
+ {
+  "word": "tower",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 高耸，屹立；n. 塔",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "trace",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 追踪；找出；n. 痕迹；微量",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "track",
+  "band": "high",
+  "pos": "v / n",
+  "cn": "v. 追踪；n. 轨道；跑道；踪迹",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "trade",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 做买卖；交换；n. 贸易；行业",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "tragedy",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 悲剧；惨事",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "tragic",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 悲惨的；悲剧的",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "transfer",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 转移；调动；转车；n. 转让",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "transport",
+  "band": "high",
+  "pos": "vt / n",
+  "cn": "vt. 运输；n. 运输；交通工具",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "trap",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 捕捉；困住；n. 陷阱",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "trial",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 审判；试验；讨厌的人",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "tribe",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 部落；族",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "trick",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 诡计；花招；诀窍；v. 欺骗",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "trigger",
+  "band": "high",
+  "pos": "v / n / vt",
+  "cn": "v. 引发；n. 扳机；诱因",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "tub",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 桶；盆；浴缸",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "tunnel",
+  "band": "high",
+  "pos": "v / n",
+  "cn": "v. 挖隧道；n. 隧道，地道",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "turtle",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 海龟",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "twist",
+  "band": "high",
+  "pos": "v / n",
+  "cn": "v. 缠绕；扭歪；曲解；n. 转折",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "typical",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 典型的，有代表性的",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "ultimate",
+  "band": "high",
+  "pos": "adj / n",
+  "cn": "adj. 最终的；根本的；n. 顶点",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "underwear",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 内衣，贴身衣",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "unexpected",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 意想不到的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "unique",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 唯一的；独一无二的；极好的",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "universe",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 宇宙；领域，范围",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "urgent",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 急迫的",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "valuable",
+  "band": "high",
+  "pos": "n",
+  "cn": "adj. 贵重的；有价值的；n. 贵重物品",
+  "lvl": "c6",
+  "tier": "often"
+ },
+ {
+  "word": "value",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 重视；给…估价；n. 价值",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "van",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 大篷车；运货车",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "various",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 各种各样的；不同的",
+  "lvl": "c4",
+  "tier": "often"
+ }
+]

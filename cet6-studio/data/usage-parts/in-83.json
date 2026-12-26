@@ -1,0 +1,242 @@
+[
+ {
+  "word": "tackle",
+  "band": "mid",
+  "pos": "v / n / vt",
+  "cn": "解决，处理；解决，对付；用具；对付，处理；与…交涉；阻截，擒抱；阻截， 擒抱； 用具， 钓具； 辘轳， 滑车",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "tactics",
+  "band": "mid",
+  "pos": "n",
+  "cn": "战术，兵法",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "tame",
+  "band": "mid",
+  "pos": "adj / vt",
+  "cn": "驯服的，顺从的；沉闷的，乏味的；制服， 控制并利用； 驯化， 驯服",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "tan",
+  "band": "mid",
+  "pos": "vi / vt / n",
+  "cn": "晒成棕褐色；使晒成棕褐色；硝制；棕褐色， 棕黄色； 晒成棕褐色， 晒黑",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "tangled",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "复杂的，纠缠的",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "tar",
+  "band": "mid",
+  "pos": "n",
+  "cn": "柏油；焦油",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "tease",
+  "band": "mid",
+  "pos": "v / vt",
+  "cn": "逗乐，戏弄；戏弄， 取笑； 挑逗， 撩拨",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "tedious",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "冗长的；冗长乏味的， 沉闷的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "tempo",
+  "band": "mid",
+  "pos": "n",
+  "cn": "速度； 节奏， 行进速度",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "tempt",
+  "band": "mid",
+  "pos": "v / vt",
+  "cn": "引诱，诱惑，劝诱；吸引， 引起…的兴趣； 引诱， 诱惑",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "temptation",
+  "band": "mid",
+  "pos": "n",
+  "cn": "诱惑",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "tempting",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "吸引人的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "tenant",
+  "band": "mid",
+  "pos": "n",
+  "cn": "房客， 佃户",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "tendency",
+  "band": "mid",
+  "pos": "n",
+  "cn": "趋向， 趋势， 倾向",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "terminal",
+  "band": "mid",
+  "pos": "n",
+  "cn": "计算机终端；线接头",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "terminate",
+  "band": "mid",
+  "pos": "v",
+  "cn": "停止，终止；停止， 终止",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "terrace",
+  "band": "mid",
+  "pos": "n",
+  "cn": "平台，阳台，露台；排屋；地坪，草坪；",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "terrain",
+  "band": "mid",
+  "pos": "n",
+  "cn": "地形， 地势",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "texture",
+  "band": "mid",
+  "pos": "v / n",
+  "cn": "质地；质地； 结构",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "thermal",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "热的；温热的；热的， 由热造成的； 保暖的",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "thesis",
+  "band": "mid",
+  "pos": "n",
+  "cn": "论文；论题，论点；论文， 毕业论文； 论题， 论点",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "thigh",
+  "band": "mid",
+  "pos": "n",
+  "cn": "股，大腿；大腿",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "thorn",
+  "band": "mid",
+  "pos": "n",
+  "cn": "刺， 荆棘； 带刺小灌木",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "thorough",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "精心的；详尽的",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "thrash",
+  "band": "mid",
+  "pos": "v",
+  "cn": "痛打，鞭打，打",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "threshold",
+  "band": "mid",
+  "pos": "n",
+  "cn": "门槛；门槛；入门，开端；门槛， 门口； 入门， 开端， 起始点",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "thrill",
+  "band": "mid",
+  "pos": "v / n",
+  "cn": "（使）激动；非常兴奋， 非常激动；兴奋，激动；引起激动的事物",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "thrilling",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "令人兴奋的",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "thrive",
+  "band": "mid",
+  "pos": "v / vi",
+  "cn": "vi. 繁荣，兴旺",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "tick",
+  "band": "mid",
+  "pos": "vi / n / vt",
+  "cn": "vi. 发出滴答声；n. 勾号",
+  "lvl": "c6",
+  "tier": ""
+ }
+]

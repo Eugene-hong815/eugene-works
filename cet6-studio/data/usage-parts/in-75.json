@@ -1,0 +1,242 @@
+[
+ {
+  "word": "rejection",
+  "band": "mid",
+  "pos": "n",
+  "cn": "拒绝",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "rejoice",
+  "band": "mid",
+  "pos": "vi",
+  "cn": "感到高兴， 充满喜悦",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "relay",
+  "band": "mid",
+  "pos": "v / n / vt",
+  "cn": "接替，转播；分程传递；使接替；转播；接力赛；中继转播；传送， 传达， 转述； 中继转播",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "relevant",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "adj. 相关的；切题的",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "reliable",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "adj. 可靠的",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "relieve",
+  "band": "mid",
+  "pos": "v / vt",
+  "cn": "减轻，缓解；使轻松， 使宽慰； 缓解， 减轻， 解除； 使得到调剂； 接替， 替下",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "reluctant",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "不情愿的， 勉强的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "remedy",
+  "band": "mid",
+  "pos": "n / vt",
+  "cn": "补救办法，纠正办法；药品，治疗法；补救， 纠正； 医治， 治疗",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "renaissance",
+  "band": "mid",
+  "pos": "n",
+  "cn": "文艺复兴， 文艺复兴时期； 复兴， 再生",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "render",
+  "band": "mid",
+  "pos": "v / vt",
+  "cn": "给予；使得， 致使； 给予， 提供； 翻译",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "repay",
+  "band": "mid",
+  "pos": "v / vt",
+  "cn": "偿还；报答；归还； 报答",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "replacement",
+  "band": "mid",
+  "pos": "n",
+  "cn": "代替；取代；置换",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "representation",
+  "band": "mid",
+  "pos": "n",
+  "cn": "描写；陈述；代表",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "representative",
+  "band": "mid",
+  "pos": "n / adj",
+  "cn": "n. 代表；adj. 代表性的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "reproduce",
+  "band": "mid",
+  "pos": "v",
+  "cn": "仿造",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "resemblance",
+  "band": "mid",
+  "pos": "n",
+  "cn": "相似，相似性；相似， 形似",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "resent",
+  "band": "mid",
+  "pos": "v / vt",
+  "cn": "对…不满，怨恨；对…表示愤恨， 怨恨",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "reservation",
+  "band": "mid",
+  "pos": "n",
+  "cn": "预定；预定，预订；保留意见；预订； 保留； 犹豫； 居留地",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "reserve",
+  "band": "mid",
+  "pos": "n / vt",
+  "cn": "n. 储备；预订；v. 保留",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "reserved",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "adj. 矜持的；保留的",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "resident",
+  "band": "mid",
+  "pos": "n / adj",
+  "cn": "n. 居民；adj. 居住的",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "resign",
+  "band": "mid",
+  "pos": "v / vi / vt",
+  "cn": "辞职；使顺从，使听任于；辞职；听任；辞去， 放弃； 使顺从",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "resignation",
+  "band": "mid",
+  "pos": "n",
+  "cn": "听从，屈从，顺从",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "resolve",
+  "band": "mid",
+  "pos": "v / n",
+  "cn": "v. 解决；决心；n. 决心",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "resort",
+  "band": "mid",
+  "pos": "n / vi",
+  "cn": "度假胜地；求助，凭借，诉诸；求助， 凭借， 诉诸； 求助的对象， 采用的手段； 常去之地， 胜地",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "respectable",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "可敬的；人格高尚的",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "restore",
+  "band": "mid",
+  "pos": "vt",
+  "cn": "恢复， 使恢复； 修复， 整修； 归还， 交还",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "restrain",
+  "band": "mid",
+  "pos": "v / vt",
+  "cn": "v. 抑制，制止",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "restraint",
+  "band": "mid",
+  "pos": "n",
+  "cn": "抑制， 限制， 克制； 约束措施， 约束条件",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "resume",
+  "band": "mid",
+  "pos": "n / vt",
+  "cn": "简历；（谋职者的）个人简历；重新开始， 继续， 恢复；摘要， 概要； 简历",
+  "lvl": "c4",
+  "tier": "seen"
+ }
+]

@@ -1,0 +1,242 @@
+[
+ {
+  "word": "elaborate",
+  "band": "mid",
+  "pos": "adj / v",
+  "cn": "复杂的； 精心制作的；详述， 详细制定",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "elbow",
+  "band": "mid",
+  "pos": "v",
+  "cn": "用肘挤，挤进",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "electrical",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "电的； 电气科学的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "electronics",
+  "band": "mid",
+  "pos": "n",
+  "cn": "电子学",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "elegant",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "高雅的，雅致的；（举止、服饰等）雅致的；优美的， 文雅的， 讲究的； 简练的， 简洁的",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "element",
+  "band": "mid",
+  "pos": "n",
+  "cn": "成分， 要素， 元素； 基础， 纲要； 自然力",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "elementary",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "基本的， 初级的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "eligible",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "适合的；胜任的；有条件被选中的； 合适的， 合意的",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "eliminate",
+  "band": "mid",
+  "pos": "v / vt",
+  "cn": "vt. 消除；淘汰",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "elimination",
+  "band": "mid",
+  "pos": "n",
+  "cn": "消除，淘汰",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "elite",
+  "band": "mid",
+  "pos": "n",
+  "cn": "精英；[总称] 上层人士， 掌权人物， 实力集团； [总称]出类拔萃的人， 精英",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "embarrass",
+  "band": "mid",
+  "pos": "v / vt",
+  "cn": "使…陷入困境；使窘迫， 使为难",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "emerge",
+  "band": "mid",
+  "pos": "v / vi",
+  "cn": "v. 出现；浮现",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "employment",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 工作；雇用",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "encounter",
+  "band": "mid",
+  "pos": "v / vt / n",
+  "cn": "v. 遭遇，遇到；n. 遭遇",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "encourage",
+  "band": "mid",
+  "pos": "v / vt",
+  "cn": "vt. 鼓励；促进",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "endless",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "无限的，没完没了的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "endurance",
+  "band": "mid",
+  "pos": "n",
+  "cn": "耐久力，持久力；忍耐力； 持久， 耐久",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "endure",
+  "band": "mid",
+  "pos": "v",
+  "cn": "v. 忍受；持续",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "energetic",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "积极的；精力旺盛的；精力充沛的， 充满活力的",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "enforce",
+  "band": "mid",
+  "pos": "v / vt",
+  "cn": "vt. 实施，执行；强迫",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "engage",
+  "band": "mid",
+  "pos": "v / vt",
+  "cn": "忙于，从事；雇佣；使（齿轮等）啮合；使从事于， 聘用； 吸引， 占用； 使订婚",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "enhance",
+  "band": "mid",
+  "pos": "v / vt",
+  "cn": "v. 提高，增强",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "enlighten",
+  "band": "mid",
+  "pos": "v / vt",
+  "cn": "启发，开导；启蒙；启发， 开导",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "enlightenment",
+  "band": "mid",
+  "pos": "n",
+  "cn": "启发， 开导； 开明， 文明",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "enterprise",
+  "band": "mid",
+  "pos": "n",
+  "cn": "艰巨的事业；事业心",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "enthusiasm",
+  "band": "mid",
+  "pos": "n",
+  "cn": "热情， 热心， 热忱； 巨大兴趣",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "enthusiastic",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "热情的；满腔热情的， 热心的， 极感兴趣的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "entity",
+  "band": "mid",
+  "pos": "n",
+  "cn": "实体， 独立存在体， 实际存在物",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "entrepreneur",
+  "band": "mid",
+  "pos": "n",
+  "cn": "企业家",
+  "lvl": "c6",
+  "tier": "seen"
+ }
+]

@@ -1,0 +1,242 @@
+[
+ {
+  "word": "dorm",
+  "band": "mid",
+  "pos": "n",
+  "cn": "宿舍",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "dove",
+  "band": "mid",
+  "pos": "n",
+  "cn": "鸽子，斑鸠",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "draft",
+  "band": "mid",
+  "pos": "n / vt",
+  "cn": "n. 草稿；v. 起草",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "drain",
+  "band": "mid",
+  "pos": "v / vi / vt / n",
+  "cn": "（水等）流掉；慢慢减少；排去，放水；渐渐耗尽；耗竭； 排水沟， 排水管",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "dramatically",
+  "band": "mid",
+  "pos": "adv",
+  "cn": "adv. 显著地；大幅地",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "drastic",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "adj. 激烈的；严厉的",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "dread",
+  "band": "mid",
+  "pos": "vt / n",
+  "cn": "担忧，忧虑；惧怕；担忧， 畏惧",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "dreadful",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "可怕的；令人畏惧的；糟透了的， 极不合意的； 极端的， 极其大的； 可怕的",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "drift",
+  "band": "mid",
+  "pos": "v",
+  "cn": "漂流",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "drought",
+  "band": "mid",
+  "pos": "n",
+  "cn": "干旱；干旱， 旱灾",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "drummer",
+  "band": "mid",
+  "pos": "n",
+  "cn": "鼓手",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "duplicate",
+  "band": "mid",
+  "pos": "n / v / adj / vt",
+  "cn": "副本，复制品；复制品；复制；完全一样的， 复制的；完全一样的东西，复制品；复制， 复印； 重复",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "dwarf",
+  "band": "mid",
+  "pos": "n / adj / vt",
+  "cn": "矮子，侏儒；矮小的，发育不全的；使显得矮小， 使相形见绌",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "dwell",
+  "band": "mid",
+  "pos": "v / vi",
+  "cn": "居住；凝思，细想；居住",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "dynamic",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "动力的， 动力学的； 动态的； 有活力的， 有生气的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "earnings",
+  "band": "mid",
+  "pos": "n",
+  "cn": "工资，收入；收益",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "Easter",
+  "band": "mid",
+  "pos": "n",
+  "cn": "复活节",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "eccentric",
+  "band": "mid",
+  "pos": "adj / n",
+  "cn": "古怪的；古怪的，怪癖的，异乎寻常的；古怪的人， 怪癖的人",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "echo",
+  "band": "mid",
+  "pos": "v",
+  "cn": "随声附和，发出回声；回响",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "eclipse",
+  "band": "mid",
+  "pos": "n / vt",
+  "cn": "（日，月）食；食；消失，黯然失色；食， 遮掩光； 使暗淡， 使失色， 使相形见绌",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "economic",
+  "band": "mid",
+  "pos": "adj / n",
+  "cn": "adj. 经济的；经济学的；n. 经济学",
+  "lvl": "c4",
+  "tier": "hot"
+ },
+ {
+  "word": "economics",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 经济学；经济情况",
+  "lvl": "c6",
+  "tier": "often"
+ },
+ {
+  "word": "edible",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "可以吃的， 可食用的",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "edit",
+  "band": "mid",
+  "pos": "v",
+  "cn": "剪辑，编辑；编辑，编纂；校订",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "editorial",
+  "band": "mid",
+  "pos": "n",
+  "cn": "社论，期刊的社论",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "educational",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "adj. 教育的，教育性的",
+  "lvl": "c6",
+  "tier": "often"
+ },
+ {
+  "word": "efficiency",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 效率；功效",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "efficient",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "adj. 效率高的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "ego",
+  "band": "mid",
+  "pos": "n",
+  "cn": "自我， 自己， 自尊",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "Egyptian",
+  "band": "mid",
+  "pos": "adj / n",
+  "cn": "埃及的；埃及人",
+  "lvl": "c6",
+  "tier": ""
+ }
+]

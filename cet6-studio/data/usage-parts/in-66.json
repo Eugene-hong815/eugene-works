@@ -1,0 +1,242 @@
+[
+ {
+  "word": "neutral",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "中立的， 中性的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "nickel",
+  "band": "mid",
+  "pos": "n",
+  "cn": "镍；镍币；镍； 五分镍币， 五分钱",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "nickname",
+  "band": "mid",
+  "pos": "n / vt",
+  "cn": "绰号，诨号；绰号，诨名；给…起绰号",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "nonetheless",
+  "band": "mid",
+  "pos": "adv",
+  "cn": "尽管如此， 依然， 然而",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "norm",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 标准，规范；常态",
+  "lvl": "c6",
+  "tier": "often"
+ },
+ {
+  "word": "noted",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "adj. 著名的；知名的",
+  "lvl": "c6",
+  "tier": "often"
+ },
+ {
+  "word": "notify",
+  "band": "mid",
+  "pos": "v / vt",
+  "cn": "通知，告知；报告；通知， 告知； 报告",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "notion",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 概念；想法",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "notorious",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "臭名昭著的；臭名昭著的， 声名狼藉的",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "novelty",
+  "band": "mid",
+  "pos": "n",
+  "cn": "新颖；新奇的事物；新奇事物； 新奇， 新奇感， 新奇性； 新颖小巧而廉价的物品",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "nuisance",
+  "band": "mid",
+  "pos": "n",
+  "cn": "讨厌的人； 麻烦事",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "numerous",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "adj. 众多的；许多的",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "nun",
+  "band": "mid",
+  "pos": "n",
+  "cn": "修女，尼姑",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "nursery",
+  "band": "mid",
+  "pos": "n",
+  "cn": "苗圃",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "oak",
+  "band": "mid",
+  "pos": "n",
+  "cn": "栎树， 橡树； 栎木， 橡木",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "obedience",
+  "band": "mid",
+  "pos": "n",
+  "cn": "服从，顺从",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "obedient",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "服从的，顺从的；服从的， 顺从的",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "objective",
+  "band": "mid",
+  "pos": "n / adj",
+  "cn": "n. 目标  adj. 客观的；不带偏见的",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "obligation",
+  "band": "mid",
+  "pos": "n",
+  "cn": "义务，职责，责任；义务， 责任",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "oblige",
+  "band": "mid",
+  "pos": "v",
+  "cn": "迫使；使感激；施恩惠于",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "obscene",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "淫秽的， 下流的； 可憎的， 可恶的",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "obscure",
+  "band": "mid",
+  "pos": "adj / vt",
+  "cn": "无名的；鲜为人知的；不著名的，不重要的；费解的，模糊不清的；使变糊， 掩盖",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "observation",
+  "band": "mid",
+  "pos": "n",
+  "cn": "意见，短评，按语",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "obstacle",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 障碍；阻碍",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "obtain",
+  "band": "mid",
+  "pos": "vi / vt",
+  "cn": "vt. 获得；得到",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "occasional",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "偶尔的， 间或发生的",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "occupation",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 职业；占领",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "occupy",
+  "band": "mid",
+  "pos": "vt",
+  "cn": "占领； 占； 占有",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "occur",
+  "band": "mid",
+  "pos": "v / vi",
+  "cn": "v. 发生；出现",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "offence",
+  "band": "mid",
+  "pos": "n",
+  "cn": "犯罪，犯规；冒犯",
+  "lvl": "c6",
+  "tier": "seen"
+ }
+]

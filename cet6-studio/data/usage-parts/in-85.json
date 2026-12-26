@@ -1,0 +1,242 @@
+[
+ {
+  "word": "triple",
+  "band": "mid",
+  "pos": "adj / v",
+  "cn": "三部分的，三方的；三倍的，三重的；增至三倍",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "triumph",
+  "band": "mid",
+  "pos": "vi / n",
+  "cn": "成功；凯旋，胜利",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "triumphant",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "得胜的；得意洋洋的",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "trivial",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "琐碎的；平常的；琐碎的， 不重要的",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "trolley",
+  "band": "mid",
+  "pos": "n",
+  "cn": "手推车；有轨电车",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "troop",
+  "band": "mid",
+  "pos": "n",
+  "cn": "一群，一队，大量",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "tropical",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "热带的；热带的；（天气）湿热的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "troublesome",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "困难的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "tuck",
+  "band": "mid",
+  "pos": "vt / n",
+  "cn": "把边塞到下面；把…夹入，把…藏入；褶， 裥",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "tug",
+  "band": "mid",
+  "pos": "v / n",
+  "cn": "用力拖；猛拉，拖；拖船； 猛拉， 牵引",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "tuition",
+  "band": "mid",
+  "pos": "n",
+  "cn": "学费；教学， 讲授， 指导； 学费",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "tuna",
+  "band": "mid",
+  "pos": "n",
+  "cn": "金枪鱼",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "tutor",
+  "band": "mid",
+  "pos": "v / n",
+  "cn": "辅导；教，指导；当…导师， 当…家庭教师；导师；家庭教师，私人教师",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "twilight",
+  "band": "mid",
+  "pos": "n",
+  "cn": "黄昏",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "tyranny",
+  "band": "mid",
+  "pos": "n",
+  "cn": "暴政，专制；残暴",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "tyrant",
+  "band": "mid",
+  "pos": "n",
+  "cn": "暴君；专制君主",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "unanimous",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "（全体）一致的；全体一致的， 一致同意的",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "uncertain",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "不确定的；不定的；无常的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "underestimate",
+  "band": "mid",
+  "pos": "v / vt / n",
+  "cn": "低估；低估，看轻；对…估计不足，低估；估计不足， 低估",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "undermine",
+  "band": "mid",
+  "pos": "v / vt",
+  "cn": "暗中削弱；暗中破坏， 逐渐削弱； 侵蚀…的基础",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "uneasy",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "不安的；拘束的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "unemployment",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 失业；失业率",
+  "lvl": "c6",
+  "tier": "often"
+ },
+ {
+  "word": "unfit",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "不合适的；无能力的",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "unity",
+  "band": "mid",
+  "pos": "n",
+  "cn": "单一， 统一， 团结； 和睦， 协调",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "unlimited",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "无限的；不定的",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "unlock",
+  "band": "mid",
+  "pos": "v",
+  "cn": "开…的锁；开启",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "unprecedented",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "adj. 史无前例的",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "unreasonable",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "adj. 不讲道理的；过高的",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "unstable",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "不稳定的",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "untie",
+  "band": "mid",
+  "pos": "v",
+  "cn": "解开，松开；解放",
+  "lvl": "c6",
+  "tier": ""
+ }
+]

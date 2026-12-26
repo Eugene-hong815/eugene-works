@@ -1,0 +1,242 @@
+[
+ {
+  "word": "axis",
+  "band": "mid",
+  "pos": "n",
+  "cn": "轴，轴线；轴， 轴线， 中心线； 坐标轴， 基准线",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "bachelor",
+  "band": "mid",
+  "pos": "n",
+  "cn": "未婚男子；学士",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "bacteria",
+  "band": "mid",
+  "pos": "n",
+  "cn": "细菌",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "balcony",
+  "band": "mid",
+  "pos": "n",
+  "cn": "阳台；楼厅，楼座",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "bald",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "秃头的；无毛的",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "ballet",
+  "band": "mid",
+  "pos": "n",
+  "cn": "芭蕾；芭蕾舞；芭蕾舞剧；芭蕾舞， 芭蕾舞剧； 芭蕾舞团",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "bamboo",
+  "band": "mid",
+  "pos": "n",
+  "cn": "竹；竹杆，竹棍；竹， 竹子",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "bandage",
+  "band": "mid",
+  "pos": "n / vt",
+  "cn": "绷带，包带；绷带；用绷带绑扎",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "bandit",
+  "band": "mid",
+  "pos": "n",
+  "cn": "土匪，盗匪，歹徒",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "banker",
+  "band": "mid",
+  "pos": "n",
+  "cn": "银行家",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "bankrupt",
+  "band": "mid",
+  "pos": "adj / v",
+  "cn": "破产的；使破产",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "banquet",
+  "band": "mid",
+  "pos": "n",
+  "cn": "宴会，盛会，酒席；宴会， 盛宴",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "barge",
+  "band": "mid",
+  "pos": "n",
+  "cn": "驳船；大型游船",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "barren",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "贫瘠的；不孕的；贫瘠的， 荒芜的； 不结果实的， 不育的； 无益的， 没有结果的",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "barrier",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 障碍；栅栏；屏障",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "basin",
+  "band": "mid",
+  "pos": "n",
+  "cn": "内海；盆地；流域",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "batch",
+  "band": "mid",
+  "pos": "n",
+  "cn": "一批， 一组， 一群； 一批生产量",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "batter",
+  "band": "mid",
+  "pos": "v / n",
+  "cn": "连续猛击；面糊",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "bearing",
+  "band": "mid",
+  "pos": "n",
+  "cn": "方位；（机器的）承座；轴承；忍受",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "beetle",
+  "band": "mid",
+  "pos": "n",
+  "cn": "甲虫",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "beforehand",
+  "band": "mid",
+  "pos": "adv",
+  "cn": "预先；提前地；预先， 事先",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "beverage",
+  "band": "mid",
+  "pos": "n",
+  "cn": "饮料",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "beware",
+  "band": "mid",
+  "pos": "v",
+  "cn": "谨防，当心",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "bitterness",
+  "band": "mid",
+  "pos": "n",
+  "cn": "苦味，辛酸，苦难",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "bizarre",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "古怪的；奇怪的；奇形怪状的， 怪诞的",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "blacksmith",
+  "band": "mid",
+  "pos": "n",
+  "cn": "铁匠，锻工",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "blaze",
+  "band": "mid",
+  "pos": "v / vi / n",
+  "cn": "使燃烧，燃烧；熊熊燃烧，着火；发光，放光彩；迸发，爆发；火焰， 烈火； 光辉， 强烈的光； 迸发， 爆发； 灿烂， 炫耀",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "bleach",
+  "band": "mid",
+  "pos": "v",
+  "cn": "漂白，变白",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "bleak",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "荒凉的",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "blink",
+  "band": "mid",
+  "pos": "vi / n",
+  "cn": "眨眼睛；闪亮，闪烁；眨眼睛； 一瞬间",
+  "lvl": "c6",
+  "tier": ""
+ }
+]

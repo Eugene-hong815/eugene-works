@@ -1,0 +1,242 @@
+[
+ {
+  "word": "disease",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 疾病；弊端",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "display",
+  "band": "high",
+  "pos": "n&vt",
+  "cn": "v. 显示；陈列；n. 展览",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "divine",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 神的；天赐的；极好的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "division",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 分，分割；部门；分歧；除法",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "divorce",
+  "band": "high",
+  "pos": "n / vt",
+  "cn": "n. 离婚；分离；v. 离婚",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "drag",
+  "band": "high",
+  "pos": "v / n",
+  "cn": "v. 拖，拉；迫使；n. 累赘",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "drama",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 戏剧；戏剧性事件",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "dramatic",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 引人注目的；激动人心的；戏剧的",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "drill",
+  "band": "high",
+  "pos": "v / n",
+  "cn": "n. 操练，训练；钻头；v. 训练",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "drown",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 溺死；淹没",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "dry",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 干的；枯燥的；v. 变干",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "duke",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 公爵",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "dust",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 灰尘；尘土；v. 擦灰尘",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "eagle",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 鹰；（高尔夫）低于标准杆两杆",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "ear",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 耳朵；听力；鉴赏力",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "economy",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 经济；节约",
+  "lvl": "c4",
+  "tier": "hot"
+ },
+ {
+  "word": "effective",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 有效的；起作用的",
+  "lvl": "c4",
+  "tier": "hot"
+ },
+ {
+  "word": "election",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 选举",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "electric",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 电的，电动的；令人激动的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "electricity",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 电；电学",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "electronic",
+  "band": "high",
+  "pos": "adj / n",
+  "cn": "adj. 电子的；n. 电子设备",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "embassy",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 大使馆；大使的职务",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "embrace",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 采纳，接受；拥抱；包括",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "emergency",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 紧急情况，突发事件",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "emotion",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 情感，感情；激动",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "end",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 结尾；目标；v. 结束",
+  "lvl": "c4",
+  "tier": "hot"
+ },
+ {
+  "word": "engagement",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 约会；婚约；参与",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "engine",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 引擎，发动机；机车；动力",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "enormous",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 巨大的，庞大的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "entertainment",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 娱乐；文娱节目；招待",
+  "lvl": "c4",
+  "tier": "seen"
+ }
+]

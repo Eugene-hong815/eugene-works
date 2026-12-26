@@ -1,0 +1,242 @@
+[
+ {
+  "word": "hurricane",
+  "band": "mid",
+  "pos": "n",
+  "cn": "飓风，十二级风；飓风",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "hush",
+  "band": "mid",
+  "pos": "n / int",
+  "cn": "沉默；嘘！",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "hustle",
+  "band": "mid",
+  "pos": "v / n",
+  "cn": "催促，赶紧做；猛推，挤，强迫；忙碌， 奔忙； 挤",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "hypothesis",
+  "band": "mid",
+  "pos": "n",
+  "cn": "假设，假说；假设；前提；假设， 假说， 前提",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "hysterical",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "情绪异常激动的， 歇斯底里般的",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "icy",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "冰冷的；冷冰冰的",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "identical",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "相同的；同一的；恒等的；完全相同的， 同一的",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "identification",
+  "band": "mid",
+  "pos": "n",
+  "cn": "身份证；认出，鉴定；身份证明； 鉴定， 验明， 认出； 认同",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "ignorance",
+  "band": "mid",
+  "pos": "n",
+  "cn": "无知，无学，愚昧",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "illusion",
+  "band": "mid",
+  "pos": "n",
+  "cn": "幻想；错觉；假象；幻想， 错误的观念； 错觉， 幻觉， 假象",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "imaginary",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "想象中的， 假想的",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "imitate",
+  "band": "mid",
+  "pos": "v / vt",
+  "cn": "模仿；模仿； 仿效； 仿制",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "imitation",
+  "band": "mid",
+  "pos": "n",
+  "cn": "仿制品，伪制物；模仿； 仿制， 伪制品； 赝品",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "immense",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "巨大的；广大的， 巨大的； 无限的",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "immigrant",
+  "band": "mid",
+  "pos": "n",
+  "cn": "移民；移民， 侨民",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "immigration",
+  "band": "mid",
+  "pos": "n",
+  "cn": "移民",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "imminent",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "即将来临的",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "immortal",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "不朽的；永生的",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "immune",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "免疫的， 有免疫力的， 不受影响的； 免除的， 豁免的",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "impatient",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "不耐烦的， 急躁的； 热切的， 急切的",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "imperative",
+  "band": "mid",
+  "pos": "adj / n",
+  "cn": "adj. 紧急必要的；n. 必要的事",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "imply",
+  "band": "mid",
+  "pos": "vt",
+  "cn": "暗示， 意指",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "impose",
+  "band": "mid",
+  "pos": "v / vt",
+  "cn": "强加于；将（想法、信仰等）强加于（某人）；把…强加； 征",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "impulse",
+  "band": "mid",
+  "pos": "n",
+  "cn": "冲动；推动；冲动， 一时的念头； 推动， 驱使； 脉冲",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "impulsive",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "冲动的",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "incapable",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "无能力的；无资格的",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "incense",
+  "band": "mid",
+  "pos": "n",
+  "cn": "香，熏香；香气",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "incidentally",
+  "band": "mid",
+  "pos": "adv",
+  "cn": "顺便地，附带；附带地；顺便提及；顺便提及地， 顺便提一句",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "incompetent",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "无能力的，不胜任的",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "incomplete",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "不完全的，未完成的",
+  "lvl": "c6",
+  "tier": ""
+ }
+]

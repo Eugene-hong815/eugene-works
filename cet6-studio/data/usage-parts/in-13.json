@@ -1,0 +1,242 @@
+[
+ {
+  "word": "federal",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 联邦的，联盟的",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "feel",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 感觉；摸起来；觉得；n. 感觉",
+  "lvl": "c4",
+  "tier": "hot"
+ },
+ {
+  "word": "fell",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 砍倒（树等）；砍伐",
+  "lvl": "c6",
+  "tier": "often"
+ },
+ {
+  "word": "fence",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 篱笆；围栏；击剑术",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "fighter",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 战斗机；斗争者，斗士",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "figure",
+  "band": "high",
+  "pos": "n / vi / vt",
+  "cn": "n. 数字；人物；体型；v. 认为；算出",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "fill",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 填满；担任；满足",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "financial",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 财政的，金融的",
+  "lvl": "c4",
+  "tier": "hot"
+ },
+ {
+  "word": "flame",
+  "band": "high",
+  "pos": "n / v",
+  "cn": "n. 火焰；vi. 燃烧",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "flat",
+  "band": "high",
+  "pos": "adj / n / adv",
+  "cn": "adj. 平的；漏气的；单调的；n. 公寓",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "flight",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 航班；飞行；逃跑",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "flip",
+  "band": "high",
+  "pos": "adj / vt / n",
+  "cn": "vt. 快速翻动；轻抛；adj. 轻率的；n. 轻掷",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "fly",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 飞；飞跑，逃跑；消失；n. 苍蝇",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "focus",
+  "band": "high",
+  "pos": "v / n",
+  "cn": "v. 集中，聚焦；n. 焦点",
+  "lvl": "c4",
+  "tier": "hot"
+ },
+ {
+  "word": "follow",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 跟随；遵循；理解",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "force",
+  "band": "high",
+  "pos": "vt / n",
+  "cn": "v. 强迫；用力推动；n. 力量；军队",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "foreign",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 外国的；陌生的",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "fort",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 要塞，堡垒",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "forward",
+  "band": "high",
+  "pos": "adv / v",
+  "cn": "adv. 向前；v. 转递；adj. 迅速的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "foster",
+  "band": "high",
+  "pos": "v / adj / vt",
+  "cn": "v. 促进，培养；抚育",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "foul",
+  "band": "high",
+  "pos": "adj / vt / n",
+  "cn": "adj. 肮脏的；难闻的；恶劣的；vt. 犯规；n. 犯规",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "foundation",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 基础；基金会；创立",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "frame",
+  "band": "high",
+  "pos": "v",
+  "cn": "n. 框架；结构；v. 构建；镶框",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "frankly",
+  "band": "high",
+  "pos": "adv",
+  "cn": "adv. 坦率地",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "fraud",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 欺诈，诈骗；骗子",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "fresh",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 新鲜的；新颖的；无经验的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "fuel",
+  "band": "high",
+  "pos": "n / vt",
+  "cn": "n. 燃料；v. 刺激，加剧",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "function",
+  "band": "high",
+  "pos": "vi / n",
+  "cn": "n. 功能；职务；重大聚会；vi. 工作，运行",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "fund",
+  "band": "high",
+  "pos": "n / vt",
+  "cn": "n. 资金，基金；vt. 为…提供资金",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "furniture",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 家具",
+  "lvl": "c4",
+  "tier": "seen"
+ }
+]

@@ -1,0 +1,242 @@
+[
+ {
+  "word": "arrogant",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "傲慢无礼的；傲慢的， 自大的",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "artery",
+  "band": "mid",
+  "pos": "n",
+  "cn": "动脉； 干线， 要道",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "artificial",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "adj. 人造的，人工的；虚伪的",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "artillery",
+  "band": "mid",
+  "pos": "n",
+  "cn": "火炮， 大炮； 炮兵",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "ashore",
+  "band": "mid",
+  "pos": "adv",
+  "cn": "在岸上，上岸",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "aspect",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 方面；样子",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "assassinate",
+  "band": "mid",
+  "pos": "v",
+  "cn": "刺杀，暗杀；暗杀，行刺；中伤",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "assassination",
+  "band": "mid",
+  "pos": "n",
+  "cn": "刺杀， 暗杀",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "assemble",
+  "band": "mid",
+  "pos": "v / vi / vt",
+  "cn": "收集，组装；集合，召集；集合， 聚集； 装配",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "assess",
+  "band": "mid",
+  "pos": "vt",
+  "cn": "vt. 评价；评估",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "assessment",
+  "band": "mid",
+  "pos": "n",
+  "cn": "评估，评价；估定；查定",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "asset",
+  "band": "mid",
+  "pos": "n",
+  "cn": "资产， 财产； 有价值的特性或技能， 优点",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "assign",
+  "band": "mid",
+  "pos": "vt",
+  "cn": "指派， 分配； 布置； 指定",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "associate",
+  "band": "mid",
+  "pos": "v / adj / n",
+  "cn": "v. 把…联系在一起；交往；n. 同事",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "assumption",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 假设；假定",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "athlete",
+  "band": "mid",
+  "pos": "n",
+  "cn": "运动员， 体育家",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "athletic",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "运动的，运动员的",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "atom",
+  "band": "mid",
+  "pos": "n",
+  "cn": "原子",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "attach",
+  "band": "mid",
+  "pos": "vt",
+  "cn": "vt. 缚，系；附加；使依恋",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "attachment",
+  "band": "mid",
+  "pos": "n",
+  "cn": "爱慕；附件；连接物",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "attendance",
+  "band": "mid",
+  "pos": "n",
+  "cn": "到场；出席人数",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "attendant",
+  "band": "mid",
+  "pos": "n / adj",
+  "cn": "服务人员；侍者；（要人的）侍从；（病人的）护理人员；伴随的， 随之产生的；服务人员，侍者，随从",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "attract",
+  "band": "mid",
+  "pos": "vt",
+  "cn": "vt. 吸引，引起…注意",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "auction",
+  "band": "mid",
+  "pos": "n&vt",
+  "cn": "拍卖",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "authentic",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "真的， 真正的； 可靠的， 可信的",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "author",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 作者；编写者",
+  "lvl": "c4",
+  "tier": "hot"
+ },
+ {
+  "word": "authorization",
+  "band": "mid",
+  "pos": "n",
+  "cn": "授权",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "automatic",
+  "band": "mid",
+  "pos": "adj / n",
+  "cn": "自动的；自动的； 必然发生的； 无意识的；自动机械",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "Automatically",
+  "band": "mid",
+  "pos": "adv",
+  "cn": "自动地；不经思考地",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "awareness",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 意识，认识",
+  "lvl": "c4",
+  "tier": "often"
+ }
+]

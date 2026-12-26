@@ -1,0 +1,884 @@
+/* =========================================================================
+   refine.css · 第 4 层样式（最后加载，纯覆盖）
+   -------------------------------------------------------------------------
+   依据：docs/01-visual-direction.md（字号阶梯 T1–T9 / token / chip 四态 / 行规格）
+         docs/02-ux-spec.md（施工图；与 01 冲突时以 02 为准）
+   规则：
+     1. 只覆盖，不改 styles.css / enhance.css / notes.css。
+     2. 不加 !important（靠"后加载 + 同或更高特异性"取胜）。全文 0 处。
+     3. 无 JS 时不能塌：.rfx-* 规则只在节点存在时命中；字号 / token / chip /
+        行分隔 / tabs nowrap 这些基础改进不依赖任何 JS。
+     4. 深色模式单独定值，不套浅色。
+   ========================================================================= */
+
+/* =========================================================================
+   1 · token 覆盖（01 §4 / §7.1）
+   ========================================================================= */
+
+:root {
+  /* 浅色只改一个 token：修复 --faint 比 --muted 更暗的层级倒置。
+     改后阶梯（对 --bg）：--ink 12.22 › --ink-2 8.16 › --muted 6.37 › --faint 5.12 */
+  --muted: #5c5444;              /* was #6f6756 · 对 --bg 4.77 → 6.37，对 --bg-2 4.35 → 5.82 */
+  /* --faint 保持 #6b6251：对 --bg 5.12 / --bg-2 4.68 / --surface-3 4.82，已达标 */
+
+  /* Georgia 提到 fallback 首位：Windows 没有 Iowan/Palatino 时不再掉到
+     Times New Roman（x-height .45em，19px 下撑不住词条）。不引入 webfont。 */
+  /* 衬线栈原来以 generic serif 结尾：中英混排时中文由浏览器默认衬线接管，
+     可能落到日文字形变体（骨、直、今等共用汉字）。显式接一层简体衬线回退。 */
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Charter, Georgia,
+           "Songti SC", "Source Han Serif SC", "Noto Serif CJK SC", STSong, SimSun, serif;
+
+  --radius-row: 14px;            /* 列表容器专用圆角（01 §5.3 L2） */
+}
+
+[data-theme="dark"] {
+  /* 深色两级一起提（01 §4.2）：只提 --faint 会和 --muted 挤成 0.12 的差距。
+     不改 --bg / --surface / --line / --accent / --gold。 */
+  --muted: #bdb39c;              /* was #aaa08a · 对 --surface-3 5.15 → 6.41 */
+  --faint: #a89e88;              /* was #9a907c · 对 --surface-3 4.23 → 5.03 */
+}
+
+/* 字体特性：禁止伪斜体 / 伪粗（Palatino 缺失时 Windows 会伪造），启用常用连字 */
+html {
+  font-synthesis: none;
+  font-kerning: normal;
+  font-variant-ligatures: common-ligatures;
+}
+
+/* =========================================================================
+   2 · 字号阶梯（01 §3.1 / §3.2 / §3.4，02 §7）
+   低于 12px 的字号一律不存在。T1 12 / T2 12.5 / T3 13.5 / T4 14 / T5 15
+   / T6 19 / T7 21 / T8 26 / T9 32(clamp 26–32)
+   ========================================================================= */
+
+/* 正文基座：16.5/1.72 → 15/1.62（01 §3.4） */
+body { font-size: 15px; line-height: 1.62; }
+
+/* 页面眉标 —— T1 12px */
+.eyebrow,
+.page-head .eyebrow {
+  font-size: 12.5px; line-height: 1.3; font-weight: 600;
+  letter-spacing: 0; color: var(--faint);
+}
+.page-head .eyebrow { margin-bottom: 5px; }
+
+/* 页面主标题 —— T9，全站唯一用 clamp 的一处 */
+.page-title {
+  font-size: clamp(26px, 1.4vw + 12px, 32px);
+  line-height: 1.16; font-weight: 700; letter-spacing: -.02em;
+}
+
+/* 页面导语 —— T5 15px。02 §2.6：全断点 2 行 clamp（信息不丢：
+   同一段说明在页脚 .full-word-source / #/words/full-study 首屏都有全文版） */
+.page-sub {
+  font-size: 15px; line-height: 1.62; letter-spacing: 0;
+  color: var(--muted); max-width: 58ch; margin-top: 4px;
+  display: -webkit-box; -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden;
+}
+
+/* 区块标题 —— T6 19px（字重 680 → 660） */
+.section-title { font-size: 19px; line-height: 1.3; font-weight: 600; letter-spacing: -.01em; }
+.section-title .count { font-size: 12.5px; }
+
+/* 卡片标题（衬线）—— T7 21px */
+.full-daily-copy strong {
+  font-family: var(--serif); font-size: 21px; line-height: 1.3;
+  font-weight: 600; letter-spacing: -.005em;
+}
+
+/* 卡片说明 —— T3 13.5px（列已具备，实际见 §5 的隐藏规则，为其他卡片保留） */
+.full-daily-copy p { font-size: 13.5px; line-height: 1.6; color: var(--muted); }
+
+/* 列表主词（英文衬线，主角）—— T6 19px */
+.full-word-word {
+  font-family: var(--serif); font-size: 19px; line-height: 1.25;
+  font-weight: 600; letter-spacing: -.005em; color: var(--ink);
+}
+
+/* 列表释义（中文）—— T4 14px。01 §3.2 的 1.36× 层差是刻意的 */
+.full-word-cn {
+  margin-top: 3px; font-size: 14px; line-height: 1.55;
+  letter-spacing: .01em; color: var(--muted);
+}
+
+/* 词性 / 音标 —— T2 12.5px */
+.full-word-pos {
+  margin-left: 6px; font-size: 12.5px; font-weight: 600;
+  letter-spacing: .02em; color: var(--gold);
+}
+
+/* 徽标 —— T1 12px。一行可见徽标 ≤2（01 §5.5）：grade 与 why 让位 */
+.full-word-band,
+.full-word-exam,
+.full-word-cet,
+.full-word-grade {
+  margin-left: 6px; padding: 1px 7px; border-radius: 999px;
+  font-family: var(--sans); font-size: 12px; line-height: 1.5;
+  font-weight: 600; letter-spacing: .02em; vertical-align: 2px;
+  font-variant-numeric: lining-nums tabular-nums;
+}
+.full-word-why {
+  margin-left: 6px; padding: 1px 6px; border-radius: 5px;
+  background: var(--surface-3); font-family: var(--sans);
+  font-size: 12px; line-height: 1.6; color: var(--faint); white-space: nowrap;
+}
+
+/* 控件标签 / 元信息 / 徽章 —— 含被 notes.css 高优先级压到 11px 的三处行内 chip */
+.chip,
+.full-band-row .chip,
+.full-grade-row .chip,
+.full-letter-row .chip {
+  min-height: 32px; padding: 6px 12px;
+  font-size: 12.5px; line-height: 1.2; letter-spacing: .01em;
+  color: var(--muted);
+}
+.full-letter-row .chip { min-width: 30px; justify-content: center; }
+
+.tiny { font-size: 12.5px; line-height: 1.55; }
+.tag { font-size: 12px; line-height: 1.5; }
+
+/* 按钮 —— T5 15 / T3 13.5。ghost 的轻量感靠高度与描边，不靠灰度（01 §5.2） */
+.btn { font-size: 15px; line-height: 1.2; font-weight: 600; letter-spacing: .01em; min-height: 44px; }
+.btn.sm { min-height: 40px; padding: 6px 13px; font-size: 13.5px; }
+.btn.ghost { color: var(--muted); }
+
+/* 数字大标 —— T8 26px */
+.full-daily-stats strong {
+  font-family: var(--serif); font-size: 26px; line-height: 1.2;
+  font-weight: 600; letter-spacing: -.01em;
+  font-variant-numeric: lining-nums tabular-nums;
+}
+.full-daily-stats span { font-size: 12.5px; color: var(--faint); }
+
+/* 板块 tab —— T3 13.5px */
+.word-tabs a { font-size: 13.5px; font-weight: 400; letter-spacing: 0; color: var(--muted); }
+.word-tabs a span {
+  font-size: 12px; line-height: 1.5; color: var(--faint);
+  font-variant-numeric: lining-nums tabular-nums;
+}
+
+/* 行内发音按钮（sentenceBtn）：图标按钮 → span 隐藏，字号仍抬到 T2，
+   保证"被隐藏的文字"也不落入 <12px 口径 */
+.audio-pill { font-size: 12.5px; }
+
+/* 收进生词（collectPill 输出纯文字，01 §5.5 明确 CSS-only 版本保留 12px 文字） */
+.collect-pill { font-size: 12px; }
+
+/* 词表来源页脚 / 表外词提示：让内部 b / a 继承到 ≥12（它们不自带字号） */
+.full-word-source { font-size: 12.5px; line-height: 1.62; }
+.outside-word { font-size: 13.5px; line-height: 1.6; }
+.outside-word b { font-size: 15px; }
+
+/* =========================================================================
+   3 · chip 四态（01 §5.1 / §7.3，02 §8.2）
+   active 从 12.22:1 的黑实心降为浅橄榄：权重靠字重 600 + 描边 + 浅底三点叠加
+   ========================================================================= */
+
+.chip { border: 1px solid var(--line); color: var(--muted); }
+button.chip:hover,
+a.chip:hover {
+  background: color-mix(in srgb, var(--surface) 90%, transparent);
+  border-color: var(--line-strong); color: var(--ink);
+  transform: none; box-shadow: none;         /* 40+ 个 chip 同时位移会抖 */
+}
+button.chip:active { background: var(--surface-3); }
+
+.chip.active,
+[data-theme="dark"] .chip.active {
+  background: var(--accent-soft); border-color: var(--accent);
+  color: var(--accent); font-weight: 600;
+}
+
+.chip:focus-visible,
+.btn:focus-visible,
+.rfx-more:focus-visible,
+.rfx-clear:focus-visible {
+  outline: 2px solid var(--gold); outline-offset: 2px;
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--gold) 18%, transparent);
+}
+/* 深色光环浓度 +8pp（01 §8.2：--gold 在 #23211a 上本来就更接近背景） */
+[data-theme="dark"] .chip:focus-visible,
+[data-theme="dark"] .btn:focus-visible,
+[data-theme="dark"] .rfx-more:focus-visible,
+[data-theme="dark"] .rfx-clear:focus-visible {
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--gold) 26%, transparent);
+}
+
+/* =========================================================================
+   4 · 布局基座（02 §7）
+   ========================================================================= */
+
+#app { padding: 28px 48px 72px; }
+
+@media (max-width: 1100px) {
+  #app { padding: 24px 32px 64px; }
+}
+@media (max-width: 960px) {
+  #app { padding: 22px 20px calc(96px + env(safe-area-inset-bottom)); }
+
+  /* 移动顶栏：总高必须精确等于 --mtop-h（02 §4 / §10.2 op-9 的 109 = 57+44+8）。
+     02 给的算式是「36 图标 + 10×2 padding + 1 border = 57」，但 02 §8.1 又要求顶栏图标
+     36 → 44。两者同时成立的解法是把内距换成 6：44 + 6×2 + 1 = 57。
+     这样触控目标 44 达标，坐标也还是 57，不用改一个字 */
+  :root { --mtop-h: 57px; }
+  .mobile-top { padding: 6px 16px; }
+  .mobile-actions .icon-btn { width: 44px; height: 44px; flex-basis: 44px; }
+  .brand-mobile .brand-mark { width: 40px; height: 40px; flex-basis: 40px; font-size: 23px; }
+}
+@media (max-width: 680px) {
+  #app { padding: 12px 16px calc(96px + env(safe-area-inset-bottom)); }
+  body { font-size: 15px; }
+}
+
+/* 标题区：1024 断点不再"右半边塌了"（02 §7 专项）
+   三个入口同一行、左对齐、gap 8、高 40，与 .page-title 左边缘成一条竖线 */
+.page-head { margin-bottom: 16px; gap: 12px; }
+.head-actions { gap: 8px; }
+.head-actions .btn { min-height: 40px; }
+
+@media (max-width: 1100px) {
+  .page-head { flex-direction: column; align-items: flex-start; gap: 12px; margin-bottom: 14px; }
+  .page-head .head-actions { justify-content: flex-start; flex-wrap: nowrap; }
+}
+
+/* =========================================================================
+   5 · 每日记忆卡（02 §2.7）
+   DOM 位置不动（首屏唯一主张），只压高度
+   ========================================================================= */
+
+/* 这句话在 #/words/full-study 首屏有一字不差的完整版，这里重复只是把首屏往下推 */
+.full-daily-copy p { display: none; }
+
+/* ≥1101：三列 copy / 数字 / 操作同行，高 ≈80 */
+.full-daily {
+  grid-template-columns: minmax(0, 1fr) auto auto;
+  align-items: center;
+  padding: 14px 20px; gap: 10px 20px; margin-bottom: 12px;
+}
+.full-daily-actions { grid-column: auto; flex-wrap: nowrap; }
+.full-daily-mode-actions { margin-left: 0; }
+
+/* 681–1100：两行（copy+数字 / 操作），高 ≈131 */
+@media (max-width: 1100px) {
+  .full-daily { grid-template-columns: minmax(0, 1fr) auto; padding: 11px 16px; gap: 8px 20px; }
+  .full-daily-actions { grid-column: 1 / -1; }
+  .full-daily-copy strong { line-height: 1.25; }
+}
+
+/* ≤680：copy 两行全宽 + 数字单行 + 操作两行（主操作 44 / 模式 40），高 ≈228
+   02 §2.7 给的替代方案是 strong 单行 clamp，但那会把「每次 30 个，组内乱序，
+   先频考、再常考、再偶考，同档内先背六级新增」截成 17 字，语义断裂；
+   这里不改文案，改用「数字与进度条同行」省下同样的高度。 */
+@media (max-width: 680px) {
+  .full-daily { grid-template-columns: minmax(0, 1fr); gap: 10px; padding: 12px 14px; margin-bottom: 10px; }
+  .full-daily-copy strong { font-size: 19px; }
+  .full-daily-stats strong { font-size: 21px; }
+  .full-daily-copy, .full-daily-stats, .full-daily-actions { grid-column: 1 / -1; }
+  .full-daily-stats { justify-content: flex-start; gap: 4px 8px; }
+  .full-daily-stats .progress { flex: 0 0 120px; width: 120px; margin-top: 0; }
+  .full-daily-actions { display: flex; flex-direction: column; align-items: stretch; gap: 8px; }
+  .full-daily-mode-actions { justify-content: space-between; }
+  .full-daily-actions .btn { min-height: 44px; }
+}
+
+/* =========================================================================
+   6 · tabs：禁止换行 + 左右渐隐（02 §3）
+   flex-wrap: wrap + flex: 1 1 45% 是 390 下 148px「表格块」的根源
+   ========================================================================= */
+
+.word-tabs {
+  flex-wrap: nowrap;
+  overflow-x: auto; overflow-y: hidden;
+  margin: 0 0 12px; padding: 4px;
+  scroll-behavior: smooth;
+}
+.word-tabs a { flex: 0 0 auto; line-height: 1.2; }
+
+/* 渐隐只表示"还能滑"，不用常驻 ::after（那会让末端看起来被截断） */
+.word-tabs[data-edge="both"],
+.full-letter-row.rfx-letters[data-edge="both"] {
+  mask-image: linear-gradient(90deg, transparent 0, #000 14px, #000 calc(100% - 14px), transparent 100%);
+  -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 14px, #000 calc(100% - 14px), transparent 100%);
+}
+.word-tabs[data-edge="end"],
+.full-letter-row.rfx-letters[data-edge="end"] {
+  mask-image: linear-gradient(90deg, #000 0, #000 calc(100% - 14px), transparent 100%);
+  -webkit-mask-image: linear-gradient(90deg, #000 0, #000 calc(100% - 14px), transparent 100%);
+}
+.word-tabs[data-edge="start"],
+.full-letter-row.rfx-letters[data-edge="start"] {
+  mask-image: linear-gradient(90deg, transparent 0, #000 14px, #000 100%);
+  -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 14px, #000 100%);
+}
+
+@media (max-width: 680px) {
+  .word-tabs { min-height: 50px; }
+  .word-tabs a { min-height: 40px; padding: 0 14px; font-size: 13.5px; }
+}
+
+/* =========================================================================
+   7 · 筛选区：渐进披露（02 §2，本文核心）
+   只有 .rfx-* 节点存在时才生效；没有 JS 时这一段全部空转，
+   原 5 行筛选仍是原样（只是字号 / chip 状态被上面第 2、3 节改善）。
+   ========================================================================= */
+
+.rfx-filterbar {
+  display: flex; flex-direction: column; gap: 12px;
+  margin: 0 0 12px;
+}
+
+/* 工具栏：搜索框上移到筛选区首行（本页最大的秩序修正） */
+.rfx-filterbar .full-word-toolbar { margin-bottom: 0; gap: 12px; flex-wrap: nowrap; }
+.rfx-filterbar .full-word-toolbar .search-wrap { flex: 1 1 auto; max-width: none; }
+.rfx-filterbar .search { height: 40px; font-size: 14px; }
+.rfx-filterbar .full-word-toolbar > .tiny { flex: 0 0 auto; white-space: nowrap; }
+
+/* 「更多筛选」触发器（唯一新增的交互控件，不引入抽屉 / 弹层） */
+.rfx-more {
+  flex: 0 0 auto;
+  display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+  min-height: 40px; padding: 0 14px;
+  border: 1px solid var(--line-strong); border-radius: 999px;
+  background: var(--surface-2); color: var(--ink);
+  font-size: 13.5px; line-height: 1.2; font-weight: 600; white-space: nowrap;
+  transition: background .16s var(--ease), border-color .16s var(--ease), color .16s var(--ease);
+}
+.rfx-more:hover { background: var(--surface); border-color: var(--accent-line); }
+.rfx-more svg { width: 15px; height: 15px; }
+.rfx-more[aria-expanded="true"] {
+  background: var(--accent-soft); border-color: var(--accent); color: var(--accent);
+}
+.rfx-more[aria-expanded="true"] svg { transform: rotate(180deg); }
+
+/* 计数徽标：有数字 = 有东西被藏起来；0 时整个隐藏（由 JS 写 hidden） */
+.rfx-more-n {
+  min-width: 18px; height: 18px; padding: 0 5px; border-radius: 999px;
+  background: var(--accent); color: var(--accent-ink);
+  font-size: 12px; line-height: 18px; font-weight: 600; text-align: center;
+  font-variant-numeric: lining-nums tabular-nums;
+}
+.rfx-more[aria-expanded="true"] .rfx-more-n { background: var(--accent); color: var(--accent-ink); }
+
+/* 摘要行：当前筛选必须随时可见（02 §2.2）
+   ≥681 仅在有筛选时出现（省 20px）；≤680 常显，兼当结果数 */
+.rfx-summary {
+  display: none; align-items: center; gap: 12px;
+  min-height: 24px;
+}
+.rfx-summary[data-active="true"] { display: flex; }
+.rfx-summary-text {
+  flex: 1 1 auto; min-width: 0; overflow-x: auto; white-space: nowrap;
+  font-size: 12.5px; line-height: 1.55; color: var(--muted);
+  letter-spacing: .01em;
+  scrollbar-width: none;
+}
+.rfx-summary-text::-webkit-scrollbar { display: none; }
+
+.rfx-clear {
+  position: relative; flex: 0 0 auto;
+  min-height: 24px; padding: 0 2px;
+  border: 0; background: transparent;
+  font-size: 12.5px; font-weight: 600; color: var(--accent);
+}
+.rfx-clear::after { content: ""; position: absolute; inset: -8px; }  /* 热区补到 40 */
+.rfx-summary[data-active="false"] .rfx-clear { display: none; }
+
+/* 面板：在文档流内，不做 position:absolute / hidden 属性（会杀死 scroll anchoring） */
+.rfx-panel { display: flex; flex-direction: column; gap: 12px; }
+.rfx-panel > .full-band-row,
+.rfx-panel > .rfx-group-tier,
+.rfx-panel > .full-grade-row,
+.rfx-panel > .full-letter-row.gloss-row {
+  margin: 0; gap: 8px; flex-wrap: wrap; align-items: center;
+}
+
+/* 收起态：面板内三组不显示；词频行在 ≥681 常显 */
+.rfx-panel > .rfx-group-tier,
+.rfx-panel > .full-grade-row,
+.rfx-panel > .full-letter-row.gloss-row { display: none; }
+/* op-13 的说明段也只在展开时出现（≥681 词频行常显，所以不能只靠面板整体隐藏） */
+.rfx-panel > .rfx-note { display: none; }
+
+.rfx-filterbar[data-open="true"] .rfx-panel > .rfx-group-tier,
+.rfx-filterbar[data-open="true"] .rfx-panel > .full-grade-row,
+.rfx-filterbar[data-open="true"] .rfx-panel > .full-letter-row.gloss-row {
+  display: flex;
+}
+.rfx-filterbar[data-open="true"] .rfx-panel > .rfx-note { display: block; }
+
+@media (max-width: 680px) {
+  /* ≤680：词频行也收进面板；整块面板不占位 */
+  .rfx-panel > .full-band-row { display: none; }
+  .rfx-filterbar[data-open="true"] .rfx-panel > .full-band-row { display: flex; }
+  .rfx-filterbar[data-open="false"] .rfx-panel { display: none; }
+
+  /* 工具栏：输入框 flex + 触发器 40×40 图标按钮，同行 40 高 */
+  .rfx-filterbar { gap: 6px; margin-bottom: 10px; }
+  .rfx-filterbar .search { height: 40px; }
+  .rfx-more {
+    width: 40px; min-width: 40px; height: 40px; padding: 0;
+    gap: 0; position: relative;
+  }
+  .rfx-more > span:not(.rfx-more-n) { display: none; }   /* 文案隐藏，图标 + 计数留下 */
+  .rfx-more-n {
+    position: absolute; top: -5px; right: -5px;
+    min-width: 18px; height: 18px; padding: 0 4px;
+    font-size: 12px; line-height: 18px;   /* 不破 12px 下限（01 §3.1 含徽标 / 角标） */
+    box-shadow: 0 0 0 2px var(--bg);
+  }
+  .rfx-summary { display: flex; min-height: 32px; gap: 10px; }
+  .rfx-clear { min-height: 32px; min-width: 32px; }
+  .rfx-clear::after { inset: -4px; }
+  /* ≤680 工具栏里的结果数由摘要行承担（单一可读源） */
+  .rfx-filterbar .full-word-toolbar > .tiny { display: none; }
+}
+
+/* op-13 · 面板末尾的说明段（02 §2.7 / §10.2）
+   两段"被藏掉就真丢信息"的文案搬到这里：每日卡的说明、导语的其余句子。
+   收起时零高度（面板本身 display:none / 子组 display:none 已保证），
+   展开后 12.5px --faint，只在 --surface-2 这类安全底上（01 §4.1 的使用规则） */
+.rfx-note {
+  margin: 0; padding: 10px 12px;
+  border-top: 1px solid color-mix(in srgb, var(--line) 70%, transparent);
+  border-radius: 0 0 10px 10px;
+  background: color-mix(in srgb, var(--surface-2) 70%, transparent);
+  font-size: 12.5px; line-height: 1.62; letter-spacing: .01em;
+  color: var(--faint);
+}
+.rfx-note > span { display: block; }
+.rfx-note > span + span { margin-top: 4px; }
+.rfx-note b { color: var(--muted); font-weight: 600; }
+
+/* 收起时零高度：≤680 靠整块面板 display:none，≥681 面板是常显的（词频行留在里面），
+   所以必须单独把 note 关掉，否则 1440 首屏会多出 60px */
+.rfx-filterbar[data-open="false"] .rfx-note { display: none; }
+
+/* =========================================================================
+   8 · 字母索引（02 §4）
+   桌面留在筛选区、左对齐、不粘性；移动端独立成条、粘性 55px、可横滑
+   ========================================================================= */
+
+.full-letter-row.rfx-letters { margin: 0 0 12px; gap: 4px; }
+
+@media (max-width: 1100px) {
+  .full-letter-row.rfx-letters { flex-wrap: nowrap; overflow-x: auto; overflow-y: hidden; scrollbar-width: none; }
+  .full-letter-row.rfx-letters::-webkit-scrollbar { display: none; }
+  .full-letter-row.rfx-letters .chip { flex: 0 0 auto; }
+}
+
+@media (max-width: 680px) {
+  .full-letter-row.rfx-letters {
+    position: sticky; top: var(--mtop-h, 57px); z-index: 20;    /* = .mobile-top 高 */
+    gap: 8px; padding: 2px 0; margin: 0 0 10px;
+    background: var(--bg);                        /* 必须不透明，否则与词条文字穿透 */
+    border-bottom: 1px solid var(--line);         /* 粘性条唯一的分层语言是线 */
+  }
+  .full-letter-row.rfx-letters .chip {
+    flex: 0 0 auto; min-width: 40px; min-height: 40px;
+    padding: 0 6px; justify-content: center;
+  }
+}
+
+/* =========================================================================
+   9 · 词表行（01 §5.3 / §5.5，02 §5）
+   全站唯一分隔语言 = 1px solid；列表容器无阴影
+   ========================================================================= */
+
+.full-word-list {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 0 24px;
+  border: 1px solid var(--line); border-radius: var(--radius-row);
+  padding: 4px 0; background: var(--surface);
+  box-shadow: none;
+}
+
+/* 两栏各自是一段竖排：24px 列间距把两列的行分隔线分开，
+   行高不一致时不会出现"一条横线断在半路" */
+.full-word-row {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  min-width: 0; padding: 10px 12px;
+  border-bottom: 1px solid color-mix(in srgb, var(--line) 70%, transparent);
+  transition: background .14s var(--ease), border-color .14s var(--ease);
+}
+.full-word-row:hover,
+.full-word-row:focus-within {
+  background: var(--surface-2);
+  border-bottom-color: var(--line-strong);
+}
+
+/* 右侧操作降噪：按"出现时机"降噪，不按灰度降噪。
+   桌面右列 76 = 听 28 + gap 8 + 收藏图标 24（12 余量），右边缘成一条竖线；
+   触屏右列 96 = 听 40 + gap 10 + 「收进生词」文字 46（02 §5.3）。
+   前提是 collectPill() 已补 U.icon("book")（words-full.js:174），见 03 §8。 */
+.full-word-row .row-actions { flex: 0 0 76px; justify-content: flex-end; gap: 8px; }
+
+/* 听：唯一可见的控件，28×28 圆形图标按钮；span「听」隐藏（隐藏的是 span 不是按钮，
+   svg 还在，所以不会出现 01 §5.5 警告的空按钮） */
+.full-word-row .audio-pill {
+  width: 28px; height: 28px; min-height: 0; padding: 0;
+  justify-content: center; border-radius: 999px;
+  border-color: transparent; background: transparent; color: var(--faint);
+  font-size: 12.5px;   /* 覆盖 notes.css:792 的 11.5（span 虽已隐藏，也不留 <12 的字号） */
+}
+.full-word-row .audio-pill span { display: none; }
+.full-word-row .audio-pill svg { width: 16px; height: 16px; }
+.full-word-row .audio-pill:hover { background: var(--accent-soft); color: var(--accent); }
+
+/* 收进生词：默认隐形（用"出现时机"降噪），focus-within 必须有，
+   否则键盘用户永远看不到它。
+   桌面：图标化（模板已补 U.icon("book") + <span> 文字），文字用 display:none 收掉
+   —— 不用 font-size:0，因为那会让 span 的计算字号变成 0（<12px），
+   既违反 01 §3.1 的字号下限，也会被验收脚本数成小字节点。 */
+.full-word-row .collect-pill {
+  opacity: 0; transform: translateX(4px);
+  border: 0; background: transparent;
+  display: inline-flex; align-items: center; justify-content: center; gap: 4px;
+  min-width: 24px; min-height: 28px; padding: 0;
+  font-size: 12px; font-weight: 600; color: var(--gold); white-space: nowrap;
+  transition: opacity .14s var(--ease), transform .14s var(--ease), color .14s var(--ease);
+}
+.full-word-row .collect-pill svg { width: 20px; height: 20px; }
+.full-word-row .collect-pill span { display: none; }
+.full-word-row:hover .collect-pill,
+.full-word-row:focus-within .collect-pill { opacity: 1; transform: none; }
+.full-word-row .collect-pill:hover { color: var(--ink); background: var(--gold-soft); border-radius: 999px; }
+/* 已收状态常显：用实心点表达状态，而不是灰色小字 */
+.full-word-row .collect-pill.is-done {
+  opacity: 1; transform: none;
+  border: 0; background: transparent; color: var(--accent);
+}
+.full-word-row .collect-pill.is-done::before {
+  content: ""; display: inline-block; width: 6px; height: 6px; margin-right: 4px;
+  border-radius: 999px; background: currentColor; vertical-align: 1px;
+}
+
+/* 双栏只到 ≥1101（02 §11-6：961–1100 单栏，678 宽下两列词条区撑不住） */
+@media (max-width: 1100px) {
+  .full-word-list { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 680px) {
+  /* 无 hover：两个操作常显，40 高，右列 96 */
+  .full-word-row { padding: 11px 12px; gap: 10px; }
+  .full-word-row .row-actions { flex: 0 0 96px; gap: 10px; }
+  .full-word-row .audio-pill { width: 40px; height: 40px; color: var(--muted); border-color: var(--line); background: var(--surface-2); }
+  .full-word-row .audio-pill svg { width: 18px; height: 18px; }
+  /* 触屏：收藏回到文字（96 = 听 40 + gap 10 + 文字 46），图标让位 */
+  .full-word-row .collect-pill {
+    opacity: 1; transform: none;
+    min-width: 0; min-height: 40px; padding: 0 4px;
+    font-size: 12px;
+    /* 触屏常显：3991 行重复的"可收"必须降为次要，只有"已收"用强调色 */
+    color: var(--muted); font-weight: 500;
+  }
+  .full-word-row .collect-pill.is-done { color: var(--accent); font-weight: 600; }
+  .full-word-row .collect-pill span { display: inline; }
+  .full-word-row .collect-pill svg { display: none; }
+  /* 02 §11-1：触屏无 hover，why 徽标必须常显（否则手机上永久不可达） */
+  .full-word-why { display: inline; }
+}
+
+/* 无 hover 的宽屏（平板横屏）：也要把两个操作常显出来 */
+@media (hover: none) and (min-width: 681px) {
+  .full-word-row .collect-pill { opacity: 1; transform: none; min-height: 40px; }
+  .full-word-row .audio-pill { width: 40px; height: 40px; }
+  .full-word-row .row-actions { flex: 0 0 76px; gap: 10px; }
+}
+
+/* 表外词原因：≥681 只在 hover / focus 时出现（01 §5.5，02 §11-1 只改了移动端） */
+@media (min-width: 681px) {
+  .full-word-why { display: none; }
+  .full-word-row:hover .full-word-why,
+  .full-word-row:focus-within .full-word-why { display: inline; }
+}
+
+/* =========================================================================
+   10 · 分页器 / 跳过链接（02 §5.4 / §8.3）
+   ========================================================================= */
+
+.full-word-pager { margin-top: 16px; gap: 12px; }
+.full-word-pager .btn { min-height: 40px; }
+
+#rfx-after-list:focus { outline: none; }
+#rfx-after-list:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; }
+
+/* =========================================================================
+   11 · 复习页空态（02 §6）
+   四张 0 卡 → 一个下一步。非空态完全不动
+   ========================================================================= */
+
+.review-grid.rfx-empty { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.review-grid.rfx-empty > .review-card { min-height: 0; }   /* notes.css 的 206 是四张 0 卡的等高档 */
+.review-grid.rfx-empty > .review-card:first-child { grid-column: 1 / -1; }
+/* 翻译卡里 c.trans 是数组，空数组渲染出空 <strong>，这里收掉那个空槽 */
+.review-count strong:empty { display: none; }
+
+/* 主卡：0 / 3991 与 0 弱词 降为元信息级 */
+.review-grid.rfx-empty > .review-card:first-child .review-count strong { font-size: 21px; }
+.review-grid.rfx-empty > .review-card:first-child .review-count span { font-size: 12.5px; }
+
+/* 子卡：只留标签 + 数字 + 一个 ghost 链接 */
+.review-grid.rfx-empty > .review-card:not(:first-child) { padding: 14px 16px; }
+.review-grid.rfx-empty > .review-card:not(:first-child) p { display: none; }
+.review-grid.rfx-empty > .review-card:not(:first-child) .review-count { margin: 6px 0 0; }
+.review-grid.rfx-empty > .review-card:not(:first-child) .review-count strong { font-size: 19px; }
+.review-grid.rfx-empty > .review-card:not(:first-child) .review-count span { font-size: 12.5px; }
+.review-grid.rfx-empty > .review-card:not(:first-child) .review-card-actions { margin-top: 6px; justify-content: flex-start; }
+/* 空池里点「随机抽背 10/20 个」只会 toast「这一池还没有词」→ 违反防错，隐藏。
+   翻译卡的「翻译抽背」是 <a>，不受影响（02 §6 ④） */
+.review-grid.rfx-empty > .review-card:not(:first-child) .review-card-actions button.btn.soft {
+  display: none;
+}
+/* 翻译卡因为 c.trans 是空数组（truthy）而拿到了 .btn.primary，成为整页第二个
+   深绿实心按钮、权重压过主卡。空态下把非首卡的 primary 降成 soft —— 只改样式，
+   不碰 review.js 的模板（§8.5） */
+.review-grid.rfx-empty > .review-card:not(:first-child) .btn.primary {
+  background: var(--surface-2); border-color: var(--line); color: var(--ink);
+  box-shadow: none;
+}
+
+.rfx-empty-note {
+  grid-column: 1 / -1;
+  margin-top: -2px;
+  font-size: 13.5px; line-height: 1.62; color: var(--muted);
+}
+.rfx-empty-note strong { color: var(--ink); font-weight: 600; }
+
+/* 掌握曲线空态：模板在 hasData=false 时已不渲染 plot，只剩一行 head（02 §6
+   要的"折叠为一行"本来就成立），所以这里只需要收紧它的内距 */
+.review-curve { padding: 14px 18px; }
+
+@media (max-width: 960px) {
+  .review-grid.rfx-empty { grid-template-columns: 1fr; }
+  .review-grid.rfx-empty > .review-card:not(:first-child) .review-card-actions button.btn.soft { display: none; }
+}
+
+/* =========================================================================
+   12 · 触控基准 40（02 §8.1）
+   390 下 #app 内可见可点元素 <40×40 的数量 = 0
+   ========================================================================= */
+
+@media (max-width: 680px) {
+  .chip,
+  .full-band-row .chip,
+  .full-grade-row .chip,
+  .full-letter-row .chip { min-height: 40px; font-size: 13.5px; }
+  .btn { min-height: 40px; }
+  .btn.sm { min-height: 40px; }
+  .page-sub { font-size: 14px; }
+  /* 顶栏高度已在 ≤960 定死为 44 图标 + 6 内距 + 1 边框 = 57（= --mtop-h），
+     这里不再改尺寸，否则粘性字母条的 top 会与顶栏错开 */
+}
+
+/* 681–1100 的鼠标 / 平板档：32 是基准（02 §7 表），但 notes.css 在
+   (pointer: coarse) 或 700–1400 段把 .btn 抬到 48，这里收回 44 / 40 */
+@media (min-width: 681px) and (max-width: 1100px) {
+  .btn { min-height: 44px; padding: 9px 17px; }
+  .btn.sm { min-height: 40px; padding: 6px 13px; font-size: 13.5px; }
+}
+
+/* 681–960 是平板段，02 §7 的触控基准是 40（961 以上才回落到鼠标的 32）。
+   右列必须跟着放到 96：两个 40 的控件 + gap 10 = 90 ≤ 96；
+   76 只成立于"28 图标 + 8 gap + 24 图标"的桌面档 */
+@media (min-width: 681px) and (max-width: 960px) {
+  .chip,
+  .full-band-row .chip,
+  .full-grade-row .chip,
+  .full-letter-row .chip { min-height: 40px; }
+  .full-letter-row.rfx-letters .chip { min-width: 40px; }
+  .full-word-row .audio-pill { width: 40px; height: 40px; }
+  .full-word-row .collect-pill { min-height: 40px; min-width: 40px; }
+  .full-word-row .row-actions { flex: 0 0 96px; gap: 10px; }
+}
+
+/* 681–1100 收紧两处间距，把 1024 的首行 y 压到 02 §2 的预算值（551）附近 */
+@media (min-width: 681px) and (max-width: 1100px) {
+  .page-head { margin-bottom: 12px; }
+  .full-daily { padding: 10px 16px; gap: 6px 20px; }
+}
+
+/* =========================================================================
+   13 · 其余视图的小字清扫（01 §3.4 迁移映射表的同名条目）
+   只清扫"整页可见、且是继承来的 11/11.5"这一批；作文 / 翻译 / 设置页
+   深处的自带 11px 组件属于各自模板的排版决定（见 03 文档「已知未做」）
+   ========================================================================= */
+
+.hero-countdown { font-size: 12.5px; }
+.hero-copy p { font-size: 13.5px; line-height: 1.6; }
+.hero-mini-links a { font-size: 12.5px; }
+.countdown-kicker { font-size: 12px; color: #fff9ec; text-shadow: 0 1px 3px rgba(20, 26, 19, .45); }
+.countdown-date { font-size: 12.5px; color: #fff9ec; text-shadow: 0 1px 3px rgba(20, 26, 19, .45); }
+.countdown-overlay span { font-size: 12.5px; }
+
+/* 倒计时卡：原蒙版顶部只有 .04，白字压在浅色墙面上基本读不出（shots/after-today-1440.png
+   右上角）。顶部加到 .55、中段过渡更快，并把 kicker / date 提到 T1 / T2。 */
+.countdown-card::after {
+  background:
+    linear-gradient(90deg, rgba(24, 30, 23, .44) 0%, rgba(24, 30, 23, .14) 58%, transparent 82%),
+    linear-gradient(180deg, rgba(24, 30, 23, .62) 0%, rgba(24, 30, 23, .22) 30%, rgba(24, 30, 23, .90) 100%);
+}
+.today-memory-main p { font-size: 13.5px; line-height: 1.6; }
+.today-entry p { font-size: 12.5px; line-height: 1.6; }
+a.today-entry > span { font-size: 12.5px; }
+.entry-link { font-size: 12.5px; }
+
+/* 复习页频段分布：940 / 弱 0 */
+.rb-label em, .rb-num span { font-size: 12px; line-height: 1.5; }
+
+/* 作文页：入口小卡 / 统计 / 快捷入口 / 示例代码 */
+.essay-stat span { font-size: 12px; line-height: 1.5; }
+.essay-shortcuts a { font-size: 12.5px; }
+.essay-board p { font-size: 13.5px; line-height: 1.6; }
+.essay-daily-label { font-size: 12px; }
+.essay-board-preview > div:first-child { font-size: 12px; }
+.essay-board-preview p { font-size: 13.5px; line-height: 1.6; }
+.essay-board-examples code { font-size: 12px; }
+.essay-board-links a { font-size: 12px; }
+
+/* 翻译页：核心卡 / 词块 chip / 经典句卡 / 表达卡
+   注意 `.classic-home-card > span:last-child`（enhance.css:297，0,2,1）比
+   `.classic-home-card > span`（0,1,1）更具体，所以这里必须带 :last-child */
+.trans-core-card p { font-size: 12.5px; line-height: 1.65; }
+.trans-core-card > span { font-size: 12.5px; }
+.core-chips span { font-size: 12px; line-height: 1.5; }
+.classic-home-card p { font-size: 13px; line-height: 1.6; }
+.classic-home-card > span:last-child { font-size: 12px; }
+.exp-card > div { font-size: 12.5px; }
+.exp-card .note { font-size: 12.5px; }
+.exp-card .row span { font-size: 12.5px; }
+.audio-pill span { font-size: 12.5px; }
+.trans-hero > div > p { font-size: 13.5px; line-height: 1.6; }
+.source-badge { font-size: 12px; }
+
+/* 设置页：设置项标签 / 分段控件 / 有序列表 */
+.setting-label span { font-size: 12.5px; }
+.seg.compact button { font-size: 12.5px; }
+.settings-grid ol li, .settings-grid ol li a { font-size: 12.5px; }
+
+/* 词汇子页（线下整理 / 我的生词 / 词汇地图）与使用指南
+   这些视图不在 02 的施工范围内，但同属"11px 密集"的同一批类名，
+   一并迁移到 T1/T2 才不至于首页干净、点进去又回到说明书 */
+.word-row-phon { font-size: 12px; }
+.zh { font-size: 12.5px; line-height: 1.6; }
+.word-map-main p { font-size: 13.5px; line-height: 1.6; }
+.composition-legend span { font-size: 12px; }
+.theme-pill, .theme-pill span { font-size: 12px; }
+.vocab-example .zh, .lib-sentence .zh, .quiz-example .zh, .pattern-example .zh { font-size: 12.5px; line-height: 1.6; }
+.word-section-head span:last-child { font-size: 12.5px; }
+.vocab-card span, .vocab-word span { font-size: 12.5px; }
+.vocab-example p { font-size: 13px; line-height: 1.6; }
+.synonym-item em { font-size: 12px; line-height: 1.5; }
+.confusable-top span { font-size: 12px; }
+.confusable-card p, .confusable-example { font-size: 13px; line-height: 1.6; }
+.advanced-card-link { font-size: 12px; }
+.custom-word-main p { font-size: 13.5px; line-height: 1.6; }
+.custom-note-field span, .custom-form label span { font-size: 12.5px; }
+.mini-stat span { font-size: 12px; }
+.guide-countdown span, .guide-summary-stats span { font-size: 12.5px; }
+.guide-download em { font-size: 12.5px; }
+
+/* =========================================================================
+   14 · 减少动效（02 §8.4）
+   prefers-reduced-motion 下 JS 驱动的三处动作由 refine.js 判定；
+   这里管 CSS 侧：行内「收进生词」直接出现，不滑动
+   ========================================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .full-word-row .collect-pill { transition: none; transform: none; }
+  .word-tabs { scroll-behavior: auto; }
+  .rfx-more svg { transition: none; }
+}
+
+/* =========================================================================
+   15 · 本地补丁（非交付包原样，2026-11-12）
+   线下整理页 390 下三个头部按钮在 flex-wrap:nowrap 会撑出 22px 横向滚动；
+   #/words 的三个入口能放下一行，改成按需换行不改变 684 的首行位置。
+   包内原规则在 §4（@media max-width:1100 的 .head-actions）。
+   ========================================================================= */
+
+@media (max-width: 1100px) {
+  .page-head .head-actions { flex-wrap: wrap; }
+}
+
+/* =========================================================================
+   16 · 每日记忆卡：收进生词移到卡片右上，做圆润矩形
+   v72 图标化只约束了词表行的 svg；背词卡里的书签没有尺寸，被虚线胶囊
+   撑成了一个圆圈。这里固定 16px 图标、按钮绝对定位到卡片右上，文字常显。
+   ========================================================================= */
+
+.full-study-card > .study-collect {
+  position: absolute; top: 14px; right: 14px; z-index: 2;
+  display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+  min-height: 34px; padding: 0 12px;
+  border: 1px solid var(--line-strong); border-radius: 10px;
+  background: color-mix(in srgb, var(--surface-2) 90%, transparent);
+  font-size: 12.5px; line-height: 1.2; font-weight: 600; letter-spacing: .01em;
+  color: var(--muted); white-space: nowrap;
+  transition: background .16s var(--ease), border-color .16s var(--ease), color .16s var(--ease);
+}
+.full-study-card > .study-collect svg { width: 16px; height: 16px; }
+.full-study-card > .study-collect span { display: inline; }
+.full-study-card > .study-collect:hover {
+  border-color: var(--accent); color: var(--accent); background: var(--accent-soft);
+}
+.full-study-card > .study-collect.is-done {
+  border-color: var(--accent-line); color: var(--accent); background: var(--accent-soft);
+}
+.full-study-card > .study-collect:focus-visible {
+  outline: 2px solid var(--gold); outline-offset: 2px;
+}
+
+@media (max-width: 430px) {
+  /* 卡片窄时把眉标压到按钮下面，避免和右上角按钮挤在同一行 */
+  .full-study-card { padding-top: 54px; }
+  .full-study-card > .study-collect {
+    top: 10px; right: 10px; min-height: 32px; padding: 0 10px; font-size: 12px;
+  }
+}
+
+/* =========================================================================
+   17 · 窄屏底部导航：浮起让开平台水印（v74）
+   390 宽下原样式用 padding-right:164px 给右下角 QODER-SITES-BADGE 让位，
+   六个入口每人只剩 36px、图标和两字标签挤在一起。改成圆角浮条后，
+   导航整条让到水印上方（水印约在底边上方 14px、高 32px），六格各得
+   (屏宽 - 32) / 6 ≈ 59px，并保住 57px 的触控高度。
+   ========================================================================= */
+@media (max-width: 560px) {
+  #app { padding: 12px 16px calc(150px + env(safe-area-inset-bottom)); }
+  .tabbar {
+    left: 6px; right: 6px; bottom: calc(52px + env(safe-area-inset-bottom));
+    padding: 7px 4px;
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    box-shadow: var(--shadow-soft);
+  }
+  .tabbar a {
+    gap: 4px; padding: 6px 2px;
+    border-radius: 12px; font-size: 11.5px;
+  }
+  .tabbar a svg { width: 22px; height: 22px; }
+  .tabbar a.active { background: var(--accent-soft); }
+  .tabbar .nav-badge { transform: translate(9px, -4px); }
+  .study-actions { bottom: calc(132px + env(safe-area-inset-bottom)); }
+  .toast { bottom: calc(140px + env(safe-area-inset-bottom)); }
+}
+
+/* =========================================================================
+   18 · 复习板第五张卡（用法，v75）
+   refine 第 11 节把空态写成三列：首卡整行 + 3 张子卡。加入用法卡后
+   剩下 4 张，按三列会掉一张到第二行；这里改成四列，两行放平。
+   ========================================================================= */
+.review-grid.rfx-empty { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+@media (max-width: 960px) {
+  .review-grid.rfx-empty { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 560px) {
+  .review-grid.rfx-empty { grid-template-columns: 1fr; }
+}
+
+/* v103：底栏 7 格后，320 宽按上面的侧距只剩 43.7px。
+   这里再收 3px 侧距 / 2px 内衬，把每格拉回 44.3px，
+   而不是把触控目标缩小去凑「等宽」。 */
+@media (max-width: 360px) {
+  .tabbar { left: 3px; right: 3px; padding: 7px 2px; }
+}

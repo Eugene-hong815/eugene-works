@@ -1,0 +1,242 @@
+[
+ {
+  "word": "blond",
+  "band": "mid",
+  "pos": "n",
+  "cn": "白肤金发碧眼的人",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "bloom",
+  "band": "mid",
+  "pos": "v",
+  "cn": "开花，茂盛",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "blossom",
+  "band": "mid",
+  "pos": "vi / n",
+  "cn": "开花； 发展， 长成；花",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "blouse",
+  "band": "mid",
+  "pos": "n",
+  "cn": "衬衫；女衬衫；罩衫",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "blunt",
+  "band": "mid",
+  "pos": "adj / vt",
+  "cn": "钝的；率直的，直言不讳的；使迟钝； 使减弱； 使钝",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "blur",
+  "band": "mid",
+  "pos": "v / n",
+  "cn": "变模糊；模糊，模糊的东西",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "blush",
+  "band": "mid",
+  "pos": "v / n / n&vi",
+  "cn": "脸红，害臊；脸红",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "boiler",
+  "band": "mid",
+  "pos": "n",
+  "cn": "锅炉",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "bonus",
+  "band": "mid",
+  "pos": "n",
+  "cn": "奖金， 红利； 额外给予的东西",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "boost",
+  "band": "mid",
+  "pos": "v / n",
+  "cn": "v. 促进，提高；n. 推动",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "bore",
+  "band": "mid",
+  "pos": "n",
+  "cn": "讨厌的人；麻烦事",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "bounce",
+  "band": "mid",
+  "pos": "v / n",
+  "cn": "弹起，反弹，颠跳；弹， 反弹",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "bourgeois",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "中产阶级的；庸俗的；资产阶级的",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "bowel",
+  "band": "mid",
+  "pos": "n",
+  "cn": "肠； 内部， 深处",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "brace",
+  "band": "mid",
+  "pos": "n / v / vi / vt",
+  "cn": "支柱；拉紧，撑牢；做好准备；振作精神；使防备，使受锻炼；支住，撑牢，使绷紧；支架， 托架",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "breach",
+  "band": "mid",
+  "pos": "n / vt",
+  "cn": "破坏，违反；破裂，不和；缺口，裂口；攻破， 在…造成缺口； 破坏， 违反",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "breakdown",
+  "band": "mid",
+  "pos": "n",
+  "cn": "崩溃，倒塌，失败；垮台， 破裂； 衰竭， 衰弱； 损坏， 故障； 明细， 清单",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "breakthrough",
+  "band": "mid",
+  "pos": "n",
+  "cn": "突破性进展；突破， 突破性进展， 重要的新发现",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "breed",
+  "band": "mid",
+  "pos": "v / n",
+  "cn": "繁殖；导致；（动物）品种；繁殖； 养育， 培育； 酿成， 产生；品种",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "brew",
+  "band": "mid",
+  "pos": "vi / vt / n",
+  "cn": "vi./vt. 冲泡；酿造；n. 冲泡的饮料",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "bribe",
+  "band": "mid",
+  "pos": "v / n / vt",
+  "cn": "贿赂；向…行贿；向…贿赂，买通；贿赂， 行贿物",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "briefcase",
+  "band": "mid",
+  "pos": "n",
+  "cn": "公文包， 公事包",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "brink",
+  "band": "mid",
+  "pos": "n",
+  "cn": "边缘， 边沿",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "bronze",
+  "band": "mid",
+  "pos": "n",
+  "cn": "青铜色；青铜， 青铜色， 古铜色； 青铜制品， 铜牌",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "bruise",
+  "band": "mid",
+  "pos": "v / n / vt",
+  "cn": "使碰伤，擦伤；青肿，挫伤；伤痕，擦痕；打青， 使受淤伤； 挫伤， 伤害",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "brutal",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "残酷的；野兽般的， 残忍的； 无情的， 冷酷的， 难以忍受的",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "bubble",
+  "band": "mid",
+  "pos": "vi / n",
+  "cn": "冒泡， 起泡， 沸腾；泡，泡沫，水泡，气泡；幻想的计划",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "buffalo",
+  "band": "mid",
+  "pos": "n",
+  "cn": "水牛；水陆坦克",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "bugle",
+  "band": "mid",
+  "pos": "n",
+  "cn": "军号，喇叭",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "bulk",
+  "band": "mid",
+  "pos": "v / n",
+  "cn": "变得越来越大； 使更大；物体，体积；大批",
+  "lvl": "c4",
+  "tier": "seen"
+ }
+]

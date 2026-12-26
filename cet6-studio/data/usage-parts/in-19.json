@@ -1,0 +1,242 @@
+[
+ {
+  "word": "mission",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 使命，任务；使团",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "mistress",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 主妇，女主人；情妇",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "mob",
+  "band": "high",
+  "pos": "v / n / vt",
+  "cn": "n. 暴民，乌合之众；v. 团团围住",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "mobile",
+  "band": "high",
+  "pos": "adj / n",
+  "cn": "adj. 运动的；流动的；多变的；n. 移动电话",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "monitor",
+  "band": "high",
+  "pos": "n / vt",
+  "cn": "n. 显示器；班长；vt. 监听，检测",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "monk",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 和尚，僧侣，修道士",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "monster",
+  "band": "high",
+  "pos": "n / adj",
+  "cn": "n. 怪物；巨兽；极其残酷的人；adj. 庞大的",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "moral",
+  "band": "high",
+  "pos": "adj / n",
+  "cn": "adj. 道德的；n. 品行；寓意",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "motel",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 汽车旅馆",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "motive",
+  "band": "high",
+  "pos": "adj / n",
+  "cn": "n. 动机，目的；adj. 发动的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "mount",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 增加；装配；登上；n. 山",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "move",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 行动，步骤；v. 移动；搬家",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "multiple",
+  "band": "high",
+  "pos": "adj / n",
+  "cn": "adj. 多重的，多样的；n. 倍数",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "mystery",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 谜；神秘；侦探小说",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "nap",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 小睡；v. 小睡",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "narrow",
+  "band": "high",
+  "pos": "v",
+  "cn": "adj. 狭窄的；v. 变窄，缩小",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "nasty",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 令人讨厌的；难弄的；恶劣的",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "needle",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 针；指针；松针",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "negative",
+  "band": "high",
+  "pos": "adj / n",
+  "cn": "adj. 消极的；否定的；阴性的；n. 负数；底片",
+  "lvl": "c4",
+  "tier": "hot"
+ },
+ {
+  "word": "neighborhood",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 附近，邻近地区；街区",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "nest",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 筑巢；n. 巢",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "net",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 用网捕；净得；adj. 净的；n. 网；净重",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "network",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 网络；广播网；人脉",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "nice",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 好的；友善的；细微的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "nightmare",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 噩梦；经常的恐惧",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "nose",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 鼻子；突出部分（船头等）",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "novel",
+  "band": "high",
+  "pos": "adj",
+  "cn": "n. 小说；adj. 新颖的",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "number",
+  "band": "high",
+  "pos": "v",
+  "cn": "n. 数字；号码；v. 共计",
+  "lvl": "c4",
+  "tier": "hot"
+ },
+ {
+  "word": "nut",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 坚果；螺母；难办的事",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "oath",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 誓言，誓约；宣誓",
+  "lvl": "c6",
+  "tier": ""
+ }
+]

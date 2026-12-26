@@ -1,0 +1,222 @@
+/* =========================================================
+   排版精修层 · polish
+   目标：保留暖纸 + 衬线英文 + 橄榄强调的既有风格，
+   只收紧标题层级、阅读节奏、数字对齐与交互细节。
+   不改栅格、不改配色体系、不动学习页一屏布局。
+   token 先声明（DESIGN.md 规范），规则按维度分组，便于整层回滚。
+   ========================================================= */
+:root {
+  /* Typography */
+  --leading-head: 1.14;
+  --leading-prose: 1.78;
+  --tracking-head: -.022em;
+  --tracking-caps: .18em;
+  --measure-prose: 64ch;
+  /* Spacing（非线性，只用于页头与分节节奏） */
+  --space-head: clamp(26px, 3vw, 36px);
+  --space-sub: 10px;
+  /* Motion */
+  --ease-out: cubic-bezier(.22, 1, .36, 1);
+  --dur-fast: 160ms;
+}
+
+/* ---------- 1 · 标题：更稳的中文断行与更紧的字距 ---------- */
+h1, h2, h3,
+.page-title, .hero-title, .section-title,
+.today-entry strong, .essay-board h2, .trans-core-card h2,
+.trans-hero h2, .essay-hero h2, .guide-hero h2 {
+  text-wrap: balance;
+}
+.page-title {
+  font-size: clamp(28px, 3.2vw, 40px);
+  line-height: var(--leading-head);
+  letter-spacing: var(--tracking-head);
+}
+.hero-title {
+  line-height: 1.16;
+  letter-spacing: var(--tracking-head);
+}
+.section-title { letter-spacing: -.012em; }
+
+/* ---------- 2 · 阅读段：行高与断行更从容 ---------- */
+.page-sub {
+  margin-top: var(--space-sub);
+  font-size: 15px;
+  line-height: 1.72;
+  max-width: var(--measure-prose);
+}
+.page-sub, .hero-sub, .today-entry p, .essay-board p,
+.trans-core-card p, .essay-quick-card p, .topic-point,
+.paragraph-part .en, .letter-para .en,
+.trans-compare-cn, .trans-compare-en {
+  text-wrap: pretty;
+}
+.today-entry p, .essay-board p, .trans-core-card p,
+.trans-hero.compact p, .essay-quick-card p {
+  font-size: 12px;
+  line-height: 1.68;
+}
+
+/* ---------- 3 · 数字：等宽对齐，翻页与计数不跳 ---------- */
+.countdown-num, .task-num strong, .mini-stat strong,
+.launch-num strong, .hero-countdown strong,
+.today-streak-num strong, .nav-badge, .week-val,
+.progress-label, .data-table td, .essay-stat strong,
+.reading-stats strong, .guide-summary-stats strong {
+  font-variant-numeric: tabular-nums lining-nums;
+  font-feature-settings: "tnum" 1, "lnum" 1;
+}
+
+/* ---------- 4 · 眉题：统一字距，向暖金偏一点 ---------- */
+.eyebrow {
+  letter-spacing: 0;
+  color: color-mix(in srgb, var(--gold) 72%, var(--faint));
+}
+
+/* ---------- 5 · 页头与分节：留白有节奏 ---------- */
+.page-head { margin-bottom: var(--space-head); }
+.section-head { margin-bottom: 16px; }
+
+/* ---------- 6 · 按钮：统一缓动，按压有回弹 ---------- */
+.btn {
+  transition-duration: var(--dur-fast);
+  transition-timing-function: var(--ease-out);
+  -webkit-tap-highlight-color: transparent;
+}
+.btn.primary {
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .16), 0 1px 2px rgba(40, 40, 20, .08);
+}
+.btn.primary:hover {
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .2), var(--shadow-soft);
+}
+[data-theme="dark"] .btn.primary {
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .1), 0 1px 2px rgba(0, 0, 0, .3);
+}
+.btn:active { transform: translateY(1px) scale(.995); }
+
+/* ---------- 7 · 滚动条：细、暖、悬停加深 ---------- */
+* { scrollbar-width: thin; scrollbar-color: var(--line-strong) transparent; }
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb {
+  border: 3px solid transparent;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--line-strong) 80%, transparent);
+  background-clip: content-box;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--gold-line);
+  background-clip: content-box;
+}
+
+/* ---------- 8 · 高对比偏好：不换主题，只加深次要文字 ---------- */
+@media (prefers-contrast: more) {
+  :root {
+    --muted: #5b5343;
+    --faint: #574e3e;
+    --line: #c9b898;
+    --line-strong: #a99271;
+  }
+  [data-theme="dark"] {
+    --muted: #c4b9a2;
+    --faint: #b3a78f;
+    --line: #4a4436;
+    --line-strong: #6b614d;
+  }
+}
+
+/* ---------- 9 · 打印：段落孤行与标题跟随 ---------- */
+@media print {
+  p { orphans: 3; widows: 3; }
+  h1, h2, h3 { break-after: avoid; }
+}
+
+/* 深色主题纸纹：亮色下 .22 的噪点压在 5:1 文字下面只是质感，
+   暗色下同样的强度会把正文衬脏。暗色档降到 .06。 */
+[data-theme="dark"] body::before { opacity: .06; }
+
+/* 触控基准 40（refine.css §12 / visual-standard §3）。
+   卡片内动作行（朗读 / 复制）此前 27–30px，低于站点自定 40px；其中
+   .type-material-line .audio-pill 23px 连 WCAG AA 的 24px 都不够。
+   只在 ≤560px 抬到 40px：宽屏保留紧凑行高，避免每张词卡动作行涨 40%。
+   行内链接（a.tiny、正文 a）按 SC 2.5.8 豁免，不在此列。 */
+.type-material-line .audio-pill { height: 26px; }
+@media (max-width: 560px) {
+  .vocab-actions .btn,
+  .phrase-note-actions .btn,
+  .pattern-actions .btn,
+  .connector-head .btn,
+  .paragraph-demo > .row .btn,
+  .proverb-card > .row .btn,
+  .type-material-line .audio-pill,
+  .vocab-actions .audio-pill,
+  .phrase-note-actions .audio-pill,
+  .pattern-actions .audio-pill,
+  .paragraph-demo > .row .audio-pill { min-height: 40px; }
+}
+
+/* 场次选择：自定义日期那一格和按钮同排同高，窄屏换行不撑破面板 */
+.session-custom { display: inline-flex; align-items: center; gap: 8px; }
+.session-custom > span { font-size: 11.5px; color: var(--muted); }
+.session-custom input {
+  font: inherit;
+  min-height: 40px;
+  padding: 6px 10px;
+  border-radius: 10px;
+  border: 1px solid var(--line-strong);
+  background: transparent;
+  color: inherit;
+  color-scheme: light dark;
+}
+
+/* 页脚版权行：贴在内容末尾，窄屏要躲开浮起的底栏（#app 已有 96px 下内衬） */
+.site-foot { margin: 26px auto 0; max-width: 1160px; }
+.site-foot p {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.75;
+  color: var(--faint);
+  border-top: 1px solid var(--line);
+  padding-top: 12px;
+}
+.site-foot a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+
+/* 来源页的收录范围表 */
+.fx-cov-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(268px, 1fr)); gap: 12px; margin-top: 12px; }
+.fx-cov { border: 1px solid var(--line); border-radius: 12px; padding: 13px 15px; background: color-mix(in srgb, var(--surface) 70%, transparent); }
+.fx-cov-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.fx-cov-head strong { font-size: 13.5px; }
+.fx-cov-detail { margin: 7px 0 0; font-size: 12px; line-height: 1.75; color: var(--muted); }
+ol.fx-takedown { margin: 10px 0 0; padding-left: 20px; }
+ol.fx-takedown li { font-size: 12.5px; line-height: 1.85; color: var(--muted); }
+
+/* 设置页权利人反馈 */
+.rights-note {
+  width: 100%;
+  margin-top: 10px;
+  font: inherit;
+  font-size: 13px;
+  line-height: 1.7;
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid var(--line-strong);
+  background: transparent;
+  color: inherit;
+  resize: vertical;
+}
+.rights-actions { align-items: center; flex-wrap: wrap; margin-top: 12px; }
+.rights-mail {
+  font-size: 12.5px;
+  padding: 6px 10px;
+  border-radius: 9px;
+  background: color-mix(in srgb, var(--accent) 12%, transparent);
+  user-select: all;
+}
+
+/* 首访引导 */
+.ob-kicker { margin: 0 0 6px; font-size: 12px; color: var(--faint); letter-spacing: 0.04em; }
+.ob-step h3 { margin: 0 0 8px; font-size: 17px; line-height: 1.45; }
+.ob-now { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px; margin: 12px 0 0; font-size: 13px; color: var(--muted); }
+.ob-now strong { font-size: 14.5px; color: var(--ink); }
+.ob-acts { margin-top: 16px; }
+.ob-foot { margin-top: 16px; line-height: 1.8; }

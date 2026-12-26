@@ -1,0 +1,242 @@
+[
+ {
+  "word": "closet",
+  "band": "high",
+  "pos": "n / adj / vt",
+  "cn": "n. 壁橱；小房间；adj. 私下的",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "clown",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 小丑；逗人发笑的人",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "clue",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 线索；提示",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "coach",
+  "band": "high",
+  "pos": "n / v",
+  "cn": "n. 教练；长途汽车；v. 辅导",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "cocaine",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 可卡因",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "cock",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 公鸡；龙头",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "code",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 代号，密码；法规；v. 编码",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "coffin",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 棺材，灵柩",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "coin",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 铸造（硬币）；n. 硬币",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "coincidence",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 巧合；一致",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "coke",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 焦炭；（口语）可乐",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "colleague",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 同事，同僚",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "combat",
+  "band": "high",
+  "pos": "v / n / vt",
+  "cn": "v. 与…战斗，防止；n. 格斗",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "combination",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 组合，结合；化合",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "comedy",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 喜剧；喜剧场面",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "comic",
+  "band": "high",
+  "pos": "adj / n",
+  "cn": "adj. 喜剧的，滑稽的；n. 连环漫画",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "command",
+  "band": "high",
+  "pos": "n&vt",
+  "cn": "n. 命令；掌握；v. 指挥",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "commercial",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 商业的；商品化的；n. 广告",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "commission",
+  "band": "high",
+  "pos": "n / vt",
+  "cn": "n. 委员会；佣金；委托；vt. 委托",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "commit",
+  "band": "high",
+  "pos": "vt",
+  "cn": "v. 承诺；投入；犯（错误）",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "commitment",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 承诺；投入；承担的义务",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "committee",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 委员会，全体委员",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "communicate",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 交流；传达；连接相通",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "communication",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 交流；通讯；通信工具",
+  "lvl": "c4",
+  "tier": "hot"
+ },
+ {
+  "word": "community",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 社区；社会；（学术）界",
+  "lvl": "c4",
+  "tier": "hot"
+ },
+ {
+  "word": "compare",
+  "band": "high",
+  "pos": "vt",
+  "cn": "v. 比较，对照；把……比作",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "competition",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 比赛；竞争",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "complain",
+  "band": "high",
+  "pos": "vi",
+  "cn": "vi. 抱怨，诉苦；投诉",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "complaint",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 抱怨；投诉；疾病",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "complex",
+  "band": "high",
+  "pos": "adj / n",
+  "cn": "adj. 复杂的；n. 综合体",
+  "lvl": "c4",
+  "tier": "often"
+ }
+]

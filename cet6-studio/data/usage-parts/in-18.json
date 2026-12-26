@@ -1,0 +1,242 @@
+[
+ {
+  "word": "maid",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 女仆；少女",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "main",
+  "band": "high",
+  "pos": "n",
+  "cn": "adj. 主要的；n. 总管道",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "maintain",
+  "band": "high",
+  "pos": "vt",
+  "cn": "vt. 维持；维修，保养；主张；赡养",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "majesty",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 雄伟，威严，庄严；陛下",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "makeup",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 化妆品；性格；组成，构造",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "mall",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 商场，购物中心",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "management",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 管理；处理；管理部门",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "marine",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 海洋的；海生的；海军的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "market",
+  "band": "high",
+  "pos": "v",
+  "cn": "n. 市场；v. 推销",
+  "lvl": "c4",
+  "tier": "hot"
+ },
+ {
+  "word": "Mars",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 火星",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "marshal",
+  "band": "high",
+  "pos": "n / vt",
+  "cn": "n. 元帅；总指挥；vt. 整理，排列",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "mask",
+  "band": "high",
+  "pos": "n / v / vt",
+  "cn": "n. 口罩；面具；v. 掩饰",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "mass",
+  "band": "high",
+  "pos": "adj / v / n",
+  "cn": "adj. 大量的；v. 聚集；n. 群众；块",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "massive",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 大而重的；大量的，大规模的",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "material",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 材料；素材；adj. 物质的",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "matter",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 重要，要紧；n. 事情；物质",
+  "lvl": "c4",
+  "tier": "hot"
+ },
+ {
+  "word": "measure",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 措施；度量；v. 测量",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "medication",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 药物治疗；药物",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "mental",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 心理的，精神的；智力的",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "mention",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 提到，说起；n. 提及",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "mere",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 仅仅的，只不过的",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "merely",
+  "band": "high",
+  "pos": "adv",
+  "cn": "adv. 仅仅，只不过",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "mess",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 弄脏，弄乱，搞糟；n. 混乱",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "message",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 消息；启示，要旨；教训",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "mighty",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 强大的；巨大的",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "military",
+  "band": "high",
+  "pos": "adj / n",
+  "cn": "adj. 军事的，军用的；n. 军队",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "minor",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 次要的，小的；n. 未成年人",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "miracle",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 奇迹",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "mirror",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 镜子；反映，借鉴；v. 反映",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "misery",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 痛苦，悲惨，不幸",
+  "lvl": "c6",
+  "tier": ""
+ }
+]
