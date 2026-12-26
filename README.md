@@ -15,7 +15,7 @@
 | 编号 | 作品 | 类型 | 一句话 | 入口 |
 |---|---|---|---|---|
 | 01 | [六级冲刺台 CET-6 Studio](#01-六级冲刺台-cet-6-studio) | 学习站点 | 3991 词分档、39 套真题、作文与翻译、原创仿写语料，免费无广告 | [源码](projects/cet6-studio) · [在线](https://cet6-studio-xjhyffqaiil.qoder.zone/) |
-| 02 | [期末复习资料整理 Skill](#02-期末复习资料整理-skill-v130) | Agent Skill | 15 套模板 / 14 种形态 + 资料原子化与横纵对比 + 学习蓝图、答案机检与无答案版泄题闸门；从课件、范围到 PDF / Anki 全流程验收 | [源码](skills/exam-review-booklet) · [ZIP](releases/exam-review-booklet-v1.3.0-20261226.zip) |
+| 02 | [期末复习资料整理 Skill](#02-期末复习资料整理-skill-v131) | Agent Skill | 15 套模板 / 14 种形态 + 资料原子化与横纵对比 + 学习蓝图、答案机检与无答案版泄题闸门；从课件、范围到 PDF / Anki 全流程验收 | [源码](skills/exam-review-booklet) · [ZIP](releases/exam-review-booklet-v1.3.1-20261226.zip) |
 | 03 | [课本里的回响](#03-课本里的回响-v40) | 智能体提示词包 | 难受时，从课本、典故、诸子与故事里取一条合适的材料，说清此刻为何成立 | [源码](skills/ke-ben-li-de-hui-xiang) · [ZIP](releases/ke-ben-li-de-hui-xiang-v4.0-public.zip) |
 | 04 | [唯一·一首歌](#04-唯一一首歌-校园墙宣传) | 校园小站宣传 | 把今天最想递出去的那首歌留在校园墙上，9 张配图与长短两版文案 | [素材](projects/song-wall-campus-promo) · [ZIP](releases/song-wall-campus-promo-20261225.zip) |
 | 05 | [beautify-web-pdf](#05-beautify-web-pdf-v12) | 设计 / 排版 Skill | 给 AI 生成的网页、PDF 与 Dashboard 去 AI 味，四套看板风格与学术 PPT 验收 | [源码](skills/beautify-web-pdf) · [ZIP](releases/beautify-web-pdf-v1.2.zip) |
@@ -66,9 +66,9 @@ python -m http.server 8767
 
 ---
 
-## 02 期末复习资料整理 Skill v1.3.0
+## 02 期末复习资料整理 Skill v1.3.1
 
-> 把课件、老师范围/串讲、往年真题、作业与笔记，变成可打印、可自测、可回访、可验收的一整套复习资料。先建学习蓝图，再按 14 种形态出书，全程可机检；v1.3 增加五层资料原子化、跨资料对齐与横纵对比块/矩阵。
+> 把课件、老师范围/串讲、往年真题、作业与笔记，变成可打印、可自测、可回访、可验收的一整套复习资料。先建学习蓝图，再按 14 种形态出书，全程可机检；v1.3 增加五层资料原子化、跨资料对齐与横纵对比块/矩阵；v1.3.1 完成全面自检修复与永久契约测试闸。
 
 **里面有什么**
 
@@ -78,7 +78,7 @@ python -m http.server 8767
 - **单源双版本与泄题闸门**：同一份正文通过 `review-qa.sty` 的 `\ans` / `\answeronly` / `\qaheadvar` / `\qanotevar` 生成有答案 / 无答案（或含解析 / 题面）两版；`examctl sync-blank` 同步成对正文与题单；`verify_pdf --blank` 检查正文、PDF 元数据与书签，出现答案/解析/遮住答案/对照解析等词直接 FAIL。
 - **答案与设计机检**：`answer_lint.py` 检查题号、题干、选项、分点上限、AI 标注与解析提示；`verify_pdf --design` 检查 PDF 元数据、多页册书签、低清图与贴边文字；`scan_text.py` 清除禁用词、直引号、长破折号与考场禁忌。
 - **材料与数字可追溯**：PPTX/PDF 识别与原子化、旧版 `.ppt` 只读转换与同 stem 一致性核对、源材料 SHA-256 只读完整性、块级聚合、高风险页渲染、成稿数字回源与允许表。
-- **章节/板块原子化与横纵对比（v1.3）**：`crossmap.py` 把块映射到“资料→章节→节→块→原子”五层；`materials.tsv` 登记同科多资料角色与优先级，`structure.tsv` 手工映射章节/节（缺省自动推断并告警）；按 11 个维度与 7 级深度输出 `chapter_blocks.tsv`、`atom_places.tsv`、`compare_blocks.tsv`、`compare_items.tsv`、`compare_matrix.tsv`。横向含跨资料/章内板块/跨章板块，纵向含章内递进/跨章递进；同单位数字差异仅作冲突候选（`conflict_flag=1`），须回原页核对。`pipeline.py` 默认追加 `crossmap` 阶段，`examctl crossmap` 可单跑。
+- **章节/板块原子化与横纵对比（v1.3）**：`crossmap.py` 把块映射到“资料→章节→节→块→原子”五层；`materials.tsv` 登记同科多资料角色与优先级，`structure.tsv` 手工映射章节/节（缺省自动推断并告警）；按 11 个维度与 7 级深度输出 `chapter_blocks.tsv`、`atom_places.tsv`、`compare_blocks.tsv`、`compare_items.tsv`、`compare_matrix.tsv`。横向含跨资料/章内板块/跨章板块，纵向含章内递进/跨章递进；同单位数字差异仅作冲突候选（`conflict_flag=1`），须回原页核对。`pipeline.py` 默认追加 `crossmap` 阶段，`examctl crossmap` 可单跑。v1.3.1 加固：自动 ID 不覆盖手工登记、同资料多源文件按来源顺序拼接不交错页码、手工切章不串上一章节、软换行控制字符清洗、`materials_map` 总量/内容块分列并满足求和恒等式。
 - **统一 CLI**：`examctl.py` 提供 `doctor / init / status / blueprint / lint / sync-blank / build / build-all / accept / accept-all / audit / flashcards / crossmap / guide`；重复 `init` 可增补形态且保留已有子项目内容；`accept.py` 汇总扫描、蓝图、答案规范、覆盖账本、PDF、数值与 delivery 一致性。
 - **整项目审计**：`examctl audit` 输出每个形态的状态（未写 / 待构建 / 需重建 / 待验收 / 已验收）、蓝图覆盖、构建与验收是否仍对应当前源稿（`source_fingerprint`）、双版本同步与人工验收缺口。
 - **模板与界面修复**：v1.2 起章节标题默认不自动编号（避免“1 一、单项选择题”“1 第 3 章”重复编号）；`.sty` 脚手架按内容同步；`XELATEX` 可指定编译器路径。
@@ -93,7 +93,7 @@ cp -r skills/exam-review-booklet ~/.agents/skills/
 cp -r skills/exam-review-booklet ~/.qoder-cn/skills/
 ```
 
-Windows 可使用 `%USERPROFILE%\.agents\skills\exam-review-booklet\`。重启或刷新技能列表后可直接说：“整理期末复习资料，先建学习蓝图，再做背诵速记和冲刺册”“把习题做成有答案 / 无答案双版本”“把课件里的易错点做成 Anki 闪卡”。也可直接下载 [v1.3.0 ZIP](releases/exam-review-booklet-v1.3.0-20261226.zip)（解压后得到 `exam-review-booklet/`）。
+Windows 可使用 `%USERPROFILE%\.agents\skills\exam-review-booklet\`。重启或刷新技能列表后可直接说：“整理期末复习资料，先建学习蓝图，再做背诵速记和冲刺册”“把习题做成有答案 / 无答案双版本”“把课件里的易错点做成 Anki 闪卡”。也可直接下载 [v1.3.1 ZIP](releases/exam-review-booklet-v1.3.1-20261226.zip)（解压后得到 `exam-review-booklet/`）。
 
 **快速试跑**
 
@@ -107,8 +107,8 @@ python scripts/examctl.py audit --dir "./workspace/demo-review"
 
 **质量记录与边界**
 
-- 公开副本共 88 个文件，`SHA256SUMS.txt` 登记 87 条（不含清单本身）；解压后 `selftest.py` **30/30 PASS**。
-- v1.3 新增验证：`test_crossmap` 覆盖跨资料/章内板块/跨章板块/章内递进/跨章递进、冲突候选、手工 `structure.tsv` 覆盖与无蓝图回退矩阵；真实 6 课件/351 页样本跑出 4,839 原子、608 块、36 章、176 个对比候选（横向 137 / 纵向 39）与 2 个冲突候选，自动结构对低置信度给出补表提示。
+- 公开副本共 88 个文件，`SHA256SUMS.txt` 登记 87 条（不含清单本身）；文本统一 LF，解压后清单 87/87 核对通过、`selftest.py` **32/32 PASS**（含 `test_doc_contract` 字段表/版本/引用路径契约闸）。
+- v1.3 新增验证：`test_crossmap` 覆盖跨资料/章内板块/跨章板块/章内递进/跨章递进、冲突候选、手工 `structure.tsv` 覆盖与无蓝图回退矩阵；真实 6 课件/351 页样本跑出 4,839 原子、608 块、36 章、176 个对比候选（横向 137 / 纵向 39）与 2 个冲突候选，自动结构对低置信度给出补表提示；另完成真实 6 课件全流水线带 `materials/structure/blueprint` e2e 验证（全部阶段 ok、源材料 SHA-256 完整性核对 pass）。
 - 历史验证：v1.2 的 15 种形态中文示例项目一次跑通 `lint → sync-blank → build-all → accept-all → audit`，`build-all` **15/15**、`accept-all` **15/15**、审计无 error；无答案版 PDF 无答案/解析泄漏；版面抽检修正了标题重复编号。
 - 机检不判断答案与推导本身正确；`answer_lint` 为启发式；`crossmap` 的章节/维度/深度/对比块均为规则候选，`conflict_flag` 只表示同单位数字差异候选，须回原页核对；PDF 管线未生成 Tagged PDF；目视与独立复核仍需人工完成。
 
@@ -183,6 +183,7 @@ python scripts/examctl.py audit --dir "./workspace/demo-review"
 | `课本里的回响` v4.0 | 含 12 份第三方规则原文副本 | 公开版保留主文件与调研报告，移除 `research/raw/`，避免未经逐份核验的原文再分发 |
 | `exam-review-booklet` v1.2.0 | 含本机示例路径、个人 Python 路径、测试校名、`owner` 字段，以及个人课程档案、聊天记录与验证样例 | 公开副本：命令统一为 `python`，工作区改为 `./workspace/`，安装路径改为 `%USERPROFILE%` / `$HOME` 占位；测试校名改「示例大学」；`owner` 与 `05` / `07` 改为通用规则；验证记录与变更记录中的真实课程名、个人记录与聊天引用改为匿名示例；重写 Skill 描述、包内 README 与公开说明；重算 `SHA256SUMS.txt`（82 条）并重跑 29/29 自检；本地原包未动 |
 | `exam-review-booklet` v1.3.0 | 新增资料原子化与横纵对比模块；本地文档含本机路径 / 真实课程名 / 测试校名 | 公开副本沿用 v1.2 脱敏口径：命令统一 `python`，工作区 `./workspace/示例课程-20261226`，测试校名「示例大学」，新增模块与示例全部使用“示例学科/示例课程”；重算 `SHA256SUMS.txt`（87 条），解压后 30/30 自检通过、敏感词扫描 0 命中；本地原包未动 |
+| `exam-review-booklet` v1.3.1 | 在 v1.3 基础上做全面自检，本地测试夹具含测试校名 | 公开副本沿用 v1.3 脱敏口径（测试校名「示例大学」、工作区占位路径），全量文本 LF 归一；重算 87 条 `SHA256SUMS.txt`，解压与 Git blob 双向核对通过，32/32 自检通过、隐私词扫描 0 命中；本地原包未动 |
 | `beautify-web-pdf` v1.2 | 原 ZIP 含本机技能目录示例、本机 Python 路径与一处校园路线示例 | 公开副本已改为 `~/.qoder-cn/skills/academic_niceslides`、`python` 与通用路线名；本地原始 ZIP 未动 |
 | 校园歌墙宣传 | 5.0MB | 仅含公开分享用 PNG 与文案；文案中的站点与联系邮箱为站点公开联系渠道 |
 
@@ -210,3 +211,4 @@ python scripts/examctl.py audit --dir "./workspace/demo-review"
 | 2026-12-26 | `exam-review-booklet` 升级至 v1.2.0：新增整项目审计 `examctl audit` 与 `source_fingerprint` 新鲜度检查；重复 `init` 合并形态并保护已有子项目；`.sty` 按内容同步、支持 `XELATEX`；修复全部模板标题重复编号；更新 README / QUICKSTART / 参考文档；重算 82 条校验和，29/29 自检与 15 形态 e2e 全通过；替换作品卡与 v1.2.0 ZIP |
 | 2026-12-26 | 个人主页仓库自检与隐私收口：主页与 gh-pages 静态镜像同步 v1.2.0 作品卡与说明；六级冲刺台移除 `source-ledger.js`、构建产物与校园墙文案中的个人邮箱，反馈入口改为 GitHub Issues，缓存版本升至 v116；清理公开文档本机路径；重写历史以清除旧提交中的个人邮箱；全仓与 ZIP 复扫无姓名 / 学号 / 个人邮箱 / 本机用户路径 |
 | 2026-12-26 | `exam-review-booklet` 升级至 v1.3.0：新增 `crossmap.py` / `crossmap_core.py`（资料→章节→节→块→原子五层、同科多资料登记与章节映射、11 维/7 层、横向与纵向对比块、逐项对比与覆盖矩阵）；`pipeline.py` 默认加 crossmap 阶段、`examctl` 加 `crossmap` 子命令；新增示例表与 `references/28`；公开副本脱敏后 87 条校验和、30/30 自检通过；替换 v1.3.0 ZIP 与主页作品卡 |
+| 2026-12-26 | `exam-review-booklet` 升级至 v1.3.1（最后一版全面自检）：修复自动 `AUTO-xx` 覆盖手工登记、多源文件页码交错、手工切章串节、`\v`/`\f` 软换行混入章节名、`norm_label` 误剥数字与空键归并、输出目录过度限制等问题；`materials_map` 口径对齐并加 `content_blocks`；新增 `test_crossmap_edges` 与 `test_doc_contract` 永久闸（32/32 自检）；重算 87 条 LF 校验和与 v1.3.1 ZIP，同步作品卡与主页 |

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""一条命令串起课件/材料预处理链：清点→提取→审计→原子化→块级→可选渲染/闭环/金标/数值核对。
+"""一条命令串起课件/材料预处理链：清点→提取→审计→原子化→块级→结构对比(crossmap)→可选渲染/闭环/金标/数值核对。
 
 只读输入材料；所有产物写入独立 --out 目录；每阶段日志写入 logs/<stage>.log，
 统一清单 pipeline_manifest.json 与可读报告 pipeline_report.txt。
@@ -324,8 +324,10 @@ def run_pipeline(input_path: str | Path, out_dir: str | Path, prefer: str = "ppt
         if subject:
             cross_args += ["--subject", subject]
         st = run("crossmap", "crossmap.py", cross_args)
-        st["outputs"] = ["crossmap/chapter_blocks.tsv", "crossmap/compare_blocks.tsv",
-                         "crossmap/compare_matrix.tsv", "crossmap/compare_summary.json"]
+        st["outputs"] = ["crossmap/materials_map.tsv", "crossmap/chapter_blocks.tsv",
+                         "crossmap/atom_places.tsv", "crossmap/compare_blocks.tsv",
+                         "crossmap/compare_items.tsv", "crossmap/compare_matrix.tsv",
+                         "crossmap/compare_summary.json", "crossmap/compare_report.txt"]
         if st["status"] == "failed":
             return _finish(out, source, prefer, stages, warnings, source_snapshot)
 

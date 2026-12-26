@@ -1,11 +1,11 @@
 ---
 name: exam-review-booklet
 description: 期末复习资料整理（学习闭环 + 15 套模板 / 14 种形态）：从课件、老师范围/串讲、往年真题、作业与笔记出发，先建学习蓝图（blueprint.tsv），再产出可打印 PDF 与 Anki 卡片——背诵速记、整体资料详解、每章一页精简册、考前冲刺册、错题回访册、闪卡、开卷速查、范围版、例题册、按题重答考场答案版，以及有答案/无答案习题双版本、含解析/纯题面预测双版本。全流程可机检：PPT 识别与原子化、章节/板块原子化（资料→章→节→块→原子五层）、同科多资料对齐、横向/纵向对比块与对比矩阵、旧版 .ppt 转换与一致性核对、源材料只读 SHA-256、块级聚合与覆盖闭环、数字溯源与允许表、答案规范机检、无答案版泄题与元数据检查、PDF 元数据/书签/低清图/贴边检查、统一 CLI（examctl doctor/init/status/lint/sync-blank/build-all/accept-all/audit/accept/blueprint/crossmap/guide）、整项目审计与构建/验收新鲜度检查。当用户说“做期末复习资料/整理复习册/背诵版/速记版/整体资料详解/完整资料/十章合集/核心考点精简册/每章一页/考前速查/冲刺册/错题本/错题回访/闪卡/Anki/记忆卡/习题整理/有答案详解/无答案版/预测题/预测卷/题面版/开卷速查/范围版/例题册/重答/考场答案版/学习蓝图/一键验收/整项目审计/构建新鲜度/验收新鲜度/资料原子化/板块原子化/章节板块/跨资料对比/横向对比/纵向对比/对比块/对比矩阵/跨章对比/章内对比/微调 skill”时使用。
-version: 1.3.0
+version: 1.3.1
 agent_created: true
 ---
 
-# 期末复习资料整理（学习闭环版 v1.3.0）
+# 期末复习资料整理（学习闭环版 v1.3.1）
 
 > 公开脱敏版：不含个人姓名、学校、学号、邮箱、本机路径、系统用户名、个人课程档案与聊天记录；命令示例统一使用 `python` 与 `./workspace/` 占位。
 
@@ -152,7 +152,8 @@ agent_created: true
 - **纵向对比**：`章内递进`（按深度层序，`gap_hint` 标中间缺口层）、`跨章递进`（同术语/同名板块跨章复现）。
 - **产物与矩阵**：`compare_blocks.tsv`、`compare_items.tsv`（逐项定位原块）、`compare_matrix.tsv`（`topic_x_material`/无蓝图回退 `chapter_x_material`/`chapter_x_dimension`/`material_x_dimension`）、`compare_summary.json`、`compare_report.txt`。
 - **冲突候选**：只比较同单位数字差异（`conflict_flag=1`、`review=required`），必须回原页核对，不下“哪份正确”的结论；`matrix missing` 只表示规则未命中，不等于材料没有。
-- **流水线**：`pipeline.py` 默认在 `blockify` 后运行 `crossmap` 阶段（`--materials/--structure/--blueprint/--subject`；`--no-crossmap` 跳过）；`examctl crossmap` 可单跑；`selftest.py` 扩到 30 组。详见 `references/28_资料原子化与横纵对比.md`。
+- **v1.3.1 自检加固**：自动 `AUTO-xx` 查重不覆盖手工登记；多源合并按来源文件顺序拼接不交错；手工切章 `section` 留空不串上一章节、前置未覆盖块告警；清洗 `\v`/`\f` 控制字符；同编号页眉去抖；`norm_label` 不误剥 `3D`/年份且纯编号非空回退；`materials_map` 总量口径加 `content_blocks` 列；`--out` 可与输入同目录且源只读。
+- **流水线与自检**：`pipeline.py` 默认在 `blockify` 后运行 `crossmap` 阶段（`--materials/--structure/--blueprint/--subject`；`--no-crossmap` 跳过）；`examctl crossmap` 可单跑；`selftest.py` 共 32 组（含 `test_crossmap`、`test_crossmap_edges`、`test_doc_contract` 字段表/版本/引用路径永久闸）。详见 `references/28_资料原子化与横纵对比.md`。
 
 ## 内容结构：先给章纲，再按形态成书
 

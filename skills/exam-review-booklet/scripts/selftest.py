@@ -1299,13 +1299,13 @@ def test_flashcards() -> None:
         root = Path(td)
         src = root / "cards.tsv"
         src.write_text("id\tfront\tback\ttags\tsource\n"
-                       "C01\t什么是常设机构？\t固定营业场所。\t国际税收 常设机构\tPPT 3\n"
-                       "C02\t股息预提税率？\t10%。\t国际税收 预提税\tPPT 5\n", encoding="utf-8")
+                       "C01\t什么是常设机构？\t固定营业场所。\t示例课程 常设机构\tPPT 3\n"
+                       "C02\t股息预提税率？\t10%。\t示例课程 预提税\tPPT 5\n", encoding="utf-8")
         cards, problems, warnings = make_flashcards.parse_cards(src)
         assert len(cards) == 2 and not problems, (cards, problems)
-        summary = make_flashcards.write_outputs(cards, root / "project", "国际税收", "国际税收::期末")
+        summary = make_flashcards.write_outputs(cards, root / "project", "示例课程", "示例课程::期末")
         anki = Path(summary["anki_tsv"]).read_text(encoding="utf-8")
-        assert "#separator:Tab" in anki and "#deck:国际税收::期末" in anki and "什么是常设机构？" in anki
+        assert "#separator:Tab" in anki and "#deck:示例课程::期末" in anki and "什么是常设机构？" in anki
         tex = Path(summary["content_tex"]).read_text(encoding="utf-8")
         assert "\\cardshead" in tex and tex.count("\\card{") == 2 and "tcbraster" in tex
         dup = root / "dup.tsv"
@@ -1348,7 +1348,7 @@ def test_examctl() -> None:
                 assert examctl.cmd_status(argparse.Namespace(dir=str(multi), json=True)) == 0
             payload = json.loads(out_json.getvalue())
             assert payload["course"] == "测试课程" and len(payload["dirs"]) == 4
-            assert meta.get("version") == "1.3.0", meta
+            assert meta.get("version") == examctl.VERSION, meta
             targets = examctl._collect_build_targets(multi)
             assert len(targets) == 4 and {t["template"] for t in targets} == {
                 "sprint", "recite", "exercises", "cards"}, targets
@@ -1371,7 +1371,7 @@ def test_examctl() -> None:
 
             # 多形态项目补建新形态：保留原有 modes、课程、已有子项目元数据与文件
             (multi / "sprint" / "project.yaml").write_text(
-                "skill: exam-review-booklet\nversion: 1.3.0\ncourse: 保留课程\n"
+                f"skill: exam-review-booklet\nversion: {examctl.VERSION}\ncourse: 保留课程\n"
                 "date: 2026-12-01\nmode: sprint\ntemplate: sprint\n", encoding="utf-8")
             buf2 = io.StringIO()
             with contextlib.redirect_stdout(buf2):
@@ -1401,7 +1401,7 @@ def test_project_audit() -> None:
         (proj / "sprint" / "source").mkdir(parents=True)
         (proj / "sprint" / "source" / "content.tex").write_text("税收职能；组织收入。", encoding="utf-8")
         (proj / "project.yaml").write_text(
-            "skill: exam-review-booklet\nversion: 1.3.0\ncourse: 测试课程\n"
+            f"skill: exam-review-booklet\nversion: {examctl.VERSION}\ncourse: 测试课程\n"
             "modes: [sprint, exercises, exercises-blank]\nprimary_mode: sprint\n", encoding="utf-8")
         (proj / "blueprint.tsv").write_text(
             "id\tchapter\ttopic\ttier\tevidence\texam_signal\tkey_terms\tmisconception\toutputs\tsource_loc\n"
@@ -1624,6 +1624,191 @@ def test_crossmap() -> None:
         assert m["chapter"] == "自定义章" and m["section"] == "自定义节", m
         assert m["structure_source"] == "manual" and m["structure_confidence"] == "high", m
 
+def test_crossmap_edges() -> None:
+    import csv
+    import hashlib
+    import crossmap_core as core
+
+    with tempfile.TemporaryDirectory() as td:
+        root = Path(td)
+        # 1) 自动登记 AUTO-xx 不得覆盖手工已登记的同名 ID
+        (root / "m_auto.tsv").write_text(
+            "material_id\tsubject\tmatch\ttitle\trole\tpriority\tnote\n"
+            "AUTO-05\t示例\t手工\t手工保留资料\t笔记\t5\t手工注释\n", encoding="utf-8")
+        srcs = ["手工笔记.txt"] + [f"其他资料{i}.txt" for i in range(1, 8)]
+        mats, smap, _ = core.load_materials(root / "m_auto.tsv", srcs, "示例学科")
+        assert mats["AUTO-05"]["title"] == "手工保留资料" and not mats["AUTO-05"].get("auto"), mats["AUTO-05"]
+        assert mats["AUTO-05"]["note"] == "手工注释", mats["AUTO-05"]
+        assert smap["手工笔记.txt"] == "AUTO-05", smap
+        assert all(smap[f"其他资料{i}.txt"] != "AUTO-05" for i in range(1, 8)), smap
+        assert len(set(smap.values())) == len(set(srcs)) and len(mats) == len(srcs), (smap, len(mats))
+
+        # 2) norm_label 只剥编号前缀，不剥 3D/年份等实义词首
+        assert core.norm_label("第3章 战略管理") == core.norm_label("第三章 战略管理") == "战略管理"
+        assert core.norm_label("1.1 战略定义") == "战略定义" and core.norm_label("一、战略定义") == "战略定义"
+        assert core.norm_label("3D打印技术") == "3d打印技术", core.norm_label("3D打印技术")
+        assert core.norm_label("2024年政策") == "2024年政策", core.norm_label("2024年政策")
+        assert core.norm_label("PART 1") == "part1" and core.norm_label("") == ""
+        cleaned_vt = core.clean("PART 1\x0b\x0b基本概念")
+        assert "\x0b" not in cleaned_vt and cleaned_vt == "PART 1 基本概念", repr(cleaned_vt)
+        # 同编号页眉不同后缀不另立新章
+        hb = [{"block_id": "h0", "source": "p.txt", "slide": 1, "block_order": 1, "title": "PART 1", "text": "PART 1", "role_hint": "section", "kinds": "heading:1"},
+              {"block_id": "h1", "source": "p.txt", "slide": 2, "block_order": 1, "title": "PART 1 基本概念", "text": "定义", "role_hint": "definition", "kinds": "term:1"},
+              {"block_id": "h2", "source": "p.txt", "slide": 3, "block_order": 1, "title": "PART 1 核心特征", "text": "特征", "role_hint": "concept", "kinds": "text:1"},
+              {"block_id": "h3", "source": "p.txt", "slide": 4, "block_order": 1, "title": "PART 2 新部分", "text": "新章", "role_hint": "section", "kinds": "heading:1"}]
+        hrows, _ = core.structure_blocks(hb, {}, {}, {"material_id": "H", "title": "示例"})
+        assert [r["chapter"] for r in hrows[:3]] == ["PART 1"] * 3 and hrows[3]["chapter"] == "PART 2 新部分", hrows
+
+        # 3) 手工章节切换不串上一章节；首规则前块告警
+        (root / "st.tsv").write_text(
+            "material_id\tstart_slide\tstart_block\tchapter\tsection\n"
+            "M01\t3\t1\t第1章 甲\t1.1 旧节\n"
+            "M01\t5\t1\t第2章 乙\t\n", encoding="utf-8")
+        rules, _ = core.load_structure(root / "st.tsv", {"M01"})
+        raw_b = [
+            {"block_id": "pre", "source": "s.txt", "slide": 1, "block_order": 1, "title": "导入", "text": "前言", "role_hint": "concept", "kinds": "text:1"},
+            {"block_id": "c1", "source": "s.txt", "slide": 3, "block_order": 1, "title": "旧节", "text": "甲定义", "role_hint": "definition", "kinds": "term:1"},
+            {"block_id": "c2", "source": "s.txt", "slide": 5, "block_order": 1, "title": "新章", "text": "乙定义", "role_hint": "definition", "kinds": "term:1"},
+        ]
+        rows, meta = core.structure_blocks(raw_b, {}, rules, {"material_id": "M01"})
+        assert rows[0]["chapter"] == "（未分章）" and meta["source"] == "manual"
+        assert rows[2]["chapter"] == "第2章 乙" and rows[2]["section"] == "（章首）", rows[2]
+        assert rows[2]["section_order"] == 1 and rows[2]["chapter_order"] == rows[1]["chapter_order"] + 1, rows
+
+        # 4) 端到端：多源拼接不交错、materials_map 三条恒等式、同目录输出且源文件只读、非法输出路径报错
+        cols = blockify.BLOCK_COLS
+        blocks = [
+            {c: "" for c in cols} | {"block_id": "up1", "source": "上册.txt", "slide": "1", "block_order": "1",
+                                     "title": "1.1 甲", "role_hint": "definition", "atom_count": "1", "atom_ids": "a-up1", "kinds": "term:1", "text": "甲是指概念甲"},
+            {c: "" for c in cols} | {"block_id": "up2", "source": "上册.txt", "slide": "2", "block_order": "1",
+                                     "title": "1.2 甲特征", "role_hint": "concept", "atom_count": "1", "atom_ids": "a-up2", "kinds": "text:1", "text": "甲的特征是稳定"},
+            {c: "" for c in cols} | {"block_id": "dn1", "source": "下册.txt", "slide": "1", "block_order": "1",
+                                     "title": "2.1 乙", "role_hint": "definition", "atom_count": "1", "atom_ids": "a-dn1", "kinds": "term:1", "text": "乙是指概念乙"},
+            {c: "" for c in cols} | {"block_id": "dn2", "source": "下册.txt", "slide": "2", "block_order": "1",
+                                     "title": "2.2 乙步骤", "role_hint": "concept", "atom_count": "1", "atom_ids": "a-dn2", "kinds": "text:1", "text": "乙的流程步骤"},
+        ]
+        atoms = [{"atom_id": f"a-{bid}", "source": src, "kind": "text", "text": "原子", "decision": "keep"}
+                 for bid, src in (("up1", "上册.txt"), ("up2", "上册.txt"), ("dn1", "下册.txt"), ("dn2", "下册.txt"))]
+        atoms.append({"atom_id": "a-free", "source": "上册.txt", "kind": "text", "text": "未入块原子", "decision": "drop"})
+
+        def write(name, fieldnames, data):
+            with (root / name).open("w", encoding="utf-8", newline="") as f:
+                w = csv.DictWriter(f, fieldnames=fieldnames, delimiter="\t", extrasaction="ignore")
+                w.writeheader()
+                w.writerows(data)
+
+        write("blocks.tsv", cols, blocks)
+        write("atoms.tsv", atomize.ATOM_COLS, atoms)
+        (root / "mat.tsv").write_text(
+            "material_id\tsubject\tmatch\ttitle\trole\tpriority\tnote\n"
+            "M01\t示例学科\t上册|下册\t合并上下册\t课件\t3\t\n", encoding="utf-8")
+        (root / "st_manual.tsv").write_text(
+            "material_id\tstart_slide\tstart_block\tchapter\tsection\n"
+            "M01\t1\t1\t第1章 甲\t\n"
+            "M01\t2\t1\t第2章 乙\t\n", encoding="utf-8")
+        sha_a = hashlib.sha256((root / "atoms.tsv").read_bytes()).hexdigest()
+        sha_b = hashlib.sha256((root / "blocks.tsv").read_bytes()).hexdigest()
+        # out 与 atoms/blocks 同目录（root）应允许，且不改动源文件
+        res = crossmap.build(root / "atoms.tsv", root / "blocks.tsv", root,
+                             materials_tsv=root / "mat.tsv")
+        assert hashlib.sha256((root / "atoms.tsv").read_bytes()).hexdigest() == sha_a
+        assert hashlib.sha256((root / "blocks.tsv").read_bytes()).hexdigest() == sha_b
+        mrows = crossmap._load_tsv(root / "materials_map.tsv")
+        assert len(mrows) == 1 and mrows[0]["material_id"] == "M01"
+        assert sum(int(m["atoms"]) for m in mrows) == res["atoms"] == 5, mrows
+        assert sum(int(m["blocks"]) for m in mrows) == res["blocks"] == 4, mrows
+        assert sum(int(m["content_blocks"]) for m in mrows) == res["content_blocks"], mrows
+
+        # 按源文件拼接顺序：上册全部块在前，下册全部块在后
+        order = [r["block_id"] for r in crossmap._load_tsv(root / "chapter_blocks.tsv")]
+        assert order == ["up1", "up2", "dn1", "dn2"], order
+        # 多源 + 手工 structure.tsv：告警提示页码重复风险
+        res_m = crossmap.build(root / "atoms.tsv", root / "blocks.tsv", root / "out_manual",
+                               materials_tsv=root / "mat.tsv", structure_tsv=root / "st_manual.tsv")
+        assert any("合并了 2 个源文件" in w for w in res_m["warnings"]), res_m["warnings"]
+
+        # 非法输出路径：out 等于输入文件路径 / out 是已存在普通文件
+        for bad_out in (root / "atoms.tsv", root / "mat.tsv"):
+            try:
+                crossmap.build(root / "atoms.tsv", root / "blocks.tsv", bad_out)
+                raise AssertionError(f"应拒绝输出路径 {bad_out}")
+            except ValueError:
+                pass
+
+        # 5) 单内容块：不足 2 项不生成对比块，矩阵仍正常产出
+        one_b = [blocks[0]]
+        one_a = [atoms[0]]
+        write("one_blocks.tsv", cols, one_b)
+        write("one_atoms.tsv", atomize.ATOM_COLS, one_a)
+        res1 = crossmap.build(root / "one_atoms.tsv", root / "one_blocks.tsv", root / "out_one")
+        assert res1["compare_total"] == 0 and res1["matrix_rows"] > 0 and res1["content_blocks"] == 1, res1
+
+
+def test_doc_contract() -> None:
+    import re
+    import yaml
+
+    skill_dir = SCRIPT_DIR.parent
+    cm = crossmap
+    expected = {
+        "materials_map.tsv": cm.MATERIAL_COLS,
+        "chapter_blocks.tsv": cm.BLOCK_COLS,
+        "atom_places.tsv": cm.ATOM_COLS,
+        "compare_blocks.tsv": cm.COMPARE_COLS,
+        "compare_items.tsv": cm.ITEM_COLS,
+        "compare_matrix.tsv": cm.MATRIX_COLS,
+    }
+    ref28 = (skill_dir / "references" / "28_资料原子化与横纵对比.md").read_text(encoding="utf-8")
+    seen_tables = set()
+    for line in ref28.splitlines():
+        if not line.startswith("|"):
+            continue
+        cells = [c.strip() for c in line.strip().strip("|").split("|")]
+        for fn, cols in expected.items():
+            if cells and cells[0] == f"`{fn}`":
+                seen_tables.add(fn)
+                doc_spec = cells[2].strip("`")
+                assert "..." not in doc_spec and "…" not in doc_spec, f"{fn} 文档应列全字段"
+                doc_cols = [c.strip() for c in doc_spec.split(",")]
+                assert doc_cols == cols, f"{fn} 文档列与代码不一致: doc={doc_cols} code={cols}"
+    assert seen_tables == set(expected), f"ref28 输出表缺文件: {set(expected) - seen_tables}"
+
+    # 版本一致性：examctl.VERSION / profile.yaml / SKILL.md frontmatter / README 首行
+    import re as _re
+    profile_txt = (skill_dir / "assets" / "profile.yaml").read_text(encoding="utf-8")
+    m_prof = _re.search(r"^version:\s*([0-9.]+)\s*$", profile_txt, _re.M)
+    skill_txt = (skill_dir / "SKILL.md").read_text(encoding="utf-8")
+    meta = yaml.safe_load(skill_txt.split("---", 2)[1])
+    readme_first = (skill_dir / "README.md").read_text(encoding="utf-8").splitlines()[0]
+    m_readme = _re.search(r"v([0-9.]+)", readme_first)
+    versions = {examctl.VERSION, m_prof.group(1) if m_prof else None,
+                str(meta.get("version")), m_readme.group(1) if m_readme else None}
+    assert len(versions) == 1 and None not in versions, f"版本不一致: {versions}"
+
+    # SKILL 规范：name、description 长度 ≤1024、正文 <500 行
+    assert meta.get("name") == "exam-review-booklet", meta.get("name")
+    assert len(meta.get("description", "")) <= 1024, len(meta.get("description", ""))
+    assert len(skill_txt.splitlines()) < 500, len(skill_txt.splitlines())
+
+    # 文档反引号明确路径引用必须存在（排除历史文件名清单 09_变更记录）
+    md_files = [p for p in skill_dir.glob("*.md")] + [p for p in (skill_dir / "references").glob("*.md")]
+    missing = []
+    path_pat = _re.compile(r"`((?:references|scripts|examples|assets)/[A-Za-z0-9_\-./一-鿿]+?\.(?:py|md|tsv|tex|sty|yaml))`")
+    bare_pat = _re.compile(r"`(\d{2}_[^`/\s\\]+\.md)`")
+    for md in md_files:
+        txt = md.read_text(encoding="utf-8")
+        for rel in path_pat.findall(txt):
+            if "<" in rel or "*" in rel:
+                continue
+            if not (skill_dir / rel).exists():
+                missing.append(f"{md.name}: {rel}")
+        if md.name.startswith("09_"):
+            continue
+        for bare in bare_pat.findall(txt):
+            if not (skill_dir / "references" / bare).exists():
+                missing.append(f"{md.name}: {bare}")
+    assert not missing, f"文档引用不存在: {missing[:10]}"
+
 def main() -> int:
     tests = [test_templates, test_scaffold_switch, test_scan, test_exam_mode,
              test_dual_versions, test_coverage, test_extract_targets, test_build_verify_helpers,
@@ -1633,7 +1818,8 @@ def main() -> int:
              test_number_audit, test_layout_hints, test_accept, test_accept_pipeline,
              test_legacy_parity, test_source_guard, test_palette,
              test_blueprint, test_answer_lint, test_flashcards, test_examctl,
-             test_project_audit, test_crossmap, test_design_checks]
+             test_project_audit, test_crossmap, test_crossmap_edges,
+             test_doc_contract, test_design_checks]
     failed = 0
     for fn in tests:
         try:

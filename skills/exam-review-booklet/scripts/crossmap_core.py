@@ -55,14 +55,51 @@ DEFAULT_PRIORITY = {"范围": 1, "考纲": 1, "真题": 2, "课件": 3, "讲义"
 
 
 def clean(value: object, limit: int = 0) -> str:
-    s = re.sub(r"[\t\r\n]+", " ", str(value or "")).strip()
+    s = re.sub(r"[\t\r\n\v\f]+", " ", str(value or "")).strip()
     return s[:limit] if limit else s
 
 
+_NORM_PREFIX_RE = re.compile(
+    r"^(?:"
+    r"第\s*[0-9一二三四五六七八九十百零〇]+\s*(?:章|节|讲|篇|单元|模块|部分|专题)"
+    r"|专题\s*[0-9一二三四五六七八九十]+"
+    r"|模块\s*[0-9一二三四五六七八九十]+"
+    r"|Chapter\s*\d+|Part\s*\d+|Lecture\s*\d+"
+    r"|\d+(?:\.\d+)+"
+    r"|\d+(?=\s*[、.．\s])"
+    r"|[一二三四五六七八九十]+(?=[、.．])"
+    r")",
+    re.IGNORECASE,
+)
+
+
 def norm_label(text: str) -> str:
-    s = re.sub(r"^[\s第0-9一二三四五六七八九十百零〇章节讲篇单元模块专题部分.、．（）()：:\-]+", "", str(text or ""))
+    raw = str(text or "").strip()
+    s = raw
+    for _ in range(5):
+        m = _NORM_PREFIX_RE.match(s)
+        if not m:
+            break
+        s = s[m.end():].lstrip(" \t:：、.．-—")
     s = re.sub(r"[\s《》“”\"'·•—\-：:，,。.、；;（）()]+", "", s)
+    if not s and raw:
+        s = re.sub(r"[\s《》“”\"'·•—\-：:，,。.、；;（）()]+", "", raw)
     return s.casefold()
+
+
+def _chapter_key(title: str) -> str:
+    """提取章节编号键（用于识别同一编号的重复页眉，避免同章被不同后缀切成多章）。"""
+    t = clean(title)
+    m = re.match(r"^第\s*([0-9一二三四五六七八九十百零〇]+)\s*(章|讲|篇|单元)", t)
+    if m:
+        return f"第{m.group(1)}{m.group(2)}"
+    m = re.match(r"^(专题|模块)\s*([0-9一二三四五六七八九十]+)", t)
+    if m:
+        return f"{m.group(1)}{m.group(2)}"
+    m = re.match(r"^(Chapter|Part|Lecture)\s*(\d+)", t, re.IGNORECASE)
+    if m:
+        return f"{m.group(1).upper()}{m.group(2)}"
+    return ""
 
 
 def infer_role(name: str) -> str:
@@ -90,16 +127,12 @@ def load_materials(path: str | Path | None, sources: list[str], subject: str) ->
         for req in ("material_id", "match"):
             if req not in header:
                 raise ValueError(f"materials 登记表缺少列：{req}")
-        seen_ids: set[str] = set()
         for no, line in enumerate(lines[1:], start=2):
             vals = line.split("\t")
             row = {h: (vals[i].strip() if i < len(vals) else "") for i, h in enumerate(header)}
             mid = row.get("material_id", "")
             if not mid:
                 raise ValueError(f"materials 第 {no} 行 material_id 为空")
-            if mid in seen_ids and any(r["material_id"] == mid for r in rules):
-                pass  # 同一 material 允许多个 match 行
-            seen_ids.add(mid)
             role = row.get("role") or "其他"
             prio = row.get("priority") or ""
             try:
@@ -111,7 +144,6 @@ def load_materials(path: str | Path | None, sources: list[str], subject: str) ->
                 "title": row.get("title") or mid, "role": role, "priority": prio_n,
                 "sources": [], "note": row.get("note", ""),
             })
-            info["sources"].append(row.get("match", ""))
             rules.append({"material_id": mid, "match": row.get("match", ""), "order": no})
     source_map: dict[str, str] = {}
     for src in sorted(set(sources)):
@@ -124,7 +156,11 @@ def load_materials(path: str | Path | None, sources: list[str], subject: str) ->
             source_map[src] = sorted(matched, key=lambda x: (-x[0], x[1]))[0][2]
         else:
             base = Path(src).stem
-            mid = f"AUTO-{len([k for k in materials if k.startswith('AUTO-')]) + 1:02d}"
+            n = 1
+            mid = f"AUTO-{n:02d}"
+            while mid in materials:
+                n += 1
+                mid = f"AUTO-{n:02d}"
             role = infer_role(base)
             title = re.sub(r"__(pptx|pptm|pdf|docx|md|txt)$", "", base, flags=re.I) or base
             materials[mid] = {
@@ -225,17 +261,26 @@ def _auto_structure(blocks: list[dict], slide_info: dict[tuple[str, int], dict],
     current_sec = ""
     ch_order: dict[str, int] = {}
     sec_order: dict[tuple[str, str], int] = {}
+    sec_counter: dict[str, int] = defaultdict(int)
+    ch_seq = 0
     rows: list[dict] = []
     for b, ch, sec in zip(blocks, ch_heads, sec_heads):
         si = slide_info.get((b["source"], b["slide"]), {})
         stitle = clean(si.get("title", ""))
         if ch:
-            current_ch = ch
-            current_sec = ""
-            ch_order.setdefault(current_ch, len(ch_order) + 1)
+            new_key = _chapter_key(ch)
+            cur_key = _chapter_key(current_ch) if current_ch else ""
+            if not (new_key and cur_key and new_key == cur_key and ch != current_ch):
+                current_ch = ch
+                current_sec = ""
         if not current_ch:
             current_ch = "（前置）" if has_ch else clean(material["title"], 60) or "全册"
-            ch_order.setdefault(current_ch, 0 if has_ch else 1)
+        if current_ch not in ch_order:
+            if current_ch == "（前置）":
+                ch_order[current_ch] = 0
+            else:
+                ch_seq += 1
+                ch_order[current_ch] = ch_seq
         if sec:
             current_sec = sec
         if not current_sec:
@@ -244,7 +289,9 @@ def _auto_structure(blocks: list[dict], slide_info: dict[tuple[str, int], dict],
             else:
                 current_sec = stitle or clean(b.get("title", "")) or "（未分节）"
         key = (current_ch, current_sec)
-        sec_order.setdefault(key, len(sec_order) + 1)
+        if key not in sec_order:
+            sec_counter[current_ch] += 1
+            sec_order[key] = sec_counter[current_ch]
         rows.append({"chapter": current_ch, "section": current_sec,
                      "chapter_order": ch_order[current_ch], "section_order": sec_order[key]})
     confidence = "high" if has_ch and has_sec else ("medium" if has_ch or has_sec else "low")
@@ -261,6 +308,7 @@ def structure_blocks(blocks: list[dict], slide_info: dict, rules: dict[str, list
         rows = []
         ch_order: dict[str, int] = {}
         sec_order: dict[tuple[str, str], int] = {}
+        sec_counter: dict[str, int] = defaultdict(int)
         cur_ch = "（未分章）"
         cur_sec = ""
         for b in blocks:
@@ -269,12 +317,17 @@ def structure_blocks(blocks: list[dict], slide_info: dict, rules: dict[str, list
                           or (b["slide"] == r["start_slide"] and b["block_order"] >= r["start_block"])]
             if applicable:
                 r = applicable[-1]
-                cur_ch = r["chapter"]
-                cur_sec = r["section"] or cur_sec or "（章首）"
+                if r["chapter"] != cur_ch:
+                    cur_ch = r["chapter"]
+                    cur_sec = r["section"] or "（章首）"
+                else:
+                    cur_sec = r["section"] or cur_sec or "（章首）"
             ch_order.setdefault(cur_ch, len(ch_order) + 1)
             sec = cur_sec or "（未分节）"
             key = (cur_ch, sec)
-            sec_order.setdefault(key, len(sec_order) + 1)
+            if key not in sec_order:
+                sec_counter[cur_ch] += 1
+                sec_order[key] = sec_counter[cur_ch]
             rows.append({"chapter": cur_ch, "section": sec,
                          "chapter_order": ch_order[cur_ch], "section_order": sec_order[key]})
         return rows, {"has_chapter_heading": True, "has_section_heading": any(r["section"] for r in manual),
@@ -359,10 +412,19 @@ def enrich(blocks: list[dict], atoms: list[dict], slide_info: dict, materials: d
     grouped: dict[str, list[dict]] = defaultdict(list)
     for b in blocks:
         grouped[source_map.get(b.get("source", ""), "")].append(b)
-    struct_rows: dict[str, list[dict]] = {}
+    src_rank: dict[str, dict[str, int]] = {}
+    for mid in materials:
+        mid_sources = sorted({s for s, m in source_map.items() if m == mid})
+        src_rank[mid] = {s: i for i, s in enumerate(mid_sources)}
+
+    def _block_sort_key(b: dict) -> tuple:
+        mid = source_map.get(b.get("source", ""), "")
+        return (mid, src_rank.get(mid, {}).get(b.get("source", ""), 0),
+                b["slide"], b["block_order"], b.get("block_id", ""))
+
     struct_meta: dict[str, dict] = {}
     for mid, mats in grouped.items():
-        mats_sorted = sorted(mats, key=lambda b: (b["slide"], b["block_order"], b.get("block_id", "")))
+        mats_sorted = sorted(mats, key=_block_sort_key)
         rows, meta = structure_blocks(mats_sorted, slide_info, rules, materials[mid])
         for b, r in zip(mats_sorted, rows):
             b["_struct"] = r
@@ -370,8 +432,15 @@ def enrich(blocks: list[dict], atoms: list[dict], slide_info: dict, materials: d
         if meta["confidence"] in ("low", "medium"):
             warnings.append(f"{mid}（{materials[mid]['title']}）结构自动识别置信度 {meta['confidence']}："
                             "建议提供 structure.tsv 明确章节/节")
+        if meta["source"] == "manual":
+            if any(r["chapter"] == "（未分章）" for r in rows):
+                warnings.append(f"{mid}（{materials[mid]['title']}）首条 structure 规则之前有块未覆盖，已归入（未分章）；"
+                                "如需纳入请补 start_slide=1, start_block=1 的前置映射行")
+            if len(src_rank.get(mid, {})) > 1:
+                warnings.append(f"{mid}（{materials[mid]['title']}）合并了 {len(src_rank[mid])} 个源文件，已按源文件顺序拼接；"
+                                "structure.tsv 的 start_slide 按各文件页码匹配，跨文件页码重复时请核对映射")
     enriched: list[dict] = []
-    for b in sorted(blocks, key=lambda x: (source_map.get(x.get("source", ""), ""), x["slide"], x["block_order"], x.get("block_id", ""))):
+    for b in sorted(blocks, key=_block_sort_key):
         mid = source_map.get(b.get("source", ""), "")
         if not mid:
             continue

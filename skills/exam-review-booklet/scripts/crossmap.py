@@ -30,7 +30,7 @@ import crossmap_core as core  # noqa: E402
 if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
-MATERIAL_COLS = ["material_id", "subject", "title", "role", "priority", "sources", "note", "blocks", "atoms", "chapters", "sections"]
+MATERIAL_COLS = ["material_id", "subject", "title", "role", "priority", "sources", "note", "blocks", "content_blocks", "atoms", "chapters", "sections"]
 BLOCK_COLS = [
     "material_id", "subject", "material_title", "material_role", "priority",
     "source", "slide", "block_order", "block_id", "locator", "block_title",
@@ -79,7 +79,7 @@ def _load_tsv(path: str | Path) -> list[dict]:
 def _write_tsv(path: Path, cols: list[str], rows: list[dict]) -> None:
     lines = ["\t".join(cols)]
     for row in rows:
-        lines.append("\t".join(re.sub(r"[\t\r\n]+", " ", str(row.get(c, ""))).strip() for c in cols))
+        lines.append("\t".join(re.sub(r"[\t\r\n\v\f]+", " ", str(row.get(c, ""))).strip() for c in cols))
     path.write_text("\n".join(lines) + "\n", encoding="utf-8", newline="\n")
 
 
@@ -155,8 +155,8 @@ def build(atoms_tsv: str | Path, blocks_tsv: str | Path, out_dir: str | Path,
     out = Path(out_dir).expanduser().resolve()
     if not atoms_path.exists() or not blocks_path.exists():
         raise ValueError("atoms.tsv 或 blocks.tsv 不存在")
-    if out in (atoms_path, blocks_path) or out in (atoms_path.parent, blocks_path.parent):
-        raise ValueError("输出目录不能是输入文件或其所在目录")
+    if out in (atoms_path, blocks_path) or (out.exists() and not out.is_dir()):
+        raise ValueError("输出路径必须是目录，且不能与 atoms/blocks 输入文件路径相同")
     atoms = _load_tsv(atoms_path)
     blocks = _load_tsv(blocks_path)
     if not blocks:
@@ -405,9 +405,8 @@ def build(atoms_tsv: str | Path, blocks_tsv: str | Path, out_dir: str | Path,
     matrix_rows: list[dict] = []
     mats_sorted = sorted(materials.values(), key=lambda m: (m["subject"], m["priority"], m["material_id"]))
     by_block_count = Counter(b["material_id"] for b in content)
-    by_atom_sum = Counter()
-    for b in content:
-        by_atom_sum[b["material_id"]] += b["atom_count"]
+    all_block_count = Counter(b["material_id"] for b in enriched)
+    by_atom_count = Counter(a["material_id"] for a in atom_places)
     chapters_by_mat: dict[str, set[str]] = defaultdict(set)
     sections_by_mat: dict[str, set[tuple[str, str]]] = defaultdict(set)
     mat_dims: dict[str, set[str]] = defaultdict(set)
@@ -422,7 +421,8 @@ def build(atoms_tsv: str | Path, blocks_tsv: str | Path, out_dir: str | Path,
         material_rows.append({
             "material_id": mid, "subject": m["subject"], "title": m["title"], "role": m["role"],
             "priority": m["priority"], "sources": ";".join(m["sources"]), "note": m.get("note", ""),
-            "blocks": by_block_count[mid], "atoms": by_atom_sum[mid],
+            "blocks": all_block_count[mid], "content_blocks": by_block_count[mid],
+            "atoms": by_atom_count[mid],
             "chapters": len(chapters_by_mat[mid]), "sections": len(sections_by_mat[mid]),
         })
 
@@ -540,7 +540,8 @@ def build(atoms_tsv: str | Path, blocks_tsv: str | Path, out_dir: str | Path,
     ]
     for m in material_rows:
         lines.append(f"  {m['material_id']} [{m['role']} p{m['priority']}] {m['title']} "
-                     f"blocks={m['blocks']} chapters={m['chapters']} sections={m['sections']}")
+                     f"blocks={m['blocks']}(内容块 {m['content_blocks']}) atoms={m['atoms']} "
+                     f"chapters={m['chapters']} sections={m['sections']}")
     if warnings:
         lines += ["", "警告："] + [f"  [WARN] {w}" for w in warnings]
     lines += ["", "边界："] + [f"  - {x}" for x in summary["limitations"]]

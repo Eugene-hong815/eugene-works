@@ -1,4 +1,4 @@
-# exam-review-booklet v1.3.0
+# exam-review-booklet v1.3.1
 
 一个面向大学期末复习的 Agent Skill：把课件、老师范围/串讲、往年真题、作业与笔记，整理成可打印、可自测、可回访、可机检的一整套复习资料。
 
@@ -15,9 +15,17 @@
 - **无答案版闸门**：`review-qa.sty` 用 `\ans` / `\answeronly` / `\qaheadvar` / `\qanotevar` 从同一份正文生成有答案/无答案双版本；`verify_pdf --blank` 检查正文、元数据与书签，发现答案/解析/遮住答案/对照解析等词直接判失败。
 - **PDF 设计基线**：统一语义色与组件、PDF 标题/主题/关键词/语言、多页册书签、低清图与贴边文字检查；章节标题默认不自动编号，避免与“一、”“第 3 章”“作业一”等手写编号重复。
 - **材料与数字可追溯**：PPTX/PDF 识别与原子化、块级聚合、高风险页渲染、旧版 `.ppt` 只读转换与一致性核对、源材料 SHA-256 只读完整性、成稿数字回源与允许表。
-- **交付可验收**：`build_pdf.py` 两遍 XeLaTeX + 日志门禁；`accept.py` 汇总扫描、蓝图、答案规范、覆盖账本、PDF、数值与 delivery 一致性；`selftest.py` 30 组工具自检。
+- **交付可验收**：`build_pdf.py` 两遍 XeLaTeX + 日志门禁；`accept.py` 汇总扫描、蓝图、答案规范、覆盖账本、PDF、数值与 delivery 一致性；`selftest.py` 32 组工具自检。
 
-## v1.3 更新
+## v1.3.1 自检修复与永久闸
+
+1. **数据归属防撞**：自动登记生成的 `AUTO-xx` 改为循环查重，不再覆盖手工登记的同名 ID 或串改 `source_map`。
+2. **多源文件不交错**：同一 `material_id` 合并多个源文件时按来源文件顺序逐文件拼接（不再把上下册按页码交错混排），`chapter_blocks.tsv` 输出顺序与结构判定顺序一致；多源手工 `start_slide` 给页码重复告警。
+3. **手工映射不串节**：新规则切换 `chapter` 而 `section` 留空时从 `（章首）` 起算，不再沿用上一章节名；首条规则之前的块归入 `（未分章）` 并提示补前置映射；`chapter_order` 连续、`section_order` 章内从 1 递增。
+4. **清洗与识别精度**：统一清洗 PPT 软换行控制字符 `\v`/`\f`（此前会混进章节/节名与 TSV）；`norm_label` 只剥编号前缀，不再把 `3D打印` 剥成 `d打印`、`2024年` 剥成 `年`，纯编号标题回退为非空归一名避免空键误并；同编号不同后缀的重复页眉不再另立新章。
+5. **统计口径与输出保护**：`materials_map.tsv` 的 `blocks`/`atoms` 改为全部块/全部原子总数（含未入块原子），新增 `content_blocks` 列；三条求和恒等式纳入自检。`--out` 允许与输入文件同目录（保证输入只读），仅拒绝输出路径本身是文件或输入文件路径。
+6. **永久测试闸**：`selftest.py` 扩至 **32 组**（新增 `test_crossmap_edges`、`test_doc_contract`）；文档字段表与代码列常量、版本一致性、文档引用路径存在性、SKILL frontmatter 规范全部纳入自检；测试内版本号统一引用 `examctl.VERSION`。
+
 
 1. **章节/板块原子化**：新增 `crossmap_core.py` 与 `crossmap.py`；`chapter_blocks.tsv` 标注每个块的 `material_id/chapter/section/dimension/depth_level/topics/block_class`，`atom_places.tsv` 让每个原子回到五层定位。
 2. **同科多资料对齐**：`materials.tsv` 登记学科、资料角色（课件/真题/范围/笔记…）与优先级；`match` 支持 `|` 多候选并允许同资料多文件；未登记来源自动成档并告警。
@@ -179,7 +187,7 @@ Windows 可使用 `%USERPROFILE%\.agents\skills\exam-review-booklet\`。刷新�
 | `scan_text.py` | 正文扫描：禁用词/直引号/长破折号/硬编码页/考场禁忌 |
 | `check_coverage.py` | 范围/考场/习题预测清单覆盖 |
 | `number_audit.py` | 数字回源与允许表 |
-| `selftest.py` | 30 组工具自检（改脚本后先跑） |
+| `selftest.py` | 32 组工具自检（改脚本后先跑） |
 
 清点、提取、课件审计、旧版 `.ppt` 转换、块级聚合、待核页渲染、覆盖闭环、流水线、金标校准与源材料只读核对等脚本见 `references/15`–`22`。
 
@@ -200,4 +208,4 @@ Windows 可使用 `%USERPROFILE%\.agents\skills\exam-review-booklet\`。刷新�
 
 ## 版本
 
-当前 `1.3.0`（2026-12-26）。变更见 `references/09_变更记录.md`。
+当前 `1.3.1`（2026-12-26）。变更见 `references/09_变更记录.md`。

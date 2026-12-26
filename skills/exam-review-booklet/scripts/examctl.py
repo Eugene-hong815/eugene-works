@@ -32,7 +32,7 @@ if hasattr(sys.stdout, "reconfigure"):
 SCRIPT_DIR = Path(__file__).resolve().parent
 SKILL_DIR = SCRIPT_DIR.parent
 TEMPLATE_DIR = SKILL_DIR / "assets" / "templates"
-VERSION = "1.3.0"
+VERSION = "1.3.1"
 
 MODE_TEMPLATE = {
     "recite": "recite", "closed": "closed", "brief": "brief", "sprint": "sprint",

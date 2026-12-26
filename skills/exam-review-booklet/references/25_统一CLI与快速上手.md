@@ -1,4 +1,4 @@
-# 25 统一 CLI 与快速上手（v1.3）
+# 25 统一 CLI 与快速上手（v1.3.1）
 
 > 目标：不背命令也能从材料走到验收。日常入口是 `scripts/examctl.py`；旧的单脚本仍可用。
 
@@ -150,6 +150,8 @@ python scripts/examctl.py build --dir "./workspace/示例课程-20261226/flashca
 | `crossmap` 章节/节置信度低 | 补 `structure.tsv`（`material_id/start_slide/start_block/chapter/section`），优先按手工映射重跑 |
 | `crossmap` 冲突候选 `review=required` | 回 `compare_items.tsv` 找原块/原页核对同单位数字，不直接判定哪份正确 |
 | `crossmap` 矩阵 `missing` | 先改 `blueprint.tsv` 的 `key_terms` 或补锚点，不把“未命中”当作“材料没有” |
+| `crossmap` 警告“首条 structure 规则之前有块未覆盖” | 首行前补一行 `start_slide=1`、`start_block=1` 的前置映射，把开头内容归入指定章节 |
+| `crossmap` 警告“合并了 N 个源文件” | 内部已按来源文件名顺序逐文件拼接；若手工 `start_slide` 跨文件页码重复，尽量一文件一 `material_id` 或核对映射 |
 
 ## 10. 资料原子化与横纵对比（v1.3）
 

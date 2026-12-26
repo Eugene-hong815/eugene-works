@@ -1,4 +1,4 @@
-# exam-review-booklet v1.3 快速上手
+# exam-review-booklet v1.3.1 快速上手
 
 5 分钟把一学期材料变成一整套可测、可回访、可验收的复习成品。
 
