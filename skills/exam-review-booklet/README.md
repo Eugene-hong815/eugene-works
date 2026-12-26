@@ -1,4 +1,4 @@
-# exam-review-booklet v1.2.0
+# exam-review-booklet v1.3.0
 
 一个面向大学期末复习的 Agent Skill：把课件、老师范围/串讲、往年真题、作业与笔记，整理成可打印、可自测、可回访、可机检的一整套复习资料。
 
@@ -9,12 +9,23 @@
 - **15 套模板 / 14 种形态**：覆盖从长期复习到考前最后一晚、从背诵到刷题到错题回访的完整闭环。
 - **学习蓝图**：`blueprint.tsv` 是课程唯一考点主数据（章节、三档、证据、关键词、易混点、目标形态、来源）；跨册核对覆盖缺口，避免“每本各写各的”。
 - **统一 CLI**：`examctl.py` 把初始化、体检、蓝图、检查、双版本同步、构建、验收、整项目审计、闪卡与进度面板收进一个入口；多形态项目支持 `sync-blank` / `build-all` / `accept-all` / `audit`。
+- **章节/板块原子化与横纵对比**：`crossmap.py` 把块映射到资料→章节→节→块→原子五层结构，按 11 个维度与 7 级深度排序；支持同科多资料登记（`materials.tsv`）、手工章节映射（`structure.tsv`）、蓝图主题锚定，输出横向（跨资料/章内板块/跨章板块）与纵向（章内递进/跨章递进）对比块、逐项对比条目和覆盖矩阵。
 - **整项目审计**：`examctl audit` 给出每个形态的状态矩阵、蓝图覆盖、构建与验收是否对应当前源稿（`source_fingerprint`）、双版本是否同步、PDF 存在与 sha256、人工验收缺口；`status` 也显示构建/验收新鲜度。
 - **答案规范机检**：`answer_lint.py` 检查题号/题干/答案、选择题字母、简答分点上限、预测题 AI 标注与答案标签；选择题缺解析、主观题缺标签给警告。
 - **无答案版闸门**：`review-qa.sty` 用 `\ans` / `\answeronly` / `\qaheadvar` / `\qanotevar` 从同一份正文生成有答案/无答案双版本；`verify_pdf --blank` 检查正文、元数据与书签，发现答案/解析/遮住答案/对照解析等词直接判失败。
 - **PDF 设计基线**：统一语义色与组件、PDF 标题/主题/关键词/语言、多页册书签、低清图与贴边文字检查；章节标题默认不自动编号，避免与“一、”“第 3 章”“作业一”等手写编号重复。
 - **材料与数字可追溯**：PPTX/PDF 识别与原子化、块级聚合、高风险页渲染、旧版 `.ppt` 只读转换与一致性核对、源材料 SHA-256 只读完整性、成稿数字回源与允许表。
-- **交付可验收**：`build_pdf.py` 两遍 XeLaTeX + 日志门禁；`accept.py` 汇总扫描、蓝图、答案规范、覆盖账本、PDF、数值与 delivery 一致性；`selftest.py` 29 组工具自检。
+- **交付可验收**：`build_pdf.py` 两遍 XeLaTeX + 日志门禁；`accept.py` 汇总扫描、蓝图、答案规范、覆盖账本、PDF、数值与 delivery 一致性；`selftest.py` 30 组工具自检。
+
+## v1.3 更新
+
+1. **章节/板块原子化**：新增 `crossmap_core.py` 与 `crossmap.py`；`chapter_blocks.tsv` 标注每个块的 `material_id/chapter/section/dimension/depth_level/topics/block_class`，`atom_places.tsv` 让每个原子回到五层定位。
+2. **同科多资料对齐**：`materials.tsv` 登记学科、资料角色（课件/真题/范围/笔记…）与优先级；`match` 支持 `|` 多候选并允许同资料多文件；未登记来源自动成档并告警。
+3. **章节/节双通道**：`structure.tsv` 支持按 `material_id + start_slide + start_block` 手工映射；未提供时按“第X章/专题/模块”“一、/1.1”自动推断，章节/节分别给出高/中/低置信度并在低置信度时提示补表。
+4. **横向与纵向对比块**：自动生成 `compare_blocks.tsv` / `compare_items.tsv`：横向含跨资料、章内板块、跨章板块；纵向含章内递进（概念→特征→条件→公式→案例→对比→总结，标中间缺口层）与跨章递进（同术语/同名板块跨章复现）；同单位数字差异标 `conflict_flag` 并列出 `conflict_detail`。
+5. **对比矩阵与流水线集成**：`compare_matrix.tsv` 给出考点×资料、章节×维度、资料×维度覆盖矩阵；`pipeline.py` 默认追加 `crossmap` 阶段（`--no-crossmap` 可关），`examctl crossmap` 可直接调用。
+
+> 边界：章节/节/维度/深度与对比块全部是规则候选，不判定必考；`conflict_flag` 只表示同单位数字差异候选，需回原页核对；`matrix missing` 只表示规则未命中，不等于材料没有。详见 `references/28_资料原子化与横纵对比.md`。
 
 ## v1.2 更新
 
@@ -41,6 +52,16 @@ python scripts/examctl.py blueprint validate --file "./workspace/demo-review/blu
 python scripts/examctl.py blueprint outline \
   --file "./workspace/demo-review/blueprint.tsv" \
   --course "示例课程" --out "./workspace/demo-review/outline.md"
+
+# 3b. （可选）同科多资料原子化与横纵对比：材料登记 → 章节映射 → 对比块与矩阵
+python scripts/examctl.py crossmap \
+  --atoms "./workspace/demo-review/pipeline/atoms/atoms.tsv" \
+  --blocks "./workspace/demo-review/pipeline/blocks/blocks.tsv" \
+  --slide-blocks "./workspace/demo-review/pipeline/blocks/slide_blocks.tsv" \
+  --materials "./workspace/demo-review/materials.tsv" \
+  --structure "./workspace/demo-review/structure.tsv" \
+  --blueprint "./workspace/demo-review/blueprint.tsv" \
+  --out "./workspace/demo-review/crossmap"
 
 # 4. 在各形态 source/content.tex 写正文后：检查 → 同步双版本 → 批量构建 → 批量验收 → 审计
 python scripts/examctl.py lint --dir "./workspace/demo-review"
@@ -146,18 +167,19 @@ Windows 可使用 `%USERPROFILE%\.agents\skills\exam-review-booklet\`。刷新�
 
 | 文件 | 作用 |
 |---|---|
-| `examctl.py` | 统一入口：doctor/init/status/lint/sync-blank/build-all/accept-all/audit/blueprint/build/accept/flashcards/guide |
+| `examctl.py` | 统一入口：doctor/init/status/lint/sync-blank/build-all/accept-all/audit/blueprint/build/accept/flashcards/crossmap/guide |
 | `blueprint.py` | 学习蓝图校验（含关键词质量警告）、路线 Markdown、成稿关键词覆盖 |
 | `answer_lint.py` | 答案规范机检（结构/题型/点数/标签/预测标注） |
 | `make_flashcards.py` | `cards.tsv` → Anki TSV + 可打印卡片 LaTeX |
 | `project_audit.py` | 整项目审计：状态矩阵、蓝图覆盖、构建/验收新鲜度、双版本同步 |
+| `crossmap.py` / `crossmap_core.py` | 资料原子化：章节/节归属、维度深度、跨资料对齐、横纵对比块与覆盖矩阵 |
 | `build_pdf.py` | 模板脚手架 + 两遍 XeLaTeX + 日志门禁 + 设计/答案泄漏机检 + 交付 |
 | `verify_pdf.py` | PDF 机检：A4/字体/溢出/孤立标题/墨量/黑白/`--blank`/`--design` |
 | `accept.py` | 一键验收：扫描 + 答案规范 + 蓝图 + 覆盖 + PDF + 交付 + 数值溯源；写 `acceptance.json`（含源稿指纹） |
 | `scan_text.py` | 正文扫描：禁用词/直引号/长破折号/硬编码页/考场禁忌 |
 | `check_coverage.py` | 范围/考场/习题预测清单覆盖 |
 | `number_audit.py` | 数字回源与允许表 |
-| `selftest.py` | 29 组工具自检（改脚本后先跑） |
+| `selftest.py` | 30 组工具自检（改脚本后先跑） |
 
 清点、提取、课件审计、旧版 `.ppt` 转换、块级聚合、待核页渲染、覆盖闭环、流水线、金标校准与源材料只读核对等脚本见 `references/15`–`22`。
 
@@ -167,7 +189,7 @@ Windows 可使用 `%USERPROFILE%\.agents\skills\exam-review-booklet\`。刷新�
 - `references/08`–`09`：微调规则与变更记录
 - `references/10`–`13`：外部机制调研与融合对照
 - `references/14`–`22`：题型特化、PPT 识别、块级聚合、流水线、数字溯源、旧版转换、一键验收、源材料只读
-- `references/23`–`27`：整体详解/精简/习题/预测、学习闭环与设计系统、统一 CLI、冲刺/错题/闪卡、调研依据
+- `references/23`–`28`：整体详解/精简/习题/预测、学习闭环与设计系统、统一 CLI、冲刺/错题/闪卡、调研依据、资料原子化与横纵对比
 
 ## 环境与依赖
 
@@ -178,8 +200,4 @@ Windows 可使用 `%USERPROFILE%\.agents\skills\exam-review-booklet\`。刷新�
 
 ## 版本
 
-当前 `1.2.0`（2026-12-26）。变更见 `references/09_变更记录.md`。
-
-## 公开版说明
-
-本目录为 v1.2.0 公开脱敏版：不含个人姓名、学校、学号、邮箱、本机绝对路径、系统用户名、个人课程档案或聊天记录；命令示例统一使用 `python` 与 `./workspace/` 占位，安装路径使用 `~` / `%USERPROFILE%`。校验清单见 `SHA256SUMS.txt`。
+当前 `1.3.0`（2026-12-26）。变更见 `references/09_变更记录.md`。

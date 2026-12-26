@@ -1,4 +1,4 @@
-# 25 统一 CLI 与快速上手（v1.2）
+# 25 统一 CLI 与快速上手（v1.3）
 
 > 目标：不背命令也能从材料走到验收。日常入口是 `scripts/examctl.py`；旧的单脚本仍可用。
 
@@ -147,7 +147,31 @@ python scripts/examctl.py build --dir "./workspace/示例课程-20261226/flashca
 | `audit` 报“构建已过期” | 源稿在 build 后改动：重跑 `build-all` → `accept-all` → `audit` |
 | `audit` 报“验收已过期” | 验收记录与当前源稿不一致：重跑 `accept-all`（会写入新的源稿指纹） |
 | `init` 报“单形态项目不能在根目录改建多形态” | 新建多形态项目目录（或在空目录 `init --modes ...`），不要覆盖现有 `source/` |
+| `crossmap` 章节/节置信度低 | 补 `structure.tsv`（`material_id/start_slide/start_block/chapter/section`），优先按手工映射重跑 |
+| `crossmap` 冲突候选 `review=required` | 回 `compare_items.tsv` 找原块/原页核对同单位数字，不直接判定哪份正确 |
+| `crossmap` 矩阵 `missing` | 先改 `blueprint.tsv` 的 `key_terms` 或补锚点，不把“未命中”当作“材料没有” |
 
-## 10. 兼容旧命令
+## 10. 资料原子化与横纵对比（v1.3）
+
+```bash
+# 单独运行：materials/structure 可选；不给 materials 时按 raw 来源自动成档
+PYTHONUTF8=1 python scripts/examctl.py crossmap \
+  --atoms "<项目>/raw_out/atoms/atoms.tsv" \
+  --blocks "<项目>/raw_out/blocks/blocks.tsv" \
+  --slide-blocks "<项目>/raw_out/blocks/slide_blocks.tsv" \
+  --materials materials.tsv --structure structure.tsv --blueprint blueprint.tsv \
+  --subject "示例学科" --out "<项目>/crossmap" --json
+
+# 一键流水线（默认含 crossmap 阶段，--no-crossmap 关闭）
+PYTHONUTF8=1 python scripts/pipeline.py --input "<材料目录>" --out pipeline_out \
+  --materials materials.tsv --structure structure.tsv --blueprint blueprint.tsv --subject "示例学科"
+```
+
+- 输出：`materials_map.tsv`、`chapter_blocks.tsv`、`atom_places.tsv`、`compare_blocks.tsv`、`compare_items.tsv`、`compare_matrix.tsv`、`compare_summary.json`、`compare_report.txt`。
+- 状态看 `compare_summary.json`：`structure.confidence_counts`（low/medium 先补 `structure.tsv`）、`compare_by_axis/scope`、`compare_conflicts`、`matrix_covered/missing`、`warnings`。
+- `compare_blocks.tsv` 中 `conflict_flag=1` / `review=required` 必须回 `compare_items.tsv` 找原块核对；`matrix missing` 只表示当前规则未命中，不等于材料没有。
+- 详见 `references/28_资料原子化与横纵对比.md`。
+
+## 11. 兼容旧命令
 
 `inventory.py`、`extract_text.py`、`slide_audit.py`、`atomize.py`、`blockify.py`、`pipeline.py`、`number_audit.py`、`build_pdf.py`、`verify_pdf.py`、`scan_text.py`、`check_coverage.py`、`accept.py` 全部保留；`examctl` 只做包装与编排，不改变各脚本输出文件。

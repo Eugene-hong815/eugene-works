@@ -32,7 +32,7 @@ if hasattr(sys.stdout, "reconfigure"):
 SCRIPT_DIR = Path(__file__).resolve().parent
 SKILL_DIR = SCRIPT_DIR.parent
 TEMPLATE_DIR = SKILL_DIR / "assets" / "templates"
-VERSION = "1.2.0"
+VERSION = "1.3.0"
 
 MODE_TEMPLATE = {
     "recite": "recite", "closed": "closed", "brief": "brief", "sprint": "sprint",
@@ -646,6 +646,7 @@ def cmd_guide(args: argparse.Namespace) -> int:
   examctl audit --dir "<项目根>"               # 整项目审计：覆盖矩阵、构建/验收新鲜度、双版本同步
   examctl status --dir "<项目根>"
   examctl flashcards --input cards.tsv --out "<闪卡目录>" --course "<课程>"
+  examctl crossmap --atoms atoms.tsv --blocks blocks.tsv --out crossmap  # 资料原子化：章节/节归属＋横纵对比块与矩阵
 """)
     return 0
 
@@ -690,6 +691,7 @@ def main() -> int:
     sub.add_parser("build", add_help=False, help="转发 build_pdf.py")
     sub.add_parser("accept", add_help=False, help="转发 accept.py")
     sub.add_parser("flashcards", add_help=False, help="转发 make_flashcards.py")
+    sub.add_parser("crossmap", add_help=False, help="转发 crossmap.py（章节板块结构与横纵对比）")
     args, unknown = ap.parse_known_args()
     if args.cmd == "doctor":
         return cmd_doctor(args)
@@ -722,6 +724,8 @@ def main() -> int:
         return _dispatch("accept.py", unknown)
     if args.cmd == "flashcards":
         return _dispatch("make_flashcards.py", unknown)
+    if args.cmd == "crossmap":
+        return _dispatch("crossmap.py", unknown)
     return 2
 
 

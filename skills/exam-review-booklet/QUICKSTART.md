@@ -1,4 +1,4 @@
-# exam-review-booklet v1.2 快速上手
+# exam-review-booklet v1.3 快速上手
 
 5 分钟把一学期材料变成一整套可测、可回访、可验收的复习成品。
 
@@ -90,7 +90,26 @@ python scripts/examctl.py build --dir "<项目>/flashcards" --template cards --c
 
 得到 `flashcards_anki.tsv`（导入 Anki Basic）与可打印卡片 PDF。
 
-## 7. 一键批处理与进度
+## 7. 同科多资料原子化与横纵对比（v1.3）
+
+已有 `atoms.tsv` / `blocks.tsv` 后，可把同一学科的不同资料（课件、真题、范围、笔记）逐层对齐，生成章内/跨章/跨资料的对比块候选：
+
+```bash
+python scripts/examctl.py crossmap \
+  --atoms "<项目>/raw_out/atoms/atoms.tsv" \
+  --blocks "<项目>/raw_out/blocks/blocks.tsv" \
+  --slide-blocks "<项目>/raw_out/blocks/slide_blocks.tsv" \
+  --materials materials.tsv --structure structure.tsv --blueprint blueprint.tsv \
+  --subject "示例学科" --out "<项目>/crossmap"
+```
+
+- `materials.tsv` 登记同科资料（`material_id/subject/match/title/role/priority/note`）；`match` 可写 `|` 多候选。
+- `structure.tsv` 手工指定 `material_id/start_slide/start_block/chapter/section`；未提供时按“第X章/专题/模块”“一、/1.1”自动推断，章节/节置信度为 `low/medium` 时会警告。
+- 输出 `materials_map.tsv`、`chapter_blocks.tsv`、`atom_places.tsv`、`compare_blocks.tsv`（横向：跨资料/章内板块/跨章板块；纵向：章内递进/跨章递进）、`compare_items.tsv`、`compare_matrix.tsv`、`compare_summary.json`、`compare_report.txt`。
+- 对比块与冲突候选（`conflict_flag=1`）只报同单位数字差异，必须回原页核对；不判定必考。完整规则见 `references/28_资料原子化与横纵对比.md`。
+- `pipeline.py` 默认在 `blockify` 后追加 `crossmap` 阶段，也可加 `--materials/--structure/--blueprint` 一起跑；`--no-crossmap` 可跳过。
+
+## 8. 一键批处理与进度
 
 ```bash
 examctl sync-blank --dir "./workspace/示例课程-20261226"   # 双版本同步
@@ -101,7 +120,7 @@ examctl audit --dir "./workspace/示例课程-20261226"          # 整项目审�
 
 单册仍可用 `examctl build/accept --dir "<册目录>"`；`status` 看全套进度与构建/验收新鲜度。
 
-## 8. 看进度
+## 9. 看进度
 
 ```bash
 python scripts/examctl.py status --dir "./workspace/示例课程-20261226"
@@ -111,7 +130,7 @@ python scripts/examctl.py status --dir "./workspace/示例课程-20261226"
 
 `examctl audit --dir "<项目根>"` 出整项目矩阵：每个形态状态、蓝图覆盖、PDF 与 sha256、验收是否对应当前源稿、答案版/空版是否同步；有 error 退出 1，可加 `--json` 或 `--out audit.txt`。
 
-## 9. 常见错误
+## 10. 常见错误
 
 - **不要**把答案写进 `exercises-blank` 的独立模板；两目录共用同一份正文（用 `examctl sync-blank` 同步），靠 `review-exercises-blank.tex` 自动丢弃。
 - **不要**在无答案版标题/说明里写“答案与解析/参考答案/遮住答案/对照解析”；共享标题用 `\qaheadvar{主}{答案版副标题}{无答案版副标题}`，用法说明用 `\qanotevar{答案版说明}{空版说明}`。

@@ -1,0 +1,5 @@
+# 手工章节/节映射：按 material_id，自 start_slide 的 start_block 起生效，直到下一行
+# 不提供时 crossmap 会按标题（第X章/专题/一、/1.1）自动推断，并在低置信度时告警
+material_id	start_slide	start_block	chapter	section
+M01	1	1	第1章 战略管理	1.1 战略定义
+M01	8	1	第2章 战略实施	2.1 实施步骤

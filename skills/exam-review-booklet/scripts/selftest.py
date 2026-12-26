@@ -21,6 +21,7 @@ import scan_text  # noqa: E402
 import slide_audit  # noqa: E402
 import atomize  # noqa: E402
 import blockify  # noqa: E402
+import crossmap  # noqa: E402
 import inventory  # noqa: E402
 import project_audit  # noqa: E402
 import legacy_parity  # noqa: E402
@@ -706,7 +707,7 @@ def test_pipeline_and_gold() -> None:
         statuses = {s["stage"]: s["status"] for s in res["stages"]}
         assert statuses["inventory"] == "ok" and statuses["extract_text"] == "ok", statuses
         assert statuses["slide_audit"] == "ok" and statuses["atomize"] == "ok", statuses
-        assert statuses["blockify"] == "ok" and statuses["trace_coverage"] == "findings", statuses
+        assert statuses["blockify"] == "ok" and statuses["crossmap"] == "ok" and statuses["trace_coverage"] == "findings", statuses
         assert statuses["gold_eval"] == "ok" and statuses["number_audit"] == "ok", statuses
         s = res["summaries"]
         assert s["blockify"]["slides"] == 1 and s["blockify"]["blocks"] >= 1, s
@@ -717,7 +718,8 @@ def test_pipeline_and_gold() -> None:
         assert (out / "logs" / "extract_text.log").exists() and (out / "logs" / "gold_eval.log").exists()
         assert (out / "logs" / "number_audit.log").exists()
         manifest = json.loads((out / "pipeline_manifest.json").read_text(encoding="utf-8"))
-        assert manifest["failed"] is False and len(manifest["stages"]) == 8, manifest
+        assert manifest["failed"] is False and len(manifest["stages"]) == 9, manifest
+        assert s["crossmap"]["materials"] == 1, s["crossmap"]
         assert manifest["source_integrity"]["pass"] is True, manifest["source_integrity"]
         closure_text = (out / "closure" / "closure.tsv").read_text(encoding="utf-8")
         assert "content.tex:" in closure_text and "delivered_locs" in closure_text.splitlines()[0], closure_text
@@ -1346,7 +1348,7 @@ def test_examctl() -> None:
                 assert examctl.cmd_status(argparse.Namespace(dir=str(multi), json=True)) == 0
             payload = json.loads(out_json.getvalue())
             assert payload["course"] == "测试课程" and len(payload["dirs"]) == 4
-            assert meta.get("version") == "1.2.0", meta
+            assert meta.get("version") == "1.3.0", meta
             targets = examctl._collect_build_targets(multi)
             assert len(targets) == 4 and {t["template"] for t in targets} == {
                 "sprint", "recite", "exercises", "cards"}, targets
@@ -1369,7 +1371,7 @@ def test_examctl() -> None:
 
             # 多形态项目补建新形态：保留原有 modes、课程、已有子项目元数据与文件
             (multi / "sprint" / "project.yaml").write_text(
-                "skill: exam-review-booklet\nversion: 1.2.0\ncourse: 保留课程\n"
+                "skill: exam-review-booklet\nversion: 1.3.0\ncourse: 保留课程\n"
                 "date: 2026-12-01\nmode: sprint\ntemplate: sprint\n", encoding="utf-8")
             buf2 = io.StringIO()
             with contextlib.redirect_stdout(buf2):
@@ -1399,7 +1401,7 @@ def test_project_audit() -> None:
         (proj / "sprint" / "source").mkdir(parents=True)
         (proj / "sprint" / "source" / "content.tex").write_text("税收职能；组织收入。", encoding="utf-8")
         (proj / "project.yaml").write_text(
-            "skill: exam-review-booklet\nversion: 1.2.0\ncourse: 测试课程\n"
+            "skill: exam-review-booklet\nversion: 1.3.0\ncourse: 测试课程\n"
             "modes: [sprint, exercises, exercises-blank]\nprimary_mode: sprint\n", encoding="utf-8")
         (proj / "blueprint.tsv").write_text(
             "id\tchapter\ttopic\ttier\tevidence\texam_signal\tkey_terms\tmisconception\toutputs\tsource_loc\n"
@@ -1515,6 +1517,113 @@ def test_palette() -> None:
             assert ok == expect, (name, ratios)
 
 
+
+def test_crossmap() -> None:
+    import csv
+
+    with tempfile.TemporaryDirectory() as td:
+        root = Path(td)
+        cols = blockify.BLOCK_COLS
+        blocks, atoms = [], []
+
+        def add(bid, src, slide, title, text, role="definition", kinds="term:1", akind="term"):
+            aid = "a-" + bid
+            blocks.append({c: "" for c in cols} | {
+                "block_id": bid, "parent_id": bid, "source": src, "slide": str(slide),
+                "block_order": "1", "locator": f"slide {slide} / block 01", "title": title,
+                "role_hint": role, "review_bucket": "core", "atom_count": "1", "atom_ids": aid,
+                "kinds": kinds, "chars": str(len(text)), "text": text})
+            atoms.append({"atom_id": aid, "source": src, "locator": f"slide {slide} / block 01",
+                          "kind": akind, "text": text, "chars": str(len(text)),
+                          "signals": "", "dup_of": "", "decision": "pending", "note": ""})
+
+        add("lec-c1", "战略课件.txt", 1, "第1章 战略管理", "第1章 战略管理", "section", "heading:1", "heading")
+        add("lec-1", "战略课件.txt", 2, "1.1 战略定义", "战略是指企业为实现长期目标做出的全局性谋划。")
+        add("lec-2", "战略课件.txt", 3, "1.2 战略特征", "战略具有长期性、全局性和竞争性。", "concept", "text:1", "text")
+        add("lec-3", "战略课件.txt", 4, "1.3 战略定义补充", "战略是企业层面的全局谋划。")
+        add("lec-4", "战略课件.txt", 5, "1.4 市场份额", "2026年市场份额为 20%。", "table", "number:1", "number")
+        add("lec-c2", "战略课件.txt", 6, "第2章 战略实施", "第2章 战略实施", "section", "heading:1", "heading")
+        add("lec-5", "战略课件.txt", 7, "2.1 实施步骤", "战略实施包括战略分解、资源配置、执行监控。", "concept", "text:1", "text")
+        add("lec-6", "战略课件.txt", 8, "2.2 战略控制", "战略控制是指对执行偏差进行监测和纠正。")
+        add("exam-c1", "历年真题.txt", 1, "第1章 战略管理", "第1章 战略管理", "section", "heading:1", "heading")
+        add("exam-1", "历年真题.txt", 2, "1.1 战略定义", "真题：战略是指企业为实现长期目标做出的全局性谋划。")
+        add("exam-2", "历年真题.txt", 3, "案例题：市场份额", "2025年该企业市场份额为 25%。", "case", "question:1", "question")
+        add("exam-c2", "历年真题.txt", 4, "第2章 战略实施", "第2章 战略实施", "section", "heading:1", "heading")
+        add("exam-3", "历年真题.txt", 5, "2.1 战略实施", "战略实施流程包括战略分解、资源配置、执行监控。")
+        add("note-c1", "复习笔记.txt", 1, "第1章 战略管理", "第1章 战略管理", "section", "heading:1", "heading")
+        add("note-1", "复习笔记.txt", 2, "1.1 战略定义", "笔记：战略是企业实现长期目标的全局谋划。")
+        add("note-2", "复习笔记.txt", 3, "1.2 战略定义补充", "笔记：战略强调全局性与长期性。")
+        add("note-3", "复习笔记.txt", 4, "市场份额", "2026年市场份额为 20%。", "table", "number:1", "number")
+        add("note-c2", "复习笔记.txt", 5, "第2章 战略实施", "第2章 战略实施", "section", "heading:1", "heading")
+        add("note-4", "复习笔记.txt", 6, "2.1 实施步骤", "战略实施分为战略分解、资源配置、监控。")
+
+        def write(name, columns, rows):
+            with (root / name).open("w", encoding="utf-8", newline="") as f:
+                w = csv.DictWriter(f, fieldnames=columns, delimiter="\t", extrasaction="ignore")
+                w.writeheader()
+                w.writerows(rows)
+
+        write("blocks.tsv", cols, blocks)
+        write("atoms.tsv", atomize.ATOM_COLS, atoms)
+        (root / "materials.tsv").write_text(
+            "material_id\tsubject\tmatch\ttitle\trole\tpriority\tnote\n"
+            "M01\t战略管理\t战略课件\t战略管理课件\t课件\t3\t\n"
+            "M02\t战略管理\t历年真题\t历年真题\t真题\t2\t\n"
+            "M03\t战略管理\t复习笔记\t复习笔记\t笔记\t5\t\n", encoding="utf-8")
+        (root / "blueprint.tsv").write_text(
+            "id\tchapter\ttopic\ttier\tevidence\texam_signal\tkey_terms\tmisconception\toutputs\tsource_loc\n"
+            "T1\t1\t战略定义\tmust\tExplicit\t材料\t战略定义|战略\t\tall\tM01\n"
+            "T2\t2\t战略实施\tunderstand\tExplicit\t材料\t战略实施|战略分解\t\tall\tM01\n"
+            "T3\t1\t市场份额\tunderstand\tExplicit\t材料\t市场份额\t\tall\tM01\n", encoding="utf-8")
+        out = root / "cross"
+        res = crossmap.build(root / "atoms.tsv", root / "blocks.tsv", out,
+                             materials_tsv=root / "materials.tsv", blueprint_tsv=root / "blueprint.tsv")
+        for name in ("materials_map.tsv", "chapter_blocks.tsv", "atom_places.tsv",
+                     "compare_blocks.tsv", "compare_items.tsv", "compare_matrix.tsv",
+                     "compare_summary.json", "compare_report.txt"):
+            assert (out / name).exists(), name
+        assert res["materials"] == 3 and res["subject"] == "战略管理", res
+        assert res["structure_blocks"] == 6 and res["content_blocks"] == 13, res
+        scopes = res["compare_by_scope"]
+        for scope in ("跨资料", "章内板块", "跨章板块", "章内递进", "跨章递进"):
+            assert scopes.get(scope, 0) >= 1, (scope, scopes)
+        assert res["compare_conflicts"] >= 1 and res["compare_by_axis"].get("横向", 0) >= 1, res
+        blocks_out = crossmap._load_tsv(out / "chapter_blocks.tsv")
+        lec1 = next(b for b in blocks_out if b["block_id"] == "lec-1")
+        assert lec1["chapter"].startswith("第1章") and "1.1" in lec1["section"], lec1
+        assert lec1["dimension"] == "definition" and lec1["structure_source"] == "auto", lec1
+        assert next(b for b in blocks_out if b["block_id"] == "lec-c1")["block_class"] == "structure"
+        items = crossmap._load_tsv(out / "compare_items.tsv")
+        cmps = crossmap._load_tsv(out / "compare_blocks.tsv")
+        assert {i["compare_id"] for i in items} == {c["compare_id"] for c in cmps}, cmps
+        assert any(c["conflict_flag"] == "1" and "%" in c["conflict_detail"] for c in cmps), cmps
+        assert all(c["axis"] in ("横向", "纵向") for c in cmps), cmps
+        matrix = crossmap._load_tsv(out / "compare_matrix.tsv")
+        kinds = {m["matrix_kind"] for m in matrix}
+        assert {"topic_x_material", "chapter_x_dimension", "material_x_dimension"} <= kinds, kinds
+        places = crossmap._load_tsv(out / "atom_places.tsv")
+        assert len(places) == len(atoms) and all(a["material_id"] for a in places), places
+
+        # 无 blueprint：回退到章节×材料矩阵与同名板块/章节候选
+        out2 = root / "cross_nobp"
+        res2 = crossmap.build(root / "atoms.tsv", root / "blocks.tsv", out2,
+                              materials_tsv=root / "materials.tsv")
+        kinds2 = {m["matrix_kind"] for m in crossmap._load_tsv(out2 / "compare_matrix.tsv")}
+        assert "chapter_x_material" in kinds2, kinds2
+        assert res2["topics"] == 0 and res2["compare_total"] >= 1, res2
+
+        # 手工 structure.tsv 覆盖自动结构
+        (root / "structure.tsv").write_text(
+            "material_id\tstart_slide\tstart_block\tchapter\tsection\n"
+            "M01\t1\t1\t自定义章\t自定义节\n", encoding="utf-8")
+        out3 = root / "cross_manual"
+        crossmap.build(root / "atoms.tsv", root / "blocks.tsv", out3,
+                       materials_tsv=root / "materials.tsv", structure_tsv=root / "structure.tsv")
+        rows3 = crossmap._load_tsv(out3 / "chapter_blocks.tsv")
+        m = next(b for b in rows3 if b["block_id"] == "lec-1")
+        assert m["chapter"] == "自定义章" and m["section"] == "自定义节", m
+        assert m["structure_source"] == "manual" and m["structure_confidence"] == "high", m
+
 def main() -> int:
     tests = [test_templates, test_scaffold_switch, test_scan, test_exam_mode,
              test_dual_versions, test_coverage, test_extract_targets, test_build_verify_helpers,
@@ -1524,7 +1633,7 @@ def main() -> int:
              test_number_audit, test_layout_hints, test_accept, test_accept_pipeline,
              test_legacy_parity, test_source_guard, test_palette,
              test_blueprint, test_answer_lint, test_flashcards, test_examctl,
-             test_project_audit, test_design_checks]
+             test_project_audit, test_crossmap, test_design_checks]
     failed = 0
     for fn in tests:
         try:

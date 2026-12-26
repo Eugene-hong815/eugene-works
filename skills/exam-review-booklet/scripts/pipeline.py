@@ -143,6 +143,12 @@ def _summaries(out: Path, active: set[str]) -> dict:
         result["blockify"] = {k: blocks.get(k) for k in (
             "slides", "blocks", "atoms_in_blocks", "dropped_atoms", "audit_only_slides",
             "blocks_needing_review", "slides_needing_review", "by_role", "by_bucket")}
+    cross = _read_json(out / "crossmap" / "compare_summary.json")
+    if cross and "crossmap" in active:
+        result["crossmap"] = {k: cross.get(k) for k in (
+            "subject", "materials", "content_blocks", "chapters", "sections", "topics",
+            "compare_total", "compare_by_axis", "compare_by_scope", "compare_conflicts",
+            "matrix_rows", "matrix_covered", "matrix_missing")}
     renders = _read_json(out / "renders" / "render_audit.json")
     if renders and "render_slides" in active:
         result["render"] = {"counts": renders.get("counts", {}), "warnings": renders.get("warnings", [])}
@@ -205,7 +211,10 @@ def run_pipeline(input_path: str | Path, out_dir: str | Path, prefer: str = "ppt
                  render_all: bool = False, render_dpi: int = 130,
                  checklist: str | Path | None = None, tex_dir: str | Path | None = None,
                  gold: str | Path | None = None, numbers: bool = False,
-                 number_allow: str | Path | None = None, convert_ppt: bool = False) -> dict:
+                 number_allow: str | Path | None = None, convert_ppt: bool = False,
+                 materials: str | Path | None = None, structure: str | Path | None = None,
+                 blueprint: str | Path | None = None, subject: str = "本学科",
+                 crossmap: bool = True) -> dict:
     source = Path(input_path).expanduser().resolve()
     out = Path(out_dir).expanduser().resolve()
     if not source.exists():
@@ -300,6 +309,26 @@ def run_pipeline(input_path: str | Path, out_dir: str | Path, prefer: str = "ppt
     if st["status"] == "failed":
         return _finish(out, source, prefer, stages, warnings, source_snapshot)
 
+    # 5b crossmap: 章节/板块结构与横纵对比（默认运行，--no-crossmap 跳过）
+    if crossmap:
+        cross_args = ["--atoms", atoms_tsv, "--blocks", blocks_tsv, "--out", out / "crossmap"]
+        slide_blocks = out / "blocks" / "slide_blocks.tsv"
+        if slide_blocks.exists():
+            cross_args += ["--slide-blocks", slide_blocks]
+        if materials:
+            cross_args += ["--materials", materials]
+        if structure:
+            cross_args += ["--structure", structure]
+        if blueprint:
+            cross_args += ["--blueprint", blueprint]
+        if subject:
+            cross_args += ["--subject", subject]
+        st = run("crossmap", "crossmap.py", cross_args)
+        st["outputs"] = ["crossmap/chapter_blocks.tsv", "crossmap/compare_blocks.tsv",
+                         "crossmap/compare_matrix.tsv", "crossmap/compare_summary.json"]
+        if st["status"] == "failed":
+            return _finish(out, source, prefer, stages, warnings, source_snapshot)
+
     # 6 optional render
     if render:
         if not slides_tsv.exists():
@@ -363,7 +392,8 @@ def _finish(out: Path, source: Path, prefer: str, stages: list[dict], warnings: 
             source_snapshot: dict | None = None) -> dict:
     active = {s.get("stage", "") for s in stages if s.get("status") in ("ok", "findings")}
     stale = []
-    for stage, rel in (("render_slides", "renders/render_audit.json"),
+    for stage, rel in (("crossmap", "crossmap/compare_summary.json"),
+                       ("render_slides", "renders/render_audit.json"),
                        ("trace_coverage", "closure/closure_summary.json"),
                        ("gold_eval", "gold_eval/gold_summary.json"),
                        ("number_audit", "numbers/number_audit.json")):
@@ -469,6 +499,11 @@ def main() -> int:
                         help="数字允许表（token<TAB>理由<TAB>可选 file[:line] 作用域）")
     parser.add_argument("--convert-ppt", action="store_true",
                         help="用 LibreOffice 转存旧版 .ppt（写各阶段 _converted/）后提取/审计/渲染")
+    parser.add_argument("--materials", default=None, help="资料登记表 materials.tsv（同科多资料原子化）")
+    parser.add_argument("--structure", default=None, help="章节/节映射表 structure.tsv（可选）")
+    parser.add_argument("--blueprint", default=None, help="蓝图 blueprint.tsv（用作主题对齐锚点）")
+    parser.add_argument("--subject", default="本学科", help="未提供 materials.tsv 时的学科名")
+    parser.add_argument("--no-crossmap", action="store_true", help="跳过资料原子化与横纵对比阶段")
     args = parser.parse_args()
     try:
         res = run_pipeline(args.input, args.out, prefer=args.prefer, ext=args.ext,
@@ -476,7 +511,9 @@ def main() -> int:
                            render_all=args.render_all, render_dpi=args.render_dpi,
                            checklist=args.checklist, tex_dir=args.tex_dir, gold=args.gold,
                            numbers=args.numbers, number_allow=args.number_allow,
-                           convert_ppt=args.convert_ppt)
+                           convert_ppt=args.convert_ppt, materials=args.materials,
+                           structure=args.structure, blueprint=args.blueprint,
+                           subject=args.subject, crossmap=not args.no_crossmap)
     except Exception as exc:  # noqa: BLE001
         print(f"[ERROR] {exc}")
         return 2

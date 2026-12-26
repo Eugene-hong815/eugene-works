@@ -1,11 +1,11 @@
 ---
 name: exam-review-booklet
-description: 期末复习资料整理（学习闭环 + 15 套模板 / 14 种形态）：从课件、老师范围/串讲、往年真题、作业与笔记出发，先建学习蓝图（blueprint.tsv），再产出可打印 PDF 与 Anki 卡片——背诵速记、整体资料详解、每章一页精简册、考前冲刺册、错题回访册、闪卡、开卷速查、范围版、例题册、按题重答考场答案版，以及有答案/无答案习题双版本、含解析/纯题面预测双版本。全流程可机检：PPT 识别与原子化、旧版 .ppt 转换与一致性核对、源材料只读 SHA-256、块级聚合与覆盖闭环、数字溯源与允许表、答案规范机检、无答案版泄题与元数据检查、PDF 元数据/书签/低清图/贴边检查、统一 CLI（examctl doctor/init/status/lint/sync-blank/build-all/accept-all/audit/accept/blueprint/guide）、整项目审计与构建/验收新鲜度检查。当用户说“做期末复习资料/整理复习册/背诵版/速记版/整体资料详解/完整资料/十章合集/核心考点精简册/每章一页/考前速查/冲刺册/错题本/错题回访/闪卡/Anki/记忆卡/习题整理/有答案详解/无答案版/预测题/预测卷/题面版/开卷速查/范围版/例题册/重答/考场答案版/学习蓝图/一键验收/整项目审计/构建新鲜度/验收新鲜度/微调 skill”时使用。
-version: 1.2.0
+description: 期末复习资料整理（学习闭环 + 15 套模板 / 14 种形态）：从课件、老师范围/串讲、往年真题、作业与笔记出发，先建学习蓝图（blueprint.tsv），再产出可打印 PDF 与 Anki 卡片——背诵速记、整体资料详解、每章一页精简册、考前冲刺册、错题回访册、闪卡、开卷速查、范围版、例题册、按题重答考场答案版，以及有答案/无答案习题双版本、含解析/纯题面预测双版本。全流程可机检：PPT 识别与原子化、章节/板块原子化（资料→章→节→块→原子五层）、同科多资料对齐、横向/纵向对比块与对比矩阵、旧版 .ppt 转换与一致性核对、源材料只读 SHA-256、块级聚合与覆盖闭环、数字溯源与允许表、答案规范机检、无答案版泄题与元数据检查、PDF 元数据/书签/低清图/贴边检查、统一 CLI（examctl doctor/init/status/lint/sync-blank/build-all/accept-all/audit/accept/blueprint/crossmap/guide）、整项目审计与构建/验收新鲜度检查。当用户说“做期末复习资料/整理复习册/背诵版/速记版/整体资料详解/完整资料/十章合集/核心考点精简册/每章一页/考前速查/冲刺册/错题本/错题回访/闪卡/Anki/记忆卡/习题整理/有答案详解/无答案版/预测题/预测卷/题面版/开卷速查/范围版/例题册/重答/考场答案版/学习蓝图/一键验收/整项目审计/构建新鲜度/验收新鲜度/资料原子化/板块原子化/章节板块/跨资料对比/横向对比/纵向对比/对比块/对比矩阵/跨章对比/章内对比/微调 skill”时使用。
+version: 1.3.0
 agent_created: true
 ---
 
-# 期末复习资料整理（学习闭环版 v1.2.0）
+# 期末复习资料整理（学习闭环版 v1.3.0）
 
 > 公开脱敏版：不含个人姓名、学校、学号、邮箱、本机路径、系统用户名、个人课程档案与聊天记录；命令示例统一使用 `python` 与 `./workspace/` 占位。
 
@@ -16,7 +16,7 @@ agent_created: true
 1. `assets/profile.yaml`：当前生效的默认形态、页数、版式、题型、禁用词与交付路径。
 2. `references/08_微调与变更.md`：如何接收微调并回写配置。
 3. 当轮用户指令与原始材料：**用户当轮指令 > 本文件 > profile.yaml > references**。
-4. 按需读 `references/01` 至 `07`、`10`、`12` 至 `27`，不要一次全读完再动手；v1.0 先读 `24`（设计系统与学习闭环）、`25`（统一 CLI 与排错）、`26`（冲刺册/错题册/闪卡）；做整体详解/精简册/习题双版本/预测题双版本时读 `23`；有 PPT 课件或需要原子化时读 `15`，做块级聚合/渲染/覆盖闭环时读 `16`，跑一键流水线/金标校准时读 `17`，查数字来源/写允许表时读 `18`，处理旧版 `.ppt`/账本校验/版面提示时读 `19`，成稿后做一键验收/交付一致性核对时读 `20`，核旧版转换是否掉页/错页时读 `21`，要证明原始材料未被改动时读 `22`，调研依据读 `27`。
+4. 按需读 `references/01` 至 `07`、`10`、`12` 至 `28`，不要一次全读完再动手；v1.0 先读 `24`（设计系统与学习闭环）、`25`（统一 CLI 与排错）、`26`（冲刺册/错题册/闪卡）；做整体详解/精简册/习题双版本/预测题双版本时读 `23`；有 PPT 课件或需要原子化时读 `15`，做章节/板块原子化、同科多资料对齐与横纵对比时读 `28`，做块级聚合/渲染/覆盖闭环时读 `16`，跑一键流水线/金标校准时读 `17`，查数字来源/写允许表时读 `18`，处理旧版 `.ppt`/账本校验/版面提示时读 `19`，成稿后做一键验收/交付一致性核对时读 `20`，核旧版转换是否掉页/错页时读 `21`，要证明原始材料未被改动时读 `22`，调研依据读 `27`。
 5. 往届同类任务可先看 `references/07_长期偏好摘要.md` 与 `references/05_课程专项.md`。
 
 ## 唯一判据
@@ -122,7 +122,7 @@ agent_created: true
 ## v1.0 学习蓝图、统一入口与设计系统
 
 - **学习蓝图 `blueprint.tsv`**：课程唯一考点主数据，一知识点一行（`id chapter topic tier evidence exam_signal key_terms misconception outputs source_loc`）；`tier=must/understand/basic`，`evidence=Explicit/Observed/Inferred`，`outputs` 列出要覆盖的形态。`blueprint.py validate|outline|check` 校验并生成 `outline.md`；`accept.py` 自动核验本册 `key_terms` 命中。默认比例 5:3:2，禁止在 `exam_signal` 写必考/高频/押题。
-- **统一入口 `examctl.py`**：`doctor`（依赖/XeLaTeX/模板/配置）、`init`（单/多形态母项目 + 清单模板；重复运行合并新形态、保留已有子项目）、`status`（一屏进度，含构建/验收新鲜度）、`blueprint`、`lint`（扫描+答案规范+蓝图）、`build`/`accept`（转发原脚本）、`sync-blank`（同步答案版正文/题单到空版）、`build-all`/`accept-all`（多形态批处理）、`audit`（整项目审计：覆盖矩阵、新鲜度、成对同步）、`flashcards`、`guide`。日常优先走 `examctl`，旧命令仍可单用；完整用法见 `25_统一CLI与快速上手.md`。
+- **统一入口 `examctl.py`**：`doctor`（依赖/XeLaTeX/模板/配置）、`init`（单/多形态母项目 + 清单模板；重复运行合并新形态、保留已有子项目）、`status`（一屏进度，含构建/验收新鲜度）、`blueprint`、`lint`（扫描+答案规范+蓝图）、`build`/`accept`（转发原脚本）、`sync-blank`（同步答案版正文/题单到空版）、`build-all`/`accept-all`（多形态批处理）、`audit`（整项目审计：覆盖矩阵、新鲜度、成对同步）、`flashcards`、`crossmap`、`guide`。日常优先走 `examctl`，旧命令仍可单用；完整用法见 `25_统一CLI与快速上手.md`。
 - **答案规范机检 `answer_lint.py`**：解析 `\qitem` 与 `\ans`（兼容主题内嵌 `\qmeta`）；硬失败为编号/题干/答案缺失、单选多字母、选择答案非 A–E 开头、简答 >5 点、预测缺 `AI 自编预测题` 或含必考词；主观题缺 `参考答案`/`AI 自造答案`、选择题缺解析/理由给警告。`accept.py` 对习题/预测四形态自动运行。
 - **设计系统与无障碍**：`review-common.sty` 统一元数据（title/subject/keywords/lang=zh-CN）、语义色与组件（`keybox`/`contrastbox`/可选 `\rvcover`）；`verify_pdf.py --design` 检查元数据、多页册书签（≥5 页，除 cards/exam/scope）、低清图（<110dpi 警告）、贴边文字（<10pt 警告）。`brief` 的 `\bchapter` 自动写书签。
 - **三类新成品**：`sprint`（`review-sprint.tex`，`\sprinthead/\sblock/\sitem/\salert`）、`errors`（`review-errors.tex`，`\erritem…\erritemend`）、`flashcards`（`make_flashcards.py` 从 `cards.tsv` 生成 Anki TSV 与 `review-cards.tex` 可打印卡片）。详见 `26_冲刺册_错题册_闪卡.md`。
@@ -143,6 +143,16 @@ agent_created: true
 - **模板标题不自动编号**：`review-common.sty` 在 `\AtBeginDocument` 设 `secnumdepth=0`，所有模板默认不输出“1 一、单项选择题”“1 第3章”这类重复编号；章节标题按中文习惯手写“一、”“第 3 章”“作业一”，需要自动编号时在正文导言显式设置。已有项目随 `.sty` 同步生效。
 - **蓝图数据质量警告**：`key_terms` 出现过短词（≤1 字符）、同行重复词，或 `evidence=Explicit` 但 `source_loc` 为空时给警告，不阻断但须复核。
 - **验证基线**：`selftest.py` 29 组；真实 15 形态项目一次 `init → sync-blank → lint → build-all → accept-all → audit` 全通过（15/15 构建与验收），并做版面抽检。
+
+## v1.3 资料原子化、跨资料对齐与横纵对比
+
+- **五层定位**：学科 → 资料（`materials.tsv` 登记 `material_id/subject/match/title/role/priority/note`）→ 章节/节（`structure.tsv` 手工映射或按“第X章/专题/模块”“一、/1.1”自动推断）→ 块（`chapter_blocks.tsv`）→ 原子（`atom_places.tsv`）。`block_class=structure` 的封面/章节标题块不进入对比块和矩阵。
+- **维度与深度**：11 个维度（定义/特征/分类/条件/流程/公式/度量/案例/对比/总结/概念）与 1–7 级深度；只作候选分类，不代表材料编写顺序或必考程度。
+- **横向对比**：`跨资料`（同蓝图考点/同章名/重复块标题）、`章内板块`（同章同维度多节）、`跨章板块`（同资料同维度跨章）。
+- **纵向对比**：`章内递进`（按深度层序，`gap_hint` 标中间缺口层）、`跨章递进`（同术语/同名板块跨章复现）。
+- **产物与矩阵**：`compare_blocks.tsv`、`compare_items.tsv`（逐项定位原块）、`compare_matrix.tsv`（`topic_x_material`/无蓝图回退 `chapter_x_material`/`chapter_x_dimension`/`material_x_dimension`）、`compare_summary.json`、`compare_report.txt`。
+- **冲突候选**：只比较同单位数字差异（`conflict_flag=1`、`review=required`），必须回原页核对，不下“哪份正确”的结论；`matrix missing` 只表示规则未命中，不等于材料没有。
+- **流水线**：`pipeline.py` 默认在 `blockify` 后运行 `crossmap` 阶段（`--materials/--structure/--blueprint/--subject`；`--no-crossmap` 跳过）；`examctl crossmap` 可单跑；`selftest.py` 扩到 30 组。详见 `references/28_资料原子化与横纵对比.md`。
 
 ## 内容结构：先给章纲，再按形态成书
 
@@ -230,6 +240,7 @@ agent_created: true
 ```text
 doctor → init（单/多形态）→ 填 blueprint.tsv → blueprint validate/outline
   → 写各册 content.tex（+ questions.tsv / cards.tsv）
+  → （可选）examctl crossmap（章节/板块原子化 + 横纵对比块/矩阵）
   → examctl lint → examctl sync-blank（双版本）→ examctl build / build-all
   → 渲染目视 → examctl accept / accept-all → examctl status / audit
 ```
@@ -342,7 +353,8 @@ doctor → init（单/多形态）→ 填 blueprint.tsv → blueprint validate/o
 - `references/25_统一CLI与快速上手.md`：`examctl` 全部子命令、验收检查表、排错表、旧命令兼容。
 - `references/26_冲刺册_错题册_闪卡.md`：`sprint`/`errors`/`flashcards` 定位、模板语法、TSV 格式、Anki 导入、印刷验收。
 - `references/27_调研依据与参考文献.md`：检索练习/间隔/交错/示例/双编码证据、Anki 制卡原则、PDF 无障碍依据与使用边界。
+- `references/28_资料原子化与横纵对比.md`：五层结构、`materials.tsv`/`structure.tsv`、11 维/7 层、横向与纵向对比块、对比矩阵、复核顺序与边界。
 - `QUICKSTART.md`：5 分钟从环境检查到验收的快速上手。
-- `examples/示例片段.md`：术语、客观题、主观题、计算题样例；`examples/blueprint-sample.tsv`、`cards-sample.tsv`、`sprint-sample.tex`、`errors-sample.tex`。
-- `scripts/blueprint.py` / `answer_lint.py` / `make_flashcards.py` / `project_audit.py` / `examctl.py`：学习蓝图、答案规范机检、闪卡生成、整项目审计、统一入口。
+- `examples/示例片段.md`：术语、客观题、主观题、计算题样例；`examples/blueprint-sample.tsv`、`cards-sample.tsv`、`sprint-sample.tex`、`errors-sample.tex`、`materials-sample.tsv`、`structure-sample.tsv`。
+- `scripts/blueprint.py` / `answer_lint.py` / `make_flashcards.py` / `project_audit.py` / `crossmap.py` / `crossmap_core.py` / `examctl.py`：学习蓝图、答案规范机检、闪卡生成、整项目审计、资料原子化与横纵对比、统一入口。
 - `scripts/inventory.py` / `extract_text.py` / `slide_audit.py` / `ppt_convert.py` / `legacy_parity.py` / `atomize.py` / `blockify.py` / `render_slides.py` / `trace_coverage.py` / `pipeline.py` / `gold_eval.py` / `number_audit.py` / `build_pdf.py` / `verify_pdf.py` / `scan_text.py` / `check_coverage.py` / `accept.py` / `source_guard.py` / `selftest.py`：清点、提取、课件审计、旧版转换与一致性核对、原子化、块级聚合、待核页渲染、覆盖闭环、数值溯源、编译、机检、一键验收、源材料完整性核对与自检。
