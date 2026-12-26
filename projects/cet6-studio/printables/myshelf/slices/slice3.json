@@ -1,0 +1,1057 @@
+[
+ {
+  "index": 80,
+  "word": "implication",
+  "original": "Implication",
+  "pos": "n",
+  "band": "low",
+  "tier": "seen",
+  "tierLabel": "偶考",
+  "count": 4,
+  "sets": 4,
+  "level": "c4",
+  "ipa": {
+   "uk": "/ˌɪmplɪkˈeɪʃən/",
+   "us": "/ˌɪmpɫəˈkeɪʃən/"
+  },
+  "glossRaw": "含意；暗示；暗指；卷入；牵连",
+  "overlay": {
+   "gloss": "n. 含义；暗示；牵连",
+   "ex": "The note states its implication once.",
+   "excn": "这份说明点明了它的一处含义。"
+  },
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": {
+   "syn": [
+    "deduction"
+   ],
+   "drv": [
+    "imply"
+   ]
+  },
+  "inWordList": true
+ },
+ {
+  "index": 81,
+  "word": "handicap",
+  "original": "Handicap",
+  "pos": "v / n / vt",
+  "band": "mid",
+  "tier": null,
+  "tierLabel": "",
+  "count": 0,
+  "sets": 0,
+  "level": "c6",
+  "ipa": {
+   "uk": "/hˈændɪkˌæp/",
+   "us": "/ˈhændiˌkæp/"
+  },
+  "glossRaw": "妨碍；使不利；缺陷；障碍；不利条件",
+  "overlay": null,
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": {
+   "syn": [
+    "disable",
+    "invalid"
+   ],
+   "near": [
+    "hamper",
+    "hinder"
+   ]
+  },
+  "inWordList": true
+ },
+ {
+  "index": 82,
+  "word": "segregate",
+  "original": "Segregate",
+  "pos": "vt",
+  "band": "zero",
+  "tier": null,
+  "tierLabel": "",
+  "count": 0,
+  "sets": 0,
+  "level": "c6",
+  "ipa": {
+   "uk": "/sˈɛɡɹɪɡˌeɪt/",
+   "us": "/ˈsɛɡɹəˌɡeɪt/"
+  },
+  "glossRaw": "使隔离；使分开",
+  "overlay": null,
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": {
+   "drv": [
+    "segregation"
+   ]
+  },
+  "inWordList": true
+ },
+ {
+  "index": 83,
+  "word": "setback",
+  "original": "Setback",
+  "pos": "n",
+  "band": "mid",
+  "tier": "seen",
+  "tierLabel": "偶考",
+  "count": 5,
+  "sets": 2,
+  "level": "c6",
+  "ipa": {
+   "uk": "/sˈɛtbæk/",
+   "us": "/ˈsɛtˌbæk/"
+  },
+  "glossRaw": "挫折；倒退；失败",
+  "overlay": {
+   "gloss": "n. 挫折；倒退",
+   "ex": "The delay is a small setback.",
+   "excn": "这次延误只是个小挫折。"
+  },
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": {
+   "syn": [
+    "reverse"
+   ]
+  },
+  "inWordList": true
+ },
+ {
+  "index": 84,
+  "word": "sheer",
+  "original": "Sheer",
+  "pos": "adj / adv / vi",
+  "band": "mid",
+  "tier": null,
+  "tierLabel": "",
+  "count": 0,
+  "sets": 0,
+  "level": "c4",
+  "ipa": {
+   "uk": "/ʃˈiə/",
+   "us": "/ˈʃɪɹ/"
+  },
+  "glossRaw": "纯粹的；全然的；垂直地；陡峭地；急转向；偏离；完全的；十足的；陡峭的；垂直的；极薄的；透明的",
+  "overlay": null,
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": null,
+  "inWordList": true
+ },
+ {
+  "index": 85,
+  "word": "slack",
+  "original": "Slack",
+  "pos": "adj / vi / n",
+  "band": "mid",
+  "tier": "seen",
+  "tierLabel": "偶考",
+  "count": 4,
+  "sets": 3,
+  "level": "c6",
+  "ipa": {
+   "uk": "/slˈæk/",
+   "us": "/ˈsɫæk/"
+  },
+  "glossRaw": "疲软的；萧条的；懈怠的；懈怠；懒散；马虎的；清淡的；不活跃的；松的；松弛部分；宽松裤",
+  "overlay": null,
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": null,
+  "inWordList": true
+ },
+ {
+  "index": 86,
+  "word": "terrify",
+  "original": "Terrify",
+  "pos": "v / vt",
+  "band": "low",
+  "tier": "seen",
+  "tierLabel": "偶考",
+  "count": 1,
+  "sets": 1,
+  "level": "c6",
+  "ipa": {
+   "uk": "/tˈɛɹɪfˌaɪ/",
+   "us": "/ˈtɛɹəˌfaɪ/"
+  },
+  "glossRaw": "使恐怖；使惊吓；使害怕",
+  "overlay": null,
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": null,
+  "inWordList": true
+ },
+ {
+  "index": 87,
+  "word": "contest",
+  "original": "Contest",
+  "pos": "n / vt",
+  "band": "high",
+  "tier": "seen",
+  "tierLabel": "偶考",
+  "count": 2,
+  "sets": 1,
+  "level": "c4",
+  "ipa": {
+   "uk": "",
+   "us": "/ˈkɑntɛst/, /kənˈtɛst/"
+  },
+  "glossRaw": "竞赛；争夺；与…竞争；对…提出质疑；辩驳",
+  "overlay": {
+   "gloss": "n. 竞赛；争夺；v. 争辩",
+   "ex": "She won the essay contest in her second year.",
+   "excn": "她大二时赢得了作文比赛。"
+  },
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": {
+   "syn": [
+    "competition"
+   ]
+  },
+  "inWordList": true
+ },
+ {
+  "index": 88,
+  "word": "turnover",
+  "original": "Turnover",
+  "pos": "n",
+  "band": "low",
+  "tier": "seen",
+  "tierLabel": "偶考",
+  "count": 3,
+  "sets": 3,
+  "level": "c6",
+  "ipa": {
+   "uk": "/tˈɜːnəʊvɐ/",
+   "us": "/ˈtɝˌnoʊvɝ/"
+  },
+  "glossRaw": "营业额；成交量；人员调整；人员更替率",
+  "overlay": null,
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": {
+   "near": [
+    "overturn"
+   ]
+  },
+  "inWordList": true
+ },
+ {
+  "index": 89,
+  "word": "chamber",
+  "original": "Chamber",
+  "pos": "",
+  "band": "",
+  "tier": null,
+  "tierLabel": "",
+  "count": 0,
+  "sets": 0,
+  "level": "",
+  "ipa": {
+   "uk": "/tʃˈeɪmbɐ/",
+   "us": "/ˈtʃeɪmbɝ/"
+  },
+  "glossRaw": "",
+  "overlay": null,
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": null,
+  "inWordList": false
+ },
+ {
+  "index": 90,
+  "word": "transcend",
+  "original": "Transcend",
+  "pos": "v / vt",
+  "band": "low",
+  "tier": "seen",
+  "tierLabel": "偶考",
+  "count": 6,
+  "sets": 4,
+  "level": "c6",
+  "ipa": {
+   "uk": "/tɹænsˈɛnd/",
+   "us": "/tɹænˈsɛnd/"
+  },
+  "glossRaw": "超越；超出；超越范围",
+  "overlay": null,
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": {
+   "syn": [
+    "exceed",
+    "surpass"
+   ]
+  },
+  "inWordList": true
+ },
+ {
+  "index": 91,
+  "word": "cricket",
+  "original": "Cricket",
+  "pos": "",
+  "band": "",
+  "tier": null,
+  "tierLabel": "",
+  "count": 0,
+  "sets": 0,
+  "level": "",
+  "ipa": {
+   "uk": "/kɹˈɪkɪt/",
+   "us": "/ˈkɹɪkət/, /ˈkɹɪkɪt/"
+  },
+  "glossRaw": "",
+  "overlay": null,
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": null,
+  "inWordList": false
+ },
+ {
+  "index": 92,
+  "word": "cable",
+  "original": "Cable",
+  "pos": "n / vt",
+  "band": "high",
+  "tier": null,
+  "tierLabel": "",
+  "count": 0,
+  "sets": 0,
+  "level": "c4",
+  "ipa": {
+   "uk": "/kˈeɪbəl/",
+   "us": "/ˈkeɪbəɫ/"
+  },
+  "glossRaw": "电缆；电报；给… 发电报；用电报传送",
+  "overlay": {
+   "gloss": "n. 电缆；缆索；电报；vt. 发电报",
+   "ex": "An undersea cable carries most of the traffic.",
+   "excn": "海底电缆承担了大部分传输量。"
+  },
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": {
+   "near": [
+    "line"
+   ]
+  },
+  "inWordList": true
+ },
+ {
+  "index": 93,
+  "word": "belly",
+  "original": "Belly",
+  "pos": "n",
+  "band": "high",
+  "tier": "seen",
+  "tierLabel": "偶考",
+  "count": 6,
+  "sets": 1,
+  "level": "c6",
+  "ipa": {
+   "uk": "/bˈɛli/",
+   "us": "/ˈbɛɫi/"
+  },
+  "glossRaw": "肚子；腹部",
+  "overlay": {
+   "gloss": "n. 肚子，腹部",
+   "ex": "The baby's belly grows fast in the first year.",
+   "excn": "婴儿的肚子第一年长得很快。"
+  },
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": null,
+  "inWordList": true
+ },
+ {
+  "index": 94,
+  "word": "plague",
+  "original": "Plague",
+  "pos": "n / vt",
+  "band": "mid",
+  "tier": null,
+  "tierLabel": "",
+  "count": 0,
+  "sets": 0,
+  "level": "c4",
+  "ipa": {
+   "uk": "/plˈeɪɡ/",
+   "us": "/ˈpɫeɪɡ/"
+  },
+  "glossRaw": "瘟疫；鼠疫（尤指腺鼠疫）；鼠疫；灾难；祸患；使痛苦；给…造成困难",
+  "overlay": null,
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": {
+   "syn": [
+    "pest"
+   ]
+  },
+  "inWordList": true
+ },
+ {
+  "index": 95,
+  "word": "plausible",
+  "original": "Plausible",
+  "pos": "adj",
+  "band": "mid",
+  "tier": "seen",
+  "tierLabel": "偶考",
+  "count": 1,
+  "sets": 1,
+  "level": "c6",
+  "ipa": {
+   "uk": "/plˈɔːzəbəl/",
+   "us": "/ˈpɫɔzəbəɫ/"
+  },
+  "glossRaw": "似有道理的；似乎正确的；貌似可信的",
+  "overlay": null,
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": null,
+  "inWordList": true
+ },
+ {
+  "index": 96,
+  "word": "conserve",
+  "original": "Conserve",
+  "pos": "v / vt",
+  "band": "low",
+  "tier": "seen",
+  "tierLabel": "偶考",
+  "count": 2,
+  "sets": 1,
+  "level": "c6",
+  "ipa": {
+   "uk": "",
+   "us": "/kənˈsɝv/"
+  },
+  "glossRaw": "保留；保护；保藏；保存",
+  "overlay": null,
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": {
+   "near": [
+    "maintain",
+    "preserve"
+   ],
+   "drv": [
+    "conservation"
+   ]
+  },
+  "inWordList": true
+ },
+ {
+  "index": 97,
+  "word": "prescription",
+  "original": "Prescription",
+  "pos": "n",
+  "band": "mid",
+  "tier": "seen",
+  "tierLabel": "偶考",
+  "count": 1,
+  "sets": 1,
+  "level": "c4",
+  "ipa": {
+   "uk": "/pɹɪskɹˈɪpʃən/",
+   "us": "/pɹəsˈkɹɪpʃən/"
+  },
+  "glossRaw": "药方；处方；处方药；开处方；开药方",
+  "overlay": null,
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": {
+   "drv": [
+    "prescribe"
+   ]
+  },
+  "inWordList": true
+ },
+ {
+  "index": 98,
+  "word": "appliance",
+  "original": "Appliance",
+  "pos": "n",
+  "band": "low",
+  "tier": "seen",
+  "tierLabel": "偶考",
+  "count": 1,
+  "sets": 1,
+  "level": "c4",
+  "ipa": {
+   "uk": "/ɐplˈaɪəns/",
+   "us": "/əˈpɫaɪəns/"
+  },
+  "glossRaw": "用具；器具；器械",
+  "overlay": null,
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": {
+   "syn": [
+    "convenience"
+   ]
+  },
+  "inWordList": true
+ },
+ {
+  "index": 99,
+  "word": "assure",
+  "original": "Assure",
+  "pos": "vt",
+  "band": "high",
+  "tier": null,
+  "tierLabel": "",
+  "count": 0,
+  "sets": 0,
+  "level": "c4",
+  "ipa": {
+   "uk": "/əʃjˈɔː/",
+   "us": "/əˈʃʊɹ/"
+  },
+  "glossRaw": "使确信；确保；向…保证",
+  "overlay": {
+   "gloss": "v. 向……保证；使确信",
+   "ex": "I assure you the file is already backed up.",
+   "excn": "我保证这个文件已经备份了。"
+  },
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": {
+   "syn": [
+    "guarantee"
+   ],
+   "near": [
+    "check",
+    "reassure",
+    "ascertain"
+   ],
+   "drv": [
+    "assurance"
+   ]
+  },
+  "inWordList": true
+ },
+ {
+  "index": 100,
+  "word": "spoil",
+  "original": "Spoil",
+  "pos": "v / vi / vt / n",
+  "band": "high",
+  "tier": "seen",
+  "tierLabel": "偶考",
+  "count": 5,
+  "sets": 5,
+  "level": "c4",
+  "ipa": {
+   "uk": "/spˈɔɪl/",
+   "us": "/ˈspɔɪɫ/"
+  },
+  "glossRaw": "溺爱；变质；损坏；糟蹋；宠坏；战利品；掠夺物",
+  "overlay": {
+   "gloss": "v. 损坏；宠坏；变质",
+   "ex": "Too many notes spoil the draft.",
+   "excn": "注释太多反而毁了这篇稿子。"
+  },
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": {
+   "near": [
+    "baby",
+    "cross",
+    "rape",
+    "corrupt"
+   ]
+  },
+  "inWordList": true
+ },
+ {
+  "index": 101,
+  "word": "heel",
+  "original": "Heel",
+  "pos": "n",
+  "band": "mid",
+  "tier": null,
+  "tierLabel": "",
+  "count": 0,
+  "sets": 0,
+  "level": "c4",
+  "ipa": {
+   "uk": "/hˈiːl/",
+   "us": "/ˈhiɫ/"
+  },
+  "glossRaw": "脚后跟；后跟",
+  "overlay": null,
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": {
+   "near": [
+    "hound"
+   ]
+  },
+  "inWordList": true
+ },
+ {
+  "index": 102,
+  "word": "ferry",
+  "original": "Ferry",
+  "pos": "n / v / vt",
+  "band": "mid",
+  "tier": null,
+  "tierLabel": "",
+  "count": 0,
+  "sets": 0,
+  "level": "c6",
+  "ipa": {
+   "uk": "/fˈɛɹi/",
+   "us": "/ˈfɛɹi/"
+  },
+  "glossRaw": "渡船；运送；渡运",
+  "overlay": null,
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": null,
+  "inWordList": true
+ },
+ {
+  "index": 103,
+  "word": "extensive",
+  "original": "Extensive",
+  "pos": "adj",
+  "band": "mid",
+  "tier": "seen",
+  "tierLabel": "偶考",
+  "count": 1,
+  "sets": 1,
+  "level": "c4",
+  "ipa": {
+   "uk": "/ɛkstˈɛnsɪv/",
+   "us": "/ɪkˈstɛnsɪv/"
+  },
+  "glossRaw": "广阔的；广泛的",
+  "overlay": null,
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": {
+   "ant": [
+    "intensive"
+   ]
+  },
+  "inWordList": true
+ },
+ {
+  "index": 104,
+  "word": "exceed",
+  "original": "Exceed",
+  "pos": "v / vt",
+  "band": "low",
+  "tier": "seen",
+  "tierLabel": "偶考",
+  "count": 4,
+  "sets": 3,
+  "level": "c4",
+  "ipa": {
+   "uk": "/ɛksˈiːd/",
+   "us": "/ɪkˈsid/"
+  },
+  "glossRaw": "超过；胜过；超出",
+  "overlay": null,
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": {
+   "syn": [
+    "surpass",
+    "transcend"
+   ],
+   "near": [
+    "outperform"
+   ]
+  },
+  "inWordList": true
+ },
+ {
+  "index": 105,
+  "word": "venture",
+  "original": "Venture",
+  "pos": "vi / n / vt",
+  "band": "mid",
+  "tier": "seen",
+  "tierLabel": "偶考",
+  "count": 4,
+  "sets": 3,
+  "level": "c4",
+  "ipa": {
+   "uk": "/vˈɛntʃɐ/",
+   "us": "/ˈvɛntʃɝ/"
+  },
+  "glossRaw": "冒险；大胆行事；风险投资；风险项目；拿…冒险；敢于",
+  "overlay": null,
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": {
+   "syn": [
+    "embark"
+   ],
+   "near": [
+    "adventure",
+    "hazard",
+    "jeopardize"
+   ]
+  },
+  "inWordList": true
+ },
+ {
+  "index": 106,
+  "word": "speculate",
+  "original": "Speculate",
+  "pos": "v",
+  "band": "low",
+  "tier": null,
+  "tierLabel": "",
+  "count": 0,
+  "sets": 0,
+  "level": "c4",
+  "ipa": {
+   "uk": "/spˈɛkjʊlˌeɪt/",
+   "us": "/ˈspɛkjəˌɫeɪt/"
+  },
+  "glossRaw": "猜测；推测；投机；推断；做投机买卖",
+  "overlay": null,
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": null,
+  "inWordList": true
+ },
+ {
+  "index": 107,
+  "word": "threshold",
+  "original": "Threshold",
+  "pos": "n",
+  "band": "mid",
+  "tier": "seen",
+  "tierLabel": "偶考",
+  "count": 3,
+  "sets": 3,
+  "level": "c6",
+  "ipa": {
+   "uk": "/θɹˈɛʃəʊld/",
+   "us": "/ˈθɹɛˌʃoʊɫd/"
+  },
+  "glossRaw": "门槛；入门；开端；门口；起始点",
+  "overlay": null,
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": {
+   "near": [
+    "brink",
+    "verge"
+   ]
+  },
+  "inWordList": true
+ },
+ {
+  "index": 108,
+  "word": "dominant",
+  "original": "Dominant",
+  "pos": "adj / n",
+  "band": "mid",
+  "tier": "seen",
+  "tierLabel": "偶考",
+  "count": 4,
+  "sets": 3,
+  "level": "c4",
+  "ipa": {
+   "uk": "/dˈɒmɪnənt/",
+   "us": "/ˈdɑmənənt/"
+  },
+  "glossRaw": "统治的；主因；占优势的；支配的；居高临下的；高耸的",
+  "overlay": null,
+  "adv": null,
+  "customMeta": {
+   "ipa": "/ˈdɒmɪnənt/",
+   "example": "The dominant party controlled the government."
+  },
+  "siteRelations": {
+   "drv": [
+    "dominate"
+   ],
+   "ant": [
+    "subordinate"
+   ]
+  },
+  "inWordList": true
+ },
+ {
+  "index": 109,
+  "word": "dictate",
+  "original": "Dictate",
+  "pos": "v / n",
+  "band": "mid",
+  "tier": "seen",
+  "tierLabel": "偶考",
+  "count": 1,
+  "sets": 1,
+  "level": "c4",
+  "ipa": {
+   "uk": "",
+   "us": "/ˈdɪkˌteɪt/, /dɪkˈteɪt/"
+  },
+  "glossRaw": "['dIkteIt]；口授；命令；规定；要求",
+  "overlay": null,
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": {
+   "syn": [
+    "prescribe"
+   ],
+   "drv": [
+    "dictator"
+   ]
+  },
+  "inWordList": true
+ },
+ {
+  "index": 110,
+  "word": "span",
+  "original": "Span",
+  "pos": "n / vt",
+  "band": "mid",
+  "tier": "seen",
+  "tierLabel": "偶考",
+  "count": 1,
+  "sets": 1,
+  "level": "c4",
+  "ipa": {
+   "uk": "/spˈæn/",
+   "us": "/ˈspæn/"
+  },
+  "glossRaw": "（桥墩间的）墩距；跨距；一段时间；持续；贯穿；包括；横跨；跨越",
+  "overlay": null,
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": {
+   "near": [
+    "bridge"
+   ]
+  },
+  "inWordList": true
+ },
+ {
+  "index": 111,
+  "word": "aggregate",
+  "original": "Aggregate",
+  "pos": "adj / n / vt",
+  "band": "low",
+  "tier": "seen",
+  "tierLabel": "偶考",
+  "count": 3,
+  "sets": 2,
+  "level": "c6",
+  "ipa": {
+   "uk": "",
+   "us": "/ˈæɡɹəɡeɪt/, /ˈæɡɹəɡət/, /ˈæɡɹəɡɪt/"
+  },
+  "glossRaw": "总计的；合计的；总数；合计；总计达；使聚集；使积聚",
+  "overlay": null,
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": null,
+  "inWordList": true
+ },
+ {
+  "index": 112,
+  "word": "sneak",
+  "original": "Sneak",
+  "pos": "v / vi / vt",
+  "band": "high",
+  "tier": "seen",
+  "tierLabel": "偶考",
+  "count": 1,
+  "sets": 1,
+  "level": "c6",
+  "ipa": {
+   "uk": "/snˈiːk/",
+   "us": "/ˈsnik/"
+  },
+  "glossRaw": "溜走；偷偷地走；偷偷地做",
+  "overlay": {
+   "gloss": "v. 偷偷地走；溜；偷偷地做",
+   "ex": "He sneaked out during the break.",
+   "excn": "休息时他偷偷溜了出去。"
+  },
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": null,
+  "inWordList": true
+ },
+ {
+  "index": 113,
+  "word": "formal",
+  "original": "Formal",
+  "pos": "adj",
+  "band": "mid",
+  "tier": "seen",
+  "tierLabel": "偶考",
+  "count": 3,
+  "sets": 2,
+  "level": "c4",
+  "ipa": {
+   "uk": "/fˈɔːməl/",
+   "us": "/ˈfɔɹməɫ/"
+  },
+  "glossRaw": "正规的；庄重的；正式的；礼仪上的",
+  "overlay": null,
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": null,
+  "inWordList": true
+ },
+ {
+  "index": 114,
+  "word": "hygiene",
+  "original": "Hygiene",
+  "pos": "",
+  "band": "",
+  "tier": null,
+  "tierLabel": "",
+  "count": 0,
+  "sets": 0,
+  "level": "",
+  "ipa": {
+   "uk": "/hˈaɪdʒiːn/",
+   "us": "/ˈhaɪˌdʒin/"
+  },
+  "glossRaw": "",
+  "overlay": null,
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": null,
+  "inWordList": false
+ },
+ {
+  "index": 115,
+  "word": "tragic",
+  "original": "Tragic",
+  "pos": "adj",
+  "band": "high",
+  "tier": "seen",
+  "tierLabel": "偶考",
+  "count": 3,
+  "sets": 2,
+  "level": "c6",
+  "ipa": {
+   "uk": "/tɹˈædʒɪk/",
+   "us": "/ˈtɹædʒɪk/"
+  },
+  "glossRaw": "悲惨的；悲剧的；可悲的",
+  "overlay": {
+   "gloss": "adj. 悲惨的；悲剧的",
+   "ex": "The loss was tragic but not useless.",
+   "excn": "这次损失令人悲痛，但并非毫无意义。"
+  },
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": {
+   "drv": [
+    "tragedy"
+   ]
+  },
+  "inWordList": true
+ },
+ {
+  "index": 116,
+  "word": "vaccine",
+  "original": "Vaccine",
+  "pos": "",
+  "band": "",
+  "tier": null,
+  "tierLabel": "",
+  "count": 0,
+  "sets": 0,
+  "level": "",
+  "ipa": {
+   "uk": "/væksˈiːn/",
+   "us": "/ˌvækˈsin/"
+  },
+  "glossRaw": "",
+  "overlay": null,
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": null,
+  "inWordList": false
+ },
+ {
+  "index": 117,
+  "word": "glamour",
+  "original": "Glamour",
+  "pos": "",
+  "band": "",
+  "tier": null,
+  "tierLabel": "",
+  "count": 0,
+  "sets": 0,
+  "level": "",
+  "ipa": {
+   "uk": "/ɡlˈæmɐ/",
+   "us": "/ˈɡɫæmɝ/"
+  },
+  "glossRaw": "",
+  "overlay": null,
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": null,
+  "inWordList": false
+ },
+ {
+  "index": 118,
+  "word": "imperial",
+  "original": "Imperial",
+  "pos": "adj",
+  "band": "high",
+  "tier": "seen",
+  "tierLabel": "偶考",
+  "count": 2,
+  "sets": 1,
+  "level": "c6",
+  "ipa": {
+   "uk": "/ɪmpˈiəɹɪəl/",
+   "us": "/ˌɪmˈpɪɹiəɫ/"
+  },
+  "glossRaw": "帝国的；帝王的；英制的",
+  "overlay": {
+   "gloss": "adj. 帝国的；帝王的；英制的",
+   "ex": "The old maps use imperial units.",
+   "excn": "这些旧地图用的是英制单位。"
+  },
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": null,
+  "inWordList": true
+ },
+ {
+  "index": 119,
+  "word": "hectic",
+  "original": "Hectic",
+  "pos": "",
+  "band": "",
+  "tier": null,
+  "tierLabel": "",
+  "count": 0,
+  "sets": 0,
+  "level": "",
+  "ipa": {
+   "uk": "/hˈɛktɪk/",
+   "us": "/ˈhɛktɪk/"
+  },
+  "glossRaw": "",
+  "overlay": null,
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": null,
+  "inWordList": false
+ }
+]

@@ -1,0 +1,185 @@
+# exam-review-booklet v1.2.0
+
+一个面向大学期末复习的 Agent Skill：把课件、老师范围/串讲、往年真题、作业与笔记，整理成可打印、可自测、可回访、可机检的一整套复习资料。
+
+它不是“总结一下课件”的提示词，而是一条可复现的成书流水线：先建考点蓝图，再按形态写作，经过答案规范检查、无答案版泄题检查、PDF 版式与元数据检查，最后做交付一致性验收与整项目新鲜度审计。
+
+## 核心能力
+
+- **15 套模板 / 14 种形态**：覆盖从长期复习到考前最后一晚、从背诵到刷题到错题回访的完整闭环。
+- **学习蓝图**：`blueprint.tsv` 是课程唯一考点主数据（章节、三档、证据、关键词、易混点、目标形态、来源）；跨册核对覆盖缺口，避免“每本各写各的”。
+- **统一 CLI**：`examctl.py` 把初始化、体检、蓝图、检查、双版本同步、构建、验收、整项目审计、闪卡与进度面板收进一个入口；多形态项目支持 `sync-blank` / `build-all` / `accept-all` / `audit`。
+- **整项目审计**：`examctl audit` 给出每个形态的状态矩阵、蓝图覆盖、构建与验收是否对应当前源稿（`source_fingerprint`）、双版本是否同步、PDF 存在与 sha256、人工验收缺口；`status` 也显示构建/验收新鲜度。
+- **答案规范机检**：`answer_lint.py` 检查题号/题干/答案、选择题字母、简答分点上限、预测题 AI 标注与答案标签；选择题缺解析、主观题缺标签给警告。
+- **无答案版闸门**：`review-qa.sty` 用 `\ans` / `\answeronly` / `\qaheadvar` / `\qanotevar` 从同一份正文生成有答案/无答案双版本；`verify_pdf --blank` 检查正文、元数据与书签，发现答案/解析/遮住答案/对照解析等词直接判失败。
+- **PDF 设计基线**：统一语义色与组件、PDF 标题/主题/关键词/语言、多页册书签、低清图与贴边文字检查；章节标题默认不自动编号，避免与“一、”“第 3 章”“作业一”等手写编号重复。
+- **材料与数字可追溯**：PPTX/PDF 识别与原子化、块级聚合、高风险页渲染、旧版 `.ppt` 只读转换与一致性核对、源材料 SHA-256 只读完整性、成稿数字回源与允许表。
+- **交付可验收**：`build_pdf.py` 两遍 XeLaTeX + 日志门禁；`accept.py` 汇总扫描、蓝图、答案规范、覆盖账本、PDF、数值与 delivery 一致性；`selftest.py` 29 组工具自检。
+
+## v1.2 更新
+
+1. **整项目审计**：新增 `scripts/project_audit.py` 与 `examctl audit`；`acceptance.json` 写入当前 `source_fingerprint`，审计可区分“已验收/待验收/待构建/待写”与构建、验收过期。
+2. **可重复初始化**：多形态项目再次 `init` 增补形态时合并 `modes`，保留原课程、日期与已有子项目元数据；单形态根目录拒绝直接改多形态或切模板，防止覆盖现有正文。
+3. **构建脚手架修复**：`.sty` 同步按内容字节比较（不再依赖 mtime）；支持 `XELATEX` 环境变量；构建失败时提示旧交付文件仍存在但已失效；去掉用户目录硬编码路径。
+4. **模板标题不自动编号**：`review-common.sty` 在 `\AtBeginDocument` 设 `secnumdepth=0`，全套模板默认不输出“1 一、单项选择题”“1 第3章”；章节标题按中文习惯手写，已有项目随 `.sty` 同步生效。
+5. **数据质量与状态**：蓝图对过短/同行重复关键词、`Explicit` 缺 `source_loc` 给警告；`status` 标注交付“源稿=当前/已过期”与验收“当前/已过期/旧版”。
+
+## 快速开始
+
+```bash
+# 1. 环境检查（Python ≥3.10、PyMuPDF、PyYAML、NumPy、XeLaTeX）
+python scripts/examctl.py doctor
+
+# 2. 初始化多形态项目（也可只做单册）
+python scripts/examctl.py init \
+  --dir "./workspace/demo-review" \
+  --course "示例课程" \
+  --modes closed,brief,recite,sprint,exercises,exercises-blank,errors,flashcards
+
+# 3. 填 blueprint.tsv 并校验、生成复习路线
+python scripts/examctl.py blueprint validate --file "./workspace/demo-review/blueprint.tsv"
+python scripts/examctl.py blueprint outline \
+  --file "./workspace/demo-review/blueprint.tsv" \
+  --course "示例课程" --out "./workspace/demo-review/outline.md"
+
+# 4. 在各形态 source/content.tex 写正文后：检查 → 同步双版本 → 批量构建 → 批量验收 → 审计
+python scripts/examctl.py lint --dir "./workspace/demo-review"
+python scripts/examctl.py sync-blank --dir "./workspace/demo-review"
+python scripts/examctl.py build-all --dir "./workspace/demo-review"
+python scripts/examctl.py accept-all --dir "./workspace/demo-review"
+python scripts/examctl.py audit --dir "./workspace/demo-review"
+
+# 5. 查看整套进度（含构建/验收新鲜度）
+python scripts/examctl.py status --dir "./workspace/demo-review"
+```
+
+更完整的 5 分钟流程见 [QUICKSTART.md](QUICKSTART.md)，全部命令与排错见 `references/25_统一CLI与快速上手.md`。
+
+## 形态矩阵
+
+| 形态 | 用途 | 参考页数 | 核心要求 |
+|---|---|---|---|
+| `recite` | 合书背诵主本 | 10–15 | 数字表、必背条目、公式卡、对比表、默写清单 |
+| `closed` | 全 PPT 整体资料详解 | 60–100 | 总目录/关键词索引/判断顺序；章末 3–5 行核心辨析 + 判断顺序 |
+| `brief` | 每章一页核心考点精简册 | 4–12 | 每章 1 页、8–14 条、末尾一句总纲；无例题 |
+| `sprint` | 考前速查冲刺册 | 1–4 | 只留公式、数字、判断顺序、易错点 |
+| `open` / `open-loose` | 开卷速查（双栏省页 / 单栏宽松） | 30–40 / 不限 | 关键词索引、公式总表、步骤卡、可直接落笔 |
+| `examples` | 计算/案例训练 | 20–30 | 方法 → 步骤 → 解答 → 提醒 |
+| `scope` | 老师范围原文黑白卷面 | 8–15 | 题目 + `答：`；仅黑/灰/白 |
+| `exam` | 现成试卷按题重答 | 3–6（100 分卷约 4） | 卷面无封面/目录/来源/提示框；最多 1 图 |
+| `exercises` | 习题整理·答案详解版 | 30–60 | 原题、答案速查、答案与解析、易错/回查 |
+| `exercises-blank` | 习题整理·无答案版 | 15–30 | 同题同序 + 作答虚线；PDF 无答案泄漏 |
+| `predict` | 预测练习·含答案解析 | 8–16 | 命题蓝图、AI 自编预测题、答案速查、解析 |
+| `predict-blank` | 预测练习·题面版 | 4–10 | 同套题面；无答案/解析/速查泄漏 |
+| `errors` | 错题回访册 | 4–30 | 题干、错答、正解、错因、1/3/7/14 天回访 |
+| `flashcards` | 闪卡（Anki TSV + 可打印卡片） | 打印 2–16；Anki 不限 | 一卡一问；`cards.tsv` → `flashcards_anki.tsv` + `review-cards.tex` |
+
+默认：用户只说“复习/背诵”时先做 `recite`。完整路由见 [SKILL.md](SKILL.md) 与 `references/24_学习闭环与设计系统.md`。
+
+## 学习闭环
+
+```text
+closed / brief → recite → exercises-blank / predict-blank → errors（1/3/7/14 天 + 考前）→ flashcards → sprint
+```
+
+- 蓝图负责“考什么、考到什么程度、去哪本册子”；覆盖检查按 `outputs` 核对。
+- 自测用无答案版；错题进回访册；碎片时间用闪卡；考前只翻冲刺册。
+- 目标不是把所有资料堆进一本，而是让每一页都有明确用途。
+
+## 质量门与边界
+
+**五层门禁**
+
+1. **编译门**：0 错误、0 缺字、0 超 5pt 溢出、0 未解析引用、字体全嵌入、A4。
+2. **内容门**：`scan_text`（禁用词/直引号/长破折号/硬编码页面）、`number_audit`（数字回源）、`blueprint`（考点覆盖）、`answer_lint`（答案规范）。
+3. **双版本门**：`verify_pdf --blank`（正文 + 元数据 + 书签）、`check_coverage`（题面/答案关键词、状态）。
+4. **设计门**：PDF 元数据（title/subject/keywords/lang）、多页册书签、低清图、贴边文字；页数预算与版面提示。
+5. **交付与新鲜度门**：`accept.py` 汇总已运行项；PDF sha256、`source_fingerprint`、页数、机检记录与 `delivery.json` 一致；`audit` 检查验收记录与交付构建是否仍对应当前源稿、双版本是否同步。
+
+**明确边界**
+
+- 机检只证明结构、格式、回源与声明覆盖，不证明内容、答案与推导本身正确。
+- 蓝图关键词是低召回基线；表述不同不命中时应改关键词或补正文，不把 `status` 改成 done 绕过。
+- `answer_lint` 的题型分类和答案规范检查是启发式；主观题与解析仍需人工/独立复核。
+- 当前 PDF 管线不生成 Tagged PDF；已覆盖标题、语言、书签、低清图与贴边检查，完整无障碍仍需人工核验阅读顺序与替代文本。
+- 机检 PASS 不等于已逐页校对；目视与陌生人测试状态如实写入 `delivery.json`，`audit` 会将未做人工验收列为 warning。
+
+## 安装
+
+把整个 `exam-review-booklet/` 目录复制到客户端技能目录，例如：
+
+```bash
+cp -r exam-review-booklet ~/.agents/skills/
+# 或
+cp -r exam-review-booklet ~/.qoder-cn/skills/
+```
+
+Windows 可使用 `%USERPROFILE%\.agents\skills\exam-review-booklet\`。刷新技能列表后可直接说：
+
+- “整理期末复习资料，先建学习蓝图，再做背诵速记和冲刺册”
+- “把这套习题做成有答案/无答案双版本，并跑答案规范检查与整项目审计”
+- “把课件里的常考边界做成 Anki 闪卡和可打印卡片”
+- “只读题目重做这份试卷，做成 4 页考场版”
+
+## 模板与脚本
+
+**模板**（`assets/templates/`）
+
+| 文件 | 作用 |
+|---|---|
+| `review-common.sty` | 设计系统：语义色、组件、元数据、可选 `\rvcover`；默认 `secnumdepth=0` |
+| `review-recite.tex` | 背诵速记版 |
+| `review-closed.tex` | 整体资料详解 |
+| `review-brief.tex` | 每章一页精简册 |
+| `review-sprint.tex` | 考前速查冲刺册 |
+| `review-errors.tex` | 错题回访册 |
+| `review-cards.tex` | 闪卡打印版 |
+| `review-qa.sty` | 习题/预测双版本宏（`\ans` / `\answeronly` / `\qaheadvar` / `\qanotevar`） |
+| `review-exercises.tex` / `review-exercises-blank.tex` | 习题：答案详解版 / 无答案版 |
+| `review-predict.tex` / `review-predict-blank.tex` | 预测：含答案与解析 / 题面版 |
+| `review-open.tex` / `review-open-loose.tex` | 开卷速查：双栏 / 单栏宽松 |
+| `review-scope.tex` | 范围版（黑白卷面） |
+| `review-examples.tex` | 例题册 |
+| `review-exam.tex` | 考场答案版 |
+
+**核心脚本**（`scripts/`）
+
+| 文件 | 作用 |
+|---|---|
+| `examctl.py` | 统一入口：doctor/init/status/lint/sync-blank/build-all/accept-all/audit/blueprint/build/accept/flashcards/guide |
+| `blueprint.py` | 学习蓝图校验（含关键词质量警告）、路线 Markdown、成稿关键词覆盖 |
+| `answer_lint.py` | 答案规范机检（结构/题型/点数/标签/预测标注） |
+| `make_flashcards.py` | `cards.tsv` → Anki TSV + 可打印卡片 LaTeX |
+| `project_audit.py` | 整项目审计：状态矩阵、蓝图覆盖、构建/验收新鲜度、双版本同步 |
+| `build_pdf.py` | 模板脚手架 + 两遍 XeLaTeX + 日志门禁 + 设计/答案泄漏机检 + 交付 |
+| `verify_pdf.py` | PDF 机检：A4/字体/溢出/孤立标题/墨量/黑白/`--blank`/`--design` |
+| `accept.py` | 一键验收：扫描 + 答案规范 + 蓝图 + 覆盖 + PDF + 交付 + 数值溯源；写 `acceptance.json`（含源稿指纹） |
+| `scan_text.py` | 正文扫描：禁用词/直引号/长破折号/硬编码页/考场禁忌 |
+| `check_coverage.py` | 范围/考场/习题预测清单覆盖 |
+| `number_audit.py` | 数字回源与允许表 |
+| `selftest.py` | 29 组工具自检（改脚本后先跑） |
+
+清点、提取、课件审计、旧版 `.ppt` 转换、块级聚合、待核页渲染、覆盖闭环、流水线、金标校准与源材料只读核对等脚本见 `references/15`–`22`。
+
+## 文档索引
+
+- `references/01`–`07`：材料、版式、题型、语言、课程专项、验收、长期偏好
+- `references/08`–`09`：微调规则与变更记录
+- `references/10`–`13`：外部机制调研与融合对照
+- `references/14`–`22`：题型特化、PPT 识别、块级聚合、流水线、数字溯源、旧版转换、一键验收、源材料只读
+- `references/23`–`27`：整体详解/精简/习题/预测、学习闭环与设计系统、统一 CLI、冲刺/错题/闪卡、调研依据
+
+## 环境与依赖
+
+- Python ≥3.10；`PyMuPDF`、`PyYAML`、`NumPy` 为必需；`Pillow`、`python-pptx` 建议安装。
+- XeLaTeX（MiKTeX 或 TeX Live）与 Noto CJK 字体；找不到时可用 `XELATEX` 环境变量指定路径。
+- LibreOffice 仅在旧版 `.ppt` 转换或高风险页渲染时需要。
+- 运行 `python scripts/examctl.py doctor` 检查环境。
+
+## 版本
+
+当前 `1.2.0`（2026-12-26）。变更见 `references/09_变更记录.md`。
+
+## 公开版说明
+
+本目录为 v1.2.0 公开脱敏版：不含个人姓名、学校、学号、邮箱、本机绝对路径、系统用户名、个人课程档案或聊天记录；命令示例统一使用 `python` 与 `./workspace/` 占位，安装路径使用 `~` / `%USERPROFILE%`。校验清单见 `SHA256SUMS.txt`。

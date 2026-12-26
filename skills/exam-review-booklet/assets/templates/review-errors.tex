@@ -1,0 +1,55 @@
+%% 错题回访册（errors）：单栏 11pt/1.38/19mm
+%% 用法：\erritem{编号}{考点}{来源/章节} → \errstem{题干} → \errwrong{错答}
+%%       → \errright{正解} → \errcause{错因} → \errplan{回访安排}
+%% 约束：每题只记错因与正解，不整段抄题；回访按 1/3/7/14 天与考前。
+\documentclass[UTF8,a4paper,11pt,fontset=none]{ctexart}
+\usepackage{review-common}
+\usepackage{booktabs}
+\usepackage{multicol}
+\usepackage{makecell}
+\geometry{top=18mm,bottom=18mm,left=19mm,right=19mm,headheight=22pt,headsep=5mm,footskip=11mm}
+\linespread{1.38}
+\setlength{\parskip}{3pt}
+\setcounter{secnumdepth}{0}
+\setcounter{tocdepth}{1}
+
+\setcourse{课程名}{错题回访册}
+\fancyhead[L]{\footnotesize\sffamily\color{rvgray}\rvcourse・错题回访册}
+\fancyhead[R]{\footnotesize\sffamily\color{rvgray}\nouppercase{\leftmark}}
+\fancyfoot[L]{}
+\fancyfoot[R]{}
+\titleformat{\section}{\sffamily\Large\bfseries\color{rvnavy}}{\thesection}{0.6em}{}[\vspace{-5pt}{\color{rvrule}\rule{\linewidth}{0.6pt}}]
+\titleformat{\subsection}{\sffamily\large\bfseries\color{rvink}}{\thesubsection}{0.5em}{}
+\titlespacing*{\section}{0pt}{7pt}{8pt}
+\titlespacing*{\subsection}{0pt}{8pt}{4pt}
+\pretocmd{\section}{\needspace{7\baselineskip}}{}{}
+
+\newtcolorbox{errcard}{enhanced, breakable,
+  colback=white, colframe=rvrule, boxrule=0.5pt, arc=1mm,
+  left=7pt, right=7pt, top=5pt, bottom=5pt,
+  before skip=4pt, after skip=6pt}
+
+% \erritem{编号}{考点}{来源/章节}
+\newcommand{\erritem}[3]{%
+  \par\needspace{12\baselineskip}\vspace{5pt}%
+  \phantomsection\addcontentsline{toc}{subsection}{#1\quad #2}%
+  \noindent{\sffamily\bfseries\large\color{rvnavy}#1}\quad
+  {\sffamily\bfseries\large\color{rvink}#2}\hfill
+  {\footnotesize\color{rvgray}#3}\par\nopagebreak\vspace{2pt}%
+  \begin{errcard}
+}
+\newcommand{\erritemend}{\end{errcard}}
+\newcommand{\errfield}[2]{%
+  \par\noindent{\sffamily\bfseries\color{rvnavy}#1}\quad #2\par
+}
+\newcommand{\errstem}[1]{\errfield{题干}{#1}}
+\newcommand{\errwrong}[1]{\errfield{错答}{#1}}
+\newcommand{\errright}[1]{\errfield{正解}{#1}}
+\newcommand{\errcause}[1]{\errfield{错因}{#1}}
+\newcommand{\errplan}[1]{%
+  \par\noindent{\sffamily\bfseries\color{rvnavy}回访}\quad #1\par
+}
+
+\begin{document}
+\input{content}
+\end{document}

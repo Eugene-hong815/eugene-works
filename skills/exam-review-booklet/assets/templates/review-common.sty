@@ -1,0 +1,255 @@
+%% review-common.sty —— 期末复习册设计系统（XeLaTeX / ctexart）
+%% 用法：\documentclass[UTF8,a4paper,10.5pt,fontset=none]{ctexart}
+%%       \usepackage{review-common}
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{review-common}[2026/12/26 v1.2 Review booklet design system]
+
+\RequirePackage[table]{xcolor}
+\RequirePackage{geometry}
+\RequirePackage{fontspec}
+\RequirePackage{fancyhdr}
+\RequirePackage{titlesec}
+\RequirePackage{enumitem}
+\RequirePackage{tabularx}
+\RequirePackage{array}
+\RequirePackage{graphicx}
+\RequirePackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,calc}
+\RequirePackage{amsmath,amssymb}
+\RequirePackage{needspace}
+\RequirePackage{lastpage}
+\RequirePackage{etoolbox}
+\RequirePackage[most]{tcolorbox}
+\RequirePackage{hyperref}
+
+% ---------- 颜色：只承担语义 ----------
+\definecolor{rvpaper}{HTML}{FDFBF6}   % 米白纸底
+\definecolor{rvink}{HTML}{1A1A1A}     % 正文黑
+\definecolor{rvnavy}{HTML}{1F3A5F}    % 术语/定义
+\definecolor{rvpurple}{HTML}{5B4B8A}  % 流程/步骤/记忆锚
+\definecolor{rvgreen}{HTML}{2E7D32}   % 正确/材料原文
+\definecolor{rvred}{HTML}{C62828}     % 错误/必背
+\definecolor{rvorange}{HTML}{B45309}  % 警示易错
+\definecolor{rvorangebg}{HTML}{FFF4E5}
+\definecolor{rvbluebg}{HTML}{F1F6FB}
+\definecolor{rvpurplebg}{HTML}{F4F1FA}
+\definecolor{rvgray}{HTML}{6B6B6B}    % 来源/页眉页脚
+\definecolor{rvrule}{HTML}{D9D2C3}    % 细线
+\definecolor{rvheaderbg}{HTML}{F3EEE3}% 表头底
+
+% ---------- 字体 ----------
+\setmainfont{Noto Serif CJK SC}
+\setsansfont{Noto Sans CJK SC}
+\setCJKmainfont{Noto Serif CJK SC}
+\setCJKsansfont{Noto Sans CJK SC}
+\setCJKmonofont{Noto Sans CJK SC}
+
+% ---------- 段落与表格 ----------
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\setlength{\emergencystretch}{3em}
+\renewcommand{\arraystretch}{1.25}
+\arrayrulecolor{rvrule}
+\setlength{\arrayrulewidth}{0.5pt}
+
+% ---------- 课程与模式 ----------
+\newcommand{\rvcourse}{课程名}
+\newcommand{\rvmode}{开卷版}
+\newcommand{\setcourse}[2]{%
+  \renewcommand{\rvcourse}{#1}%
+  \renewcommand{\rvmode}{#2}%
+  \hypersetup{pdftitle={#1 期末复习册（#2）},pdfsubject={#1 期末复习资料（#2）}}%
+}
+
+% ---------- 页眉页脚 ----------
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\footnotesize\sffamily\color{rvgray}\rvcourse\ · 期末复习册（\rvmode）}
+\fancyhead[R]{\footnotesize\sffamily\color{rvgray}\nouppercase{\leftmark}}
+\fancyfoot[C]{\footnotesize\color{rvgray}\thepage}
+\fancyfoot[R]{}
+\renewcommand{\headrulewidth}{0.3pt}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{rvrule}\leaders\hrule height \headrulewidth\hfill}}
+\renewcommand{\footrulewidth}{0pt}
+
+% ---------- 标题 ----------
+\titleformat{\section}{\sffamily\Large\bfseries\color{rvnavy}}{\thesection}{0.6em}{}[\vspace{-5pt}{\color{rvrule}\rule{\linewidth}{0.6pt}}]
+\titleformat{\subsection}{\sffamily\large\bfseries\color{rvink}}{}{0pt}{}
+\titlespacing*{\section}{0pt}{6pt}{8pt}
+\titlespacing*{\subsection}{0pt}{6pt}{4pt}
+\renewcommand{\sectionmark}[1]{\markboth{#1}{#1}}
+
+% 每章另起页
+\newcommand{\newsection}[1]{\clearpage\section{#1}}
+
+% 导航页行内标题（不占章节编号，不强制分页）
+\newcommand{\navheading}[1]{%
+  \par\needspace{3\baselineskip}\vspace{5pt}\noindent
+  {\sffamily\large\bfseries\color{rvnavy}#1}\par\vspace{2pt}\nopagebreak
+}
+% 章节标题不与后文分离
+\pretocmd{\section}{\needspace{5\baselineskip}}{}{}
+
+% ---------- 档位徽章 ----------
+\newtcbox{\mustbox}{on line, arc=1mm, boxrule=0.4pt,
+  colback=rvred!6, colframe=rvred!55!black, coltext=rvred!55!black,
+  left=3pt, right=3pt, top=0.5pt, bottom=0.5pt,
+  fontupper=\sffamily\scriptsize\bfseries}
+\newtcbox{\optbox}{on line, arc=1mm, boxrule=0.4pt,
+  colback=rvnavy!6, colframe=rvnavy!55!black, coltext=rvnavy!55!black,
+  left=3pt, right=3pt, top=0.5pt, bottom=0.5pt,
+  fontupper=\sffamily\scriptsize\bfseries}
+\newtcbox{\basicbox}{on line, arc=1mm, boxrule=0.4pt,
+  colback=rvgray!8, colframe=rvgray!55!black, coltext=rvgray!55!black,
+  left=3pt, right=3pt, top=0.5pt, bottom=0.5pt,
+  fontupper=\sffamily\scriptsize\bfseries}
+\newcommand{\must}{\mustbox{必背}}
+\newcommand{\opt}{\optbox{理解}}
+\newcommand{\basic}{\basicbox{了解}}
+
+% ---------- 考点标题 ----------
+% \kptitle{档位}{编号}{标题}{锚点}
+\newcommand{\kptitle}[4]{%
+  \par\needspace{8\baselineskip}%
+  \phantomsection\label{#4}%
+  \addcontentsline{toc}{subsection}{#2\quad #3}%
+  \noindent{\sffamily\large\bfseries\color{rvink}#1\quad #2\quad #3}\par
+  \vspace{2pt}\nopagebreak
+}
+
+% ---------- 五栏 ----------
+\newcounter{rvfive}
+\newcommand{\fivestart}{\setcounter{rvfive}{0}}
+\newcommand{\rvfivesym}[1]{\ifcase#1\or①\or②\or③\or④\or⑤\fi}
+\newcommand{\fiveitem}[2]{%
+  \stepcounter{rvfive}%
+  \par\needspace{6\baselineskip}%
+  \vspace{3pt}\noindent
+  {\sffamily\bfseries\color{rvnavy}\rvfivesym{\value{rvfive}}\quad #1}\par\nopagebreak
+  #2\par
+}
+\newcommand{\fiveend}{\par}
+
+% ---------- 定义块 ----------
+\newtcolorbox{defblock}{enhanced, breakable,
+  colback=rvbluebg, colframe=rvbluebg, boxrule=0pt,
+  borderline west={2pt}{0pt}{rvnavy},
+  left=8pt, right=8pt, top=5pt, bottom=5pt,
+  before skip=3pt, after skip=5pt, arc=1mm}
+
+% ---------- 易错块 ----------
+\newtcolorbox{errblock}{enhanced, breakable,
+  colback=rvorangebg, colframe=rvorangebg, boxrule=0pt,
+  borderline west={2pt}{0pt}{rvorange},
+  left=8pt, right=8pt, top=5pt, bottom=5pt,
+  before skip=3pt, after skip=5pt, arc=1mm}
+
+% ---------- 例题块 ----------
+\newtcolorbox{egblock}{enhanced, breakable,
+  colback=black!3, colframe=black!3, boxrule=0pt,
+  borderline west={2pt}{0pt}{rvgray},
+  left=8pt, right=8pt, top=4pt, bottom=4pt,
+  before skip=3pt, after skip=4pt, arc=1mm}
+
+% ---------- 步骤块 ----------
+\newtcolorbox{stepblock}[1]{enhanced, breakable,
+  colback=rvpurple!4, colframe=rvpurple!4, boxrule=0pt,
+  borderline west={2pt}{0pt}{rvpurple},
+  left=8pt, right=8pt, top=4pt, bottom=4pt,
+  before skip=2pt, after skip=4pt, arc=1mm,
+  before upper={\sffamily\bfseries\color{rvpurple}#1\par\vspace{2pt}}}
+
+
+% ---------- 公式卡（长公式不进表格） ----------
+\newtcolorbox{formulacard}[1]{enhanced, breakable,
+  colback=rvbluebg, colframe=rvbluebg, boxrule=0pt,
+  borderline west={2pt}{0pt}{rvnavy},
+  left=8pt, right=8pt, top=5pt, bottom=5pt,
+  before skip=4pt, after skip=5pt, arc=1mm,
+  before upper={\sffamily\bfseries\color{rvnavy}#1\par\vspace{2pt}}}
+\newcommand{\varnote}[1]{{\small\color{rvgray}#1\par}}
+
+% ---------- 记忆锚块 ----------
+\newtcolorbox{anchorblock}{enhanced, breakable,
+  colback=rvpurplebg, colframe=rvpurplebg, boxrule=0pt,
+  borderline west={2pt}{0pt}{rvpurple},
+  left=8pt, right=8pt, top=4pt, bottom=4pt,
+  before skip=2pt, after skip=4pt, arc=1mm}
+
+% ---------- 表格 ----------
+\newenvironment{revtable}[1]{%
+  \par\vspace{3pt}\noindent\renewcommand{\arraystretch}{1.25}%
+  \setlength{\tabcolsep}{4pt}%
+  \begin{tabular}{#1}%
+  \hline
+}{%
+  \hline
+  \end{tabular}\par\vspace{3pt}%
+}
+\newenvironment{cmpblock}[1]{\begin{revtable}{#1}}{\end{revtable}}
+\newcommand{\toprow}{\rowcolor{rvheaderbg}}
+
+% ---------- 来源行（不用 emoji） ----------
+\newcommand{\srctag@green}{\textcolor{rvgreen}{\rule[0.25ex]{0.8ex}{0.8ex}}}
+\newcommand{\srctag@yellow}{\textcolor{yellow!65!rvorange}{\rule[0.25ex]{0.8ex}{0.8ex}}}
+\newcommand{\srctag@warn}{\textcolor{rvorange}{\ensuremath{\blacktriangle}}}
+\newcommand{\srctag@blank}{\textcolor{rvgray}{\framebox[0.8ex]{\rule{0pt}{0.55ex}}}}
+\newcommand{\src}[3]{%
+  \par\nopagebreak[4]\vspace{0.5pt}{\footnotesize\color{rvgray}\raggedright%
+  \csname srctag@#1\endcsname\ \textbf{#2}\ #3}\par
+}
+
+% ---------- 插图 ----------
+\newcommand{\revfig}[3]{%
+  \par\vspace{4pt}\begin{center}
+  \includegraphics[width=0.86\linewidth]{#1}\par\vspace{2pt}
+  {\footnotesize\sffamily\color{rvgray}#2}\par\vspace{1pt}
+  {\footnotesize\color{rvink}\textbf{怎么看：}#3}
+  \end{center}\vspace{2pt}
+}
+\newcommand{\revfigwide}[3]{%
+  \begin{figure*}[t]\centering
+  \includegraphics[width=0.86\textwidth]{#1}\par\vspace{2pt}
+  {\footnotesize\sffamily\color{rvgray}#2}\par\vspace{1pt}
+  {\footnotesize\color{rvink}\textbf{怎么看：}#3}
+  \end{figure*}
+}
+
+% ---------- 索引 ----------
+\newcommand{\idxitem}[2]{\par\noindent #1\ \dotfill\ p.\,\pageref{#2}\par}
+
+% ---------- 要点框 / 对照框（v1.0 统一语义组件） ----------
+\newtcolorbox{keybox}[1]{enhanced, breakable,
+  colback=rvbluebg, colframe=rvbluebg, boxrule=0pt,
+  borderline west={2pt}{0pt}{rvnavy},
+  left=8pt, right=8pt, top=4pt, bottom=4pt,
+  before skip=3pt, after skip=4pt, arc=1mm,
+  before upper={\sffamily\bfseries\color{rvnavy}#1\par\vspace{1pt}}}
+\newtcolorbox{contrastbox}[1]{enhanced, breakable,
+  colback=white, colframe=rvrule, boxrule=0.4pt,
+  left=7pt, right=7pt, top=4pt, bottom=4pt,
+  before skip=3pt, after skip=4pt, arc=1mm,
+  before upper={\sffamily\bfseries\color{rvnavy}#1\par\vspace{1pt}}}
+
+% ---------- 可选封面（长册；不使用则无影响） ----------
+\newcommand{\rvcover}[4]{%
+  \thispagestyle{empty}%
+  \noindent{\color{rvnavy}\rule{\linewidth}{2pt}}\par
+  \vspace{16mm}%
+  \noindent{\sffamily\bfseries\Large\color{rvgray}#1}\par
+  \vspace{10mm}%
+  \noindent{\sffamily\bfseries\fontsize{34}{42}\selectfont\color{rvnavy}#2}\par
+  \vspace{6mm}%
+  \noindent{\sffamily\Large\color{rvink}#3}\par
+  \vfill
+  \noindent{\small\color{rvgray}#4}\par
+  \vspace{6mm}%
+  \noindent{\color{rvrule}\rule{\linewidth}{0.6pt}}\par
+  \clearpage
+}
+
+% ---------- 文档起点 ----------
+\AtBeginDocument{\pagecolor{rvpaper}\color{rvink}\setcounter{secnumdepth}{0}}
+\hypersetup{hidelinks, bookmarksnumbered=true, bookmarksopen=true,
+  pdftitle={期末复习册}, pdflang={zh-CN}, pdfcreator={XeLaTeX},
+  pdfsubject={期末复习资料}, pdfkeywords={期末复习,复习册,考点,速查}}

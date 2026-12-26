@@ -1,0 +1,457 @@
+{
+  "intro": {
+    "lead": "这一册只留写作和翻译真正用得上的一段：36 条高级短语、30 组有语气的替换、12 句名言、10 个人物、16 个高分句式。每个条目都给搭配、易错点和一句原创例句；先学会在句子里用，再谈背了多少。",
+    "howto": [
+      {
+        "no": "01",
+        "title": "先看搭配",
+        "body": "每条短语先读两三个固定搭配，再读例句。写作失分多半不是不认识，而是介词、可数性和搭配对象错了。"
+      },
+      {
+        "no": "02",
+        "title": "再进句子",
+        "body": "名言和人物只记「能用在哪」，不整段背。句式先照着例句改写一句自己的话，再放进作文。"
+      },
+      {
+        "no": "03",
+        "title": "最后收口",
+        "body": "作文每主题改 3 句，翻译每类改 4 句。改完回读：句子是否更清楚，而不是更长、更绕。"
+      }
+    ],
+    "toc": [
+      ["使用说明与索引", "00"],
+      ["高级短语 36 条", "01"],
+      ["高级替换 30 组", "02"],
+      ["名言与人物 12 + 10", "03"],
+      ["高分句式 16 个", "04"],
+      ["作文：8 个主题的句子升级", "05"],
+      ["翻译：6 类表达升级", "06"],
+      ["整段示范、30 题自测与 7 天计划", "07"]
+    ]
+  },
+  "phrase_groups": [
+    {
+      "title": "学习与能力",
+      "hint": "写学习、能力与成长：少说 improve，多写具体机制和结果。",
+      "items": [
+        "broaden one's horizons",
+        "enhance professional competence",
+        "lay a solid foundation for",
+        "gain an insight into",
+        "have a good command of",
+        "immerse oneself in"
+      ]
+    },
+    {
+      "title": "社会与责任",
+      "hint": "写公共议题、志愿与责任：把动作落到机构、社区与个人。",
+      "items": [
+        "foster a social atmosphere of",
+        "mitigate the impact on",
+        "serve as a platform for",
+        "dedicate oneself to",
+        "be deeply rooted in",
+        "give a voice to"
+      ]
+    },
+    {
+      "title": "科技与伦理",
+      "hint": "写科技影响：变化、风险、判断与边界一起写，别只写方便。",
+      "items": [
+        "be inseparable from",
+        "bring about profound changes",
+        "pose a threat to privacy",
+        "raise ethical concerns",
+        "make informed decisions",
+        "strike a balance between"
+      ]
+    },
+    {
+      "title": "因果与机制",
+      "hint": "写因果链：别停在一个 cause，写清它铺了什么路、取决于什么。",
+      "items": [
+        "give rise to",
+        "pave the way for",
+        "hinge on",
+        "be conducive to",
+        "go a long way toward",
+        "at the expense of"
+      ]
+    },
+    {
+      "title": "观点与倾向",
+      "hint": "写立场与分寸：倾向、权重、优先级和相悖关系。",
+      "items": [
+        "be inclined to do",
+        "be prone to",
+        "have a bearing on",
+        "carry weight",
+        "take precedence over",
+        "run counter to"
+      ]
+    },
+    {
+      "title": "文化与交流",
+      "hint": "写文化交流：接触、刻板印象、自信与表达渠道。",
+      "items": [
+        "break down stereotypes",
+        "be exposed to different cultures",
+        "in pursuit of",
+        "constrain / inhibit sb from doing",
+        "enhance cultural confidence",
+        "serve as / serving as"
+      ]
+    }
+  ],
+  "new_phrases": {
+    "give a voice to": {
+      "en": "give a voice to",
+      "cn": "让……发声；给……表达渠道",
+      "use": "公共讨论、社区、弱势群体",
+      "chunks": [
+        "give a voice to young people",
+        "give a voice to marginalized groups",
+        "a platform that gives voice to local concerns"
+      ],
+      "tip": "常用 give a voice to sb；也可说 give sb a voice。别写成 give a voice for。",
+      "example": "Community radio gives a voice to residents whose concerns rarely reach the national press.",
+      "exampleCn": "社区广播让那些很少被全国媒体报道的居民有了发声渠道。"
+    },
+    "give rise to": {
+      "en": "give rise to",
+      "cn": "引起；导致（多指问题或现象）",
+      "use": "因果分析、社会现象",
+      "chunks": [
+        "give rise to widespread concern",
+        "give rise to new forms of inequality",
+        "give rise to debate"
+      ],
+      "tip": "后接名词，不接从句；比 cause 更书面，常与 concern / debate / inequality 搭配。",
+      "example": "The rapid spread of short videos has given rise to concerns about attention spans.",
+      "exampleCn": "短视频的迅速传播引发了对注意力时长的担忧。"
+    },
+    "pave the way for": {
+      "en": "pave the way for",
+      "cn": "为……铺平道路",
+      "use": "政策、教育、长期影响",
+      "chunks": [
+        "pave the way for reform",
+        "pave the way for future growth",
+        "pave the way for a more inclusive society"
+      ],
+      "tip": "for 后接名词或动名词；不要写 pave the way to do。主语通常是措施、发现或事件。",
+      "example": "Public investment in rural schools can pave the way for greater educational equity.",
+      "exampleCn": "对乡村学校的公共投入可以为更公平的教育铺平道路。"
+    },
+    "hinge on": {
+      "en": "hinge on",
+      "cn": "取决于；关键在于",
+      "use": "论证条件、成败因素",
+      "chunks": [
+        "hinge on effective implementation",
+        "hinge on mutual trust",
+        "the outcome hinges on how ..."
+      ],
+      "tip": "主语是结果或成败，宾语是关键条件；不用进行时。",
+      "example": "Whether remote work strengthens a team hinges on how deliberately managers build trust.",
+      "exampleCn": "远程办公能否增强团队，取决于管理者是否有意识地建立信任。"
+    },
+    "be conducive to": {
+      "en": "be conducive to",
+      "cn": "有助于；有利于",
+      "use": "环境、制度、学习条件",
+      "chunks": [
+        "be conducive to learning",
+        "be conducive to open discussion",
+        "an environment conducive to innovation"
+      ],
+      "tip": "后接名词或动名词；比 be good for 正式，常用于环境、氛围、制度。",
+      "example": "A classroom in which mistakes are treated as information is conducive to genuine learning.",
+      "exampleCn": "把错误当作信息的课堂有利于真正的学习。"
+    },
+    "go a long way toward": {
+      "en": "go a long way toward",
+      "cn": "对……大有帮助；在很大程度上促进",
+      "use": "建议、政策效果",
+      "chunks": [
+        "go a long way toward reducing waste",
+        "go a long way toward building trust",
+        "go a long way toward solving the problem"
+      ],
+      "tip": "toward 后接名词或动名词；主语是措施，不是人。",
+      "example": "Clear labelling can go a long way toward reducing household food waste.",
+      "exampleCn": "清晰的标签可以大大有助于减少家庭食物浪费。"
+    },
+    "at the expense of": {
+      "en": "at the expense of",
+      "cn": "以……为代价",
+      "use": "利弊权衡、批评",
+      "chunks": [
+        "at the expense of quality",
+        "at the expense of public health",
+        "grow at the expense of the environment"
+      ],
+      "tip": "后接被牺牲的对象；常与 efficiency / growth / safety 等抽象名词搭配。",
+      "example": "Cities should not pursue economic growth at the expense of public health.",
+      "exampleCn": "城市不应以公共健康为代价追求经济增长。"
+    },
+    "be inclined to do": {
+      "en": "be inclined to do",
+      "cn": "倾向于做；往往愿意做",
+      "use": "行为倾向、态度",
+      "chunks": [
+        "be inclined to agree",
+        "be more inclined to participate",
+        "be inclined to take risks"
+      ],
+      "tip": "to 后接动词原形；比 tend to 更强调个人意愿，可用 more / less 修饰。",
+      "example": "Students who understand why a task matters are more inclined to persist when it becomes difficult.",
+      "exampleCn": "理解任务意义的学生在遇到困难时更愿意坚持。"
+    },
+    "be prone to": {
+      "en": "be prone to",
+      "cn": "易于；容易（多指负面）",
+      "use": "风险、弱点、行为倾向",
+      "chunks": [
+        "be prone to error",
+        "be prone to distraction",
+        "be prone to oversimplification"
+      ],
+      "tip": "多接负面结果；to 后接名词或动词原形。描述普遍倾向时用 be prone to。",
+      "example": "Algorithms trained on biased data are prone to reproducing existing inequalities.",
+      "exampleCn": "用有偏见的数据训练出来的算法容易复制既有不平等。"
+    },
+    "have a bearing on": {
+      "en": "have a bearing on",
+      "cn": "对……有影响；与……相关",
+      "use": "政策、选择、结果",
+      "chunks": [
+        "have a direct bearing on health",
+        "have a bearing on how ...",
+        "have little bearing on the outcome"
+      ],
+      "tip": "不可数，通常用 a bearing；比 affect 更强调关联性，常与 direct / little 搭配。",
+      "example": "The design of public spaces has a direct bearing on how often neighbours meet.",
+      "exampleCn": "公共空间的设计直接影响邻里见面的频率。"
+    },
+    "carry weight": {
+      "en": "carry weight",
+      "cn": "有分量；有说服力",
+      "use": "证据、观点、身份",
+      "chunks": [
+        "carry considerable weight",
+        "carry little weight with ...",
+        "evidence that carries weight"
+      ],
+      "tip": "主语常是 argument / evidence / experience；说“对某人有分量”用 carry weight with sb。",
+      "example": "A recommendation carries more weight when it is backed by evidence rather than enthusiasm.",
+      "exampleCn": "有证据支持的建议比只凭热情的建议更有分量。"
+    },
+    "take precedence over": {
+      "en": "take precedence over",
+      "cn": "优先于；比……更重要",
+      "use": "优先级、政策取舍",
+      "chunks": [
+        "take precedence over profit",
+        "take precedence over personal convenience",
+        "safety must take precedence over speed"
+      ],
+      "tip": "over 后接被排在后面的对象；主语是要优先的事项。",
+      "example": "When resources are limited, prevention should take precedence over damage control.",
+      "exampleCn": "资源有限时，预防应优先于事后补救。"
+    },
+    "run counter to": {
+      "en": "run counter to",
+      "cn": "与……相悖；违背",
+      "use": "批评、逻辑矛盾",
+      "chunks": [
+        "run counter to the evidence",
+        "run counter to common sense",
+        "run counter to the goals of education"
+      ],
+      "tip": "主语是做法或说法；to 后接被违背的对象。不要写 run counter with。",
+      "example": "Policies that punish failure run counter to the goal of encouraging innovation.",
+      "exampleCn": "惩罚失败的政策与鼓励创新的目标相悖。"
+    },
+    "serve as / serving as": {
+      "en": "serve as / serving as",
+      "cn": "作为……发挥作用；充当",
+      "use": "举例、功能说明、结尾",
+      "chunks": [
+        "serve as a bridge between A and B",
+        "serve as a reminder that ...",
+        "serving as a catalyst for change"
+      ],
+      "tip": "serve as 后接名词；serving as 是分词状语，逻辑主语要与主句一致。不要写 serve as to do。",
+      "example": "Zhang Guimei founded a free high school for girls, serving as a bridge between rural students and higher education.",
+      "exampleCn": "张桂梅创办了一所免费女子高中，成为乡村学生与高等教育之间的桥梁。"
+    }
+  },
+  "upgrade_from": [
+    "popular",
+    "important",
+    "many",
+    "show",
+    "more and more",
+    "because of",
+    "but",
+    "so",
+    "problem",
+    "way",
+    "improve",
+    "reduce",
+    "increase",
+    "cause",
+    "get rid of",
+    "deal with",
+    "look at",
+    "find out",
+    "famous",
+    "difficult",
+    "allow",
+    "common",
+    "obvious",
+    "clear",
+    "solve",
+    "produce",
+    "spend",
+    "hurt",
+    "protect",
+    "support"
+  ],
+  "quote_sources": [
+    "Nelson Mandela",
+    "Isaac Newton",
+    "Alan Kay",
+    "Laozi",
+    "James Baldwin",
+    "Margaret Mead",
+    "Marie Curie",
+    "Albert Einstein",
+    "World Health Organization",
+    "Plutarch",
+    "原住民谚语",
+    "Reading is to the mind"
+  ],
+  "figure_ids": [
+    "f-yuan-longping",
+    "f-tu-youyou",
+    "f-zhang-guimei",
+    "f-nan-rendong",
+    "f-fan-jinshi",
+    "f-huang-wenxiu",
+    "f-malala",
+    "f-rachel-carson",
+    "f-zhong-nanshan",
+    "f-wangari-maathai"
+  ],
+  "pattern_contains": [
+    "What matters is not whether",
+    "Of equal importance to",
+    "Driven by a desire to",
+    "resonates with",
+    "in which case",
+    "Admittedly,",
+    "Far from being",
+    "but it is not without",
+    "Only by doing so",
+    "For all its",
+    "particularly difficult",
+    "is less a matter of",
+    "Only when",
+    "There is little point in",
+    "Not least because",
+    "A case in point is"
+  ],
+  "combo": [
+    {
+      "title": "观点 + 让步",
+      "text": "What makes the issue particularly difficult is not a lack of tools but a lack of judgment. For all its convenience, generative AI comes at a cost: it can weaken independent judgment.",
+      "cn": "这个问题之所以难，不是因为缺工具，而是因为缺判断。生成式 AI 固然方便，却有代价：可能削弱独立判断。"
+    },
+    {
+      "title": "条件 + 结尾",
+      "text": "Only when education is paired with practice can students turn knowledge into ability. Only by doing so can they reap the rewards of learning.",
+      "cn": "只有当教育与实践结合，学生才能把知识变成能力。只有这样，他们才能真正收获学习的回报。"
+    },
+    {
+      "title": "解释 + 指代",
+      "text": "A case in point is the student who can cite sources but cannot evaluate them, in which case digital literacy becomes more than a technical skill.",
+      "cn": "一个典型例子是能引用来源却不会评估的学生；在这种情况下，数字素养就不只是技术能力。"
+    }
+  ],
+  "pattern_redlines": [
+    "一段最多用两个高分句式；用多了会像模板拼贴，反而掩盖内容。",
+    "Only when / Only by 放句首时，主句要倒装：can students... / can we...。",
+    "in which case 指代前一句整件事，不能拿来连接两个互不相干的独立句。",
+    "For all its + 名词 = 尽管有……；不是「为了」，后面必须跟让步或代价。"
+  ],
+  "models": [
+    {
+      "title": "作文主体段示范",
+      "en": "A BODY PARAGRAPH",
+      "note": "加粗处是本册的短语或句式；一段里用到 4–5 处就够，不要每句都升级。",
+      "text": "Expanding access to higher education is not merely a matter of fairness; it also <b>lays a solid foundation for</b> social mobility. Students who <b>have a good command of</b> a practical skill are more inclined to put knowledge into practice and contribute to their communities. Yet if universities focus only on enrollment figures <b>at the expense of</b> teaching quality, they may produce graduates who hold degrees but cannot adapt to a changing job market, <b>in which case</b> the promise of opportunity rings hollow. <b>Serving as</b> a bridge between ambition and capability, higher education should be judged by what students can do, not merely by how many are admitted.",
+      "cn": "扩大高等教育机会不只是公平问题，它也为社会流动打下扎实基础。熟练掌握一项实用技能的学生，更愿意把知识用到实践中并回馈社区。然而，如果大学以教学质量为代价，只盯招生数字，就可能培养出有学位却难以适应变化的就业市场的毕业生；在这种情况下，机会的承诺就落空了。高等教育作为志向与能力之间的桥梁，应看学生能做什么，而不只是看招了多少人。"
+    },
+    {
+      "title": "翻译整段示范",
+      "en": "A TRANSLATION PARAGRAPH",
+      "note": "先逐句定动词与术语，再合并逻辑。中文的「不仅……也……」在英文里用 not only...but also 承接。",
+      "text": "In recent years, a growing number of cities have begun to promote clean energy. This not only helps reduce carbon emissions but also <b>paves the way for</b> sustainable economic growth. However, the transition may <b>give rise to</b> short-term costs for workers in traditional industries. Whether it succeeds <b>hinges on</b> how well governments <b>strike a balance between</b> environmental goals and social protection.",
+      "cn": "近年来，越来越多的城市开始推广清洁能源。这不仅有助于减少碳排放，也为可持续的经济增长铺平道路。然而，这一转型可能给传统行业的工人带来短期成本。转型能否成功，取决于政府能否在环境目标与社会保障之间取得平衡。"
+    }
+  ],
+  "plan": [
+    {
+      "day": "Day 1",
+      "title": "短语：学习 + 社会",
+      "task": "读 12 条，挑 6 条各写一句；替换 1–10 组，读语气说明。",
+      "time": "30 分钟"
+    },
+    {
+      "day": "Day 2",
+      "title": "短语：科技 + 因果",
+      "task": "读 12 条，改昨天 3 句；替换 11–20 组，做作文主题 1–2。",
+      "time": "30 分钟"
+    },
+    {
+      "day": "Day 3",
+      "title": "短语：观点 + 文化",
+      "task": "读 12 条，从句式章选 4 个各改写一句；替换 21–30 组。",
+      "time": "30 分钟"
+    },
+    {
+      "day": "Day 4",
+      "title": "名言与人物",
+      "task": "12 句名言挑 4 句、10 个人物挑 3 个，分别写进开头或主体段。",
+      "time": "25 分钟"
+    },
+    {
+      "day": "Day 5",
+      "title": "句式与作文",
+      "task": "16 个句式每个读例句，选 6 个改写；做作文主题 3–5 各 3 句。",
+      "time": "35 分钟"
+    },
+    {
+      "day": "Day 6",
+      "title": "翻译六类",
+      "task": "每类挑 2 句重译，对照册中写法；整段示范自己译一遍再对照。",
+      "time": "35 分钟"
+    },
+    {
+      "day": "Day 7",
+      "title": "自测与回炉",
+      "task": "做 30 题，答案只用来核对；错题回对应章节重读，再写一篇 150 词短文。",
+      "time": "40 分钟"
+    }
+  ],
+  "checklist": [
+    "每条高级短语都放进过完整句，而不是只抄了一遍。",
+    "短语的介词、可数性和搭配对象都核对过。",
+    "名言和人物只用在真正相关的位置，没有硬贴。",
+    "作文一段只用 1–2 个升级点，其余句子保持清楚。",
+    "翻译先定主语和动词，再考虑名词化与被动。",
+    "没有为了「高级」把句子写长、写绕。"
+  ]
+}

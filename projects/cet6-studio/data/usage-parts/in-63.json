@@ -1,0 +1,242 @@
+[
+ {
+  "word": "maple",
+  "band": "mid",
+  "pos": "n",
+  "cn": "槭树，枫树",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "marble",
+  "band": "mid",
+  "pos": "n",
+  "cn": "大理石； 弹子； 弹子游戏",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "margin",
+  "band": "mid",
+  "pos": "n",
+  "cn": "利润；余地；（获胜者在时间或票数上领先的）幅度，差额；利润；赚头；页边空白； 差数， 差额； 余地； 边缘",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "marsh",
+  "band": "mid",
+  "pos": "n",
+  "cn": "沼泽地，湿地；沼泽， 湿地",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "martyr",
+  "band": "mid",
+  "pos": "n",
+  "cn": "烈士，殉难者",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "marvel",
+  "band": "mid",
+  "pos": "n / v",
+  "cn": "奇迹；惊奇；惊奇",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "masculine",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "男性的；男性的， 男子的； 男子气的",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "massacre",
+  "band": "mid",
+  "pos": "n / vt",
+  "cn": "大屠杀，残杀；大规模屠杀，残杀；彻底击败；大屠杀， 残杀； 惨败",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "masterpiece",
+  "band": "mid",
+  "pos": "n",
+  "cn": "杰作",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "mature",
+  "band": "mid",
+  "pos": "v / adj / vt",
+  "cn": "使成熟，成熟；成熟的，成年人的；深思熟虑的；到期的，应支付的；使成熟",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "maximum",
+  "band": "mid",
+  "pos": "adj / n",
+  "cn": "最大的； 最高的； 顶点的；最大量；顶点",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "meadow",
+  "band": "mid",
+  "pos": "n",
+  "cn": "草地",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "mechanical",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "机械的， 机械制造的， 机械学的， 力学的； 呆板的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "mechanics",
+  "band": "mid",
+  "pos": "n",
+  "cn": "力学，机械学",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "mechanism",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 机制；机理；装置",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "medieval",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "中世纪的； 中古的",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "medium",
+  "band": "mid",
+  "pos": "adj / n",
+  "cn": "中等的；媒质，媒介物；传导体",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "melancholy",
+  "band": "mid",
+  "pos": "n / adj",
+  "cn": "忧郁的；忧郁，悲伤",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "melody",
+  "band": "mid",
+  "pos": "n",
+  "cn": "旋律，曲调；歌曲；旋律， 曲调； 悦耳的音乐",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "melt",
+  "band": "mid",
+  "pos": "v",
+  "cn": "融化；融化； 溶化； 消散",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "membership",
+  "band": "mid",
+  "pos": "n",
+  "cn": "成员资格；会员人数",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "memo",
+  "band": "mid",
+  "pos": "n",
+  "cn": "备忘录",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "memorable",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "值得纪念的",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "memorize",
+  "band": "mid",
+  "pos": "v / vt",
+  "cn": "熟记；记住， 熟记",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "menace",
+  "band": "mid",
+  "pos": "n / v / vt",
+  "cn": "威胁；（进行）威胁；具有危险性的人；威胁，威吓；威胁， 威吓",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "mend",
+  "band": "mid",
+  "pos": "v",
+  "cn": "修理；改正",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "merchandise",
+  "band": "mid",
+  "pos": "n",
+  "cn": "商品，货物",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "merciful",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "仁慈的，宽大的",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "mercury",
+  "band": "mid",
+  "pos": "n",
+  "cn": "汞，水银；水银， 汞",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "merge",
+  "band": "mid",
+  "pos": "v",
+  "cn": "合并；结合， 合并， 合为一体",
+  "lvl": "c6",
+  "tier": ""
+ }
+]

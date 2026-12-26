@@ -1,0 +1,40 @@
+%% 闪卡打印版（cards）：A4 双栏，每页 8 张；沿每张中部虚线对折可遮住答案
+%% 用法：\cardshead{标题}{副标题} → \begin{tcbraster}[...] \card{正面}{背面}{标签} ... \end{tcbraster}
+%% 与 make_flashcards.py 生成的 content.tex 配套；也可手写。
+\documentclass[UTF8,a4paper,10.5pt,fontset=none]{ctexart}
+\usepackage{review-common}
+\geometry{top=15mm,bottom=14mm,left=16mm,right=16mm,headheight=20pt,headsep=3mm,footskip=8mm}
+\linespread{1.25}
+\setlength{\parskip}{1pt}
+\setcounter{secnumdepth}{0}
+
+\setcourse{课程名}{闪卡打印版}
+\fancyhead[L]{\footnotesize\sffamily\color{rvgray}\rvcourse・闪卡}
+\fancyhead[R]{}
+\fancyfoot[L]{}
+\fancyfoot[R]{}
+
+\newcommand{\cardshead}[2]{%
+  \markboth{}{}%
+  \noindent{\sffamily\bfseries\large\color{rvnavy}#1}\hfill{\footnotesize\color{rvgray}#2}\par
+  \vspace{2pt}{\color{rvrule}\rule{\linewidth}{0.6pt}}\par\vspace{3pt}
+}
+
+\newtcolorbox{foldcard}[1]{enhanced,
+  colback=white, colframe=rvrule, boxrule=0.5pt, arc=1mm,
+  left=5pt, right=5pt, top=4pt, bottom=4pt,
+  height=56mm,
+  before upper={\footnotesize\sffamily\color{rvgray}#1\par\vspace{1pt}}}
+
+\newcommand{\card}[3]{%
+  \begin{foldcard}{#3}%
+  {\sffamily\bfseries\color{rvnavy}问}\quad #1\par
+  \vspace{3pt}{\color{rvgray!55}\dotfill}\par
+  \vspace{1pt}{\footnotesize\sffamily\color{rvgray}沿虚线对折，遮住下方答案}\par\vspace{1pt}%
+  {\sffamily\bfseries\color{rvnavy}答}\quad #2\par
+  \end{foldcard}%
+}
+
+\begin{document}
+\input{content}
+\end{document}

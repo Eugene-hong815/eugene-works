@@ -1,0 +1,309 @@
+/* 核心词书：不背单词 2742 词。列表沿用全词行的阅读节奏，另加词书序号与补词标记。 */
+.core-hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 22px 24px;
+  margin: 18px 0 16px;
+  background:
+    linear-gradient(120deg, var(--accent-soft), transparent 62%),
+    var(--surface);
+}
+.core-hero-main { min-width: 0; flex: 1 1 auto; }
+.core-hero-main strong {
+  display: block;
+  margin: 4px 0 9px;
+  font-family: var(--serif);
+  font-size: clamp(25px, 3vw, 34px);
+  letter-spacing: -.01em;
+}
+.core-hero-main .progress { max-width: 460px; margin-bottom: 10px; }
+.core-hero-main p { max-width: 760px; font-size: 13px; line-height: 1.7; color: var(--muted); }
+.core-hero-actions { display: flex; flex-direction: column; gap: 8px; flex: 0 0 auto; }
+
+.core-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 16px 0 10px;
+}
+.core-toolbar .search-wrap { flex: 1 1 320px; max-width: 520px; }
+.core-grade-row { margin: 8px 0 14px; }
+
+.core-word-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px 12px;
+}
+.core-word-row {
+  display: grid;
+  grid-template-columns: 30px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 8px;
+}
+.core-index {
+  font-family: var(--mono);
+  font-size: 11px;
+  color: var(--faint);
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+.core-word-row .row-actions { flex: 0 0 auto; gap: 4px; }
+.core-detail {
+  min-height: 26px;
+  padding: 2px 8px;
+  font-size: 11.5px;
+  color: var(--muted);
+}
+.core-word-row .collect-pill { opacity: 1; transform: none; }
+.full-word-band.band-core { background: var(--accent-soft); color: var(--accent); }
+
+.core-pager { margin-bottom: 8px; }
+.core-source { margin-top: 18px; line-height: 1.8; }
+
+.core-sheet { display: grid; gap: 12px; }
+.core-sheet-cn { font-size: 15px; line-height: 1.8; }
+.core-sheet-actions { gap: 8px; flex-wrap: wrap; }
+.core-sheet .fs-detail { margin-top: 4px; }
+
+/* 词汇地图：右栏词卡固定跟随，词大、释义大，方向键换词时不用回头找。 */
+.wm-layout { grid-template-columns: minmax(0, 1fr) 372px; gap: 20px; }
+.wm-side {
+  position: sticky;
+  top: 74px;
+  max-height: calc(100vh - 92px);
+  overflow: auto;
+  padding: 22px 22px 20px;
+}
+.wm-card { display: grid; gap: 8px; }
+.wm-card-kicker { font-family: var(--sans); font-size: 12px; letter-spacing: 0; color: var(--gold); }
+.wm-card-no { letter-spacing: .02em; }
+.wm-card-word {
+  font-family: var(--serif);
+  font-size: clamp(38px, 4.2vw, 52px);
+  font-weight: 600;
+  line-height: 1.06;
+  letter-spacing: -.025em;
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+.wm-card-ipa { font-size: 13px; color: var(--muted); }
+.wm-card-pos { font-family: var(--serif); font-size: 14px; font-style: italic; color: var(--faint); }
+.wm-card-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.wm-card-gloss {
+  margin-top: 4px;
+  font-size: 19px;
+  line-height: 1.55;
+  color: var(--ink-2);
+  overflow-wrap: anywhere;
+}
+.wm-card-ex { display: grid; gap: 4px; margin-top: 4px; padding-top: 10px; border-top: 1px dashed var(--line); }
+.wm-card-ex em { font-size: 13px; line-height: 1.6; color: var(--ink-2); }
+.wm-card-ex span { font-size: 12px; line-height: 1.6; color: var(--faint); }
+.wm-card-freq { margin-top: 10px; padding-top: 9px; border-top: 1px dashed var(--line); font-size: 11.5px; line-height: 1.7; color: var(--faint); }
+.wm-card-keys { font-size: 11px; color: var(--muted); }
+.wm-card .wm-detail-actions { margin-top: 4px; gap: 6px; flex-wrap: wrap; }
+.wm-card .fs-detail { margin-top: 8px; }
+
+/* 词汇页专注模式：侧栏收起后内容放宽、字号变大、翻页移到左右空白。 */
+.full-word-body { position: relative; }
+.page-side {
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  width: 58px;
+  height: 76px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--surface);
+  color: var(--muted);
+  box-shadow: var(--shadow-soft);
+  transition: border-color .14s var(--ease), background .14s var(--ease), color .14s var(--ease);
+}
+.page-side span { font-size: 20px; line-height: 1; }
+.page-side small { font-size: 12px; letter-spacing: .04em; }
+.page-side:hover:not(:disabled) { border-color: var(--accent-line); background: var(--accent-soft); color: var(--accent); }
+.page-side:disabled { opacity: .32; cursor: default; }
+
+@media (min-width: 961px) {
+  body.vocab-focus #app { max-width: 1480px; padding: 24px 32px 56px; }
+  body.vocab-focus .global-bar-inner { max-width: 1480px; padding: 9px 32px; }
+  body.vocab-focus .full-word-body {
+    display: grid;
+    grid-template-columns: 58px minmax(0, 1fr) 58px;
+    gap: 10px;
+    align-items: start;
+  }
+  body.vocab-focus .page-side {
+    display: flex;
+    position: sticky;
+    top: 96px;
+    margin-top: 22vh;
+  }
+  body.vocab-focus .full-word-pager,
+  body.vocab-focus .core-pager { display: none; }
+  body.vocab-focus .full-word-word { font-size: 19px; }
+  body.vocab-focus .full-word-cn { font-size: 13px; line-height: 1.6; }
+  body.vocab-focus .full-word-row { padding: 9px 11px; }
+  body.vocab-focus .core-index { font-size: 11.5px; }
+  body.vocab-focus .wm-layout { grid-template-columns: minmax(0, 1fr) 440px; }
+  body.vocab-focus .wm-side { top: 74px; max-height: calc(100vh - 92px); }
+}
+
+@media (min-width: 1240px) {
+  body.vocab-focus .full-word-list { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  body.vocab-focus .core-word-list { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+@media (max-width: 1180px) {
+  .wm-layout { grid-template-columns: minmax(0, 1fr) 330px; }
+}
+@media (max-width: 1080px) {
+  .core-word-list { grid-template-columns: 1fr; }
+  .wm-layout { grid-template-columns: minmax(0, 1fr); }
+  .wm-side { order: -1; position: static; max-height: none; overflow: visible; }
+}
+@media (max-width: 720px) {
+  .core-hero { flex-direction: column; align-items: stretch; gap: 14px; padding: 18px; }
+  .core-hero-actions { flex-direction: row; flex-wrap: wrap; }
+  .core-toolbar { flex-wrap: wrap; }
+  .core-word-row { padding: 10px 4px; }
+  .core-index { font-size: 11px; }
+  .core-detail { min-height: 36px; }
+}
+
+/* 拓展词库提示：核心词书是默认，3991 全词先搁置用于查词与按频度补。 */
+.full-archive-note {
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  margin-top: 12px; padding: 12px 16px;
+  border: 1px dashed var(--gold-line); border-radius: 14px;
+  background: var(--gold-soft);
+  font-size: 13px; line-height: 1.7; color: var(--muted);
+}
+.full-archive-note strong { color: var(--gold); }
+@media (max-width: 720px) {
+  .full-archive-note { flex-direction: column; align-items: flex-start; gap: 8px; }
+}
+
+/* ---------- 我的生词：沿用核心词书的紧凑行、状态筛选与分页 ---------- */
+.custom-page { max-width: none; }
+.custom-hero { margin: 16px 0 12px; }
+.custom-hero .core-hero-main p { max-width: none; }
+.custom-io-fold { margin: 14px 0; }
+.custom-io-fold .content-fold-body { padding-top: 8px; }
+.custom-io-fold .custom-io { padding: 0 0 2px; }
+.custom-toolbar { margin: 14px 0 8px; }
+.custom-toolbar .search-wrap { flex: 1 1 360px; max-width: 560px; }
+.custom-view-row { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.custom-view { display: flex; align-items: center; gap: 4px; flex-wrap: wrap; }
+.custom-view .chip { min-height: 26px; padding: 2px 8px; font-size: 11px; }
+.custom-status-row { margin: 2px 0 8px; flex-wrap: wrap; }
+.custom-cat-row { margin: 0 0 10px; }
+.custom-word-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1px 14px;
+  margin-top: 6px;
+}
+.custom-word-row {
+  display: grid;
+  grid-template-columns: 23px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 7px;
+  border-bottom: 1px dashed var(--line);
+  background: transparent;
+}
+.custom-word-row:hover { background: var(--surface-2); }
+.custom-index {
+  font-family: var(--mono);
+  font-size: 11px;
+  color: var(--faint);
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  align-self: start;
+  padding-top: 4px;
+}
+.custom-word-main {
+  min-width: 0;
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+.custom-word-line {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 2px 5px;
+  min-width: 0;
+}
+.custom-word-row .full-word-word { font-size: 15.5px; }
+.custom-word-row .full-word-pos { margin-left: 0; font-size: 11px; }
+.custom-cn-lead {
+  flex: 1 1 160px;
+  min-width: 0;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  font-size: 15.5px;
+  line-height: 1.4;
+  font-weight: 500;
+  color: var(--ink);
+}
+.custom-word-row .full-word-cn {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  margin-top: 1px;
+  font-size: 11.3px;
+  line-height: 1.4;
+}
+.custom-note {
+  margin: 1px 0 0;
+  font-size: 11px;
+  line-height: 1.35;
+  color: var(--faint);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.custom-grade { margin-left: 0; padding: 1px 5px; font-size: 11px; }
+.custom-grade.st-new { background: var(--surface-3); color: var(--faint); }
+.custom-grade.st-learning { background: var(--danger-soft); color: var(--danger); }
+.custom-grade.st-due { background: var(--gold-soft); color: var(--gold); }
+.custom-grade.st-mastered { background: var(--accent-soft); color: var(--accent); }
+.custom-grade.st-review { background: var(--surface-3); color: var(--muted); }
+.custom-cat-tag { padding: 1px 5px; font-size: 11px; }
+.custom-row-actions { gap: 4px; }
+.custom-row-actions .core-detail { min-height: 24px; padding: 2px 7px; font-size: 11px; }
+.custom-row-actions .custom-remove { width: 24px; height: 24px; flex-basis: 24px; border-radius: 7px; }
+.custom-pager { margin-top: 10px; }
+.custom-pager-top { margin: 0 0 2px; justify-content: flex-end; }
+body.vocab-focus .custom-pager-top { display: flex; }
+
+@media (min-width: 1100px) {
+  .custom-word-list { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 1080px) {
+  .custom-word-list { grid-template-columns: 1fr; }
+}
+@media (max-width: 720px) {
+  .custom-hero { padding: 18px; }
+  .custom-toolbar { flex-direction: column; align-items: stretch; gap: 6px; }
+  .custom-toolbar .search-wrap { flex: 0 0 auto; width: 100%; max-width: none; }
+  .custom-word-row { grid-template-columns: 16px minmax(0, 1fr) auto; gap: 5px; padding: 8px 3px; }
+  .custom-row-actions { grid-column: auto; justify-content: flex-end; gap: 2px; }
+  .custom-row-actions .audio-pill { width: 40px; height: 40px; }
+  .custom-row-actions .custom-remove { width: 32px; height: 32px; flex-basis: 32px; }
+  .custom-index { font-size: 11px; padding-top: 3px; }
+}
+@media (min-width: 1800px) {
+  .custom-word-list { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+body.vocab-focus .custom-word-row { padding: 5px 7px; }
+.custom-word-main { line-height: 1.35; }

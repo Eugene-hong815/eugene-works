@@ -1,0 +1,242 @@
+[
+ {
+  "word": "versus",
+  "band": "mid",
+  "pos": "prep",
+  "cn": "（比赛等中）对；以…为对手， 对； 与…相对， 与…相比之下",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "vertical",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "垂直的， 竖式的",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "veteran",
+  "band": "mid",
+  "pos": "adj / n",
+  "cn": "经验丰富的；老手；老兵",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "vicinity",
+  "band": "mid",
+  "pos": "n",
+  "cn": "邻近；附近地区；周围地区， 邻近地区",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "vicious",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "邪恶的；恶性的；恶毒的， 凶残的； 剧烈的， 严重的",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "vine",
+  "band": "mid",
+  "pos": "n",
+  "cn": "蔓，藤，藤本植物",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "violate",
+  "band": "mid",
+  "pos": "v / vt",
+  "cn": "违犯，违背；侵犯；违反， 违背； 亵渎； 侵犯， 妨碍",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "violation",
+  "band": "mid",
+  "pos": "n",
+  "cn": "违反；违犯；侵犯，妨碍",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "virtual",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "实际的，虚拟的；实际上的，实质上的；实质上的， 事实上的， 实际上的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "virtually",
+  "band": "mid",
+  "pos": "adv",
+  "cn": "几乎；事实上， 实质上",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "virtue",
+  "band": "mid",
+  "pos": "n",
+  "cn": "善， 美德； 优点， 长处",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "visa",
+  "band": "mid",
+  "pos": "n",
+  "cn": "签证",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "vitamin",
+  "band": "mid",
+  "pos": "n",
+  "cn": "维他命；维生素，维他命",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "vivid",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "生动的；鲜艳的； 生动的， 栩栩如生的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "vocabulary",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 词汇；词汇量",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "vocal",
+  "band": "mid",
+  "pos": "adj / n",
+  "cn": "喜欢畅所欲言的，直言不讳的；嗓音的，发声的；声乐节目",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "void",
+  "band": "mid",
+  "pos": "adj / n / vt",
+  "cn": "无效的；空的；无效的；没有的，缺乏的；空虚感，寂寞感；真空，空白；使无效",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "volume",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 音量；大量；卷",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "voluntary",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "自愿的， 志愿的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "vow",
+  "band": "mid",
+  "pos": "n",
+  "cn": "誓言，誓约，许愿",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "vulgar",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "粗俗的，庸俗的；粗野的， 下流的； 庸俗的， 粗俗的",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "waitress",
+  "band": "mid",
+  "pos": "n",
+  "cn": "女侍者，女服务员",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "wardrobe",
+  "band": "mid",
+  "pos": "n",
+  "cn": "衣柜，衣橱，藏衣室；衣柜； 全部衣物",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "warfare",
+  "band": "mid",
+  "pos": "n",
+  "cn": "战争，战争状态；战争； 斗争， 冲突",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "wax",
+  "band": "mid",
+  "pos": "n / vt",
+  "cn": "蜡，蜂蜡；给…上蜡",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "wealthy",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "adj. 富有的",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "weary",
+  "band": "mid",
+  "pos": "vi / adj",
+  "cn": "厌烦， 不耐烦；疲劳的，疲倦的；使人疲劳的，令人厌倦的",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "weave",
+  "band": "mid",
+  "pos": "v",
+  "cn": "织布，编织",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "weaver",
+  "band": "mid",
+  "pos": "n",
+  "cn": "织布工，编织者",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "wedge",
+  "band": "mid",
+  "pos": "n / v / vt",
+  "cn": "楔；楔入；挤入；楔入， 塞入",
+  "lvl": "c6",
+  "tier": "seen"
+ }
+]

@@ -1,0 +1,73 @@
+%% 考场答案版：A4 单栏 11pt/1.30，朴素卷面，无封面/目录/彩色提示框
+%% 约束：题目 + 答案；最多 1 张必要图；页眉右空；页脚居中页码
+%% 用法：复制本文件与 review-common.sty 到 source/，把正文写入 content.tex
+\documentclass[UTF8,a4paper,11pt,fontset=none]{ctexart}
+\usepackage{review-common}
+\usepackage{float}
+
+\geometry{top=20mm,bottom=20mm,left=19mm,right=19mm,headheight=22pt,headsep=5mm,footskip=12mm}
+\linespread{1.30}
+\setlength{\parskip}{3pt}
+\setcounter{secnumdepth}{0}
+
+% 白底，正文黑；保留深蓝作分节标题
+\colorlet{rvpaper}{white}
+\colorlet{rvink}{black}
+\definecolor{rvnavy}{HTML}{1F3A5F}
+\definecolor{rvgray}{HTML}{6B6B6B}
+\definecolor{rvrule}{HTML}{D9D2C3}
+
+\setcourse{课程名}{试卷解答 · 考场版}
+\hypersetup{pdftitle={\rvcourse\ 试卷解答 · 考场版}}
+
+% 页眉左课程，右留空；页脚只留居中页码
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\footnotesize\sffamily\color{rvgray}\rvcourse\ · \rvmode}
+\fancyhead[R]{}
+\fancyfoot[C]{\footnotesize\color{rvgray}\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{rvrule}\leaders\hrule height \headrulewidth\hfill}}
+\renewcommand{\footrulewidth}{0pt}
+
+% 标题：分节带编号，下接细线
+\titleformat{\section}{\sffamily\Large\bfseries\color{rvnavy}}{\thesection}{0.6em}{}[\vspace{-5pt}{\color{rvrule}\rule{\linewidth}{0.6pt}}]
+\titleformat{\subsection}{\sffamily\large\bfseries\color{rvink}}{\thesubsection}{0.5em}{}
+\titlespacing*{\section}{0pt}{6pt}{9pt}
+\titlespacing*{\subsection}{0pt}{8pt}{4pt}
+\renewcommand{\sectionmark}[1]{\markboth{#1}{#1}}
+\pretocmd{\section}{\needspace{8\baselineskip}}{}{}
+\pretocmd{\subsection}{\needspace{6\baselineskip}}{}{}
+
+% 标题区
+\newcommand{\examhead}[2]{%
+  \par\begin{center}
+  {\sffamily\bfseries\color{rvnavy}\LARGE #1}\\[2pt]
+  {\small\color{rvgray} #2}
+  \end{center}
+  \vspace{-5pt}
+  {\color{rvrule}\rule{\linewidth}{0.6pt}}\par
+}
+
+% 题号与题干
+\newcommand{\term}[2]{%
+  \par\needspace{6\baselineskip}\vspace{5pt}%
+  \noindent{\sffamily\large\bfseries\color{rvnavy}#1}\quad{\sffamily\large\bfseries\color{rvink}#2}\par
+  \vspace{1pt}\nopagebreak
+}
+\newcommand{\qtext}[1]{\par\noindent{\sffamily\bfseries\color{rvgray}题目}\quad #1\par}
+
+% 必要图：就地放置、不编号、不写“怎么看/来源”
+\newcommand{\fighere}[4][0.75]{%
+  \par\begin{figure}[H]\centering
+  \includegraphics[width=#1\linewidth]{#2}\par\vspace{2pt}
+  {\small #3}\par
+  \end{figure}\par
+}
+
+% 不使用提示框环境；如正文误用，直接报错提醒
+\newcommand{\examforbidden}[1]{\PackageError{review-exam}{考场版禁用提示框： #1}{删掉提示框，只保留答案。}}
+
+\begin{document}
+\input{content}
+\end{document}

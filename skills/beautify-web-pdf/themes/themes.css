@@ -1,0 +1,238 @@
+/* ============================================================
+   Beautify Web & PDF — 16 套主题 Token
+   用法：<html data-theme="editorial-ink"> 或复制某块 :root 到项目
+   每套都是完整 token（字体/色彩/间距/形状/动效），可直接切换
+   ============================================================ */
+
+:root,
+[data-theme="editorial-ink"] {
+  --font-display: "Noto Serif SC", Georgia, serif;
+  --font-body: "PingFang SC", "Microsoft YaHei", sans-serif;
+  --type-scale: 12, 14, 16, 20, 28, 40, 56, 80;
+  --leading-body: 1.75; --leading-head: 1.15; --tracking-head: -0.02em;
+  --bg: #FAF8F4; --surface: #FFFFFF; --text: #1C1917; --text-muted: #78716C;
+  --border: #E7E2D9; --accent: #B45309; --on-accent: #FFFFFF;
+  --space-1: 8px; --space-2: 16px; --space-3: 24px; --space-4: 40px; --space-5: 64px; --space-6: 104px;
+  --container: 1120px;
+  --radius: 2px; --shadow: 0 1px 2px rgba(0,0,0,.05); --border-w: 1px;
+  --ease: cubic-bezier(.22,1,.36,1); --dur-fast: 150ms; --dur-base: 280ms; --dur-slow: 480ms;
+  --print-bg: #FFFFFF;
+}
+
+/* ---------- Editorial（杂志感 / 编辑设计） ---------- */
+
+[data-theme="editorial-magazine"] {
+  --font-display: "Playfair Display", "Noto Serif SC", serif;
+  --font-body: "Source Han Sans SC", "PingFang SC", sans-serif;
+  --type-scale: 12, 14, 16, 22, 32, 48, 72, 104;
+  --leading-body: 1.7; --leading-head: 1.05; --tracking-head: -0.03em;
+  --bg: #F4F1EA; --surface: #FFFDF8; --text: #141414; --text-muted: #6E6A63;
+  --border: #DAD4C8; --accent: #A4243B; --on-accent: #FFFFFF;
+  --space-1: 8px; --space-2: 18px; --space-3: 28px; --space-4: 44px; --space-5: 72px; --space-6: 120px;
+  --container: 1180px;
+  --radius: 0px; --shadow: none; --border-w: 1px;
+  --ease: cubic-bezier(.16,1,.3,1); --dur-fast: 140ms; --dur-base: 300ms; --dur-slow: 520ms;
+  --print-bg: #FFFFFF;
+}
+
+[data-theme="editorial-serif"] {
+  --font-display: "Noto Serif SC", "Songti SC", Georgia, serif;
+  --font-body: "Noto Serif SC", "Songti SC", Georgia, serif;
+  --type-scale: 13, 15, 17, 21, 30, 42, 60, 84;
+  --leading-body: 1.85; --leading-head: 1.2; --tracking-head: -0.01em;
+  --bg: #FBF9F6; --surface: #FFFFFF; --text: #22201D; --text-muted: #726D66;
+  --border: #E3DED5; --accent: #1F5C4C; --on-accent: #FFFFFF;
+  --space-1: 8px; --space-2: 16px; --space-3: 26px; --space-4: 42px; --space-5: 68px; --space-6: 110px;
+  --container: 960px;
+  --radius: 3px; --shadow: 0 2px 12px rgba(30,25,20,.05); --border-w: 1px;
+  --ease: cubic-bezier(.25,.46,.45,.94); --dur-fast: 160ms; --dur-base: 300ms; --dur-slow: 500ms;
+  --print-bg: #FFFFFF;
+}
+
+[data-theme="editorial-mono"] {
+  --font-display: "IBM Plex Mono", "SFMono-Regular", Consolas, monospace;
+  --font-body: "IBM Plex Sans", "PingFang SC", sans-serif;
+  --type-scale: 12, 14, 16, 20, 26, 34, 46, 64;
+  --leading-body: 1.7; --leading-head: 1.2; --tracking-head: -0.02em;
+  --bg: #F5F5F3; --surface: #FFFFFF; --text: #111111; --text-muted: #6B6B6B;
+  --border: #D6D6D2; --accent: #C2410C; --on-accent: #FFFFFF;
+  --space-1: 6px; --space-2: 14px; --space-3: 22px; --space-4: 38px; --space-5: 60px; --space-6: 96px;
+  --container: 1080px;
+  --radius: 0px; --shadow: 4px 4px 0 #111111; --border-w: 2px;
+  --ease: cubic-bezier(.2,.8,.2,1); --dur-fast: 120ms; --dur-base: 220ms; --dur-slow: 380ms;
+  --print-bg: #FFFFFF;
+}
+
+/* ---------- Modern minimal（克制现代 / 瑞士风） ---------- */
+
+[data-theme="minimal-swiss"] {
+  --font-display: "Helvetica Neue", Arial, "PingFang SC", sans-serif;
+  --font-body: "Helvetica Neue", Arial, "PingFang SC", sans-serif;
+  --type-scale: 12, 14, 16, 20, 28, 40, 56, 80;
+  --leading-body: 1.6; --leading-head: 1.08; --tracking-head: -0.035em;
+  --bg: #FFFFFF; --surface: #F7F7F7; --text: #0A0A0A; --text-muted: #767676;
+  --border: #E0E0E0; --accent: #1D4ED8; --on-accent: #FFFFFF;
+  --space-1: 8px; --space-2: 16px; --space-3: 24px; --space-4: 40px; --space-5: 64px; --space-6: 104px;
+  --container: 1200px;
+  --radius: 0px; --shadow: none; --border-w: 1px;
+  --ease: cubic-bezier(.22,1,.36,1); --dur-fast: 130ms; --dur-base: 240ms; --dur-slow: 400ms;
+  --print-bg: #FFFFFF;
+}
+
+[data-theme="minimal-soft"] {
+  --font-display: "Inter Tight", "PingFang SC", sans-serif;
+  --font-body: "Inter", "PingFang SC", sans-serif;
+  --type-scale: 13, 15, 17, 21, 28, 38, 52, 72;
+  --leading-body: 1.7; --leading-head: 1.15; --tracking-head: -0.025em;
+  --bg: #FAFAF9; --surface: #FFFFFF; --text: #1C1917; --text-muted: #78716C;
+  --border: #E7E5E4; --accent: #0F766E; --on-accent: #FFFFFF;
+  --space-1: 8px; --space-2: 16px; --space-3: 24px; --space-4: 40px; --space-5: 64px; --space-6: 96px;
+  --container: 1080px;
+  --radius: 12px; --shadow: 0 4px 24px rgba(28,25,23,.06); --border-w: 1px;
+  --ease: cubic-bezier(.22,1,.36,1); --dur-fast: 160ms; --dur-base: 300ms; --dur-slow: 480ms;
+  --print-bg: #FFFFFF;
+}
+
+[data-theme="minimal-grid"] {
+  --font-display: "Space Grotesk", "PingFang SC", sans-serif;
+  --font-body: "Inter", "PingFang SC", sans-serif;
+  --type-scale: 12, 14, 16, 20, 27, 36, 50, 70;
+  --leading-body: 1.65; --leading-head: 1.1; --tracking-head: -0.03em;
+  --bg: #FBFBFA; --surface: #FFFFFF; --text: #18181B; --text-muted: #71717A;
+  --border: #E4E4E7; --accent: #4F46E5; --on-accent: #FFFFFF;
+  --space-1: 8px; --space-2: 16px; --space-3: 24px; --space-4: 40px; --space-5: 64px; --space-6: 100px;
+  --container: 1240px;
+  --radius: 6px; --shadow: 0 1px 3px rgba(24,24,27,.08); --border-w: 1px;
+  --ease: cubic-bezier(.2,.9,.2,1); --dur-fast: 140ms; --dur-base: 260ms; --dur-slow: 420ms;
+  --print-bg: #FFFFFF;
+}
+
+[data-theme="minimal-mono"] {
+  --font-display: "IBM Plex Mono", "SFMono-Regular", monospace;
+  --font-body: "IBM Plex Sans", "PingFang SC", sans-serif;
+  --type-scale: 12, 14, 16, 19, 25, 33, 44, 60;
+  --leading-body: 1.7; --leading-head: 1.25; --tracking-head: -0.01em;
+  --bg: #FFFFFF; --surface: #FAFAFA; --text: #171717; --text-muted: #737373;
+  --border: #E5E5E5; --accent: #2563EB; --on-accent: #FFFFFF;
+  --space-1: 8px; --space-2: 16px; --space-3: 24px; --space-4: 36px; --space-5: 56px; --space-6: 88px;
+  --container: 1000px;
+  --radius: 0px; --shadow: none; --border-w: 1px;
+  --ease: cubic-bezier(.22,1,.36,1); --dur-fast: 120ms; --dur-base: 220ms; --dur-slow: 360ms;
+  --print-bg: #FFFFFF;
+}
+
+/* ---------- Atmospheric（氛围感 / 暗色 / 沉浸） ---------- */
+
+[data-theme="atmo-night"] {
+  --font-display: "Playfair Display", "Noto Serif SC", serif;
+  --font-body: "Inter", "PingFang SC", sans-serif;
+  --type-scale: 12, 14, 16, 20, 28, 40, 56, 80;
+  --leading-body: 1.75; --leading-head: 1.12; --tracking-head: -0.02em;
+  --bg: #0E0E10; --surface: #18181B; --text: #F4F4F5; --text-muted: #A1A1AA;
+  --border: #2E2E33; --accent: #E0B356; --on-accent: #111111;
+  --space-1: 8px; --space-2: 16px; --space-3: 24px; --space-4: 40px; --space-5: 64px; --space-6: 104px;
+  --container: 1120px;
+  --radius: 8px; --shadow: 0 8px 40px rgba(0,0,0,.4); --border-w: 1px;
+  --ease: cubic-bezier(.22,1,.36,1); --dur-fast: 160ms; --dur-base: 320ms; --dur-slow: 560ms;
+  --print-bg: #FFFFFF;
+}
+
+[data-theme="atmo-forest"] {
+  --font-display: "Noto Serif SC", Georgia, serif;
+  --font-body: "PingFang SC", system-ui, sans-serif;
+  --type-scale: 13, 15, 17, 22, 30, 42, 58, 80;
+  --leading-body: 1.8; --leading-head: 1.18; --tracking-head: -0.015em;
+  --bg: #101B17; --surface: #182720; --text: #E8EFEA; --text-muted: #9DB1A6;
+  --border: #2A4037; --accent: #8FB98A; --on-accent: #101B17;
+  --space-1: 8px; --space-2: 16px; --space-3: 26px; --space-4: 42px; --space-5: 68px; --space-6: 108px;
+  --container: 1080px;
+  --radius: 6px; --shadow: 0 6px 30px rgba(0,0,0,.3); --border-w: 1px;
+  --ease: cubic-bezier(.25,.46,.45,.94); --dur-fast: 180ms; --dur-base: 340ms; --dur-slow: 600ms;
+  --print-bg: #FFFFFF;
+}
+
+[data-theme="atmo-sand"] {
+  --font-display: "Fraunces", "Noto Serif SC", serif;
+  --font-body: "DM Sans", "PingFang SC", sans-serif;
+  --type-scale: 12, 14, 16, 21, 29, 40, 56, 76;
+  --leading-body: 1.75; --leading-head: 1.12; --tracking-head: -0.02em;
+  --bg: #EAE3D9; --surface: #F5F0E8; --text: #2B2620; --text-muted: #6B6257;
+  --border: #D3C8B8; --accent: #A65D2E; --on-accent: #FFFFFF;
+  --space-1: 8px; --space-2: 16px; --space-3: 26px; --space-4: 42px; --space-5: 68px; --space-6: 110px;
+  --container: 1100px;
+  --radius: 14px; --shadow: 0 4px 20px rgba(60,45,30,.08); --border-w: 1px;
+  --ease: cubic-bezier(.22,1,.36,1); --dur-fast: 160ms; --dur-base: 300ms; --dur-slow: 520ms;
+  --print-bg: #FFFFFF;
+}
+
+[data-theme="atmo-ocean"] {
+  --font-display: "Instrument Serif", "Noto Serif SC", serif;
+  --font-body: "Inter", "PingFang SC", sans-serif;
+  --type-scale: 12, 14, 16, 20, 28, 38, 54, 74;
+  --leading-body: 1.72; --leading-head: 1.14; --tracking-head: -0.02em;
+  --bg: #0B1A2B; --surface: #13263C; --text: #EAF2F8; --text-muted: #9BB4C9;
+  --border: #23405C; --accent: #6EC1E4; --on-accent: #0B1A2B;
+  --space-1: 8px; --space-2: 16px; --space-3: 24px; --space-4: 40px; --space-5: 64px; --space-6: 104px;
+  --container: 1140px;
+  --radius: 10px; --shadow: 0 8px 36px rgba(0,0,0,.35); --border-w: 1px;
+  --ease: cubic-bezier(.22,1,.36,1); --dur-fast: 160ms; --dur-base: 320ms; --dur-slow: 560ms;
+  --print-bg: #FFFFFF;
+}
+
+/* ---------- Playful（活泼 / 有趣 / 个性） ---------- */
+
+[data-theme="play-pop"] {
+  --font-display: "Outfit", "PingFang SC", sans-serif;
+  --font-body: "DM Sans", "PingFang SC", sans-serif;
+  --type-scale: 13, 15, 17, 22, 30, 42, 58, 80;
+  --leading-body: 1.65; --leading-head: 1.1; --tracking-head: -0.03em;
+  --bg: #FFFDF7; --surface: #FFFFFF; --text: #1A1A1A; --text-muted: #6B6B6B;
+  --border: #EAD9C6; --accent: #C2410C; --on-accent: #FFFFFF;
+  --space-1: 8px; --space-2: 16px; --space-3: 24px; --space-4: 40px; --space-5: 64px; --space-6: 96px;
+  --container: 1120px;
+  --radius: 18px; --shadow: 0 6px 0 #1A1A1A; --border-w: 2px;
+  --ease: cubic-bezier(.34,1.56,.64,1); --dur-fast: 180ms; --dur-base: 320ms; --dur-slow: 500ms;
+  --print-bg: #FFFFFF;
+}
+
+[data-theme="play-candy"] {
+  --font-display: "Fredoka", "PingFang SC", sans-serif;
+  --font-body: "Nunito", "PingFang SC", sans-serif;
+  --type-scale: 13, 15, 17, 21, 28, 38, 52, 70;
+  --leading-body: 1.7; --leading-head: 1.15; --tracking-head: -0.02em;
+  --bg: #FFF6F8; --surface: #FFFFFF; --text: #3A2E33; --text-muted: #7A626C;
+  --border: #F0D6DE; --accent: #D6336C; --on-accent: #FFFFFF;
+  --space-1: 8px; --space-2: 16px; --space-3: 24px; --space-4: 40px; --space-5: 60px; --space-6: 92px;
+  --container: 1040px;
+  --radius: 20px; --shadow: 0 8px 24px rgba(214,51,108,.12); --border-w: 1px;
+  --ease: cubic-bezier(.34,1.56,.64,1); --dur-fast: 180ms; --dur-base: 340ms; --dur-slow: 540ms;
+  --print-bg: #FFFFFF;
+}
+
+[data-theme="play-retro"] {
+  --font-display: "Space Grotesk", "PingFang SC", sans-serif;
+  --font-body: "DM Sans", "PingFang SC", sans-serif;
+  --type-scale: 12, 14, 16, 20, 27, 36, 50, 68;
+  --leading-body: 1.7; --leading-head: 1.12; --tracking-head: -0.02em;
+  --bg: #F4EFE3; --surface: #FFFBF0; --text: #2B2B2B; --text-muted: #686258;
+  --border: #D9CFB8; --accent: #C4481F; --on-accent: #FFFBF0;
+  --space-1: 8px; --space-2: 16px; --space-3: 24px; --space-4: 40px; --space-5: 64px; --space-6: 100px;
+  --container: 1100px;
+  --radius: 4px; --shadow: 6px 6px 0 #2B2B2B; --border-w: 2px;
+  --ease: cubic-bezier(.2,.9,.2,1); --dur-fast: 140ms; --dur-base: 260ms; --dur-slow: 420ms;
+  --print-bg: #FFFFFF;
+}
+
+[data-theme="play-sketch"] {
+  --font-display: "Caveat", "Kaiti SC", cursive;
+  --font-body: "PingFang SC", "Microsoft YaHei", sans-serif;
+  --type-scale: 13, 15, 17, 22, 30, 42, 58, 78;
+  --leading-body: 1.75; --leading-head: 1.2; --tracking-head: 0;
+  --bg: #FDFCF9; --surface: #FFFFFF; --text: #262522; --text-muted: #6F6B62;
+  --border: #DDD8CC; --accent: #2F6F4F; --on-accent: #FFFFFF;
+  --space-1: 8px; --space-2: 16px; --space-3: 26px; --space-4: 42px; --space-5: 66px; --space-6: 104px;
+  --container: 1060px;
+  --radius: 255px 15px 225px 15px/15px 225px 15px 255px; --shadow: 0 2px 10px rgba(0,0,0,.06); --border-w: 2px;
+  --ease: cubic-bezier(.25,.46,.45,.94); --dur-fast: 160ms; --dur-base: 300ms; --dur-slow: 480ms;
+  --print-bg: #FFFFFF;
+}

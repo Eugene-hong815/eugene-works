@@ -1,0 +1,495 @@
+{% include "_cover.html" %}
+
+<section class="chapter">
+  <div class="chapter-head">
+    <div class="chapter-kicker">00 · SPINE</div>
+    <h2>总纲：分值、时间与六册分工</h2>
+    <p class="lead">作文与翻译的素材层全量收在这一册：句型带例句、名言人物、主题包、题型套句、术语、表达与经典句。词汇与听力只留浓缩层，复习板只留动作与自检。整篇范文、整段翻译与改错练习留在对应的随身册。</p>
+  </div>
+
+  <h3>710 分怎么分</h3>
+  <table class="table-compact">
+    <thead><tr><th>板块</th><th>占比</th><th>报告分</th><th>题量与限时</th><th>材料在哪</th></tr></thead>
+    <tbody>
+      {% for r in score_rows %}
+      <tr><td><strong>{{ r[0] }}</strong></td><td>{{ r[1] }}</td><td>{{ r[2] }}</td><td>{{ r[3] }}</td><td class="small">{{ r[4] }}</td></tr>
+      {% endfor %}
+    </tbody>
+  </table>
+  <p class="small" style="margin-top:2mm">写作与翻译各 30 分钟，是站内能限时练的两块；听力 {{ listen_question_n }} 题按权重换算原始分 {{ listen_raw_full }}。阅读本站不设专项，分值按大纲口径列出，时间自己留。</p>
+
+  <h3>按手头时间选一档</h3>
+  <div class="grid-3">
+    {% for t in time_tiers %}
+    <div class="card"><h4>{{ t.title }}</h4><p class="small">{{ t.body }}</p></div>
+    {% endfor %}
+  </div>
+  <div class="note-line" style="margin-top:3mm">没有每日配额。单日做“首句 + 改错”，双日做“PEE + 翻译”；周末保留一次 30 分钟整篇。时间少时优先首句、具体例证和冠词单复数。</div>
+
+  <h3>六册分工</h3>
+  <table class="table-compact">
+    <thead><tr><th style="width:8mm">册</th><th style="width:32mm">名字</th><th>里面有什么</th><th style="width:36mm">什么时候翻</th></tr></thead>
+    <tbody>
+      <tr><td>00</td><td><strong>分板块复习手册</strong></td><td>总纲 + 词汇/听力/复习板浓缩层 + 作文素材全集 + 翻译素材全集</td><td class="small">背素材、查例句时</td></tr>
+      {% for v in volumes %}
+      <tr><td>{{ v.no }}</td><td>{{ v.name }}</td><td class="small">{{ v.what }}</td><td class="small">{{ v.use }}</td></tr>
+      {% endfor %}
+    </tbody>
+  </table>
+
+  <h3>目录</h3>
+  <div class="toc">
+    <div class="toc-item"><span>总纲：分值、时间与六册分工</span><span>00</span></div>
+    <div class="toc-item"><span>词汇：两条频度轴与背词顺序</span><span>01</span></div>
+    <div class="toc-item"><span>作文：评分骨架 + 素材全集</span><span>02</span></div>
+    <div class="toc-item"><span>翻译：术语、表达、经典句与易错</span><span>03</span></div>
+    <div class="toc-item"><span>听力：信号词与篇章做法</span><span>04</span></div>
+    <div class="toc-item"><span>复习板与考前收口</span><span>05</span></div>
+  </div>
+</section>
+
+<section class="chapter">
+  <div class="chapter-head">
+    <div class="chapter-kicker">01 · VOCABULARY</div>
+    <h2>词汇：先分清两条频度轴</h2>
+    <p class="lead">“这个词常不常见”有两个答案，取决于问的是英语还是六级卷面。两条轴各自独立，不合并、不互相换算。背的顺序由真题那条轴决定；完整词表在《通用高频》与《真题常考》两册。</p>
+  </div>
+
+  <table class="table-compact">
+    <thead><tr><th>轴</th><th>口径</th><th>册内词数</th><th>回答的问题</th><th>全量在哪</th></tr></thead>
+    <tbody>
+      {% for r in freq_axes %}
+      <tr><td><strong>{{ r[0] }}</strong></td><td class="small">{{ r[1] }}</td><td>{{ r[2] }}</td><td>{{ r[3] }}</td><td class="small">{{ r[4] }}</td></tr>
+      {% endfor %}
+    </tbody>
+  </table>
+
+  <h3>{{ core_stats.total }} 个真题核心词怎么背</h3>
+  <div class="grid-4">
+    <div class="card center"><div class="hb-big">{{ core_stats.hot }}</div><h4>频考</h4><p class="small">覆盖 ≥{{ core_stats.hot_sets }}/{{ core_stats.sets }} 套</p></div>
+    <div class="card center"><div class="hb-big">{{ core_stats.often }}</div><h4>常考</h4><p class="small">覆盖 ≥{{ core_stats.often_sets }}/{{ core_stats.sets }} 套</p></div>
+    <div class="card center"><div class="hb-big">{{ core_stats.new }}</div><h4>六级新增 ★</h4><p class="small">冲 600 分盯这一批</p></div>
+    <div class="card center"><div class="hb-big">{{ core_stats.no_evidence }}</div><h4>本批没统计到</h4><p class="small">不等于不考</p></div>
+  </div>
+  <div class="howto" style="margin-top:4mm">
+    <div class="card"><span class="step-no">01</span><h3>先扫频考</h3><p>{{ core_stats.hot }} 个词过半数卷子都会碰到，过到能一眼反应。这一档多数是四级就学过的基础词，当熟词过。</p></div>
+    <div class="card"><span class="step-no">02</span><h3>同档先背 ★</h3><p>常考 {{ core_stats.often }} 个里，带 ★ 的六级新增排在前面。站内每日记忆与整表刷词用的就是这条优先序：档 → 六级新增 → 通用频段。</p></div>
+    <div class="card"><span class="step-no">03</span><h3>三档评级</h3><p>熟悉 / 模糊 / 不认识。模糊和不认识都进复习板；选义答对不清除拼写计数，三遍拼写也对才算过。</p></div>
+  </div>
+  <p class="small">语料：{{ core_stats.corpus }}，本站词表 {{ core_stats.site_words }} 词里匹配到 {{ matched }} 个，其中频考与常考共 {{ core_stats.total }} 个。分档只看覆盖了几个考期，不看绝对次数——每套卷长短差到 2.8 倍，按次数分层会偏袒长卷。试题原文与音频不进仓库也不进站点，只保留计数。</p>
+  <div class="page-bottom-note">67 个线下精讲词（含搭配、同反义、易混、作文用法）、58 条短语、7 组易混辨析、5 组同义替换在《单词随身册》；940 个通用高频词在《通用高频随身册》；470 个频考+常考词在《真题常考随身册》。</div>
+</section>
+
+<section class="chapter">
+  <div class="chapter-head">
+    <div class="chapter-kicker">02 · WRITING</div>
+    <h2>作文：骨架要稳，素材要能直接用</h2>
+    <p class="lead">30 分钟，150–200 词，106.5 分。先看评分与时间怎么切，再进素材层：{{ pattern_n }} 个句型全带例句，{{ quote_n }} 句名言、{{ figure_n }} 个人物、{{ theme_n }} 个主题包、{{ type_n }} 类题型套句。背的时候记句子结构，不改关键词就别背。</p>
+  </div>
+
+  <h3>评分看五件事</h3>
+  <table class="table-compact">
+    <thead><tr><th style="width:16mm">维度</th><th>600 分表现</th><th>常见失分</th></tr></thead>
+    <tbody>{% for r in score_dims %}<tr><td><strong>{{ r[0] }}</strong></td><td>{{ r[1] }}</td><td class="small">{{ r[2] }}</td></tr>{% endfor %}</tbody>
+  </table>
+
+  <h3>五个硬指标</h3>
+  <ul class="mini-list hb-list">{% for i in hard_five %}<li>{{ i|md }}</li>{% endfor %}</ul>
+
+  <h3>官方 15 分档</h3>
+  <table class="table-compact">
+    <thead><tr><th style="width:20mm">档位</th><th>公开评分描述</th></tr></thead>
+    <tbody>{% for r in band_rows %}<tr><td><strong>{{ r[0] }}</strong></td><td>{{ r[1] }}</td></tr>{% endfor %}</tbody>
+  </table>
+  <p class="small" style="margin-top:1.5mm">阅卷按总体印象分档，不按错误数量逐项扣分。训练时再把内容、结构、语言拆开改。</p>
+
+  <h3>30 分钟切四段</h3>
+  <div class="time-line">
+    {% for i in plan_four %}
+    <div class="card"><p class="small">{{ i|md }}</p></div>
+    {% endfor %}
+  </div>
+
+  <h3>交卷前 60 秒</h3>
+  <div class="checklist">{% for i in check_six %}<div class="check-item">{{ i }}</div>{% endfor %}</div>
+  <div class="note-line" style="margin-top:3mm">宁可少一个高级词，不要多一个语法错。阅卷人不会因为你用了 ubiquitous 就给高分，但会因为主谓不一致、时态混乱而扣分。</div>
+
+  <h3>{{ pattern_n }} 个句型全集（每个都带例句）</h3>
+  <p class="small">按功能分组，空位填题目关键词。开头 2–3 个、观点 2 个、论证 2 个、让步 1 个、结尾 1 个，一篇够用；背整篇模板，换题时容易露馅。全集里有 {{ banned_pattern_n }} 句属于下面的禁用清单，标了「禁用」，只用来认，不写进考场作文。</p>
+  {% for g in pattern_groups_full %}
+  <div class="hb-group">
+    <h4 class="hb-group-h">{{ g.func }}</h4>
+    <div class="hb-cols">
+      {% for p in g['items'] %}
+      <div class="hb-entry{% if p.banned %} hb-banned{% endif %}">
+        {% if p.banned %}<div class="hb-bad">禁用 · 只认不写</div>{% endif %}
+        <div class="en hb-en">{{ p.en|md }}</div>
+        <div class="hb-cn">{{ p.cn|md }}</div>
+        {% if p.example %}<div class="hb-ex">{{ p.example }}</div>{% endif %}
+        {% if p.note %}<div class="hb-note">{{ p.note }}</div>{% endif %}
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+  {% endfor %}
+
+  <h3>{{ phrase_n }} 个完整句（整句可直接改写）</h3>
+  <div class="hb-cols">
+    {% for p in phrase_all %}
+    <div class="hb-entry">
+      <div class="en hb-en">{{ p.en }}</div>
+      <div class="hb-cn">{{ p.cn }}</div>
+      {% if p.use %}<div class="hb-note">{{ p.use }}</div>{% endif %}
+    </div>
+    {% endfor %}
+  </div>
+
+  <h3>{{ connector_n }} 个连接词（按功能取，一段最多两个）</h3>
+  {% for g in connector_groups %}
+  <div class="hb-group">
+    <h4 class="hb-group-h">{{ g.func }} <span class="faint">{{ g.hint }}</span></h4>
+    <div class="hb-cols">
+      {% for i in g['items'] %}
+      <div class="term-card" style="padding:.7mm 0"><span class="en" style="font-size:7.4pt">{{ i.en }}</span><span class="small">{{ i.cn }}</span></div>
+      {% endfor %}
+    </div>
+  </div>
+  {% endfor %}
+
+  <h3>{{ quote_n }} 句名言与谚语</h3>
+  <div class="hb-cols">
+    {% for q in quote_all %}
+    <div class="hb-entry">
+      <div class="en hb-en">{{ q.en }}</div>
+      <div class="hb-cn">{{ q.cn }}</div>
+      <div class="hb-note">{% if q.source %}{{ q.source }}{% endif %}{% if q.use %} · {{ q.use }}{% endif %}</div>
+    </div>
+    {% endfor %}
+  </div>
+
+  <h3>{{ figure_n }} 个可改写的人物例子</h3>
+  <div class="hb-cols">
+    {% for f in figure_all %}
+    <div class="hb-entry">
+      <div class="hb-name">{{ f.name }} <span class="faint en">{{ f.en }}</span></div>
+      <div class="hb-cn">{{ f.achievement }}</div>
+      <div class="en hb-ex">{{ f.example }}</div>
+      {% if f.use %}<div class="hb-note">用于：{{ f.use }}</div>{% endif %}
+    </div>
+    {% endfor %}
+  </div>
+
+  <h3>{{ theme_n }} 个主题包：论点 + 角度 + 句子 + PEE</h3>
+  {% for t in theme_all %}
+  <div class="hb-group">
+    <h4 class="hb-group-h">{{ t.title }} <span class="faint en">{{ t.en }}</span></h4>
+    <p class="small"><strong>论点：</strong>{{ t.thesis }}</p>
+    {% if t.angles %}
+    <ul class="mini-list" style="margin-top:1mm">
+      {% for a in t.angles %}<li><b>{{ a.label }}</b> {{ a.angle }}</li>{% endfor %}
+    </ul>
+    {% endif %}
+    <div class="hb-cols" style="margin-top:1mm">
+      {% for s in t.sentences %}
+      <div><div class="en hb-en">{{ s.en }}</div><div class="hb-cn">{{ s.cn }}</div></div>
+      {% endfor %}
+    </div>
+    {% if t.pee %}
+    <div class="hb-note" style="margin-top:1mm"><strong>PEE：</strong>{{ t.pee.point }} / {{ t.pee.explain }} / {{ t.pee.example }}</div>
+    {% endif %}
+    {% if t.outline %}<div class="pill-row" style="margin-top:1mm">{% for o in t.outline %}<span class="pill">{{ o }}</span>{% endfor %}</div>{% endif %}
+  </div>
+  {% endfor %}
+
+  <h3>{{ type_n }} 类题型：判断、结构、示范句、成套句子</h3>
+  {% for b in type_bundles %}
+  <div class="hb-group">
+    <h4 class="hb-group-h">{{ b.t.title }} <span class="faint">{{ b.t.logic }}</span></h4>
+    <p class="small">{{ b.t.when }}</p>
+    <ol class="hb-ol">{% for s in b.t.structure %}<li>{{ s }}</li>{% endfor %}</ol>
+    {% if b.t.moves %}
+    <div class="hb-cols" style="margin-top:1mm">
+      {% for m in b.t.moves %}
+      <div><div class="hb-note">{{ m.h }}</div><div class="en hb-en">{{ m.text }}</div></div>
+      {% endfor %}
+    </div>
+    {% endif %}
+    {% if b.m.lines %}
+    <div class="hb-note" style="margin-top:1mm"><strong>成套句子：</strong></div>
+    <div class="hb-cols">
+      {% for l in b.m.lines %}
+      <div><span class="hb-note">{{ l.use }}</span><div class="en hb-en">{{ l.en }}</div></div>
+      {% endfor %}
+    </div>
+    {% endif %}
+  </div>
+  {% endfor %}
+
+  <h3>四个框架与 PEE</h3>
+  <div class="hb-cols">
+    {% for f in framework_all %}
+    <div class="hb-entry">
+      <div class="hb-name">{{ f.title }}</div>
+      <div class="hb-note">{{ f.when }}</div>
+      <div class="hb-cn" style="margin-top:.6mm">{{ f.material }}</div>
+      <div class="en hb-ex">开头：{{ f.opening }}</div>
+      <div class="en hb-ex">论点：{{ f.thesis }}</div>
+      <div class="en hb-ex">结尾：{{ f.conclusion }}</div>
+      {% if f.tip %}<div class="hb-note">{{ f.tip }}</div>{% endif %}
+    </div>
+    {% endfor %}
+  </div>
+  {% if pee_all.intro %}
+  <p class="small" style="margin-top:2mm">{{ pee_all.intro }}</p>
+  <div class="hb-cols" style="margin-top:1mm">
+    {% if pee_all.full %}
+    <div class="hb-entry">
+      <div class="hb-note">{{ pee_all.full.label }}</div>
+      <div class="en hb-en">{{ pee_all.full.paragraph or pee_all.full.point }}</div>
+      {% if pee_all.full.paragraph %}{% else %}<div class="en hb-ex">{{ pee_all.full.explain }}</div><div class="en hb-ex">{{ pee_all.full.example }}</div>{% endif %}
+    </div>
+    {% endif %}
+    {% if pee_all.lightExplain %}
+    <div class="hb-entry">
+      <div class="hb-note">{{ pee_all.lightExplain.label }}</div>
+      <div class="en hb-en">{{ pee_all.lightExplain.text or pee_all.lightExplain.point }}</div>
+    </div>
+    {% endif %}
+    {% if pee_all.lightExample %}
+    <div class="hb-entry">
+      <div class="hb-note">{{ pee_all.lightExample.label }}</div>
+      <div class="en hb-en">{{ pee_all.lightExample.text or pee_all.lightExample.example }}</div>
+    </div>
+    {% endif %}
+  </div>
+  {% endif %}
+
+  <h3>{{ swap_all|length }} 组高级替换</h3>
+  <table class="table-compact">
+    <thead><tr><th style="width:26mm">普通</th><th style="width:58mm">升级</th><th>怎么选</th></tr></thead>
+    <tbody>
+      {% for s in swap_all %}
+      <tr><td class="en">{{ s.basic }}</td><td class="en"><strong>{{ s.advanced }}</strong><div class="small">{{ s.cn }}</div></td><td class="small">{{ s.note }}</td></tr>
+      {% endfor %}
+    </tbody>
+  </table>
+
+  {% if insertion_all %}
+  <h3>{{ insertion_all|length }} 种插入语</h3>
+  <div class="hb-cols">
+    {% for i in insertion_all %}
+    <div class="hb-entry"><div class="en hb-en">{{ i.en or i.example }}</div><div class="hb-cn">{{ i.cn or i.use }}</div>{% if i.note %}<div class="hb-note">{{ i.note }}</div>{% endif %}</div>
+    {% endfor %}
+  </div>
+  {% endif %}
+
+  {% if letters_all.formulas %}
+  <h3>书信与应用文</h3>
+  <p class="small">{{ letters_all.intro }}</p>
+  <div class="hb-cols" style="margin-top:1mm">
+    {% for g in letters_all.formulas %}
+    <div class="hb-entry">
+      <div class="hb-group-h">{{ g.group }}</div>
+      {% for i in g['items'] %}<div><span class="en hb-en" style="display:inline">{{ i.en }}</span> <span class="hb-cn" style="display:inline">{{ i.cn }}</span></div>{% endfor %}
+    </div>
+    {% endfor %}
+  </div>
+  {% endif %}
+
+  <h3>{{ tag_count }} 个错误标签：本周复发最多的那个就是下周专项</h3>
+  <div class="grid-2" style="gap:2mm 6mm">
+    {% for g in tag_groups %}
+    <div class="avoid">
+      <h4 style="color:var(--accent)">{{ g.key }} · {{ g.name }} <span class="faint" style="text-transform:none;letter-spacing:0">{{ g.note }}</span></h4>
+      <ul class="mini-list" style="margin-top:1mm">{% for t in g.tags %}<li><b>{{ t.id }}</b> {{ t.q }}</li>{% endfor %}</ul>
+    </div>
+    {% endfor %}
+  </div>
+
+  <h3>{{ banned|length }} 个禁用开头</h3>
+  <div class="pill-row">{% for b in banned %}<span class="pill en">{{ b.re }}</span>{% endfor %}</div>
+  <p class="small" style="margin-top:1.5mm">零信息量、占词数，有的还带冠词错误。首句续写题要一字不差抄题目给定句，然后顺畅续写，不是另起一句换话题。</p>
+
+  <h3>六周路线与每周固定产出</h3>
+  <table class="table-compact">
+    <thead><tr><th style="width:12mm">周</th><th style="width:24mm">日期</th><th style="width:24mm">主题</th><th>达标线</th></tr></thead>
+    <tbody>{% for w in weeks %}<tr><td><strong>{{ w.phase }}</strong></td><td class="small">{{ w.date }}</td><td>{{ w.title }}</td><td class="small">{{ w.standard }}</td></tr>{% endfor %}</tbody>
+  </table>
+  <div class="checklist" style="margin-top:2mm">{% for i in weekly_five %}<div class="check-item">{{ i }}</div>{% endfor %}</div>
+  <div class="page-bottom-note">{{ essay.models|length }} 篇批注范文、{{ essay.corrections|length }} 题改错、题库索引与交卷检查见《作文随身册》。每两周用新题写一篇，检查 A1/A2/A3 是否零出现；每四周确认 C1/C3 降到 2 处以内。分数是结果，标签是过程。</div>
+</section>
+
+<section class="chapter">
+  <div class="chapter-head">
+    <div class="chapter-kicker">03 · TRANSLATION</div>
+    <h2>翻译：术语求统一，表达求具体</h2>
+    <p class="lead">30 分钟，180–200 汉字，106.5 分。五个主题轮着练：{% for t in trans_topics %}{{ t.name }}{% if not loop.last %}、{% endif %}{% endfor %}。这一章把 {{ term_n }} 个术语、{{ expr_n }} 条表达（带例句）和 {{ classic_n }} 句经典（带注释）全量收进来，整段练习与逐句批注在《翻译随身册》。</p>
+  </div>
+
+  <h3>五步做法</h3>
+  <div class="grid-3">
+    <div class="card"><h4>01 · 通读标主干</h4><p class="small">只看中文，标出每句的主干和逻辑关系；中文动词多，先确定哪个是英文谓语。</p></div>
+    <div class="card"><h4>02 · 分层再落笔</h4><p class="small">一句多个动作时先写主干，再用 and、分词或定语从句把其余动作挂上去。</p></div>
+    <div class="card"><h4>03 · 术语求统一</h4><p class="small">文化词先保证译名准确且前后一致；不会写的专有名词用拼音加解释。</p></div>
+  </div>
+  <div class="grid-2" style="margin-top:3mm">
+    <div class="card"><h4>04 · 限时</h4><p class="small">11–14 分钟写完一段，留 1 分钟对照检查清单改确定的错误。</p></div>
+    <div class="card"><h4>05 · 回译</h4><p class="small">把英文译回中文，检查是否漏掉原意；漏意比用词不高级扣得更多。</p></div>
+  </div>
+
+  <h3>翻完一分钟查八项</h3>
+  <div class="checklist">{% for i in trans_check %}<div class="check-item">{{ i }}</div>{% endfor %}</div>
+
+  <h3>{{ term_n }} 个专有名词（按五主题）</h3>
+  {% for g in term_groups_full %}
+  <div class="hb-group">
+    <h4 class="hb-group-h">{{ g.name }} <span class="faint en">{{ g.en }}</span> <span class="faint">{{ g.rows|length }} 个</span></h4>
+    <div class="hb-cols">
+      {% for t in g.rows %}
+      <div class="term-card" style="padding:.7mm 0"><span>{{ t.cn }}</span><span class="en small">{{ t.en }}{% if t.get('note') %}<span class="faint"> · {{ t.note }}</span>{% endif %}</span></div>
+      {% endfor %}
+    </div>
+  </div>
+  {% endfor %}
+
+  <h3>{{ expr_n }} 条高频表达（带例句）</h3>
+  {% for g in expr_groups_full %}
+  <div class="hb-group">
+    <h4 class="hb-group-h">{{ g.name }} <span class="faint">{{ g.rows|length }} 条</span></h4>
+    <div class="hb-cols">
+      {% for e in g.rows %}
+      <div class="hb-entry">
+        <div><span class="en hb-en" style="display:inline">{{ e.en }}</span> <span class="hb-cn" style="display:inline">{{ e.cn }}</span></div>
+        {% if e.note %}<div class="hb-note">{{ e.note }}</div>{% endif %}
+        {% if e.example %}<div class="en hb-ex">{{ e.example }}</div>{% endif %}
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+  {% endfor %}
+
+  <h3>{{ classic_n }} 句经典（带注释）</h3>
+  {% for g in classic_groups_full %}
+  <div class="hb-group">
+    <h4 class="hb-group-h">{{ g.name }} <span class="faint">{{ g.rows|length }} 句</span></h4>
+    {% for c in g.rows %}
+    <div class="hb-entry">
+      <div class="hb-cn">{{ c.cn }}</div>
+      <div class="en hb-en">{{ c.en }}</div>
+      {% if c.note %}<div class="hb-note">{{ c.note }}</div>{% endif %}
+    </div>
+    {% endfor %}
+  </div>
+  {% endfor %}
+
+  <h3>{{ trans_errors|length }} 个高频易错</h3>
+  <div class="hb-cols">
+    {% for e in trans_errors %}
+    <div class="error-row" style="padding:1.4mm 0"><div class="bad">{{ e.bad }}</div><div class="good">{{ e.good }}</div><div class="why">{{ e.why }}</div></div>
+    {% endfor %}
+  </div>
+
+  <h3>六篇精读学到的套路</h3>
+  <table class="table-compact">
+    <thead><tr><th style="width:32mm">篇目</th><th style="width:34mm">结构</th><th>可迁移的一条</th></tr></thead>
+    <tbody>
+      {% for m in trans_models %}
+      <tr><td><strong>{{ m.title|replace('译文精读：','') }}</strong></td><td class="small">{{ m.learn }}</td><td class="small">{{ m.takeaway }}</td></tr>
+      {% endfor %}
+    </tbody>
+  </table>
+  <div class="page-bottom-note">{{ translation.passages|length }} 段整段练习（逐句批注与可迁移表达）见《翻译随身册》。站内练习段落均为改编文本，不是真题原文。</div>
+</section>
+
+<section class="chapter">
+  <div class="chapter-head">
+    <div class="chapter-kicker">04 · LISTENING</div>
+    <h2>听力：答案在替换里，不在原词里</h2>
+    <p class="lead">听到熟悉的词不要立刻选，等句子说完；正确项往往换了一套词。这一页给信号词与篇章做法，录音、18 组速判、逐句精听与整篇模考回站内练。</p>
+  </div>
+
+  <h3>三种练法</h3>
+  <div class="grid-3">
+    {% for m in listen_modes %}
+    <div class="card"><h4>{{ m.name }} · {{ m.n }}</h4><p class="small">{{ m.body }}</p></div>
+    {% endfor %}
+  </div>
+
+  <h3>题量与权重</h3>
+  <table class="table-compact">
+    <thead><tr><th>部分</th><th>站内篇数</th><th>题量</th><th>每题原始分</th><th>小计</th></tr></thead>
+    <tbody>
+      {% for r in listen_sections %}
+      <tr><td><strong>{{ r.name }}</strong></td><td>{{ r.pieces }}</td><td>{{ r.questions }}</td><td>{{ r.weight }}</td><td>{{ r.raw }}</td></tr>
+      {% endfor %}
+      <tr><td><strong>合计</strong></td><td>{{ listen_pieces|length }}</td><td><strong>{{ listen_question_n }}</strong></td><td>—</td><td><strong>{{ listen_raw_full }}</strong></td></tr>
+    </tbody>
+  </table>
+  <p class="small" style="margin-top:1.5mm">讲座每题 2 分，占原始分 {{ listen_talk_raw }}/{{ listen_raw_full }}——讲座丢一题等于对话丢两题，精听优先给讲座。站内 {{ listen_audio_n }} 篇录音共 {{ listen_minutes }} 分钟，语速 {{ listen_wpm }} 词/分，文本与题目均为本项目原创，按大纲题量与词数设定。</p>
+
+  <h3>{{ listen_signals|length }} 组信号词（{{ listen_signal_n }} 个）：听到就往后面记</h3>
+  <table class="table-compact">
+    <thead><tr><th style="width:26mm">功能</th><th style="width:66mm">词</th><th>听到之后做什么</th></tr></thead>
+    <tbody>
+      {% for g in listen_signals %}
+      <tr><td><strong>{{ g.group }}</strong></td><td class="en small">{% for w in g.words %}{{ w }}{% if not loop.last %} · {% endif %}{% endfor %}</td><td class="small">{{ g.expect }}</td></tr>
+      {% endfor %}
+    </tbody>
+  </table>
+
+  <h3>{{ listen_moves|length }} 条篇章做法</h3>
+  <table class="table-compact">
+    <thead><tr><th style="width:40mm">什么时候</th><th style="width:60mm">听到什么</th><th>做什么</th></tr></thead>
+    <tbody>
+      {% for m in listen_moves %}
+      <tr><td><strong>{{ m.when }}</strong></td><td class="en small">{{ m.what }}</td><td class="small">{{ m.act }}</td></tr>
+      {% endfor %}
+    </tbody>
+  </table>
+
+  <h3>四条做题纪律</h3>
+  <div class="note-line">{% for h in listen_howto %}{{ h }}{% if not loop.last %} {% endif %}{% endfor %}</div>
+  <div class="page-bottom-note">站内路径：听力首页 → 速判 / 逐句精听 / 整篇模考 / 信号词。18 组速判的替换点说明、精听时漏写词的标注、模考每篇只播一遍的原文封锁，都在站内。</div>
+</section>
+
+<section class="chapter">
+  <div class="chapter-head">
+    <div class="chapter-kicker">05 · REVIEW &amp; FINAL</div>
+    <h2>复习板与考前收口</h2>
+    <p class="lead">复习板把四个来源的错词收在一个入口，按频段 × 三档看哪一段最薄。它不设到期队列，也不催连续天数——错词来自你自己的评级和拼写记录。</p>
+  </div>
+
+  <h3>四个错词来源</h3>
+  <table class="table-compact">
+    <thead><tr><th style="width:26mm">来源</th><th>怎么产生</th><th style="width:52mm">怎么用</th></tr></thead>
+    <tbody>{% for r in review_sources %}<tr><td><strong>{{ r[0] }}</strong></td><td class="small">{{ r[1] }}</td><td class="small">{{ r[2] }}</td></tr>{% endfor %}</tbody>
+  </table>
+  <div class="note-line" style="margin-top:3mm">{{ review_note }}</div>
+
+  <h3>每日最小动作</h3>
+  <div class="checklist">
+    <div class="check-item">抽背一组词，模糊和不认识的当场评级，别攒着。</div>
+    <div class="check-item">作文做一节：单日首句 + 改错，双日 PEE + 翻译。</div>
+    <div class="check-item">翻译一句或一段，对照表达库改确定的错误。</div>
+    <div class="check-item">听力一组：速判 8 题，或精听一篇里的 3 句。</div>
+    <div class="check-item">周末一次 30 分钟限时整篇，写完立刻按标签自查。</div>
+    <div class="check-item">把本周复发最多的标签写下来，当作下周唯一专项。</div>
+  </div>
+
+  <h3>考前收口</h3>
+  <div class="grid-3">
+    {% for d in last_days %}
+    <div class="card"><h4>{{ d.title }}</h4><p class="small">{{ d.body }}</p></div>
+    {% endfor %}
+  </div>
+
+  <p class="small" style="margin-top:3mm">自检清单索引：作文交卷前 {{ check_six|length }} 项与 {{ tag_count }} 个标签在 02 章；翻译翻完 {{ trans_check|length }} 项在 03 章；听力 {{ listen_howto|length }} 条纪律在 04 章；词汇三档在 01 章；每周产出 {{ weekly_five|length }} 项在 02 章。</p>
+
+  <div class="practice-box">
+    <h3>本周唯一专项</h3>
+    <p class="small">写下本周复发最多的标签，以及下周只练它的那 20 分钟安排。</p>
+    <div class="write-lines">{% for i in range(4) %}<span></span>{% endfor %}</div>
+  </div>
+
+  <div class="page-bottom-note">口径与许可：词形与原始释义来自 KyleBing/english-vocabulary（BSD-3-Clause），主释义为人工复核结果，例句与听力文本为本项目原创；通用频段来自 hermitdave/FrequencyWords（MIT）；真题频度为本项目自建统计，试题原文与 PDF 不进仓库也不进站点。站内在线版可随时查例句、搭配、发音与逐句批注。</div>
+</section>

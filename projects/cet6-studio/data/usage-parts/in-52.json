@@ -1,0 +1,242 @@
+[
+ {
+  "word": "ferry",
+  "band": "mid",
+  "pos": "n / v / vt",
+  "cn": "渡船；运送；渡运",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "fertile",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "（创造力）丰富的",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "fertility",
+  "band": "mid",
+  "pos": "n",
+  "cn": "多产，肥沃",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "fertilizer",
+  "band": "mid",
+  "pos": "n",
+  "cn": "肥料",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "fiction",
+  "band": "mid",
+  "pos": "n",
+  "cn": "小说； 虚构， 杜撰",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "fierce",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "激烈的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "filter",
+  "band": "mid",
+  "pos": "v",
+  "cn": "v. 过滤；筛选；n. 滤器",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "filth",
+  "band": "mid",
+  "pos": "n",
+  "cn": "污秽，污物；淫猥；淫猥",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "finance",
+  "band": "mid",
+  "pos": "v / n / vt",
+  "cn": "提供资金；财政，金融；财源，财务情况；为…提供资金",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "fireplace",
+  "band": "mid",
+  "pos": "n",
+  "cn": "壁炉",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "fitness",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 健康；适当",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "fitting",
+  "band": "mid",
+  "pos": "adj / n",
+  "cn": "适当的；配件；适合的， 恰当的；设备，家具，日用器具；配件，附件，零件；试穿，试衣",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "flank",
+  "band": "mid",
+  "pos": "n / vt",
+  "cn": "肋，肋腹；侧面；肋，肋腹，侧边；侧翼；位于…的侧面",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "flap",
+  "band": "mid",
+  "pos": "v / n / vi / vt",
+  "cn": "拍打；拍打，拍动；飘动， 拍动； 振翅；片状垂悬物；飘动，摆动，振动；激动，慌忙状态；使拍动，使飘动",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "flare",
+  "band": "mid",
+  "pos": "vi / n",
+  "cn": "闪耀，烧旺；突发，突然发怒；闪光信号， 照明弹",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "flatter",
+  "band": "mid",
+  "pos": "v / vt",
+  "cn": "奉承，阿谀，谄媚；向…谄媚， 奉承； 使满意， 使感到荣幸； 使显得好看， 使显得突出",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "flavor",
+  "band": "mid",
+  "pos": "n",
+  "cn": "口味",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "flavour",
+  "band": "mid",
+  "pos": "v",
+  "cn": "给…调味",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "flaw",
+  "band": "mid",
+  "pos": "n",
+  "cn": "缺点，瑕疵；缺点， 瑕疵， 缺陷",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "flee",
+  "band": "mid",
+  "pos": "v",
+  "cn": "离开；逃走，逃避",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "flexible",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "adj. 灵活的；可变通的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "fling",
+  "band": "mid",
+  "pos": "v / vt / n",
+  "cn": "（用力）扔，抛；扔，掷；使扑，使投身；尽情欢乐的一阵， 一时的放纵",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "float",
+  "band": "mid",
+  "pos": "v / n",
+  "cn": "漂浮；漂浮物；浮标，木筏；浮动， 漂浮， 飘动",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "flock",
+  "band": "mid",
+  "pos": "v",
+  "cn": "群集，聚集",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "flush",
+  "band": "mid",
+  "pos": "n / vi / adj",
+  "cn": "脸红；一阵强烈情感；（流露出的）一阵激情；发红；齐平的， 同高的",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "foam",
+  "band": "mid",
+  "pos": "n / vi",
+  "cn": "泡沫塑料；泡沫；起泡沫， 吐白沫；泡沫；泡沫材料，泡沫状物",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "fold",
+  "band": "mid",
+  "pos": "vt / n",
+  "cn": "折叠，合拢；褶， 折叠的部分",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "forecast",
+  "band": "mid",
+  "pos": "n",
+  "cn": "预报，预测",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "foremost",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "adj. 最重要的；最著名的",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "forge",
+  "band": "mid",
+  "pos": "v / vt",
+  "cn": "铸造；伪造；打（铁等），锻造；打制， 锻造； 伪造",
+  "lvl": "c4",
+  "tier": "seen"
+ }
+]

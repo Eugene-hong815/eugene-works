@@ -1,0 +1,242 @@
+[
+ {
+  "word": "diesel",
+  "band": "mid",
+  "pos": "n",
+  "cn": "柴油发动机，内燃机",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "digest",
+  "band": "mid",
+  "pos": "vt / n",
+  "cn": "消化， 领会；文摘",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "dilemma",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 窘境，困境",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "dim",
+  "band": "mid",
+  "pos": "adj / v",
+  "cn": "暗淡的；愚蠢的；昏暗的，朦胧的；模糊不清的；变暗淡",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "dimension",
+  "band": "mid",
+  "pos": "n",
+  "cn": "尺寸；维；尺寸， 尺度， 面积； 方面， 特点； 面积， 规模",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "dine",
+  "band": "mid",
+  "pos": "v / vi / vt",
+  "cn": "吃饭；进餐；宴请",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "dioxide",
+  "band": "mid",
+  "pos": "n",
+  "cn": "二氧化物",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "diploma",
+  "band": "mid",
+  "pos": "n",
+  "cn": "毕业文凭，学位证书；毕业文凭， 毕业证书， 资格证书",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "diplomat",
+  "band": "mid",
+  "pos": "n",
+  "cn": "外交官， 外交家； 有交际手腕的人， 圆滑的人",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "diplomatic",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "外交的；有策略的",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "disable",
+  "band": "mid",
+  "pos": "vt",
+  "cn": "丧失能力， 伤残",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "disagreement",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 分歧；不一致",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "disappearance",
+  "band": "mid",
+  "pos": "n",
+  "cn": "消失，消散；失踪",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "disarm",
+  "band": "mid",
+  "pos": "v",
+  "cn": "解除，消除",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "disastrous",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "灾难性的；悲惨的；灾难性的， 造成灾害的； 极坏的， 很糟的",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "discharge",
+  "band": "mid",
+  "pos": "v / n",
+  "cn": "释放，排出；卸货；释放， 放电",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "discipline",
+  "band": "mid",
+  "pos": "n / vt",
+  "cn": "n. 学科；纪律；v. 惩罚",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "disclose",
+  "band": "mid",
+  "pos": "vt",
+  "cn": "揭露， 泄露， 透露",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "disconnect",
+  "band": "mid",
+  "pos": "v",
+  "cn": "断开",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "discount",
+  "band": "mid",
+  "pos": "n / v / vt",
+  "cn": "n. 折扣  vt. 打折；忽视",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "discreet",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "谨慎的， 慎重的， 审慎的",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "discrimination",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 歧视；辨别力",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "disgrace",
+  "band": "mid",
+  "pos": "n",
+  "cn": "失宠，耻辱，丢脸",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "disguise",
+  "band": "mid",
+  "pos": "vt / n",
+  "cn": "假扮，化装，伪装；掩盖，掩饰；用来伪装的东西； 伪装， 掩饰",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "disgust",
+  "band": "mid",
+  "pos": "n&vt",
+  "cn": "厌恶， 憎恶",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "dishonest",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "不诚实的",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "dismiss",
+  "band": "mid",
+  "pos": "v / vt",
+  "cn": "忽视；解雇，开除；不再考虑； 解雇， 解散； 驳回",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "disorder",
+  "band": "mid",
+  "pos": "n",
+  "cn": "疾病，小病；混乱， 杂乱； 骚乱",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "dispatch",
+  "band": "mid",
+  "pos": "v / n / vt",
+  "cn": "发送，派遣；派遣；调度；急件；派遣，调遣，发送；急件， 快信； 新闻报道； 派遣， 调遣",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "disperse",
+  "band": "mid",
+  "pos": "v / vi / vt",
+  "cn": "（使）分散；驱散；分散， 赶散； 消散， 驱散；使分散，散开；使消散，消失",
+  "lvl": "c6",
+  "tier": "seen"
+ }
+]

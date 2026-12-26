@@ -1,0 +1,13 @@
+# 忽略本地生成物与临时文件
+projects/cet6-studio/dist/
+projects/cet6-studio/research/
+projects/cet6-studio/.selfcheck/
+projects/cet6-studio/.pdfstage/
+projects/cet6-studio/.tmp*
+projects/cet6-studio/_shots/
+projects/cet6-studio/__pycache__/
+projects/cet6-studio/**/__pycache__/
+*.pyc
+*.log
+.DS_Store
+Thumbs.db

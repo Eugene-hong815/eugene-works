@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://cet6-studio-xjhyffqaiil.qoder.zone/sitemap.xml

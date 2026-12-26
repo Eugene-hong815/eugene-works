@@ -1,0 +1,25 @@
+%% 整体资料详解（closed）：单栏，11pt/1.45，19mm 页边距
+%% 覆盖课程 PPT 全部内容；章末只留核心易混辨析 3–5 行 + 一句 \judgeorder。
+%% 用法：复制本文件与 review-common.sty 到 source/，把正文写入 content.tex
+\documentclass[UTF8,a4paper,11pt,fontset=none]{ctexart}
+\usepackage{review-common}
+\usepackage{booktabs}
+\usepackage{multicol}
+\usepackage{makecell}
+
+\geometry{top=19mm,bottom=19mm,left=19mm,right=19mm,headheight=22pt,headsep=5mm,footskip=12mm}
+\linespread{1.45}
+\setcounter{secnumdepth}{0}
+\setlength{\parskip}{5pt}
+
+\setcourse{课程名}{整体资料详解}
+
+% 章末收束：只写一句判断/解题顺序，不再放默写清单与重复总结。
+\newcommand{\judgeorder}[1]{%
+  \par\needspace{3\baselineskip}\vspace{3pt}%
+  \noindent{\sffamily\bfseries\color{rvnavy}本章判断顺序：}{#1}\par
+}
+
+\begin{document}
+\input{content}
+\end{document}

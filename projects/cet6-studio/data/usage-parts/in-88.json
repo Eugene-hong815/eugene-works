@@ -1,0 +1,194 @@
+[
+ {
+  "word": "welfare",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 福利；幸福",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "whereas",
+  "band": "mid",
+  "pos": "conj",
+  "cn": "conj. 然而，反之",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "whilst",
+  "band": "mid",
+  "pos": "conj",
+  "cn": "同时；然而",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "whisper",
+  "band": "mid",
+  "pos": "v",
+  "cn": "低声地讲；私下说",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "widely",
+  "band": "mid",
+  "pos": "adv",
+  "cn": "adv. 广泛地；普遍地",
+  "lvl": "c6",
+  "tier": "often"
+ },
+ {
+  "word": "wildlife",
+  "band": "mid",
+  "pos": "n",
+  "cn": "野生动物",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "willow",
+  "band": "mid",
+  "pos": "n",
+  "cn": "柳树，柳木",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "winding",
+  "band": "mid",
+  "pos": "n / adj",
+  "cn": "蜿蜒曲折的路径；蜿蜒曲折的",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "windy",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "多风的，刮风的",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "wink",
+  "band": "mid",
+  "pos": "v",
+  "cn": "眨眼；使眼色",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "withdraw",
+  "band": "mid",
+  "pos": "v",
+  "cn": "撤销，撤退；收回， 撤回； 撤退",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "witty",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "机智的；风趣的",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "woe",
+  "band": "mid",
+  "pos": "n",
+  "cn": "悲哀，悲痛，苦恼",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "workshop",
+  "band": "mid",
+  "pos": "n",
+  "cn": "专题讨论会；车间， 工场； 专题讨论会",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "worldly",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "世间的，尘世的",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "worldwide",
+  "band": "mid",
+  "pos": "adv",
+  "cn": "adv. 在全世界；adj. 世界范围的",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "worship",
+  "band": "mid",
+  "pos": "v",
+  "cn": "崇拜，喜爱；崇拜；做礼拜",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "worthwhile",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "值得花时间做的",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "wrath",
+  "band": "mid",
+  "pos": "n",
+  "cn": "暴怒，狂怒，愤慨",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "wrench",
+  "band": "mid",
+  "pos": "v / n / vt",
+  "cn": "拧，扭伤；拧；猛拧，猛扭；挣脱；使扭伤；痛苦， 难受； 猛扭， 猛拉； 扳手",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "wrestle",
+  "band": "mid",
+  "pos": "n",
+  "cn": "摔交；斗争，搏斗；摔跤； 斗争， 搏斗",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "wretched",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "不幸的；极不愉快的， 难受的， 可怜的； 令人苦恼的， 讨厌的； 拙劣的",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "yacht",
+  "band": "mid",
+  "pos": "n",
+  "cn": "游艇，快艇；快艇， 帆船， 游艇",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "yield",
+  "band": "mid",
+  "pos": "v / n",
+  "cn": "v. 产出；让步  n. 产量",
+  "lvl": "c4",
+  "tier": "often"
+ }
+]

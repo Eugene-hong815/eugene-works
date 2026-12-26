@@ -1,0 +1,364 @@
+{
+  "intro": {
+    "lead": "这一册只做一件事：把「背过的词」变成「写得出、译得准」的表达。上半册是两条可直接取用的素材线——120 条短语带搭配与易错，90 组高级替换带语气说明；下半册把素材放进作文和翻译的真实句子里，先看普通写法，再看升级写法，最后用 60 题自测收口。",
+    "howto": [
+      {
+        "no": "01",
+        "title": "先认搭配",
+        "body": "每条短语先读三个搭配，再读例句。不要只记中文意思：考试写错，多半是介词、可数性和搭配对象错了。"
+      },
+      {
+        "no": "02",
+        "title": "再换写法",
+        "body": "高级替换不是同义词表。先看语气与语域说明，再把替换词放进一个完整句；只在语境成立时用，不硬换。"
+      },
+      {
+        "no": "03",
+        "title": "最后落篇",
+        "body": "作文按主题改 4 句，翻译按功能改 5 句。改完回读一遍：句子是否更清楚，而不是更长。"
+      }
+    ],
+    "toc": [
+      ["使用说明与索引", "00"],
+      ["短语用法 120 条", "01"],
+      ["高级替换 90 组", "02"],
+      ["全量升级表 701 词", "03"],
+      ["作文专项：8 个主题的句子升级", "04"],
+      ["翻译专项：6 类表达升级", "05"],
+      ["整段示范、60 题自测与 7 天计划", "06"]
+    ]
+  },
+  "essay": [
+    {
+      "id": "edu",
+      "title": "教育与成长",
+      "en": "EDUCATION & GROWTH",
+      "lead": "教育类段落最容易写成口号。把「重要」「帮助」换成一个具体动作，段落就站住了。",
+      "pairs": [
+        {
+          "plain": "Many students only memorize facts.",
+          "boost": "Numerous students merely memorize facts instead of putting knowledge into practice.",
+          "why": "Numerous 比 many 书面；put knowledge into practice 把「会用」写出来。"
+        },
+        {
+          "plain": "Good teaching should help students think by themselves.",
+          "boost": "Effective teaching should cultivate the ability to think independently.",
+          "why": "cultivate the ability to... 是教育类高频搭配，比 help...think 更具体。"
+        },
+        {
+          "plain": "A good habit is very important for learning.",
+          "boost": "Forming a good habit is vital to learning efficiency.",
+          "why": "vital to 比 very important for 更凝练；learning efficiency 是常见搭配。"
+        },
+        {
+          "plain": "Education should develop students in every way.",
+          "boost": "Education should enable students to develop in an all-round way.",
+          "why": "enable sb to do 比 should develop 更明确；all-round 是教育政策常用表达。"
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "科技与生活",
+      "en": "TECHNOLOGY & DAILY LIFE",
+      "lead": "科技题不要只写「方便」。把便利、风险、权衡三件事分开说，逻辑自然清楚。",
+      "pairs": [
+        {
+          "plain": "Smartphones make life easier but bring new problems.",
+          "boost": "Smartphones add to the convenience of daily life, yet they give rise to new concerns.",
+          "why": "add to the convenience of 比 make...easier 正式；give rise to 引出负面后果。"
+        },
+        {
+          "plain": "AI will take many jobs.",
+          "boost": "Artificial intelligence will take over routine tasks and replace human labor in many fields.",
+          "why": "take over routine tasks 比 take jobs 精确；human labor 是经济类固定搭配。"
+        },
+        {
+          "plain": "We should weigh convenience against privacy.",
+          "boost": "Policymakers must weigh the trade-off between privacy and convenience.",
+          "why": "trade-off 是「权衡」的正式名词；weigh 与它搭配自然。"
+        },
+        {
+          "plain": "The internet helps remote areas.",
+          "boost": "Bringing internet access to remote areas helps bridge the digital divide.",
+          "why": "bridge the digital divide 是科技与社会类的高频搭配。"
+        }
+      ]
+    },
+    {
+      "id": "soc",
+      "title": "社会与责任",
+      "en": "SOCIETY & RESPONSIBILITY",
+      "lead": "社会类段落要有「谁来做、做什么」。被动句和具体动词能把空泛的呼吁变成可执行的措施。",
+      "pairs": [
+        {
+          "plain": "The problem has drawn much attention.",
+          "boost": "The issue has attracted widespread attention.",
+          "why": "issue 中性；attract widespread attention 是新闻评论常用搭配。"
+        },
+        {
+          "plain": "We must do something about it.",
+          "boost": "Effective measures must be taken to address the problem.",
+          "why": "被动 + address 比 do something 具体、客观。"
+        },
+        {
+          "plain": "Companies should be responsible.",
+          "boost": "Companies should shoulder social responsibility.",
+          "why": "shoulder responsibility 比 be responsible 更有动作感。"
+        },
+        {
+          "plain": "Rules are important.",
+          "boost": "Complying with laws and regulations is essential to a well-ordered society.",
+          "why": "comply with 比 follow rules 正式；essential to 表必要条件。"
+        }
+      ]
+    },
+    {
+      "id": "env",
+      "title": "环境与可持续",
+      "en": "ENVIRONMENT & SUSTAINABILITY",
+      "lead": "环境题的关键是「因果链」：什么行为、什么后果、谁来改变。用搭配代替形容词堆砌。",
+      "pairs": [
+        {
+          "plain": "We should use less energy.",
+          "boost": "We should improve resource efficiency and consume less energy.",
+          "why": "resource efficiency 是可持续议题的标准表达。"
+        },
+        {
+          "plain": "Pollution is bad for health.",
+          "boost": "Pollution is detrimental to public health.",
+          "why": "be detrimental to 比 be bad for 正式，后接名词。"
+        },
+        {
+          "plain": "Clean energy is more and more common.",
+          "boost": "Clean energy is becoming increasingly prevalent.",
+          "why": "increasingly 修饰形容词；prevalent 指做法或现象普遍。"
+        },
+        {
+          "plain": "We must act for future generations.",
+          "boost": "We must tackle climate change and preserve resources for future generations.",
+          "why": "tackle 强调着手应对难题；preserve...for future generations 是代际公平表达。"
+        }
+      ]
+    },
+    {
+      "id": "eco",
+      "title": "经济与就业",
+      "en": "ECONOMY & EMPLOYMENT",
+      "lead": "经济类段落要区分「增长、就业、竞争力」三件事，不要把 boost 当成万能动词。",
+      "pairs": [
+        {
+          "plain": "The industry creates many jobs.",
+          "boost": "The industry generates a host of job opportunities.",
+          "why": "generate 与 jobs/opportunities 搭配；a host of 后接可数复数。"
+        },
+        {
+          "plain": "This will make the economy grow.",
+          "boost": "This will boost economic growth and enhance competitiveness.",
+          "why": "boost growth / enhance competitiveness 都是经济类固定搭配。"
+        },
+        {
+          "plain": "Young people need flexible work.",
+          "boost": "Flexible work arrangements ease pressure on the job market.",
+          "why": "arrangements 让「灵活就业」具体化；ease pressure on 是政策评论常用搭配。"
+        },
+        {
+          "plain": "We should improve productivity.",
+          "boost": "Raising productivity is crucial to sustainable growth.",
+          "why": "raise productivity 比 improve 更常与 productivity 搭配；crucial to 表关键。"
+        }
+      ]
+    },
+    {
+      "id": "cul",
+      "title": "文化与交流",
+      "en": "CULTURE & COMMUNICATION",
+      "lead": "文化题最忌空喊「博大精深」。用交流、传承、认同三个角度落句，内容立刻具体。",
+      "pairs": [
+        {
+          "plain": "Travel helps us understand other cultures.",
+          "boost": "Interacting with people from diverse backgrounds enhances mutual understanding.",
+          "why": "interact with 比 travel helps 更聚焦「交流」；diverse backgrounds 是正式表达。"
+        },
+        {
+          "plain": "We should protect old traditions.",
+          "boost": "We should preserve intangible cultural heritage.",
+          "why": "intangible cultural heritage 是非遗的固定译法，比 old traditions 精确。"
+        },
+        {
+          "plain": "Learning languages opens our eyes.",
+          "boost": "Learning languages broadens our horizons and develops a global perspective.",
+          "why": "broaden one's horizons 是开阔眼界的标准搭配；global perspective 提升立意。"
+        },
+        {
+          "plain": "Tradition can fit modern life.",
+          "boost": "Integrating tradition into modern life strengthens cultural confidence.",
+          "why": "integrate...into 比 fit 精确；cultural confidence 是文化类高频概念。"
+        }
+      ]
+    },
+    {
+      "id": "character",
+      "title": "品质与态度",
+      "en": "CHARACTER & ATTITUDE",
+      "lead": "品质类段落不要只列形容词。用「在什么情况下做什么」来证明品质，句子才有说服力。",
+      "pairs": [
+        {
+          "plain": "We should not give up.",
+          "boost": "We should persevere when faced with setbacks.",
+          "why": "persevere 是不及物动词，比 not give up 更书面；setbacks 具体化。"
+        },
+        {
+          "plain": "Try new things bravely.",
+          "boost": "Be willing to take risks and venture into the unknown.",
+          "why": "take risks / venture into the unknown 是品质类常用搭配。"
+        },
+        {
+          "plain": "Teamwork is important.",
+          "boost": "Collaborating effectively is vital to success.",
+          "why": "collaborate effectively 比 teamwork is important 有动作；vital to 后接名词。"
+        },
+        {
+          "plain": "Stay positive.",
+          "boost": "Remain optimistic in the face of difficulties.",
+          "why": "remain + 形容词；in the face of 是「面对」的书面表达。"
+        }
+      ]
+    },
+    {
+      "id": "argument",
+      "title": "图表与论证",
+      "en": "CHARTS & ARGUMENT",
+      "lead": "图表描述先定对象，再定趋势，最后给原因。三个动作各用一套固定搭配，不要混着写。",
+      "pairs": [
+        {
+          "plain": "The number went up quickly.",
+          "boost": "The figure rose sharply, accounting for nearly half of the total.",
+          "why": "figure 指统计数据；account for 表示占比。"
+        },
+        {
+          "plain": "Compared with last year, it fell.",
+          "boost": "Compared with last year, the proportion declined steadily.",
+          "why": "proportion 明确对象；decline steadily 是图表描述的固定说法。"
+        },
+        {
+          "plain": "This is because of many reasons.",
+          "boost": "This trend stems from a host of factors.",
+          "why": "stem from 比 is because of 正式；a host of factors 避免 many reasons 的口语感。"
+        },
+        {
+          "plain": "For example, online learning.",
+          "boost": "A case in point is online learning, which has become increasingly widespread.",
+          "why": "a case in point is 是举例的书面句式；increasingly widespread 描述趋势。"
+        }
+      ]
+    }
+  ],
+  "translation": [
+    {
+      "id": "verb",
+      "title": "动词选得准",
+      "lead": "汉译英最常见的失分不是单词不会，而是动词太泛：do、make、get 包打天下。先把动作换成具体动词。",
+      "pairs": [
+        {"plain": "采取有效措施", "boost": "take effective measures", "why": "measure 可数，常用复数；take/adopt 都可搭配。"},
+        {"plain": "提高公众意识", "boost": "raise public awareness", "why": "awareness 不可数；raise 比 improve 更常与 awareness 搭配。"},
+        {"plain": "缓解就业压力", "boost": "ease employment pressure / relieve pressure on the job market", "why": "ease 及物；relieve pressure on 更具体。"},
+        {"plain": "促进文化交流", "boost": "promote cultural exchange", "why": "exchange 在此不可数，不加 s。"},
+        {"plain": "缩小贫富差距", "boost": "narrow the wealth gap / bridge the income gap", "why": "narrow 及物；bridge 作动词是「弥合」。"}
+      ]
+    },
+    {
+      "id": "nominal",
+      "title": "名词化与抽象表达",
+      "lead": "中文常用动词串，英文书面语更常用名词。把「很多人认为」写成「有一种普遍看法」，句子立刻客观。",
+      "pairs": [
+        {"plain": "很多人认为……", "boost": "It is widely believed that...", "why": "比 Many people think 客观，后接完整从句。"},
+        {"plain": "随着科技的发展", "boost": "With the advance of technology / As technology advances", "why": "advance 作名词可数，常用 advances in technology。"},
+        {"plain": "这一现象的原因", "boost": "the causes behind this phenomenon", "why": "phenomenon 单数，复数是 phenomena。"},
+        {"plain": "……的重要性", "boost": "the significance of...", "why": "significance 比 importance 更书面，常与 attach 搭配。"},
+        {"plain": "对……产生不良影响", "boost": "have an adverse impact on...", "why": "adverse 修饰影响与后果；impact on 后接名词。"}
+      ]
+    },
+    {
+      "id": "passive",
+      "title": "被动与客观口径",
+      "lead": "政策、报道、共识类句子，英文常用形式主语或被动语态，避免「人们」反复出现。",
+      "pairs": [
+        {"plain": "人们普遍认为", "boost": "It is generally acknowledged that...", "why": "acknowledge 后接 that 从句。"},
+        {"plain": "必须采取措施", "boost": "Effective measures must be taken.", "why": "take measures 的被动形式。"},
+        {"plain": "据报道", "boost": "It is reported that...", "why": "形式主语 it，不用 People report。"},
+        {"plain": "应重视……", "boost": "Due attention should be paid to...", "why": "pay attention to 的被动，to 不能省。"},
+        {"plain": "众所周知", "boost": "It is widely recognized that...", "why": "recognize 在此是「公认」，不是「认出」。"}
+      ]
+    },
+    {
+      "id": "logic",
+      "title": "逻辑连接与让步",
+      "lead": "连接词不是越多越好。一句只放一个主要逻辑关系，另一层用从句或分词带过。",
+      "pairs": [
+        {"plain": "虽然……但是……", "boost": "Although..., ... / ...; nevertheless, ...", "why": "英文不用 although 与 but 同时出现。"},
+        {"plain": "因为……所以……", "boost": "Owing to..., ... / ..., therefore ...", "why": "owing to 后接名词；therefore 连接结果。"},
+        {"plain": "不仅如此", "boost": "Moreover, ... / In addition, ...", "why": "后接完整句，不接短语。"},
+        {"plain": "从长远看", "boost": "In the long run, ...", "why": "固定搭配，不说 in the long term 也可以，但 run 更常见。"},
+        {"plain": "总之", "boost": "Ultimately, ... / In conclusion, ...", "why": "ultimately 强调最终，in conclusion 收束全文。"}
+      ]
+    },
+    {
+      "id": "degree",
+      "title": "程度与评价",
+      "lead": "very + 形容词是最容易被看穿的写法。换成能说明程度的词，评价才有分量。",
+      "pairs": [
+        {"plain": "非常重要", "boost": "vital / crucial / essential", "why": "三者都可接 to，essential 语气最强。"},
+        {"plain": "越来越严重", "boost": "increasingly serious / a growing problem", "why": "growing 作定语修饰 problem、concern。"},
+        {"plain": "越来越多", "boost": "a growing number of + 可数复数", "why": "a number of 接可数；amount 只接不可数。"},
+        {"plain": "有很大影响", "boost": "exert a profound influence on...", "why": "exert 与 influence、impact 搭配。"},
+        {"plain": "很明显", "boost": "It is evident that...", "why": "evident 比 obvious 更有「有据可循」的意味。"}
+      ]
+    },
+    {
+      "id": "culture",
+      "title": "文化与抽象概念",
+      "lead": "文化类术语要按固定译法写，不要逐字直译。先把术语写对，再考虑句式。",
+      "pairs": [
+        {"plain": "传统文化", "boost": "traditional culture", "why": "指整体文化时不可数。"},
+        {"plain": "文化自信", "boost": "cultural confidence", "why": "政策文本的固定译法。"},
+        {"plain": "非物质文化遗产", "boost": "intangible cultural heritage", "why": "intangible 不是 invisible。"},
+        {"plain": "国际视野", "boost": "a global perspective / an international outlook", "why": "常与 develop、broaden 搭配。"},
+        {"plain": "不同背景的人", "boost": "people from diverse backgrounds", "why": "也可说 people from all walks of life（各行各业）。"}
+      ]
+    }
+  ],
+  "models": [
+    {
+      "title": "作文主体段示范",
+      "en": "A BODY PARAGRAPH",
+      "note": "加粗处是本册的短语或替换；一段里用到 4–5 处就够，不要每句都升级。",
+      "text": "Expanding access to higher education is not merely a matter of fairness; it also <b>lays a solid foundation for</b> social mobility. Students from disadvantaged backgrounds who <b>are proficient in</b> a practical skill are more likely to <b>put knowledge into practice</b> and contribute to their communities. Yet if universities focus only on enrollment figures, they may fail to <b>cultivate the ability to think independently</b>. <b>A case in point is</b> the growing number of graduates who hold degrees but struggle to adapt to a changing job market. <b>In the long run</b>, therefore, quality matters as much as access.",
+      "cn": "扩大高等教育机会不只是公平问题，它也为社会流动打下扎实基础。掌握一项实用技能的弱势背景学生，更可能把知识用到实践中并回馈社区。然而，如果大学只盯招生数字，就可能培养不出独立思考能力。一个例子是越来越多的毕业生有学位却难以适应变化的就业市场。因此从长远看，质量与机会同样重要。"
+    },
+    {
+      "title": "翻译整段示范",
+      "en": "A TRANSLATION PARAGRAPH",
+      "note": "先逐句定动词与术语，再合并逻辑。中文的「不仅……也……」在英文里用 not only...but also 承接。",
+      "text": "In recent years, <b>a growing number of</b> cities have begun to <b>promote clean energy</b>. This not only helps <b>reduce carbon emissions</b> but also creates new job opportunities for <b>economic growth</b>. <b>In the long run</b>, environmental protection and economic development are not incompatible.",
+      "cn": "近年来，越来越多的城市开始推广清洁能源。这不仅有助于减少碳排放，也为经济增长创造了新的就业机会。从长远看，环境保护与经济发展并不矛盾。"
+    }
+  ],
+  "plan": [
+    {"day": "Day 1", "title": "短语：学习 + 科技", "task": "读 40 条，挑 10 条各写一句；替换 1–15 组，读语气说明。", "time": "30 分钟"},
+    {"day": "Day 2", "title": "短语：社会 + 环境", "task": "读 40 条，改昨天 3 句；替换 16–30 组，做作文主题 1。", "time": "30 分钟"},
+    {"day": "Day 3", "title": "短语：经济 + 文化", "task": "读 40 条，做作文主题 2–3 的 8 句改写。", "time": "30 分钟"},
+    {"day": "Day 4", "title": "短语：品质 + 论证", "task": "读 40 条，替换 31–60 组，做作文主题 4–5。", "time": "30 分钟"},
+    {"day": "Day 5", "title": "替换收口", "task": "替换 61–90 组，做作文主题 6–8；翻全量表，把不认识的词圈出来。", "time": "35 分钟"},
+    {"day": "Day 6", "title": "翻译六类", "task": "每类挑 2 句重译，对照册中写法；整段示范自己译一遍再对照。", "time": "35 分钟"},
+    {"day": "Day 7", "title": "自测与回炉", "task": "做 60 题，答案只用来核对；错题回对应章节重读，再写一篇 150 词短文。", "time": "40 分钟"}
+  ],
+  "checklist": [
+    "每个替换词都放进过完整句，而不是只抄了一遍。",
+    "短语的介词、可数性和搭配对象都核对过。",
+    "作文一段只用 1–2 个升级点，其余句子保持清楚。",
+    "翻译先定主语和动词，再考虑名词化与被动。",
+    "没有为了「高级」把句子写长、写绕。",
+    "错题回到章节重读，而不是只背答案。"
+  ]
+}

@@ -1,0 +1,57 @@
+%% 背诵速记版：单栏，10.5pt/1.30，17mm 页边距
+%% 用法：复制本文件为 source/main.tex，复制 review-common.sty 与正文 content.tex 到 source/
+\documentclass[UTF8,a4paper,10.5pt,fontset=none]{ctexart}
+\usepackage{review-common}
+\usepackage{multicol}
+\usepackage{ragged2e}
+\usepackage{enumitem}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{makecell}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,calc,shapes.geometric,decorations.pathreplacing}
+\usepackage[most]{tcolorbox}
+
+\geometry{top=16mm,bottom=16mm,left=17mm,right=17mm,headsep=4mm,footskip=9mm}
+\setlength{\headheight}{20pt}
+\linespread{1.30}
+\setlength{\parskip}{2.5pt}
+\setcounter{secnumdepth}{0}
+\setcounter{tocdepth}{1}
+\renewcommand{\arraystretch}{1.18}
+\graphicspath{{figures/}}
+
+\setcourse{课程名}{背诵速记版}
+\fancyfoot[L]{}
+\fancyfoot[R]{}
+\titleformat{\subsection}{\sffamily\normalsize\bfseries\color{rvink}}{\thesubsection}{0.45em}{}
+\titlespacing*{\subsection}{0pt}{5pt}{2pt}
+
+\newtcolorbox{chmapbox}{enhanced, breakable,
+  colback=rvbluebg, colframe=rvnavy!35, boxrule=0.5pt, arc=1mm,
+  left=6pt,right=6pt,top=4pt,bottom=4pt, before skip=3pt, after skip=5pt}
+\newtcolorbox{warnbox}{enhanced, breakable,
+  colback=rvorangebg, colframe=rvorange!45, boxrule=0.5pt, arc=1mm,
+  left=7pt,right=7pt,top=4pt,bottom=4pt, before skip=3pt, after skip=4pt}
+\tikzset{
+  box/.style={draw=rvnavy!55, fill=rvbluebg, rounded corners=1mm, align=center,
+    font=\small\sffamily, inner sep=3pt, minimum height=7.5mm},
+  arr/.style={-{Stealth[length=2.2mm,width=1.6mm]}, draw=rvnavy!80, thick},
+}
+
+\newcommand{\pt}[2]{%
+  \par\needspace{5\baselineskip}\vspace{2pt}%
+  \noindent{\sffamily\bfseries\color{rvnavy}#1\quad #2}\par\nopagebreak\vspace{-1pt}%
+}
+\newcommand{\srcshort}[1]{{\footnotesize\color{rvgray}#1}}
+\newcommand{\hl}[1]{\textcolor{rvred}{\ifmmode\mathbf{#1}\else\bfseries #1\fi}}
+\newcommand{\kw}[1]{\textcolor{rvnavy}{\bfseries #1}}
+\newcommand{\teacher}[1]{\par\noindent{\sffamily\bfseries\color{rvred}串讲：}#1\par}
+\setlength{\tabcolsep}{4pt}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+
+\begin{document}
+\input{content}
+\end{document}

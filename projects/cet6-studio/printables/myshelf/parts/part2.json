@@ -1,0 +1,865 @@
+[
+ {
+  "word": "essence",
+  "senses": [
+   {"pos": "n.", "cn": "本质；实质；内核"},
+   {"pos": "n.", "cn": "精华；要旨；精髓"},
+   {"pos": "n.", "cn": "要素；根本"}
+  ],
+  "glossEn": "the most basic quality, idea or substance at the heart of something",
+  "examples": [
+   {"en": "The essence of the argument was hard to grasp.", "cn": "这段论点的实质很难把握。"},
+   {"en": "She understood the essence of the problem within seconds.", "cn": "她几秒之内就抓住了问题的本质。"}
+  ],
+  "collocations": [
+   {"en": "the essence of sth.", "cn": "……的本质"},
+   {"en": "capture the essence of sth.", "cn": "抓住……的要旨"},
+   {"en": "in essence", "cn": "本质上；实质上"}
+  ],
+  "note": "in essence 是书面语里替代 basically 的好说法。essence 偏抽象的「内核」，与 essence of the matter 同义；具体「精华」义也常用。",
+  "confusables": [
+   {"word": "essential", "cn": "本质的；必需的（形容词）", "note": "essential 是形容词，固定搭配 be essential to/for"}
+  ]
+ },
+ {
+  "word": "surge",
+  "senses": [
+   {"pos": "vi.", "cn": "急剧上升；猛增"},
+   {"pos": "vi.", "cn": "蜂拥而出；涌出"},
+   {"pos": "n.", "cn": "激增；涌动"}
+  ],
+  "glossEn": "to rise or increase suddenly and sharply in number or amount",
+  "examples": [
+   {"en": "Demand for electric cars surged after the new subsidy was announced.", "cn": "新补贴公布后，电动汽车的需求激增。"},
+   {"en": "A crowd surged toward the stage as soon as the singer appeared.", "cn": "歌手一露面，人群便涌向舞台。"}
+  ],
+  "collocations": [
+   {"en": "a surge in sth.", "cn": "……的激增"},
+   {"en": "surge to a record high", "cn": "飙升至创纪录新高"},
+   {"en": "surge in demand", "cn": "需求激增"}
+  ],
+  "note": "surge 强调「短时间内突然上升」，比 rise / increase 更有力度；名词搭配固定为 a surge in sth.。",
+  "confusables": [
+   {"word": "soar", "cn": "猛升；翱翔", "note": "soar 多用于价格、成绩持续快速攀升，带浪漫色彩"}
+  ]
+ },
+ {
+  "word": "cling",
+  "senses": [
+   {"pos": "vi.", "cn": "紧抓；紧贴；黏住"},
+   {"pos": "vi.", "cn": "坚持；墨守（某种看法）"},
+   {"pos": "vi.", "cn": "依恋；舍不得离开"}
+  ],
+  "glossEn": "to hold on tightly, or to keep an opinion you refuse to give up",
+  "examples": [
+   {"en": "Her wet shirt clung to her back in the heavy rain.", "cn": "大雨里，她湿透的衬衫紧贴在背上。"},
+   {"en": "He clings to the belief that talent alone explains success.", "cn": "他固守着「光靠天赋就能成功」的信念。"}
+  ],
+  "collocations": [
+   {"en": "cling to sth.", "cn": "紧抓；坚持；依恋……"},
+   {"en": "cling on to sth.", "cn": "死死抓住不放"}
+  ],
+  "note": "cling to 后面接抽象观念时是「固执地坚持」，语气偏负面；指身体紧贴时用 cling to sb./sth.。只作不及物动词，不能说 cling sth.",
+  "confusables": [
+   {"word": "adhere", "cn": "黏附；坚持（to）", "note": "adhere to 语气更正式，也用于「坚持某种原则」"}
+  ]
+ },
+ {
+  "word": "verbal",
+  "senses": [
+   {"pos": "adj.", "cn": "口头的；言语的"},
+   {"pos": "adj.", "cn": "文字的；用文字表达的"},
+   {"pos": "adj.", "cn": "动词的；与动词有关的"}
+  ],
+  "glossEn": "relating to words or speech rather than to actions or numbers",
+  "examples": [
+   {"en": "The dispute began as a verbal disagreement but soon turned physical.", "cn": "这场争端起初只是口头争吵，很快演变成肢体冲突。"},
+   {"en": "The police took a verbal statement from the only witness.", "cn": "警方听取了唯一目击者的口头陈述。"}
+  ],
+  "collocations": [
+   {"en": "verbal agreement", "cn": "口头协议"},
+   {"en": "a verbal warning", "cn": "口头警告"},
+   {"en": "verbal communication", "cn": "言语交流"}
+  ],
+  "note": "verbal 与 written（书面的）相对，强调「用词表达」。名词是 verbal（言语），而 verb 是「动词」，两者拼写只差一个字母，读音却不同。",
+  "confusables": [
+   {"word": "oral", "cn": "口头的", "note": "oral 更强调「口头这一形式」，常用于 oral exam / oral agreement"}
+  ]
+ },
+ {
+  "word": "linger",
+  "senses": [
+   {"pos": "vi.", "cn": "逗留；徘徊；停留"},
+   {"pos": "vi.", "cn": "（味道、情绪）持续不散"},
+   {"pos": "vi.", "cn": "拖延；迟迟不行动"}
+  ],
+  "glossEn": "to stay longer than expected, or to remain in the mind",
+  "examples": [
+   {"en": "The smell of coffee lingered in the empty kitchen long after breakfast.", "cn": "早餐过后很久，空荡的厨房里仍飘着咖啡的余香。"},
+   {"en": "She lingered at the gate, reluctant to say goodbye.", "cn": "她在门口迟迟不愿离去。"}
+  ],
+  "collocations": [
+   {"en": "linger over sth.", "cn": "在……上耽搁；反复琢磨"},
+   {"en": "linger on", "cn": "（味道、问题）继续存在"},
+   {"en": "a lingering doubt", "cn": "挥之不去的疑虑"}
+  ],
+  "note": "linger on 指某事（气味、情绪、麻烦）迟迟不散，是阅读材料里常见的形象表达；与表示「逗留」的 linger 用法不同。",
+  "confusables": [
+   {"word": "hover", "cn": "盘旋；徘徊；悬而未决", "note": "hover 更强调「盘旋不定、悬而未决」"}
+  ]
+ },
+ {
+  "word": "medieval",
+  "senses": [
+   {"pos": "adj.", "cn": "中世纪的；中古的"},
+   {"pos": "adj.", "cn": "（引申）极其陈旧的；过时的"}
+  ],
+  "glossEn": "belonging to or typical of the Middle Ages in European history",
+  "examples": [
+   {"en": "The village still keeps several medieval customs alive every spring.", "cn": "这个村子每年春天仍在保留几项中世纪习俗。"},
+   {"en": "His defence of censorship sounds medieval in a modern democracy.", "cn": "他为审查制度辩护，在现代民主社会听来十分陈旧。"}
+  ],
+  "collocations": [
+   {"en": "medieval Europe", "cn": "中世纪欧洲"},
+   {"en": "medieval history", "cn": "中世纪史"},
+   {"en": "a medieval castle", "cn": "一座中世纪城堡"}
+  ],
+  "note": "前缀 medio- 意为「中间」，可与 medium（中间的、媒介）、middle（中部）串联记忆。引申义「陈旧得不合时宜」在六级阅读里也常考。"
+ },
+ {
+  "word": "resort",
+  "senses": [
+   {"pos": "n.", "cn": "度假胜地；休闲地"},
+   {"pos": "n.", "cn": "求助的对象；采取的手段"},
+   {"pos": "vi.", "cn": "求助于；诉诸；动用"}
+  ],
+  "glossEn": "a place people visit for holidays, or to turn to for help",
+  "examples": [
+   {"en": "The quiet fishing village has become a popular seaside resort.", "cn": "这个安静的渔村已经成了热门海滨度假胜地。"},
+   {"en": "When the first plan failed, the team resorted to drastic measures.", "cn": "第一个方案失败后，团队采取了极端手段。"}
+  ],
+  "collocations": [
+   {"en": "resort to sth.", "cn": "诉诸；求助于（多含贬义）"},
+   {"en": "a seaside resort", "cn": "海滨度假胜地"},
+   {"en": "as a last resort", "cn": "作为最后手段"}
+  ],
+  "note": "resort to sth. 表示「走投无路时的选择」，几乎总带贬义；名词 a resort 是「度假地」，与动词搭配不要混。",
+  "confusables": [
+   {"word": "refuge", "cn": "避难所；庇护", "note": "refuge 强调「躲避危险的去处」，不指度假"}
+  ]
+ },
+ {
+  "word": "inherit",
+  "senses": [
+   {"pos": "vt.", "cn": "继承（财产、头衔等）"},
+   {"pos": "vt.", "cn": "经遗传而得；天生具有"}
+  ],
+  "glossEn": "to receive money, property or qualities from someone who came before",
+  "examples": [
+   {"en": "She will inherit the family business when her father retires.", "cn": "父亲退休后，她将继承家族企业。"},
+   {"en": "Some children inherit a natural ear for music from their parents.", "cn": "有些孩子从父母那里遗传到天生的音乐听觉。"}
+  ],
+  "collocations": [
+   {"en": "inherit sth. from sb.", "cn": "从某人处继承……"},
+   {"en": "inherit a fortune", "cn": "继承一大笔财产"},
+   {"en": "inherit a title", "cn": "继承头衔"}
+  ],
+  "note": "inherit 是及物动词，必须带宾语，不能说 inherit to sth.；名词 inheritance 多指「遗产；继承（权）」。",
+  "confusables": [
+   {"word": "inheritance", "cn": "n. 遗产；继承权", "note": "名词形式，注意与动词 inherit 区分"}
+  ]
+ },
+ {
+  "word": "shed",
+  "senses": [
+   {"pos": "vt.", "cn": "脱落；脱去；抖落"},
+   {"pos": "vt.", "cn": "散发（光、气味）；流出"},
+   {"pos": "n.", "cn": "棚；货棚；车棚"}
+  ],
+  "glossEn": "to lose or drop something, such as leaves, weight or light",
+  "examples": [
+   {"en": "The old factory shed most of its unused equipment last month.", "cn": "那家老厂上月清退了大部分闲置设备。"},
+   {"en": "Wet streets shed the smell of rain long after the storm had passed.", "cn": "风暴过后很久，湿漉漉的街道还散发着雨水的味道。"}
+  ],
+  "collocations": [
+   {"en": "shed light on sth.", "cn": "阐明；使……明了"},
+   {"en": "shed tears", "cn": "流泪"},
+   {"en": "shed weight", "cn": "减轻体重"}
+  ],
+  "note": "shed light on sth. 是六级写作超高频短语，意思是「揭示、澄清」。注意动词过去式与名词「棚」拼写相同，读音也相同。",
+  "confusables": [
+   {"word": "spill", "cn": "洒出；溢出", "note": "spill 强调液体「洒出来」，shed 强调「脱落／散发」"}
+  ]
+ },
+ {
+  "word": "intrinsic",
+  "senses": [
+   {"pos": "adj.", "cn": "内在的；本质的"},
+   {"pos": "adj.", "cn": "固有的；与生俱来的"}
+  ],
+  "glossEn": "belonging naturally to something rather than added from outside",
+  "examples": [
+   {"en": "The intrinsic value of the painting matters more than its frame.", "cn": "这幅画的内在价值比画框重要得多。"},
+   {"en": "Curiosity seems to be an intrinsic part of every child's mind.", "cn": "好奇似乎是每个孩子与生俱来的特质。"}
+  ],
+  "collocations": [
+   {"en": "intrinsic value", "cn": "内在价值"},
+   {"en": "intrinsic motivation", "cn": "内在动机"},
+   {"en": "intrinsic to sth.", "cn": "……内在固有的"}
+  ],
+  "note": "intrinsic 与 extrinsic（外在的）成对出现，是写作中「内在价值 vs 外在表现」这类对比题的好词。介词用 to，不用 for。",
+  "confusables": [
+   {"word": "extrinsic", "cn": "adj. 外在的；外来的", "note": "前缀 ex- 表「向外」，与 intrinsic 正好相反"}
+  ]
+ },
+ {
+  "word": "jeopardize",
+  "senses": [
+   {"pos": "vt.", "cn": "危及；损害"},
+   {"pos": "vt.", "cn": "使陷入危险；使失败"}
+  ],
+  "glossEn": "to put something valuable at risk of being damaged or lost",
+  "examples": [
+   {"en": "Cutting the research budget could jeopardize the whole project.", "cn": "削减研究预算可能危及整个项目。"},
+   {"en": "No one should jeopardize the safety of the village for a quick profit.", "cn": "不该为了眼前利益拿整个村庄的安全去冒险。"}
+  ],
+  "collocations": [
+   {"en": "jeopardize sth.", "cn": "危及……"},
+   {"en": "jeopardize the safety of sb.", "cn": "危害某人的安全"},
+   {"en": "jeopardize a career", "cn": "断送前程"}
+  ],
+  "note": "拼写英式 jeopardize、美式也写 jeopardize（另有 jeopardise 变体）；宾语通常是抽象事物，比 endanger 更正式。",
+  "confusables": [
+   {"word": "endanger", "cn": "vt. 使处于危险；危及", "note": "endanger 更常用 endanger sb.'s life/health，强调人身的危险"}
+  ]
+ },
+ {
+  "word": "indispensable",
+  "senses": [
+   {"pos": "adj.", "cn": "不可或缺的；必不可少的"},
+   {"pos": "adj.", "cn": "必需的；必要的"}
+  ],
+  "glossEn": "so necessary that nothing can work or happen without it",
+  "examples": [
+   {"en": "Clean drinking water is indispensable to public health.", "cn": "清洁的饮用水对公共健康不可或缺。"},
+   {"en": "A good dictionary is an indispensable tool for any language learner.", "cn": "一本好词典是任何语言学习者都必不可少的工具。"}
+  ],
+  "collocations": [
+   {"en": "be indispensable to sth.", "cn": "对……不可或缺"},
+   {"en": "be indispensable for sth.", "cn": "……所必需的"},
+   {"en": "play an indispensable role in sth.", "cn": "在……中起不可或缺的作用"}
+  ],
+  "note": "接 to 或 for，不能接 of。语气比 important / necessary 更强，强调「少了它就完全不行」。",
+  "confusables": [
+   {"word": "dispensable", "cn": "adj. 可省略的；可有可无的", "note": "加前缀 in- 变反义，注意拼写中的 sp"}
+  ]
+ },
+ {
+  "word": "susceptible",
+  "senses": [
+   {"pos": "adj.", "cn": "易受影响的；易受……侵害的"},
+   {"pos": "adj.", "cn": "敏感的；易感的"},
+   {"pos": "adj.", "cn": "（对某种疾病）易患的"}
+  ],
+  "glossEn": "likely to be affected, influenced or harmed by something",
+  "examples": [
+   {"en": "Young seedlings are highly susceptible to a sudden late frost.", "cn": "幼苗很容易受到突如其来的晚霜侵害。"},
+   {"en": "Teenagers are often more susceptible to peer pressure than parents expect.", "cn": "青少年往往比父母预想的更容易受同伴压力影响。"}
+  ],
+  "collocations": [
+   {"en": "be susceptible to sth.", "cn": "易受……影响；对……敏感"},
+   {"en": "susceptible to disease", "cn": "易患病"},
+   {"en": "highly susceptible", "cn": "极易受影响"}
+  ],
+  "note": "固定搭配是 susceptible to sth.，to 是介词，不能换成 of。语气比 sensitive 更强调「容易被攻破、易受伤害」。",
+  "confusables": [
+   {"word": "sensitive", "cn": "adj. 敏感的；体贴的", "note": "sensitive to sth. 多指情绪或身体上的「敏感」"}
+  ]
+ },
+ {
+  "word": "fabric",
+  "senses": [
+   {"pos": "n.", "cn": "织物；布料"},
+   {"pos": "n.", "cn": "纺织品；纤维织物"},
+   {"pos": "n.", "cn": "（社会、制度的）结构；体系"}
+  ],
+  "glossEn": "cloth made by weaving threads, or the structure of a society",
+  "examples": [
+   {"en": "This winter coat is cut from a soft, water-resistant fabric.", "cn": "这件冬装外套是用柔软防水的面料裁制的。"},
+   {"en": "Trust is the fabric that holds a healthy community together.", "cn": "信任是把一个健康社区紧紧连在一起的经纬。"}
+  ],
+  "collocations": [
+   {"en": "the fabric of society", "cn": "社会结构"},
+   {"en": "a synthetic fabric", "cn": "合成纤维织物"},
+   {"en": "cotton fabric", "cn": "棉布"}
+  ],
+  "note": "fabric 指已经织成的「布料」，material 范围更广；引申义「结构、体系」是六级阅读和写作的高频用法，如 the fabric of society。",
+  "confusables": [
+   {"word": "framework", "cn": "n. 框架；结构", "note": "framework 多指「框架、体制」，偏制度与骨架"}
+  ]
+ },
+ {
+  "word": "exert",
+  "senses": [
+   {"pos": "vt.", "cn": "施加（压力、影响等）"},
+   {"pos": "vt.", "cn": "发挥；运用（权力、才能）"},
+   {"pos": "vt.", "cn": "努力；尽力"}
+  ],
+  "glossEn": "to apply power, pressure or influence so as to produce an effect",
+  "examples": [
+   {"en": "Small changes in daily habits can exert a lasting influence on health.", "cn": "日常习惯的微小改变能对健康产生持久影响。"},
+   {"en": "The police rarely exert force unless the situation turns violent.", "cn": "除非局势变得暴力，警察很少动用武力。"}
+  ],
+  "collocations": [
+   {"en": "exert influence/pressure on sb.", "cn": "对某人施加影响／压力"},
+   {"en": "exert oneself", "cn": "尽力；努力"},
+   {"en": "exert power", "cn": "行使权力"}
+  ],
+  "note": "exert 必须带宾语，不能单独使用（不说 He exerts）。常与 influence、pressure、power、effort 搭配，是六级翻译「施加……压力」的常用词。",
+  "confusables": [
+   {"word": "impose", "cn": "vt. 强加；施加", "note": "impose sth. on sb. 强调把（负担、观点）强加于人"}
+  ]
+ },
+ {
+  "word": "tedious",
+  "senses": [
+   {"pos": "adj.", "cn": "冗长乏味的；单调沉闷的"},
+   {"pos": "adj.", "cn": "拖沓的；冗长的"}
+  ],
+  "glossEn": "boring and tiring because it goes on for a long time",
+  "examples": [
+   {"en": "Filling in the same form for three hours was sheer tedious work.", "cn": "连续三小时填同一张表格，纯属枯燥的活儿。"},
+   {"en": "The lecture offered useful facts but was painfully tedious from start to finish.", "cn": "这场讲座内容有用，却从头到尾乏味得让人难受。"}
+  ],
+  "collocations": [
+   {"en": "tedious work", "cn": "枯燥的工作"},
+   {"en": "a tedious process", "cn": "冗长乏味的流程"},
+   {"en": "tedious task", "cn": "单调的任务"}
+  ],
+  "note": "tedious 强调「重复、拖长而让人厌烦」，比 dull 更具体；作文里形容例行工作很合适，但不宜滥用贬义。",
+  "confusables": [
+   {"word": "monotonous", "cn": "adj. 单调的；乏味的", "note": "monotonous 更正式，侧重「毫无变化」"}
+  ]
+ },
+ {
+  "word": "oppress",
+  "senses": [
+   {"pos": "vt.", "cn": "压迫；欺压；虐待"},
+   {"pos": "vt.", "cn": "压抑；抑制（情感、声音）"},
+   {"pos": "vt.", "cn": "使感到沉重压抑"}
+  ],
+  "glossEn": "to rule over people harshly, or to keep feelings under control",
+  "examples": [
+   {"en": "The old regime oppressed writers and independent newspapers for years.", "cn": "旧政权多年来压迫作家和独立报纸。"},
+   {"en": "She oppressed a laugh during the dull opening lecture.", "cn": "在乏味的开场讲座上，她强忍住没笑出声。"}
+  ],
+  "collocations": [
+   {"en": "oppress a people", "cn": "压迫人民"},
+   {"en": "feel oppressed", "cn": "感到受压迫"},
+   {"en": "oppress one's feelings", "cn": "压抑情感"}
+  ],
+  "note": "宾语是人时译「压迫」，是情绪、笑声时译「压抑、抑制」。只作及物动词，不能说 oppress to sb.",
+  "confusables": [
+   {"word": "suppress", "cn": "vt. 压制；抑制", "note": "suppress 一般没有「欺压他人」的含义，可换用 suppress a rebellion"}
+  ]
+ },
+ {
+  "word": "liability",
+  "senses": [
+   {"pos": "n.", "cn": "责任；义务"},
+   {"pos": "n.", "cn": "负债；债务"},
+   {"pos": "n.", "cn": "累赘；妨碍的人或物"}
+  ],
+  "glossEn": "legal responsibility, a debt owed, or a person who is in the way",
+  "examples": [
+   {"en": "The company accepted full liability for the damage caused by the leak.", "cn": "公司承担了泄漏造成损害的全部责任。"},
+   {"en": "His lack of field experience proved a liability in the first few weeks.", "cn": "缺乏实地经验在最初几周成了他的短板。"}
+  ],
+  "collocations": [
+   {"en": "accept liability for sth.", "cn": "承担……的责任"},
+   {"en": "limited liability", "cn": "有限责任"},
+   {"en": "a liability to sb.", "cn": "对某人的累赘"}
+  ],
+  "note": "liability 与 asset（资产）相对；表示「累赘」时搭配是 a liability to sb.，介词用 to。经济类文本中常与 assets/liabilities 一起出现。",
+  "confusables": [
+   {"word": "asset", "cn": "n. 资产；有利的人或物", "note": "在财务语境中与 liabilities 正好成对反义"}
+  ]
+ },
+ {
+  "word": "patrol",
+  "senses": [
+   {"pos": "v.", "cn": "巡逻；巡查"},
+   {"pos": "n.", "cn": "巡逻；巡逻任务"},
+   {"pos": "n.", "cn": "巡逻队；巡逻员"}
+  ],
+  "glossEn": "to move around an area in order to guard it or look for trouble",
+  "examples": [
+   {"en": "Two officers patrol the forest border every night of the week.", "cn": "两名军官每周每晚都在森林边界巡逻。"},
+   {"en": "The patrol turned back when it spotted smoke rising behind the ridge.", "cn": "巡逻队发现山脊后面升起浓烟，便掉头返回。"}
+  ],
+  "collocations": [
+   {"en": "patrol the border", "cn": "在边境巡逻"},
+   {"en": "on patrol", "cn": "在巡逻中"},
+   {"en": "a patrol car", "cn": "巡逻车"}
+  ],
+  "note": "patrol 可直接作及物动词（patrol the street），也可作名词；介词短语是 on patrol，不是 in patrol。",
+  "confusables": [
+   {"word": "inspection", "cn": "n. 检查；视察", "note": "inspection 是一次性的检查，patrol 是持续性的巡逻"}
+  ]
+ },
+ {
+  "word": "robust",
+  "senses": [
+   {"pos": "adj.", "cn": "强健的；强壮的"},
+   {"pos": "adj.", "cn": "稳健的；结实的；不易损坏的"},
+   {"pos": "adj.", "cn": "（论证、方案）有力的；经得起考验的"}
+  ],
+  "glossEn": "strong, healthy and unlikely to break, fail or be harmed",
+  "examples": [
+   {"en": "The bridge was designed to be robust enough to carry heavy traffic for decades.", "cn": "这座桥的设计非常结实，足以承载数十年的繁忙车流。"},
+   {"en": "His argument is robust and survives close reading by any economist.", "cn": "他的论点很有力，经得起任何经济学家的细读。"}
+  ],
+  "collocations": [
+   {"en": "a robust economy", "cn": "强劲的经济"},
+   {"en": "a robust system", "cn": "健壮的系统"},
+   {"en": "robust growth", "cn": "强劲增长"}
+  ],
+  "note": "在科技类文本中 robust 指「鲁棒的、容错性强的」，比 strong 更强调「不易损坏、能适应各种环境」；反义是 fragile。",
+  "confusables": [
+   {"word": "frail", "cn": "adj. 脆弱的；虚弱的", "note": "frail 多形容人身体虚弱，也可形容结构脆弱"}
+  ]
+ },
+ {
+  "word": "dazzle",
+  "senses": [
+   {"pos": "vt.", "cn": "使目眩；使眩晕"},
+   {"pos": "vt.", "cn": "使赞叹不已；使留下深刻印象"},
+   {"pos": "n.", "cn": "耀眼的光；令人赞叹的事物"}
+  ],
+  "glossEn": "to impress someone greatly, or to make them unable to see clearly",
+  "examples": [
+   {"en": "The sheer scale of the project dazzled every visitor at the exhibition.", "cn": "项目的巨大规模让展览上的每位参观者都赞叹不已。"},
+   {"en": "Oncoming headlights dazzled the driver on the unlit country road.", "cn": "迎面而来的车灯晃得司机在昏暗的乡路上睁不开眼。"}
+  ],
+  "collocations": [
+   {"en": "dazzle sb. with sth.", "cn": "以……使某人目眩／赞叹"},
+   {"en": "a dazzling performance", "cn": "令人目眩的表演"},
+   {"en": "a dazzling success", "cn": "惊人的成功"}
+  ],
+  "note": "dazzle 是及物动词，必须带宾语（dazzle sb./sth.），不能说 dazzle；作形容词更常用 dazzling。",
+  "confusables": [
+   {"word": "dazzling", "cn": "adj. 令人目眩的；极其出色的", "note": "dazzling 只能作形容词，dazzle 是动词"}
+  ]
+ },
+ {
+  "word": "grave",
+  "senses": [
+   {"pos": "adj.", "cn": "严重的；重大的"},
+   {"pos": "adj.", "cn": "严肃的；庄重的"},
+   {"pos": "n.", "cn": "坟墓；墓穴"}
+  ],
+  "glossEn": "very serious in importance or manner, or a place where the dead lie",
+  "examples": [
+   {"en": "The company faces a grave risk of losing its main supplier next month.", "cn": "这家公司面临下个月失去主要供应商的严重风险。"},
+   {"en": "His expression grew grave when the doctor mentioned a further test.", "cn": "医生提到还要再做一项检查时，他的表情变得严肃起来。"}
+  ],
+  "collocations": [
+   {"en": "grave consequences", "cn": "严重后果"},
+   {"en": "a grave mistake", "cn": "严重错误"},
+   {"en": "grave concern", "cn": "严重关切"}
+  ],
+  "note": "名词义「坟墓」通常不加 s，写成 a grave / be buried in a grave；形容词 grave 的「严肃」义在 a grave face、a grave tone 中很常见。",
+  "confusables": [
+   {"word": "grief", "cn": "n. 悲痛；悲伤", "note": "grief 是「悲伤」，与 grave 的「坟墓／严重」无关"}
+  ]
+ },
+ {
+  "word": "provoke",
+  "senses": [
+   {"pos": "vt.", "cn": "激起；引发（反应、争论）"},
+   {"pos": "vt.", "cn": "挑衅；挑动"},
+   {"pos": "vt.", "cn": "激怒；惹恼"}
+  ],
+  "glossEn": "to cause a strong reaction, whether of interest, anger or debate",
+  "examples": [
+   {"en": "His careless remark provoked an angry response from the crowd.", "cn": "他不经心的一句话激起了人群的愤怒回应。"},
+   {"en": "The proposal provoked heated debate among economists last week.", "cn": "这项提议上周在经济学家中引发了激烈争论。"}
+  ],
+  "collocations": [
+   {"en": "provoke a reaction", "cn": "引起反应"},
+   {"en": "provoke sb. into doing sth.", "cn": "激得某人做出某事"},
+   {"en": "provoke controversy", "cn": "引发争议"}
+  ],
+  "note": "「激怒某人」需要介词：provoke sb. to do sth. 或 provoke sb. into doing sth.；而「引起反应」可直接说 provoke a reaction。",
+  "confusables": [
+   {"word": "evoke", "cn": "vt. 唤起；引起（回忆、感情）", "note": "evoke 常接 memory、interest、sympathy，不含挑衅意味"}
+  ]
+ },
+ {
+  "word": "panic",
+  "senses": [
+   {"pos": "n.", "cn": "恐慌；惊慌"},
+   {"pos": "v.", "cn": "惊慌；慌乱（panicked, panicking）"},
+   {"pos": "adj.", "cn": "恐慌的；惊慌失措的"}
+  ],
+  "glossEn": "a sudden intense fear that makes people lose control",
+  "examples": [
+   {"en": "The sudden blackout caused mild panic among the passengers on the last train.", "cn": "末班列车上突然停电，乘客们有些慌乱。"},
+   {"en": "She panicked for a moment when she realised she had lost her passport.", "cn": "意识到护照丢了时，她慌了一下。"}
+  ],
+  "collocations": [
+   {"en": "panic over sth.", "cn": "因……而恐慌"},
+   {"en": "a panic button", "cn": "紧急按钮"},
+   {"en": "break into a panic", "cn": "突然陷入恐慌"}
+  ],
+  "note": "不可数名词，不能说 panics 之外再加 s；动词过去式 panicked、现在分词 panicking 都要双写 k，这一点很容易拼错。",
+  "confusables": [
+   {"word": "anxiety", "cn": "n. 焦虑；忧虑", "note": "anxiety 程度较轻且持续，panic 强烈而突然"}
+  ]
+ },
+ {
+  "word": "subsistence",
+  "senses": [
+   {"pos": "n.", "cn": "生存；生计；维持生活"},
+   {"pos": "n.", "cn": "生活的必需品（食物、住所等）"}
+  ],
+  "glossEn": "the minimum food, money and shelter needed to stay alive",
+  "examples": [
+   {"en": "The flood pushed hundreds of families below the level of subsistence.", "cn": "洪水让数百个家庭的生活降到了难以维生的水平。"},
+   {"en": "The charity provides subsistence payments to families in the drought area.", "cn": "这家慈善机构向旱区家庭提供维持生计的补助。"}
+  ],
+  "collocations": [
+   {"en": "subsistence farming", "cn": "自给自足的农业"},
+   {"en": "subsistence allowance", "cn": "生活补助"},
+   {"en": "a subsistence wage", "cn": "仅够维持生活的工资"}
+  ],
+  "note": "subsistence 强调「维持生存的最低条件」，比 livelihood（谋生方式、营生）更偏生存线；派生词 subsistence farmer 指自给自足的农民。",
+  "confusables": [
+   {"word": "livelihood", "cn": "n. 生计；营生", "note": "livelihood 侧重一个人靠什么谋生，而非最低生存状态"}
+  ]
+ },
+ {
+  "word": "enthusiastic",
+  "senses": [
+   {"pos": "adj.", "cn": "热情的；热心的"},
+   {"pos": "adj.", "cn": "满腔热忱的；极感兴趣的"}
+  ],
+  "glossEn": "showing great excitement and eager interest in something",
+  "examples": [
+   {"en": "The students were enthusiastic about the exchange programme from the start.", "cn": "学生们从一开始就对交流项目充满热情。"},
+   {"en": "Her enthusiastic applause encouraged the young team to keep practising.", "cn": "她热情的掌声鼓励了年轻团队继续训练。"}
+  ],
+  "collocations": [
+   {"en": "be enthusiastic about sth.", "cn": "对……充满热情"},
+   {"en": "be enthusiastic to do sth.", "cn": "热切地想做某事"},
+   {"en": "an enthusiastic supporter", "cn": "热情的支持者"}
+  ],
+  "note": "搭配是 enthusiastic about sth. 或 enthusiastic to do sth.，不能说 enthusiastic for；名词 enthusiasm 的介词同样是 about。",
+  "confusables": [
+   {"word": "eager", "cn": "急切的；渴望的", "note": "eager 强调「急切迫不及待」，通常接 for 或 to do"}
+  ]
+ },
+ {
+  "word": "saturate",
+  "senses": [
+   {"pos": "vt.", "cn": "使浸透；使湿透"},
+   {"pos": "vt.", "cn": "使充满；使饱和"},
+   {"pos": "vt.", "cn": "（市场、媒体）使无立足之地；使泛滥"}
+  ],
+  "glossEn": "to fill something completely with liquid or with too much of one thing",
+  "examples": [
+   {"en": "Heavy rain saturated the narrow fields within minutes of the storm.", "cn": "暴雨过后不到几分钟，狭窄的田地就被浸透了。"},
+   {"en": "So many ads saturate the evening news that viewers stop paying attention.", "cn": "晚间新闻里的广告多到泛滥，观众便不再留意。"}
+  ],
+  "collocations": [
+   {"en": "saturate sth. with sth.", "cn": "使某物充满／浸透某物"},
+   {"en": "market saturation", "cn": "市场饱和"},
+   {"en": "fully saturated", "cn": "完全饱和的"}
+  ],
+  "note": "常用搭配是 saturate with sth.；形容词 saturated 在新闻里常指「（市场）饱和的」，saturated fat 指「饱和脂肪」。",
+  "confusables": [
+   {"word": "soak", "cn": "vt. 浸泡；使湿透", "note": "soak 偏「泡、浸」，saturate 偏「完全填满、达到饱和」"}
+  ]
+ },
+ {
+  "word": "dim",
+  "senses": [
+   {"pos": "adj.", "cn": "昏暗的；暗淡的"},
+   {"pos": "adj.", "cn": "模糊的；不清的；记忆不清的"},
+   {"pos": "v.", "cn": "变暗；使变暗；使模糊"}
+  ],
+  "glossEn": "not bright, or not clearly visible, remembered or understood",
+  "examples": [
+   {"en": "The reading room was so dim that she had to bring her own lamp.", "cn": "阅览室太暗，她不得不自带一盏台灯。"},
+   {"en": "The details of the conversation were dim in his memory.", "cn": "谈话的细节在他记忆里已经模糊。"}
+  ],
+  "collocations": [
+   {"en": "dim light", "cn": "微弱的光线"},
+   {"en": "dim the lights", "cn": "把灯调暗"},
+   {"en": "dim the chances of sth.", "cn": "降低……的可能性"}
+  ],
+  "note": "比较级 dimmer、最高级 dimmest，都要双写 m。动词用 dim the lights（调暗灯光），名词「昏暗」也读 /dɪm/。",
+  "confusables": [
+   {"word": "dumb", "cn": "adj. 哑的；愚笨的", "note": "dumb 与 dim 拼写相近但无关；dim 不表示「愚蠢」"}
+  ]
+ },
+ {
+  "word": "expedition",
+  "senses": [
+   {"pos": "n.", "cn": "远征；探险"},
+   {"pos": "n.", "cn": "考察队；探险队"},
+   {"pos": "n.", "cn": "（为特定目的的）远行；考察之行"}
+  ],
+  "glossEn": "a journey carried out for a special purpose, often to explore",
+  "examples": [
+   {"en": "The museum displays maps and instruments from the Arctic expedition of 1921.", "cn": "博物馆展出 1921 年那次北极探险的地图和仪器。"},
+   {"en": "A small expedition of students set out to survey the upper river.", "cn": "一支学生小队出发去考察这条河的上游。"}
+  ],
+  "collocations": [
+   {"en": "a scientific expedition", "cn": "科学考察队"},
+   {"en": "lead an expedition", "cn": "率领一支探险队"},
+   {"en": "on an expedition", "cn": "在远征途中"}
+  ],
+  "note": "expedition 指「一次有组织的远征/考察」及「考察队」，日常普通出行请用 trip / journey；它也可作动词（expedite 才是「加快」）。",
+  "confusables": [
+   {"word": "expedite", "cn": "vt. 加快；促进", "note": "expedite 是动词「使加快」，与 expedition 名词同源但义不同"}
+  ]
+ },
+ {
+  "word": "abundance",
+  "senses": [
+   {"pos": "n.", "cn": "丰富；充裕"},
+   {"pos": "n.", "cn": "大量；许多"}
+  ],
+  "glossEn": "a very large quantity of something that is readily available",
+  "examples": [
+   {"en": "The coastal market offers an abundance of cheap fresh fruit and fish.", "cn": "海边市场上有大量廉价的时令水果和鱼。"},
+   {"en": "This region is famous for its abundance of natural resources and clean water.", "cn": "这个地区以资源丰富、水源洁净而闻名。"}
+  ],
+  "collocations": [
+   {"en": "an abundance of sth.", "cn": "大量的……"},
+   {"en": "in abundance", "cn": "大量地；丰富地"},
+   {"en": "an abundance of natural resources", "cn": "丰富的自然资源"}
+  ],
+  "note": "固定搭配是 an abundance of sth.，abundance 本身不可数；形容词 abundant（丰富的）在书面语中更常见，如 abundant evidence。",
+  "confusables": [
+   {"word": "scarcity", "cn": "n. 缺乏；稀缺", "note": "scarcity 是 abundance 的反义，介词搭配也是 of"}
+  ]
+ },
+ {
+  "word": "jury",
+  "senses": [
+   {"pos": "n.", "cn": "陪审团"},
+   {"pos": "n.", "cn": "评奖团；评审团"},
+   {"pos": "n.", "cn": "（口语）一群评判者；评审组"}
+  ],
+  "glossEn": "a group of people chosen to judge a court case or award a prize",
+  "examples": [
+   {"en": "The jury took two full days to reach a verdict in the case.", "cn": "陪审团用了整整两天才就这起案件作出裁决。"},
+   {"en": "A student jury awarded the essay competition to three finalists this year.", "cn": "今年的学生评委团把散文比赛奖颁给了三位决赛选手。"}
+  ],
+  "collocations": [
+   {"en": "a jury of twelve", "cn": "十二人组成的陪审团"},
+   {"en": "speak to the jury", "cn": "向陪审团陈述"},
+   {"en": "the jury's verdict", "cn": "陪审团的裁决"}
+  ],
+  "note": "jury 指整个团体时是单数，但成员用复数：The jury are divided on the case.；口语中 jury 还可泛指「一群评判者」。",
+  "confusables": [
+   {"word": "panel", "cn": "n. 专家小组；评审小组", "note": "panel 通常指讨论或评定专题的小组，不具法律陪审职能"}
+  ]
+ },
+ {
+  "word": "hover",
+  "senses": [
+   {"pos": "vi.", "cn": "盘旋；悬停"},
+   {"pos": "vi.", "cn": "徘徊；逗留在近旁"},
+   {"pos": "vi.", "cn": "（局势）悬而未决；摇摆不定"}
+  ],
+  "glossEn": "to stay in one place in the air, or to remain undecided",
+  "examples": [
+   {"en": "A hawk hovered above the field, waiting for the mice to appear.", "cn": "一只鹰在田野上空盘旋，等着老鼠出现。"},
+   {"en": "The country's economy hovered between stagnation and slow recovery for months.", "cn": "几个月来，这个国家的经济在停滞与缓慢复苏之间摇摆不定。"}
+  ],
+  "collocations": [
+   {"en": "hover over sth.", "cn": "在……上方盘旋"},
+   {"en": "hover between A and B", "cn": "在 A 和 B 之间摇摆不定"},
+   {"en": "hover at a high level", "cn": "居高不下"}
+  ],
+  "note": "hover around / over / about 后都可接地点或数字；引申义「悬而未决」在新闻和阅读中高频出现，如 prices hover around。",
+  "confusables": [
+   {"word": "linger", "cn": "vi. 逗留；徘徊", "note": "linger 强调停留时间长，hover 更强调位置悬着不动"}
+  ]
+ },
+ {
+  "word": "cholesterol",
+  "senses": [
+   {"pos": "n.", "cn": "胆固醇"},
+   {"pos": "n.", "cn": "（口语）肥胖；发福"}
+  ],
+  "glossEn": "a fatty substance found in blood and body tissue",
+  "examples": [
+   {"en": "Her cholesterol level fell after six months of walking every evening.", "cn": "坚持每晚散步六个月后，她的胆固醇水平降了下来。"},
+   {"en": "The doctor advised him to cut down on foods high in cholesterol.", "cn": "医生建议他少吃胆固醇含量高的食物。"}
+  ],
+  "collocations": [
+   {"en": "high cholesterol", "cn": "胆固醇偏高"},
+   {"en": "blood cholesterol", "cn": "血液中的胆固醇"},
+   {"en": "dietary cholesterol", "cn": "膳食胆固醇"}
+  ],
+  "note": "cholesterol 不可数，不能加 s；它是健康话题中的常见词，与 diet（饮食）、level（水平）、blood（血液）常搭配。",
+  "confusables": [
+   {"word": "saturated fat", "cn": "n. 饱和脂肪", "note": "胆固醇与饱和脂肪常被混为一谈，实为两类物质"}
+  ]
+ },
+ {
+  "word": "faith",
+  "senses": [
+   {"pos": "n.", "cn": "信任；信心"},
+   {"pos": "n.", "cn": "信仰；宗教信仰"},
+   {"pos": "n.", "cn": "信条；信念"}
+  ],
+  "glossEn": "strong trust in someone, or a deep belief in a religion or idea",
+  "examples": [
+   {"en": "She has great faith in the young researchers on her team.", "cn": "她非常信任团队里的年轻研究人员。"},
+   {"en": "Rebuilding the old bridge was a real test of faith for the whole village.", "cn": "重建那座老桥对全村人都是一场信念的考验。"}
+  ],
+  "collocations": [
+   {"en": "have faith in sb./sth.", "cn": "信任／相信……"},
+   {"en": "lose faith in sth.", "cn": "对……失去信心"},
+   {"en": "in good faith", "cn": "诚心诚意地；善意地"}
+  ],
+  "note": "表示「信任」必须接 in；表示「信仰」时通常不可数，不说 a faith（说 a religious faith 才可数）；in good faith 是六级翻译常见短语。",
+  "confusables": [
+   {"word": "belief", "cn": "n. 信念；看法（可数）", "note": "belief 侧重思想观念，faith 侧重笃定的信任或信仰"}
+  ]
+ },
+ {
+  "word": "satire",
+  "senses": [
+   {"pos": "n.", "cn": "讽刺；讽刺作品"},
+   {"pos": "n.", "cn": "尖刻的模仿；挖苦"}
+  ],
+  "glossEn": "the use of humour and exaggeration to criticise something sharply",
+  "examples": [
+   {"en": "The magazine is well known for its sharp satire on office politics.", "cn": "这本杂志以对办公室政治的尖锐讽刺闻名。"},
+   {"en": "His speech turned out to be full of satire rather than real argument.", "cn": "他的演讲结果满是讽刺，而不是真正的论辩。"}
+  ],
+  "collocations": [
+   {"en": "a satire on sth.", "cn": "对……的讽刺"},
+   {"en": "satire and irony", "cn": "讽刺与反讽"},
+   {"en": "write political satire", "cn": "写政治讽刺作品"}
+  ],
+  "note": "satire 指「用夸张与幽默批评社会弊端」，与 irony（反语、反讽）不同，常搭配 a satire on sth.。",
+  "confusables": [
+   {"word": "irony", "cn": "n. 反讽；反语", "note": "irony 是「正话反说」，satire 是「以讽刺手法批评事物」"}
+  ]
+ },
+ {
+  "word": "strand",
+  "senses": [
+   {"pos": "n.", "cn": "（构成整体的）一部分；分支；线索"},
+   {"pos": "n.", "cn": "（头发、线等的）缕"},
+   {"pos": "vt.", "cn": "使搁浅；使滞留"}
+  ],
+  "glossEn": "one of several parts of something larger, or to leave a ship stuck",
+  "examples": [
+   {"en": "Three strands of the argument come together in the final chapter.", "cn": "这条论证的三条线索在最后一章汇合到一起。"},
+   {"en": "Low tide stranded several fishing boats on the mud flats.", "cn": "退潮把几条渔船困在了滩涂上。"}
+  ],
+  "collocations": [
+   {"en": "a strand of sth.", "cn": "……的一条线索／一部分"},
+   {"en": "stranded passengers", "cn": "滞留的乘客"},
+   {"en": "leave sth. stranded", "cn": "使某物滞留某地"}
+  ],
+  "note": "be / get stranded 是新闻高频（滞留、无法离开）；名词义「一部分」常用 a strand of the debate 或 a strand of the argument。",
+  "confusables": [
+   {"word": "thread", "cn": "n. 线；线索", "note": "thread 更偏具体的「线」，strand 多指「组成整体的分支」"}
+  ]
+ },
+ {
+  "word": "consent",
+  "senses": [
+   {"pos": "n.", "cn": "同意；许可"},
+   {"pos": "v.", "cn": "同意；赞成"}
+  ],
+  "glossEn": "permission to do something, given freely by a person in charge",
+  "examples": [
+   {"en": "The trial was carried out with the written consent of every family involved.", "cn": "这项试验是在所有相关家庭的书面同意下进行的。"},
+   {"en": "The committee consented to a short delay in the publication plan.", "cn": "委员会同意出版计划短暂延期。"}
+  ],
+  "collocations": [
+   {"en": "give consent to sth.", "cn": "同意……"},
+   {"en": "consent to sth./do sth.", "cn": "同意做某事"},
+   {"en": "with the consent of sb.", "cn": "经某人同意"}
+  ],
+  "note": "名词和动词都接 to：consent to sth. 或 consent to do sth.，不能说 consent sth.；名词搭配 by consent / with consent。",
+  "confusables": [
+   {"word": "agreement", "cn": "n. 协议；一致", "note": "agreement 是双方达成的「约定」，可数；consent 只表示许可"}
+  ]
+ },
+ {
+  "word": "beforehand",
+  "senses": [
+   {"pos": "adv.", "cn": "事先；预先"},
+   {"pos": "adv.", "cn": "提前地；较早地"}
+  ],
+  "glossEn": "before something happens, in advance of that event",
+  "examples": [
+   {"en": "Please tell me beforehand if you are planning to leave the course early.", "cn": "如果你打算提前退课，请事先告诉我。"},
+   {"en": "They prepared every piece of equipment beforehand, which saved hours later.", "cn": "他们事先准备好了每一件设备，后来省下了好几个小时。"}
+  ],
+  "collocations": [
+   {"en": "arrange sth. beforehand", "cn": "事先安排好某事"},
+   {"en": "prepare for sth. beforehand", "cn": "事先为……做准备"},
+   {"en": "well / long beforehand", "cn": "很早之前；提前很久"}
+  ],
+  "note": "beforehand 是副词，不能拆成 before hand；before 后接时间点或从句，beforehand 则单独使用。词尾 -hand 表示「在手之前」。",
+  "confusables": [
+   {"word": "in advance", "cn": "adv. 预先；提前", "note": "in advance 更正式，beforehand 更口语"}
+  ]
+ },
+ {
+  "word": "combat",
+  "senses": [
+   {"pos": "v.", "cn": "与……搏斗；与……抗争"},
+   {"pos": "v.", "cn": "（引申）对付；遏制；打击"},
+   {"pos": "n.", "cn": "战斗；搏斗"}
+  ],
+  "glossEn": "to fight against an enemy, or to struggle against a difficult problem",
+  "examples": [
+   {"en": "The new rules aim to combat online fraud in the payment industry.", "cn": "新规旨在打击支付行业的网络诈骗。"},
+   {"en": "Two firefighters stayed to combat the blaze until the last truck arrived.", "cn": "两名消防员留下来扑灭大火，直到最后一辆消防车赶到。"}
+  ],
+  "collocations": [
+   {"en": "combat sth.", "cn": "与……搏斗；遏制……"},
+   {"en": "in combat", "cn": "在战斗中"},
+   {"en": "a combat against sth.", "cn": "与……的搏斗"}
+  ],
+  "note": "动词直接带宾语，不加 with；名词重音在前 /ˈkɑːmbæt/，动词重音在后 /kəmˈbæt/。引申义「与……作斗争」在作文里很实用。",
+  "confusables": [
+   {"word": "fight", "cn": "v./n. 打架；斗争", "note": "fight 范围更广、更口语；combat 多指对抗性的搏斗或抗争"}
+  ]
+ },
+ {
+  "word": "bolster",
+  "senses": [
+   {"pos": "vt.", "cn": "加强；增强（信心、论点等）"},
+   {"pos": "vt.", "cn": "支撑；加固"},
+   {"pos": "n.", "cn": "支撑物；托柱"}
+  ],
+  "glossEn": "to support something physically, or to make it stronger or more convincing",
+  "examples": [
+   {"en": "The new survey bolsters the argument that the policy should be changed.", "cn": "这项新调查加强了「应当改变政策」的论点。"},
+   {"en": "The donation was used to bolster the local economy and rebuild schools.", "cn": "这笔捐款被用来提振当地经济、重建学校。"}
+  ],
+  "collocations": [
+   {"en": "bolster sb.'s confidence", "cn": "增强某人的信心"},
+   {"en": "bolster support for sth.", "cn": "加强对……的支持"},
+   {"en": "bolster up sth.", "cn": "加固；支撑起某物"}
+  ],
+  "note": "bolster 尤其常用于「论点、信心、士气」等抽象事物，比 strengthen 更带「支撑、加固」的意象；派生名词 bolster 也指「支撑柱」。",
+  "confusables": [
+   {"word": "foster", "cn": "vt. 促进；培养", "note": "foster 强调「培养、促进」，没有加固之意，如 foster cooperation"}
+  ]
+ }
+]

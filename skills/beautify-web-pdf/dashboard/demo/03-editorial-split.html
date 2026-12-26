@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="dash-editorial">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>编辑分栏型 · 内容工作台</title>
+<link rel="stylesheet" href="../tokens.css">
+<link rel="stylesheet" href="../patterns.css">
+<style>
+  .ed-shell { background: var(--bg); }
+
+  .ed { max-width: var(--container); margin: 0 auto; padding: 32px 52px 48px; }
+
+  /* ---------- 刊头 ---------- */
+  .masthead { display: flex; align-items: baseline; justify-content: space-between; gap: 20px;
+              padding-bottom: 12px; border-bottom: 1.5px solid var(--accent); }
+  .mast-left { display: flex; align-items: baseline; gap: 14px; }
+  .logo { font-family: var(--font-display); font-size: 24px; letter-spacing: .1em; }
+  .mast-left span { font-size: 10.5px; letter-spacing: .2em; text-transform: uppercase; }
+  .mast-right { display: flex; align-items: baseline; gap: 18px; font-size: 11px;
+                letter-spacing: .06em; color: var(--text-muted); }
+  .mast-right b { color: var(--text); font-weight: 500; }
+  .mast-right a { border-bottom: 1px solid var(--border); padding-bottom: 2px; }
+  .mast-right a:hover { border-color: var(--text); }
+
+  /* ---------- 导语 ---------- */
+  .lead { padding: 30px 0 24px; display: flex; align-items: flex-end;
+          justify-content: space-between; gap: 40px; }
+  .kicker { font-size: 10.5px; letter-spacing: .26em; text-transform: uppercase;
+            color: var(--text-muted); margin-bottom: 16px; }
+  .lead h1 { font-family: var(--font-display); font-weight: 400;
+             font-size: clamp(38px, 4.9vw, 64px); line-height: 1.04; letter-spacing: -.035em; }
+  .standfirst { max-width: 240px; font-size: 11.5px; line-height: 2; color: var(--text-muted);
+                border-left: 1px solid var(--border); padding-left: 16px; flex: none; }
+  .standfirst b { display: block; color: var(--text); font-size: 13px; font-weight: 500;
+                  letter-spacing: .02em; margin-bottom: 4px; }
+
+  /* ---------- 分栏 ---------- */
+  .split { display: grid; grid-template-columns: 1.6fr 1fr; gap: 56px; align-items: stretch; }
+
+  /* 趋势柱 */
+  .bars { display: flex; align-items: flex-end; gap: 7px; height: 96px;
+          padding-bottom: 0; border-bottom: 1px solid var(--text); }
+  .bar { flex: 1; background: var(--border); transition: opacity var(--dur-base) var(--ease),
+         background var(--dur-base) var(--ease); min-height: 2px; }
+  .bars.has-active .bar { opacity: .35; }
+  .bars .bar.is-active { opacity: 1; background: var(--accent); }
+  .bars-axis { display: flex; justify-content: space-between; font-size: 9.5px;
+               letter-spacing: .1em; color: var(--text-muted); margin-top: 8px; }
+
+  /* 日清单 */
+  .days { margin-top: 20px; list-style: none; }
+  .days li { display: grid; grid-template-columns: 62px minmax(0, 1fr) auto;
+             align-items: center; gap: 16px; padding: 8px 0;
+             border-bottom: 1px solid var(--border); }
+  .days li:first-child { border-top: 1px solid var(--border); }
+  .day-num { font-family: var(--font-display); font-size: 25px; line-height: 1;
+             min-width: 62px; min-height: 40px; text-align: left;
+             transition: color var(--dur-fast) var(--ease); }
+  .day-num::after { content: " 页"; font-family: var(--font-body); font-size: 9px;
+                    letter-spacing: .08em; color: var(--text-muted); }
+  .day-num:hover { color: var(--accent); }
+  .day-num[aria-pressed="true"] { color: var(--accent); text-decoration: underline;
+                                  text-underline-offset: 6px; text-decoration-thickness: 1px; }
+  .d { font-size: 10.5px; letter-spacing: .12em; color: var(--text-muted); }
+  .day-meta p { font-size: 13px; margin-top: 5px; line-height: 1.6; }
+  .day-tag { font-size: 10px; letter-spacing: .08em; color: var(--text-muted);
+             border: 1px solid var(--border); border-radius: 999px; padding: 3px 9px; }
+
+  /* ---------- 右栏渐变面板 ---------- */
+  .detail { position: relative; overflow: hidden; border-radius: 2px;
+            background: linear-gradient(158deg, var(--grad-a) 0%, var(--grad-b) 56%, var(--grad-c) 100%);
+            padding: 30px 28px 26px; min-height: 0; display: flex; flex-direction: column; }
+  .detail::after { content: attr(data-mark); position: absolute; right: -14px; bottom: -46px;
+                   font-family: var(--font-display); font-size: 220px; line-height: 1;
+                   color: rgba(29, 36, 25, .07); pointer-events: none; }
+  .detail-inner { position: relative; z-index: 1; display: flex; flex-direction: column;
+                  height: 100%; transition: opacity var(--dur-base) var(--ease); }
+  .detail-inner.is-swap { opacity: .15; }
+  .detail .kicker { margin-bottom: 14px; color: rgba(29,36,25,.62); }
+  .detail-num { font-family: var(--font-display); font-size: 76px; line-height: .9;
+                letter-spacing: -.04em; display: flex; align-items: baseline; gap: 8px; }
+  .detail-num small { font-size: 13px; letter-spacing: .1em; opacity: .6; }
+  .detail h2 { font-family: var(--font-display); font-size: 19px; font-weight: 400;
+               line-height: 1.45; margin-top: 18px; }
+  .detail-quote { font-family: var(--font-display); font-size: 15.5px; line-height: 1.9;
+                  margin-top: 22px; padding: 2px 0 2px 14px;
+                  border-left: 2px solid rgba(29,36,25,.3); }
+  .detail-tags { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 20px; }
+  .detail-tags span { font-size: 10px; letter-spacing: .06em; padding: 4px 9px;
+                      border-radius: 999px; border: 1px solid rgba(29,36,25,.24);
+                      color: rgba(29,36,25,.72); }
+  .detail-meta { margin-top: auto; padding-top: 26px; display: flex; flex-direction: column; gap: 9px; }
+  .detail-meta div { display: flex; justify-content: space-between; font-size: 11.5px;
+                     letter-spacing: .04em; color: rgba(29,36,25,.68); }
+  .detail-meta b { font-weight: 500; color: var(--text); font-variant-numeric: tabular-nums; }
+  .detail-meter { height: 2px; background: rgba(29,36,25,.18); margin-top: 14px; }
+  .detail-meter i { display: block; height: 100%; background: var(--accent); transition: width var(--dur-slow) var(--ease); }
+  .detail-hint { margin-top: 18px; font-size: 10px; letter-spacing: .08em; color: rgba(29,36,25,.55); }
+
+  @media (max-width: 980px) {
+    .ed { padding: 28px 24px 48px; }
+    .lead { flex-direction: column; align-items: flex-start; gap: 24px; padding: 36px 0 30px; }
+    .standfirst { border-left: 0; border-top: 1px solid var(--border); padding: 14px 0 0; max-width: none; }
+    .split { grid-template-columns: 1fr; gap: 34px; }
+    .detail { min-height: 0; }
+    .mast-right { display: none; }
+  }
+  @media (max-width: 560px) {
+    .days li { grid-template-columns: 54px minmax(0, 1fr); gap: 12px; }
+    .day-tag { display: none; }
+    .detail-num { font-size: 72px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .bar, .detail-inner, .detail-meter i, .day-num { transition: none; }
+  }
+</style>
+</head>
+<body class="ed-shell">
+  <div class="ed">
+    <header class="masthead">
+      <div class="mast-left">
+        <span class="logo">山径</span>
+        <span>内容工作台</span>
+      </div>
+      <div class="mast-right">
+        <span>第 <b>46</b> 周</span>
+        <span>11.16 — 11.22</span>
+        <a href="#" id="exportReport">导出周报 ↗</a>
+      </div>
+    </header>
+
+    <section class="lead">
+      <div>
+        <p class="kicker">本周写作</p>
+        <h1>四十二页，<br>三段没写完的对话。</h1>
+      </div>
+      <p class="standfirst">
+        <b>6 天写作 · 平均 7 页</b>
+        周一重新拆了开篇，周四把第三段对话整段删掉，周五只写了 5 页但改动最狠。周日补完了结尾。
+      </p>
+    </section>
+
+    <section class="split">
+      <div>
+        <div class="bars" id="bars" aria-hidden="true">
+          <span class="bar" data-date="11-09" style="height:30%"></span>
+          <span class="bar" data-date="11-10" style="height:50%"></span>
+          <span class="bar" data-date="11-11" style="height:20%"></span>
+          <span class="bar" data-date="11-12" style="height:60%"></span>
+          <span class="bar" data-date="11-13" style="height:40%"></span>
+          <span class="bar" data-date="11-14" style="height:2%"></span>
+          <span class="bar" data-date="11-15" style="height:50%"></span>
+          <span class="bar" data-date="11-16" style="height:80%"></span>
+          <span class="bar" data-date="11-17" style="height:60%"></span>
+          <span class="bar" data-date="11-18" style="height:40%"></span>
+          <span class="bar" data-date="11-19" style="height:70%"></span>
+          <span class="bar" data-date="11-20" style="height:60%"></span>
+          <span class="bar" data-date="11-21" style="height:50%"></span>
+          <span class="bar" data-date="11-22" style="height:60%"></span>
+        </div>
+        <div class="bars-axis"><span>11.09</span><span>11.15</span><span>11.22</span></div>
+
+        <ol class="days" id="days" data-demo="示例数据">
+          <li>
+            <button class="day-num" type="button" data-date="11-16" aria-pressed="false">8</button>
+            <div class="day-meta"><span class="d">11.16 / 周一</span><p>重写开篇，删掉两千字铺陈</p></div>
+            <span class="day-tag">草稿</span>
+          </li>
+          <li>
+            <button class="day-num" type="button" data-date="11-17" aria-pressed="false">6</button>
+            <div class="day-meta"><span class="d">11.17 / 周二</span><p>补第二节的现场细节</p></div>
+            <span class="day-tag">续写</span>
+          </li>
+          <li>
+            <button class="day-num" type="button" data-date="11-18" aria-pressed="false">4</button>
+            <div class="day-meta"><span class="d">11.18 / 周三</span><p>只推进了一段，卡在人物动机上</p></div>
+            <span class="day-tag">卡稿</span>
+          </li>
+          <li>
+            <button class="day-num" type="button" data-date="11-19" aria-pressed="false">7</button>
+            <div class="day-meta"><span class="d">11.19 / 周四</span><p>第三段对话整段删掉，重写</p></div>
+            <span class="day-tag">大改</span>
+          </li>
+          <li>
+            <button class="day-num" type="button" data-date="11-20" aria-pressed="false">6</button>
+            <div class="day-meta"><span class="d">11.20 / 周五</span><p>结构调整，两节合并</p></div>
+            <span class="day-tag">修订</span>
+          </li>
+          <li>
+            <button class="day-num" type="button" data-date="11-21" aria-pressed="false">5</button>
+            <div class="day-meta"><span class="d">11.21 / 周六</span><p>补写结尾，留下两个伏笔</p></div>
+            <span class="day-tag">草稿</span>
+          </li>
+          <li>
+            <button class="day-num" type="button" data-date="11-22" aria-pressed="false">6</button>
+            <div class="day-meta"><span class="d">11.22 / 周日</span><p>通读一遍，标出待查事实</p></div>
+            <span class="day-tag">校对</span>
+          </li>
+        </ol>
+      </div>
+
+      <aside class="detail" id="detail" data-mark="42" aria-live="polite">
+        <div class="detail-inner" id="detailInner">
+          <p class="kicker" id="dKicker">本周总览</p>
+          <p class="detail-num"><span id="dNum">42</span><small>页</small></p>
+          <h2 id="dTitle">四十二页，<br>三段没写完的对话。</h2>
+          <p class="detail-quote" id="dQuote">把第三段的对话全部删掉，人物反而立住了。</p>
+          <div class="detail-tags" id="dTags"><span>开篇</span><span>对话</span><span>结构</span></div>
+          <div class="detail-meta" id="dMeta">
+            <div><span>写作天数</span><b>6 天</b></div>
+            <div><span>日均</span><b>7.0 页</b></div>
+            <div><span>最长单次</span><b>92 分钟</b></div>
+          </div>
+          <div class="detail-meter" aria-hidden="true"><i id="dMeter" style="width:100%"></i></div>
+          <p class="detail-hint" id="dHint">点击左侧「完成页数」查看单日详情，再次点击返回总览</p>
+        </div>
+      </aside>
+    </section>
+  </div>
+
+  <script>
+    const DAYS = {
+      '11-16': { num: 8, label: '11 月 16 日 · 周一', title: '重写开篇，\n删掉两千字铺陈',
+        quote: '第一段原来有四页，最后只留下半页，剩下的都放进了后面。',
+        meta: [['时段','09:20 – 11:40'],['字数','2,140'],['修改','3 次']], tags: ['开篇', '删改'], target: 10, mark: '8' },
+      '11-17': { num: 6, label: '11 月 17 日 · 周二', title: '补第二节的\n现场细节',
+        quote: '雨停之后，屋檐上还在滴水，这个细节是从楼下便利店回来时看见的。',
+        meta: [['时段','14:00 – 16:10'],['字数','1,680'],['修改','1 次']], tags: ['细节', '续写'], target: 10, mark: '6' },
+      '11-18': { num: 4, label: '11 月 18 日 · 周三', title: '只推进了一段，\n卡在动机上',
+        quote: '他一直没解释为什么要去，也许不解释才是对的。',
+        meta: [['时段','20:30 – 22:00'],['字数','980'],['修改','2 次']], tags: ['动机', '卡稿'], target: 10, mark: '4' },
+      '11-19': { num: 7, label: '11 月 19 日 · 周四', title: '第三段对话\n整段删掉重写',
+        quote: '两个人坐在车里，谁都没有先开口，这一段比原来那三页都好。',
+        meta: [['时段','09:00 – 12:30'],['字数','2,050'],['修改','5 次']], tags: ['对话', '重写'], target: 10, mark: '7' },
+      '11-20': { num: 6, label: '11 月 20 日 · 周五', title: '结构调整，\n两节合并',
+        quote: '把时间线拉直之后，第八节就没有存在的必要了。',
+        meta: [['时段','15:10 – 17:20'],['字数','1,420'],['修改','4 次']], tags: ['结构', '合并'], target: 10, mark: '6' },
+      '11-21': { num: 5, label: '11 月 21 日 · 周六', title: '补写结尾，\n留下两个伏笔',
+        quote: '结尾没有解释那封信，我只写它被放进了抽屉第二层。',
+        meta: [['时段','10:40 – 12:00'],['字数','1,180'],['修改','1 次']], tags: ['结尾', '伏笔'], target: 10, mark: '5' },
+      '11-22': { num: 6, label: '11 月 22 日 · 周日', title: '通读一遍，\n标出待查事实',
+        quote: '还有三处地名需要核对，分别是码头、旧电影院和那家面馆。',
+        meta: [['时段','16:00 – 18:20'],['字数','1,360'],['修改','2 次']], tags: ['通读', '校对'], target: 10, mark: '6' }
+    };
+
+    const DEFAULT = {
+      num: 42, label: '本周总览', title: '四十二页，<br>三段没写完的对话。',
+      quote: '把第三段的对话全部删掉，人物反而立住了。',
+      tags: ['开篇', '对话', '结构'],
+      meta: [['写作天数','6 天'],['日均','7.0 页'],['最长单次','92 分钟']],
+      meter: 100, hint: '点击左侧「完成页数」查看单日详情，再次点击返回总览', mark: '42'
+    };
+
+    const detail = document.getElementById('detail');
+    const inner = document.getElementById('detailInner');
+    const dNum = document.getElementById('dNum');
+    const dTitle = document.getElementById('dTitle');
+    const dQuote = document.getElementById('dQuote');
+    const dMeta = document.getElementById('dMeta');
+    const dMeter = document.getElementById('dMeter');
+    const dHint = document.getElementById('dHint');
+    const dTags = document.getElementById('dTags');
+    const dKicker = document.getElementById('dKicker');
+    const bars = [...document.querySelectorAll('.bar')];
+    const numbers = [...document.querySelectorAll('.day-num')];
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let active = null;
+
+    function paint(date) {
+      const d = date ? DAYS[date] : null;
+      const data = d || DEFAULT;
+      detail.dataset.mark = data.mark;
+      dKicker.textContent = d ? '当日详情' : '本周总览';
+      dNum.textContent = data.num;
+      dTitle.innerHTML = data.title;
+      dQuote.textContent = data.quote;
+      dTags.innerHTML = (data.tags || DEFAULT.tags).map(t => `<span>${t}</span>`).join('');
+      dMeta.innerHTML = data.meta.map(([k, v]) => `<div><span>${k}</span><b>${v}</b></div>`).join('');
+      dMeter.style.width = (d ? Math.min(100, data.num / data.target * 100) : 100) + '%';
+      dHint.textContent = d
+        ? `${data.label} · 当日目标 10 页，完成 ${Math.round(data.num / data.target * 100)}%`
+        : DEFAULT.hint;
+
+      bars.forEach(b => b.classList.toggle('is-active', b.dataset.date === date));
+      document.getElementById('bars').classList.toggle('has-active', Boolean(date));
+      numbers.forEach(n => n.setAttribute('aria-pressed', String(n.dataset.date === date)));
+    }
+
+    function select(date) {
+      active = date === active ? null : date;
+      if (reduce) { paint(active); return; }
+      inner.classList.add('is-swap');
+      setTimeout(() => { paint(active); inner.classList.remove('is-swap'); }, 150);
+    }
+
+    numbers.forEach(n => n.addEventListener('click', () => select(n.dataset.date)));
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape' && active) select(active);
+    });
+  </script>
+</body>
+</html>

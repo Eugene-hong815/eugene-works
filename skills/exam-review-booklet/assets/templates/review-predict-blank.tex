@@ -1,0 +1,31 @@
+%% 预测练习 · 题面版（predict-blank）：与含答案解析版共用 content.tex
+%% 通过 \rvanswersfalse 丢弃答案、解析与答案速查，并按 \ans[行数] 留虚线作答区。
+\documentclass[UTF8,a4paper,11pt,fontset=none]{ctexart}
+\usepackage{review-common}
+\usepackage{review-qa}
+\rvanswersfalse
+\usepackage{booktabs}
+\usepackage{multicol}
+\usepackage{makecell}
+\geometry{top=19mm,bottom=19mm,left=19mm,right=19mm,headsep=5mm,footskip=11mm}
+\linespread{1.35}
+\setlength{\parskip}{3pt}
+\setcounter{secnumdepth}{0}
+\setcounter{tocdepth}{1}
+
+\setcourse{课程名}{预测练习 · 题面版}
+\hypersetup{pdftitle={\rvcourse\ 预测练习 · 题面版}}
+\fancyhead[L]{\footnotesize\sffamily\color{rvgray}\rvcourse・\rvmode}
+\fancyhead[R]{\footnotesize\sffamily\color{rvgray}\nouppercase{\leftmark}}
+\fancyfoot[L]{}
+\fancyfoot[R]{}
+\titleformat{\section}{\sffamily\Large\bfseries\color{rvnavy}}{\thesection}{0.6em}{}[\vspace{-5pt}{\color{rvrule}\rule{\linewidth}{0.6pt}}]
+\titleformat{\subsection}{\sffamily\large\bfseries\color{rvink}}{\thesubsection}{0.5em}{}
+\titlespacing*{\section}{0pt}{7pt}{8pt}
+\titlespacing*{\subsection}{0pt}{8pt}{4pt}
+\pretocmd{\section}{\needspace{7\baselineskip}}{}{}
+\pretocmd{\subsection}{\needspace{5\baselineskip}}{}{}
+
+\begin{document}
+\input{content}
+\end{document}

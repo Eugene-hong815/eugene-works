@@ -1,0 +1,583 @@
+{
+ "compatible": {
+  "ant": [
+   "incompatible"
+  ]
+ },
+ "graze": {
+  "syn": [
+   "range",
+   "pasture"
+  ]
+ },
+ "endure": {
+  "near": [
+   "survive",
+   "prevail",
+   "persist"
+  ]
+ },
+ "penalty": {
+  "ant": [
+   "reward"
+  ]
+ },
+ "conference": {
+  "drv": [
+   "confer"
+  ]
+ },
+ "confront": {
+  "near": [
+   "present"
+  ],
+  "ant": [
+   "avoid"
+  ]
+ },
+ "initiative": {
+  "syn": [
+   "enterprise"
+  ]
+ },
+ "bunch": {
+  "syn": [
+   "cluster"
+  ],
+  "near": [
+   "crew",
+   "crowd"
+  ]
+ },
+ "emit": {
+  "drv": [
+   "emission"
+  ],
+  "ant": [
+   "absorb"
+  ]
+ },
+ "discourse": {
+  "near": [
+   "sermon"
+  ]
+ },
+ "impetus": {
+  "syn": [
+   "drift"
+  ],
+  "near": [
+   "impulse"
+  ]
+ },
+ "exert": {
+  "near": [
+   "maintain",
+   "wield"
+  ],
+  "drv": [
+   "exertion"
+  ]
+ },
+ "emerge": {
+  "near": [
+   "issue"
+  ]
+ },
+ "hazard": {
+  "syn": [
+   "peril"
+  ]
+ },
+ "chip": {
+  "syn": [
+   "scrap",
+   "flake"
+  ],
+  "near": [
+   "check",
+   "crisp"
+  ]
+ },
+ "breed": {
+  "near": [
+   "cover",
+   "multiply"
+  ]
+ },
+ "readily": {
+  "near": [
+   "promptly"
+  ]
+ },
+ "essence": {
+  "syn": [
+   "substance",
+   "kernel"
+  ],
+  "near": [
+   "burden",
+   "perfume"
+  ],
+  "drv": [
+   "essential"
+  ]
+ },
+ "surge": {
+  "syn": [
+   "heave"
+  ],
+  "near": [
+   "soar"
+  ]
+ },
+ "cling": {
+  "syn": [
+   "adhere"
+  ]
+ },
+ "verbal": {
+  "ant": [
+   "numerical"
+  ]
+ },
+ "linger": {
+  "near": [
+   "hover"
+  ]
+ },
+ "resort": {
+  "near": [
+   "haunt",
+   "refuge"
+  ]
+ },
+ "inherit": {
+  "drv": [
+   "inheritance"
+  ]
+ },
+ "shed": {
+  "syn": [
+   "cast"
+  ],
+  "near": [
+   "spill"
+  ]
+ },
+ "jeopardize": {
+  "syn": [
+   "threaten",
+   "menace",
+   "peril",
+   "endanger"
+  ],
+  "near": [
+   "adventure",
+   "hazard",
+   "venture"
+  ]
+ },
+ "indispensable": {
+  "ant": [
+   "dispensable"
+  ]
+ },
+ "fabric": {
+  "syn": [
+   "material"
+  ],
+  "near": [
+   "framework"
+  ]
+ },
+ "oppress": {
+  "syn": [
+   "crush",
+   "suppress"
+  ],
+  "near": [
+   "persecute"
+  ]
+ },
+ "liability": {
+  "ant": [
+   "asset"
+  ]
+ },
+ "robust": {
+  "ant": [
+   "frail"
+  ]
+ },
+ "provoke": {
+  "syn": [
+   "raise",
+   "arouse",
+   "elicit",
+   "evoke"
+  ],
+  "near": [
+   "stimulate"
+  ],
+  "drv": [
+   "provocative"
+  ]
+ },
+ "enthusiastic": {
+  "drv": [
+   "enthusiasm"
+  ]
+ },
+ "saturate": {
+  "drv": [
+   "saturation"
+  ]
+ },
+ "expedition": {
+  "near": [
+   "dispatch",
+   "excursion"
+  ]
+ },
+ "abundance": {
+  "drv": [
+   "abundant"
+  ],
+  "ant": [
+   "scarcity"
+  ]
+ },
+ "jury": {
+  "near": [
+   "panel"
+  ]
+ },
+ "hover": {
+  "near": [
+   "brood",
+   "linger",
+   "loom"
+  ]
+ },
+ "faith": {
+  "syn": [
+   "religion"
+  ]
+ },
+ "satire": {
+  "syn": [
+   "irony"
+  ]
+ },
+ "strand": {
+  "near": [
+   "chain",
+   "string",
+   "filament"
+  ]
+ },
+ "combat": {
+  "syn": [
+   "battle"
+  ]
+ },
+ "implication": {
+  "syn": [
+   "deduction"
+  ],
+  "drv": [
+   "imply"
+  ]
+ },
+ "handicap": {
+  "syn": [
+   "disable",
+   "invalid"
+  ],
+  "near": [
+   "hamper",
+   "hinder"
+  ]
+ },
+ "segregate": {
+  "drv": [
+   "segregation"
+  ]
+ },
+ "setback": {
+  "syn": [
+   "reverse"
+  ]
+ },
+ "contest": {
+  "syn": [
+   "competition"
+  ]
+ },
+ "turnover": {
+  "near": [
+   "overturn"
+  ]
+ },
+ "transcend": {
+  "syn": [
+   "exceed",
+   "surpass"
+  ]
+ },
+ "cable": {
+  "near": [
+   "line"
+  ]
+ },
+ "plague": {
+  "syn": [
+   "pest"
+  ]
+ },
+ "conserve": {
+  "near": [
+   "maintain",
+   "preserve"
+  ],
+  "drv": [
+   "conservation"
+  ]
+ },
+ "prescription": {
+  "drv": [
+   "prescribe"
+  ]
+ },
+ "appliance": {
+  "syn": [
+   "convenience"
+  ]
+ },
+ "assure": {
+  "syn": [
+   "guarantee"
+  ],
+  "near": [
+   "check",
+   "reassure",
+   "ascertain"
+  ],
+  "drv": [
+   "assurance"
+  ]
+ },
+ "spoil": {
+  "near": [
+   "baby",
+   "cross",
+   "rape",
+   "corrupt"
+  ]
+ },
+ "heel": {
+  "near": [
+   "hound"
+  ]
+ },
+ "extensive": {
+  "ant": [
+   "intensive"
+  ]
+ },
+ "exceed": {
+  "syn": [
+   "surpass",
+   "transcend"
+  ],
+  "near": [
+   "outperform"
+  ]
+ },
+ "venture": {
+  "syn": [
+   "embark"
+  ],
+  "near": [
+   "adventure",
+   "hazard",
+   "jeopardize"
+  ]
+ },
+ "threshold": {
+  "near": [
+   "brink",
+   "verge"
+  ]
+ },
+ "dominant": {
+  "drv": [
+   "dominate"
+  ],
+  "ant": [
+   "subordinate"
+  ]
+ },
+ "dictate": {
+  "syn": [
+   "prescribe"
+  ],
+  "drv": [
+   "dictator"
+  ]
+ },
+ "span": {
+  "near": [
+   "bridge"
+  ]
+ },
+ "tragic": {
+  "drv": [
+   "tragedy"
+  ]
+ },
+ "vaccine": {
+  "drv": [
+   "vaccinate"
+  ]
+ },
+ "glamour": {
+  "syn": [
+   "glamor"
+  ],
+  "near": [
+   "enchant"
+  ]
+ },
+ "submerge": {
+  "near": [
+   "drown",
+   "overwhelm"
+  ]
+ },
+ "patron": {
+  "near": [
+   "sponsor"
+  ]
+ },
+ "turmoil": {
+  "near": [
+   "agitation"
+  ]
+ },
+ "comprise": {
+  "syn": [
+   "consist"
+  ],
+  "near": [
+   "represent",
+   "constitute",
+   "incorporate"
+  ]
+ },
+ "converge": {
+  "ant": [
+   "diverge"
+  ]
+ },
+ "disclose": {
+  "syn": [
+   "expose"
+  ]
+ },
+ "devastate": {
+  "syn": [
+   "desolate"
+  ]
+ },
+ "bust": {
+  "near": [
+   "snap",
+   "rupture"
+  ]
+ },
+ "pledge": {
+  "near": [
+   "assurance"
+  ]
+ },
+ "refuge": {
+  "near": [
+   "resort"
+  ]
+ },
+ "testimony": {
+  "drv": [
+   "testify"
+  ]
+ },
+ "verge": {
+  "syn": [
+   "brink",
+   "threshold"
+  ]
+ },
+ "discern": {
+  "syn": [
+   "recognize",
+   "spot",
+   "distinguish"
+  ]
+ },
+ "collide": {
+  "syn": [
+   "clash"
+  ],
+  "drv": [
+   "collision"
+  ]
+ },
+ "spite": {
+  "syn": [
+   "malice"
+  ]
+ },
+ "settlement": {
+  "drv": [
+   "settle"
+  ]
+ },
+ "segment": {
+  "syn": [
+   "section"
+  ]
+ },
+ "virtue": {
+  "near": [
+   "merit"
+  ]
+ },
+ "signify": {
+  "drv": [
+   "sign"
+  ]
+ },
+ "formulate": {
+  "syn": [
+   "develop"
+  ],
+  "near": [
+   "forge",
+   "articulate",
+   "devise",
+   "contrive"
+  ],
+  "drv": [
+   "formula",
+   "formulation"
+  ]
+ },
+ "aspiration": {
+  "near": [
+   "ambition",
+   "inspiration",
+   "intake"
+  ]
+ }
+}

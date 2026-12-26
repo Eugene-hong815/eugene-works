@@ -1,0 +1,242 @@
+[
+ {
+  "word": "illegal",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 不合法的，非法的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "impact",
+  "band": "high",
+  "pos": "n / v",
+  "cn": "n. 影响；冲击；v. 影响",
+  "lvl": "c4",
+  "tier": "hot"
+ },
+ {
+  "word": "imperial",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 帝国的；帝王的；英制的",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "impress",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 给…留下深刻印象；盖印，打记号",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "incident",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 发生的事，事件",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "incredible",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 难以置信的；惊人的",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "individual",
+  "band": "high",
+  "pos": "adj / n",
+  "cn": "adj. 个别的；独特的；n. 个人，个体",
+  "lvl": "c4",
+  "tier": "hot"
+ },
+ {
+  "word": "influence",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 影响；影响力；v. 影响",
+  "lvl": "c4",
+  "tier": "hot"
+ },
+ {
+  "word": "insane",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 荒唐的；精神失常的",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "insist",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 坚持；坚持要求；坚决认为",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "inspector",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 检查员；巡官",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "instance",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 例子，实例；发生",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "instant",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 立即的；速溶的；n. 瞬间",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "instrumental",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 有帮助的，起作用的；用乐器演奏的",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "insurance",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 保险；保险费",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "intelligent",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 聪明的；理智的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "intense",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 激烈的，强烈的；紧张的；热情的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "interfere",
+  "band": "high",
+  "pos": "adj / vi",
+  "cn": "vi. 干涉，妨碍；干扰",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "internal",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 内部的；国内的；内心的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "interrupt",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 打断，中止；打扰",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "interview",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 接见，会见；采访；n. 面试；访谈",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "introduce",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 提出（议案）；介绍；引入",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "investigate",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 调查，研究",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "invisible",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 看不见的，无形的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "issue",
+  "band": "high",
+  "pos": "v / n",
+  "cn": "n. 问题，议题；v. 发布，发行",
+  "lvl": "c4",
+  "tier": "hot"
+ },
+ {
+  "word": "item",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 一件（物品）；条款",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "jack",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 起重器；传动装置；插孔",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "jail",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 监狱；v. 监禁",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "jam",
+  "band": "high",
+  "pos": "n / v",
+  "cn": "n. 堵塞；果酱；v. 使堵塞",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "jean",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 斜纹布；牛仔裤",
+  "lvl": "c6",
+  "tier": "seen"
+ }
+]

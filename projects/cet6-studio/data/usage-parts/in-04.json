@@ -1,0 +1,242 @@
+[
+ {
+  "word": "battery",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 电池；一组",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "battle",
+  "band": "high",
+  "pos": "n / v",
+  "cn": "n. 战斗；斗争；v. 与…作战",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "beam",
+  "band": "high",
+  "pos": "v / n",
+  "cn": "n. 横梁；一束；笑容；v. 发光；播送",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "bed",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 床；河床；花坛；底座",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "behave",
+  "band": "high",
+  "pos": "vi / vt",
+  "cn": "vi. 表现，举止；运转",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "behavior",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 行为，举止",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "belly",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 肚子，腹部",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "bend",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 弯曲；使屈从；n. 弯道",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "benefit",
+  "band": "high",
+  "pos": "vi / n / vt",
+  "cn": "n. 好处；福利；v. 受益",
+  "lvl": "c4",
+  "tier": "hot"
+ },
+ {
+  "word": "betray",
+  "band": "high",
+  "pos": "vt",
+  "cn": "vt. 背叛；泄露；显露",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "between",
+  "band": "high",
+  "pos": "adv",
+  "cn": "prep. 在…之间；adv. 当中",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "beyond",
+  "band": "high",
+  "pos": "adv / prep",
+  "cn": "prep. 超过；在…那边；adv. 更远处",
+  "lvl": "c4",
+  "tier": "hot"
+ },
+ {
+  "word": "bid",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 出价，投标；命令；n. 竞价",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "bishop",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. （基督教）主教",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "bitter",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 苦的；痛苦的；寒冷的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "blame",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 责备；归咎于；n. 责任",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "blank",
+  "band": "high",
+  "pos": "adj / n",
+  "cn": "adj. 空白的；茫然的；n. 空白处",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "blast",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 爆炸；一阵强风；v. 炸毁",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "bleed",
+  "band": "high",
+  "pos": "vi / vt",
+  "cn": "v. 流血；榨取",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "blind",
+  "band": "high",
+  "pos": "n",
+  "cn": "adj. 失明的；盲目的；n. 遮帘",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "block",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 街区；障碍；大块；v. 阻塞",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "blue",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 蓝色的；忧郁的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "board",
+  "band": "high",
+  "pos": "n / v",
+  "cn": "n. 董事会；委员会；木板；v. 登（机）",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "body",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 身体；主体；物体；机构",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "boom",
+  "band": "high",
+  "pos": "n / vi",
+  "cn": "n. 繁荣，激增；vi. 迅速发展",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "booth",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 亭；隔间；摊位",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "border",
+  "band": "high",
+  "pos": "vi / n / vt",
+  "cn": "n. 边界；边缘；v. 接壤",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "boring",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 令人厌烦的，乏味的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "bother",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 麻烦；费心；打扰；n. 烦恼",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "bound",
+  "band": "high",
+  "pos": "adj / v / n",
+  "cn": "adj. 一定的；有义务的；v. 跳跃",
+  "lvl": "c4",
+  "tier": "often"
+ }
+]

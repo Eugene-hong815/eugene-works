@@ -1,0 +1,242 @@
+[
+ {
+  "word": "consistent",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "adj. 一致的；连贯的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "console",
+  "band": "mid",
+  "pos": "v / n / vt",
+  "cn": "安慰；悬臂，肘托；控制台；安慰，慰问；控制台， 操纵台",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "constitution",
+  "band": "mid",
+  "pos": "n",
+  "cn": "（人的）体格，素质；宪法， 章程； 组成； 设立",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "construct",
+  "band": "mid",
+  "pos": "vt / n",
+  "cn": "建造； 构思；建筑物； 构想； 观念",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "consul",
+  "band": "mid",
+  "pos": "n",
+  "cn": "领事",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "consult",
+  "band": "mid",
+  "pos": "v / vt",
+  "cn": "咨询；请教； 查阅； 商议",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "consultant",
+  "band": "mid",
+  "pos": "n",
+  "cn": "顾问； 会诊医师， 专科医生",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "consume",
+  "band": "mid",
+  "pos": "vi / vt",
+  "cn": "vi / vt. 消耗；消费",
+  "lvl": "c4",
+  "tier": "hot"
+ },
+ {
+  "word": "consumer",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 消费者，用户",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "consumption",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 消费；消耗",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "contemporary",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "现代的， 当代的； 同时代的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "contempt",
+  "band": "mid",
+  "pos": "n",
+  "cn": "轻视， 蔑视",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "contestant",
+  "band": "mid",
+  "pos": "n",
+  "cn": "参赛者",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "context",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 语境；背景；来龙去脉",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "continental",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "大陆的，大陆性的",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "contrast",
+  "band": "mid",
+  "pos": "v / vi / n / vt",
+  "cn": "v. 使对比；n. 对比，差异",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "contribute",
+  "band": "mid",
+  "pos": "v",
+  "cn": "v. 有助于；捐献；投稿",
+  "lvl": "c4",
+  "tier": "hot"
+ },
+ {
+  "word": "contribution",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 贡献；捐款",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "controversial",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "受到争议的；引起争论的， 有争议的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "controversy",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 争议，争论",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "convenience",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 方便；便利设施",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "convention",
+  "band": "mid",
+  "pos": "n",
+  "cn": "公约，（换俘等）协定；习俗， 惯例； 公约； 会议",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "conventional",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "传统的；普通的； 习惯的， 常规的； 因循守旧的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "conversion",
+  "band": "mid",
+  "pos": "n",
+  "cn": "转变；转变， 变换； 改变信仰， 皈依",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "convert",
+  "band": "mid",
+  "pos": "v / vt",
+  "cn": "转换，改变；转变，改变，变换；转变， 转化； 改变",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "convey",
+  "band": "mid",
+  "pos": "v / vt",
+  "cn": "传达；传播；转让；表达； 传递； 运送， 输送",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "convict",
+  "band": "mid",
+  "pos": "v / vt / n",
+  "cn": "证明……有罪；证明…有罪，宣判…有罪['kɒnvɪkt]；囚犯",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "conviction",
+  "band": "mid",
+  "pos": "n",
+  "cn": "确信，信服，深信",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "convincing",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "adj. 令人信服的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "cooperative",
+  "band": "mid",
+  "pos": "adj / n",
+  "cn": "合作的；合作社；有合作意向的，乐意合作的；合作的，协作的；合作社， 合作商店",
+  "lvl": "c4",
+  "tier": ""
+ }
+]

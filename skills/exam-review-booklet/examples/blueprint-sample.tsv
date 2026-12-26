@@ -1,0 +1,7 @@
+# 学习蓝图示例：一知识点一行；tier=must/understand/basic；evidence=Explicit/Observed/Inferred
+# key_terms 用 | 分隔命中任一即可；outputs 写目标形态；禁止写必考/高频/押题
+id	chapter	topic	tier	evidence	exam_signal	key_terms	misconception	outputs	source_loc
+1	3	常设机构判定	must	Explicit	老师串讲明确要求	常设机构|固定营业场所	把停留天数标准用于非独立代理人	sprint,recite,exercises,predict	PPT 第3章
+2	5	股息预提所得税	must	Observed	作业与真题反复出现	预提所得税|股息	把企业所得税税率用于预提所得税	sprint,recite,exercises	PPT 第5章
+3	6	税收协定优惠	understand	Observed	真题出现选择题	受益所有人|协定优惠	未判断受益所有人直接适用协定	sprint,recite,predict	PPT 第6章
+4	7	受控外国企业	basic	Inferred	材料未覆盖	受控外国企业|CFC	与转让定价规则混用	brief	PPT 第8章

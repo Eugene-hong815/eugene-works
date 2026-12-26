@@ -1,0 +1,36 @@
+{% include "_cover.html" %}
+<section class="chapter">
+  <div class="chapter-head">
+    <div class="chapter-kicker">{{ kicker_line }}</div>
+    <h2>{{ book_title }}</h2>
+    <p class="lead">{{ lead|md }}</p>
+  </div>
+  <div class="howto">
+    {% for st in steps %}
+    <div class="card"><span class="step-no">{{ st.no }}</span><h3>{{ st.title }}</h3><p>{{ st.body|md }}</p></div>
+    {% endfor %}
+  </div>
+  <div class="note-line"><strong>口径：</strong>{{ note|md }}</div>
+</section>
+
+{% for group in groups %}
+<section class="lex-letter">
+  <h4>{{ group.label }}</h4>
+  <div class="lex-cols">
+    {% for w in group.words %}
+    <div class="lex-row">
+      <div class="head">
+        <span class="w">{{ w.word }}</span>
+        <span class="p">{{ w.pos }}</span>
+        {% if w.badge %}<span class="x">{{ w.badge }}</span>{% endif %}
+      </div>
+      <div class="g">{{ w.gloss }}</div>
+      {% if w.ex %}
+      <div class="e">{{ w.ex }}</div>
+      <div class="ec">{{ w.excn }}</div>
+      {% endif %}
+    </div>
+    {% endfor %}
+  </div>
+</section>
+{% endfor %}

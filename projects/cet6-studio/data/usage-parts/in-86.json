@@ -1,0 +1,242 @@
+[
+ {
+  "word": "update",
+  "band": "mid",
+  "pos": "vt / n",
+  "cn": "更新；使现代化；最新信息",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "upgrade",
+  "band": "mid",
+  "pos": "v / vt / n",
+  "cn": "v. 升级；n. 提升",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "uphold",
+  "band": "mid",
+  "pos": "v / vt",
+  "cn": "维护；支持， 维护",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "upright",
+  "band": "mid",
+  "pos": "adv / adj",
+  "cn": "挺直着， 竖立着；垂直的；正直的，诚实的",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "uranium",
+  "band": "mid",
+  "pos": "n",
+  "cn": "铀",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "urban",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "adj. 城市的，都市的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "urge",
+  "band": "mid",
+  "pos": "v / vt / n",
+  "cn": "v. 催促，力劝；n. 强烈欲望",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "utmost",
+  "band": "mid",
+  "pos": "adj / n",
+  "cn": "最远的；极限",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "utterly",
+  "band": "mid",
+  "pos": "adv",
+  "cn": "完全地，彻底地",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "vacant",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "空的， 未被占用的； 空缺的； 茫然的， 空虚的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "vacuum",
+  "band": "mid",
+  "pos": "v / n",
+  "cn": "收集； 用真空吸尘器打扫；真空；真空吸尘器",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "vague",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "adj. 含糊的；不明确的",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "vain",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "徒劳的； 自负的",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "valid",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "有效的， 正当的； 有根据的， 有理的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "valve",
+  "band": "mid",
+  "pos": "n",
+  "cn": "阀，阀门；电子管；阀， 活门； 瓣膜， 活瓣",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "vector",
+  "band": "mid",
+  "pos": "n",
+  "cn": "矢量；飞机航线",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "vegetarian",
+  "band": "mid",
+  "pos": "n",
+  "cn": "素食主义者",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "veil",
+  "band": "mid",
+  "pos": "v / n / vt",
+  "cn": "以面纱遮掩；遮盖；面纱，面罩；遮盖物，掩饰物；掩盖， 掩饰",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "vein",
+  "band": "mid",
+  "pos": "n",
+  "cn": "静脉，血管；矿脉；静脉， 血管； 叶脉； 纹理， 纹路； 方式， 风格",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "velocity",
+  "band": "mid",
+  "pos": "n",
+  "cn": "迅速，快速；速度， 速率",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "velvet",
+  "band": "mid",
+  "pos": "adj / n",
+  "cn": "丝绒制的；柔软光滑的；天鹅绒， 丝绒",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "vengeance",
+  "band": "mid",
+  "pos": "n",
+  "cn": "报复，报仇，复仇",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "vent",
+  "band": "mid",
+  "pos": "n / vt",
+  "cn": "通风口，排放口；开衩；表达， 发泄",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "venture",
+  "band": "mid",
+  "pos": "vi / n / vt",
+  "cn": "冒险； 大胆行事；风险投资，风险项目；拿…冒险；敢于",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "Venus",
+  "band": "mid",
+  "pos": "n",
+  "cn": "维纳斯；美人",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "verbal",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "口头的； 用言辞的， 用文字的； 动词的",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "verdict",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 裁定；定论",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "verge",
+  "band": "mid",
+  "pos": "n / vi",
+  "cn": "边缘，边界；接近， 濒临；边，边缘",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "verify",
+  "band": "mid",
+  "pos": "vt",
+  "cn": "vt. 证实，查证",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "verse",
+  "band": "mid",
+  "pos": "n",
+  "cn": "诗，韵文；诗节；诗， 诗句",
+  "lvl": "c6",
+  "tier": ""
+ }
+]

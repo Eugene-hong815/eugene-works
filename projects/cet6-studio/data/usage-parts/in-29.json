@@ -1,0 +1,242 @@
+[
+ {
+  "word": "swell",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 使膨胀；隆起；增大",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "switch",
+  "band": "high",
+  "pos": "v / n",
+  "cn": "v. 转换；n. 开关；调换",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "symbol",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 符号，标志；象征",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "tank",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 水箱；坦克；池",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "tap",
+  "band": "high",
+  "pos": "v",
+  "cn": "v./n. 轻敲；利用；开发；水龙头",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "tape",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 系，捆；录音；n. 磁带；胶带",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "target",
+  "band": "high",
+  "pos": "v / n / n",
+  "cn": "n. 目标；靶；v. 把…作为目标",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "team",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 协作，合作；n. 队，组",
+  "lvl": "c6",
+  "tier": "often"
+ },
+ {
+  "word": "temper",
+  "band": "high",
+  "pos": "n / vt",
+  "cn": "n. 脾气；心情；韧度；vt. 调和",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "tension",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 紧张；张力",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "terrific",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 极好的；极大的；令人恐惧的",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "territory",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 领域，领土；范围",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "terrorist",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 恐怖分子",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "testify",
+  "band": "high",
+  "pos": "v / vi / vt",
+  "cn": "v. 作证；证明；表明",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "testimony",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 证词；见证，证明",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "Thanksgiving",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 感恩节",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "theatre",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 剧场，戏院；戏剧",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "theft",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 盗窃，偷窃行为",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "theme",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 主题；题目；主旋律",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "theory",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 理论；（未证明的）看法，推测",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "therapy",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 疗法；治疗",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "therefore",
+  "band": "high",
+  "pos": "adv",
+  "cn": "adv. 因此，所以",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "threat",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 威胁；凶兆",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "threaten",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 威胁；恐吓；预示快要来临",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "throne",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 王位；宝座，御座",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "through",
+  "band": "high",
+  "pos": "prep",
+  "cn": "prep. 穿过；因为；adv. 从头到尾",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "ticket",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 票；（违章）罚款传票",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "tissue",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. （生物）组织；薄纸；手巾纸",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "tone",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 语气；色调；音调",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "toss",
+  "band": "high",
+  "pos": "v / vi / vt / n",
+  "cn": "v. 扔，抛；翻来覆去；n. 掷硬币",
+  "lvl": "c6",
+  "tier": ""
+ }
+]

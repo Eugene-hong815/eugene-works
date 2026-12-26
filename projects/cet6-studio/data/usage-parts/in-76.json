@@ -1,0 +1,242 @@
+[
+ {
+  "word": "retail",
+  "band": "mid",
+  "pos": "n",
+  "cn": "零售",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "retain",
+  "band": "mid",
+  "pos": "vt",
+  "cn": "保留， 保持",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "retard",
+  "band": "mid",
+  "pos": "v",
+  "cn": "阻碍；减缓；放慢",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "retirement",
+  "band": "mid",
+  "pos": "n",
+  "cn": "退休，引退；退隐",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "retrieve",
+  "band": "mid",
+  "pos": "vi",
+  "cn": "重新得到， 取回， 收回； 挽回， 补救； 检索",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "reunion",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 团聚；聚会",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "revelation",
+  "band": "mid",
+  "pos": "n",
+  "cn": "被提示的真相， 新发现； 揭示， 透露， 显示",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "revenue",
+  "band": "mid",
+  "pos": "n",
+  "cn": "收入；收入；收入数目；收入， 收益； 税收， 岁入",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "revive",
+  "band": "mid",
+  "pos": "v",
+  "cn": "复苏；苏醒；复兴",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "revolutionary",
+  "band": "mid",
+  "pos": "adj / n",
+  "cn": "adj. 革命性的；彻底的",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "rig",
+  "band": "mid",
+  "pos": "vt / n",
+  "cn": "操纵，垄断；给装配帆及索具；用临时替代材料迅速搭起；船桅的装置， 成套器械",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "rigid",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "严格的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "rim",
+  "band": "mid",
+  "pos": "n / vt",
+  "cn": "边；边缘，（眼镜）框；边，缘；环绕边缘",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "rinse",
+  "band": "mid",
+  "pos": "v",
+  "cn": "冲洗；嗽（口）",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "riot",
+  "band": "mid",
+  "pos": "n / v",
+  "cn": "骚乱，暴乱；发动骚乱",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "ritual",
+  "band": "mid",
+  "pos": "n / adj",
+  "cn": "仪式；作为仪式一部分的； 例行的；仪式；例行公事，老规矩",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "rival",
+  "band": "mid",
+  "pos": "n / adj / vt",
+  "cn": "对手；竞争的，对抗的；竞争对手，敌手；可与匹敌的人；与…竞争； 与…匹敌， 比得上",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "roam",
+  "band": "mid",
+  "pos": "v",
+  "cn": "在…漫步，漫游",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "roller",
+  "band": "mid",
+  "pos": "n",
+  "cn": "滚筒；滚柱",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "rooster",
+  "band": "mid",
+  "pos": "n",
+  "cn": "公鸡",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "rot",
+  "band": "mid",
+  "pos": "v / n",
+  "cn": "腐烂，腐朽；腐烂， 腐朽",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "rotate",
+  "band": "mid",
+  "pos": "v",
+  "cn": "（使）旋转",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "royalty",
+  "band": "mid",
+  "pos": "n",
+  "cn": "皇家，王族，皇族；王族； 版税",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "ruling",
+  "band": "mid",
+  "pos": "n",
+  "cn": "裁定",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "ruthless",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "无情的，冷酷的",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "salmon",
+  "band": "mid",
+  "pos": "n",
+  "cn": "鲑，大马哈鱼",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "salute",
+  "band": "mid",
+  "pos": "v / vi / vt / n",
+  "cn": "（向…）行军礼，（向…）致敬；敬礼，致意；向…敬礼，向…致意；赞扬，颂扬；敬礼， 致意",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "salvation",
+  "band": "mid",
+  "pos": "n",
+  "cn": "拯救， 解救； 解救措施",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "satisfaction",
+  "band": "mid",
+  "pos": "n",
+  "cn": "满足，愉快",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "Saturn",
+  "band": "mid",
+  "pos": "n",
+  "cn": "土星",
+  "lvl": "c6",
+  "tier": ""
+ }
+]

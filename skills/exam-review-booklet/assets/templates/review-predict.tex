@@ -1,0 +1,31 @@
+%% 预测练习 · 含答案与解析（predict）：11pt/1.35/19mm 单栏
+%% 题目写 \qitem{编号}{主题}；蓝图/说明用 qanotebox；答案与解析写 \ans[行数]{...}。
+%% 与 review-predict-blank.tex 共用同一份 content.tex；空版丢弃答案与答案速查。
+\documentclass[UTF8,a4paper,11pt,fontset=none]{ctexart}
+\usepackage{review-common}
+\usepackage{review-qa}
+\usepackage{booktabs}
+\usepackage{multicol}
+\usepackage{makecell}
+\geometry{top=19mm,bottom=19mm,left=19mm,right=19mm,headsep=5mm,footskip=11mm}
+\linespread{1.35}
+\setlength{\parskip}{3pt}
+\setcounter{secnumdepth}{0}
+\setcounter{tocdepth}{1}
+
+\setcourse{课程名}{预测练习 · 含答案与解析}
+\hypersetup{pdftitle={\rvcourse\ 预测练习 · 含答案与解析}}
+\fancyhead[L]{\footnotesize\sffamily\color{rvgray}\rvcourse・\rvmode}
+\fancyhead[R]{\footnotesize\sffamily\color{rvgray}\nouppercase{\leftmark}}
+\fancyfoot[L]{}
+\fancyfoot[R]{}
+\titleformat{\section}{\sffamily\Large\bfseries\color{rvnavy}}{\thesection}{0.6em}{}[\vspace{-5pt}{\color{rvrule}\rule{\linewidth}{0.6pt}}]
+\titleformat{\subsection}{\sffamily\large\bfseries\color{rvink}}{\thesubsection}{0.5em}{}
+\titlespacing*{\section}{0pt}{7pt}{8pt}
+\titlespacing*{\subsection}{0pt}{8pt}{4pt}
+\pretocmd{\section}{\needspace{7\baselineskip}}{}{}
+\pretocmd{\subsection}{\needspace{5\baselineskip}}{}{}
+
+\begin{document}
+\input{content}
+\end{document}

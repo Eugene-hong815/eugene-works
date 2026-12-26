@@ -1,0 +1,833 @@
+[
+  {
+    "word": "submerge",
+    "senses": [
+      {"pos": "v.", "cn": "淹没；浸没"},
+      {"pos": "v.", "cn": "潜入水中，下沉"}
+    ],
+    "glossEn": "to put something under water, or to go below the surface of water",
+    "examples": [
+      {"en": "The rising tide could submerge the path to the beach within an hour.", "cn": "涨潮在一小时内就可能淹没通往海滩的小路。"},
+      {"en": "She submerged herself in the cold pool to cool off.", "cn": "她整个人浸入冰凉的水池里降降温。"}
+    ],
+    "collocations": [
+      {"en": "submerge sth. in sth.", "cn": "把某物浸入某物中"},
+      {"en": "be submerged under water", "cn": "被水淹没"},
+      {"en": "submerge oneself in sth.", "cn": "沉浸于某事"}
+    ],
+    "note": "与 drown 区分：drown 强调结果（人淹死），submerge 强调动作或状态（没入水中）。及物用法比 immerse 更强调「完全没入」。",
+    "confusables": [
+      {"word": "drown", "cn": "淹死；淹没", "note": "带溺水致死的结果义"},
+      {"word": "immerse", "cn": "浸入；使沉浸", "note": "更常用，也可用于抽象义"}
+    ]
+  },
+  {
+    "word": "patron",
+    "senses": [
+      {"pos": "n.", "cn": "赞助人；资助者"},
+      {"pos": "n.", "cn": "老主顾；常客"},
+      {"pos": "n.", "cn": "（旧）庇护人，有权势的支持者"}
+    ],
+    "glossEn": "a person who gives money or support to a person, an institution or a cause",
+    "examples": [
+      {"en": "A generous patron of the arts funded the restoration of the old theatre.", "cn": "一位慷慨的艺术赞助人资助了这座老剧院的修缮。"},
+      {"en": "The café's regular patrons order the same drink every morning.", "cn": "这家咖啡馆的老主顾每天早上都点同一种饮料。"}
+    ],
+    "collocations": [
+      {"en": "a generous patron", "cn": "慷慨的赞助人"},
+      {"en": "a patron of the arts", "cn": "艺术赞助人"},
+      {"en": "a regular patron", "cn": "常客，老主顾"}
+    ],
+    "note": "现代最常用的是「（慈善、文化）赞助人」和「老主顾」；「庇护人、有权势的靠山」属旧义，多见于历史语境。拼写是 -on 不是 -or。",
+    "confusables": [
+      {"word": "sponsor", "cn": "赞助商；赞助", "note": "既可作名词也可作动词；patron 更偏「人」"}
+    ]
+  },
+  {
+    "word": "suspicious",
+    "senses": [
+      {"pos": "adj.", "cn": "可疑的；令人怀疑的"},
+      {"pos": "adj.", "cn": "多疑的；疑心的"}
+    ],
+    "glossEn": "causing doubt, or thinking that someone is doing something wrong",
+    "examples": [
+      {"en": "The manager grew suspicious when the figures were altered twice.", "cn": "数据两次被改动，经理开始起了疑心。"},
+      {"en": "Parents should be suspicious of any offer that promises easy money.", "cn": "凡是许诺轻松赚钱的，家长都该保持警惕。"}
+    ],
+    "collocations": [
+      {"en": "be suspicious of sth.", "cn": "对某事起疑心"},
+      {"en": "look suspicious", "cn": "看起来可疑"},
+      {"en": "deeply suspicious", "cn": "深为怀疑的"}
+    ],
+    "note": "固定搭配是 be suspicious of / about，不说 be suspicious to；名词为 suspicion。",
+    "confusables": [
+      {"word": "sceptical", "cn": "怀疑的（态度）", "note": "偏重「持怀疑态度」，宾语用 of"}
+    ]
+  },
+  {
+    "word": "turmoil",
+    "senses": [
+      {"pos": "n.", "cn": "动荡；混乱（局面）"},
+      {"pos": "n.", "cn": "一片忙乱；纷乱"}
+    ],
+    "glossEn": "a state of confusion and disorder, often political or social in nature",
+    "examples": [
+      {"en": "The country went through years of political turmoil after the election.", "cn": "大选之后，这个国家经历了好几年的政治动荡。"},
+      {"en": "The kitchen was in turmoil as the cooks tried to prepare dinner for two hundred guests.", "cn": "厨房里乱作一团，厨师们忙着为两百位客人准备晚餐。"}
+    ],
+    "collocations": [
+      {"en": "political turmoil", "cn": "政治动荡"},
+      {"en": "in turmoil", "cn": "处于混乱之中"},
+      {"en": "a period of turmoil", "cn": "一段动荡时期"}
+    ],
+    "note": "不可数名词，不加 -s；作定语用 political / economic turmoil。比喻义「一片忙乱」非常地道。",
+    "confusables": [
+      {"word": "riot", "cn": "骚乱；暴乱", "note": "指具体的暴力事件，turmoil 指状态"}
+    ]
+  },
+  {
+    "word": "comprise",
+    "senses": [
+      {"pos": "v.", "cn": "包含；由……组成"},
+      {"pos": "v.", "cn": "构成（整体由……构成）"}
+    ],
+    "glossEn": "to consist of, or to be made up of, a particular number of things",
+    "examples": [
+      {"en": "The final report comprises three sections and two appendices.", "cn": "这份最终报告包括三个部分和两个附录。"},
+      {"en": "The committee comprises representatives from all twelve departments.", "cn": "该委员会由全部十二个部门的代表组成。"}
+    ],
+    "collocations": [
+      {"en": "comprise sth.", "cn": "包含／由……组成"},
+      {"en": "be comprised of sth.", "cn": "由……组成"},
+      {"en": "comprise a large share of sth.", "cn": "占……的很大一部分"}
+    ],
+    "note": "「由……组成」用主动语态：The team comprises ten members，不用 is comprised by；第三人称单数是 comprises，不是 composes。",
+    "confusables": [
+      {"word": "consist of", "cn": "由……组成", "note": "更强调全部由……构成；不可用于被动"},
+      {"word": "compose", "cn": "组成；创作", "note": "同样有 active 语态，但重在「部分凑成整体」"}
+    ]
+  },
+  {
+    "word": "council",
+    "senses": [
+      {"pos": "n.", "cn": "委员会；理事会"},
+      {"pos": "n.", "cn": "市议会；地方议会"}
+    ],
+    "glossEn": "an organised group of people who manage or make decisions for an organisation",
+    "examples": [
+      {"en": "The city council approved funding for the new library last Thursday.", "cn": "市议会上周四批准了新图书馆的经费。"},
+      {"en": "Our department's teaching council meets once a month to review the syllabus.", "cn": "我们系的教学委员会每月开一次会审查教学大纲。"}
+    ],
+    "collocations": [
+      {"en": "city council", "cn": "市议会"},
+      {"en": "the Security Council", "cn": "（联合国）安全理事会"},
+      {"en": "council member", "cn": "委员会成员"}
+    ],
+    "note": "与 counsel（建议、法律顾问）、consul（领事）分清：council 是「会议／机构」，另外两个是「建议」和「领事」。",
+    "confusables": [
+      {"word": "counsel", "cn": "忠告；法律顾问", "note": "拼写相近但意思无关"}
+    ]
+  },
+  {
+    "word": "turbulent",
+    "senses": [
+      {"pos": "adj.", "cn": "动荡的；动乱的；变化剧烈的"},
+      {"pos": "adj.", "cn": "汹涌的；颠簸的"}
+    ],
+    "glossEn": "involving disorder and sudden change, or rough and unstable movement",
+    "examples": [
+      {"en": "The economy has passed through a turbulent decade marked by sharp swings.", "cn": "经济经历了一个大起大落的动荡十年。"},
+      {"en": "The ferry company suspended crossings because of the turbulent weather.", "cn": "由于天气颠簸，渡轮公司暂停了航线。"}
+    ],
+    "collocations": [
+      {"en": "a turbulent period", "cn": "一段动荡时期"},
+      {"en": "turbulent waters", "cn": "波涛汹涌的水域"},
+      {"en": "turbulent relationship", "cn": "动荡不宁的关系"}
+    ],
+    "note": "与名词 turmoil 同根；形容市场、经济时表示「大起大落」，形容水路时表示「颠簸汹涌」。",
+    "confusables": [
+      {"word": "troubled", "cn": "有麻烦的；不安的", "note": "程度较轻，不一定有剧烈变化"}
+    ]
+  },
+  {
+    "word": "converge",
+    "senses": [
+      {"pos": "vi.", "cn": "会合；聚集；汇合"},
+      {"pos": "vi.", "cn": "趋近；取得一致"}
+    ],
+    "glossEn": "to come together and meet at the same point, or to approach the same idea",
+    "examples": [
+      {"en": "The two research teams converged on the same conclusion after a year of work.", "cn": "两个研究团队经过一年工作，就同一结论达成了一致。"},
+      {"en": "As the paths narrow, they converge at the foot of the mountain.", "cn": "随着小路变窄，两条路在山脚下汇合。"}
+    ],
+    "collocations": [
+      {"en": "converge on sth.", "cn": "就……达成一致；聚集于"},
+      {"en": "converge towards sth.", "cn": "向……趋近"},
+      {"en": "converge with sth.", "cn": "与……汇合"}
+    ],
+    "note": "常说 converge on / upon；反义词是 diverge（分开、产生分歧），名词为 convergence。",
+    "confusables": [
+      {"word": "diverge", "cn": "分开；分歧", "note": "构成反义对，注意别写反"}
+    ]
+  },
+  {
+    "word": "provision",
+    "senses": [
+      {"pos": "n.", "cn": "供应；供给（量）"},
+      {"pos": "n.", "cn": "条款；规定"},
+      {"pos": "n.", "cn": "准备；预备"}
+    ],
+    "glossEn": "an arrangement or supply prepared for a future need, or a clause in a contract",
+    "examples": [
+      {"en": "The organisers made elaborate provisions for families with young children.", "cn": "组织者为带小孩的家庭做了周密的安排。"},
+      {"en": "Clause seven of the contract makes provision for early termination without penalty.", "cn": "合同第七条对无罚金提前终止作出了规定。"}
+    ],
+    "collocations": [
+      {"en": "make provision for sth.", "cn": "为……作准备／提供安排"},
+      {"en": "special provisions for sth.", "cn": "对……的特别规定"},
+      {"en": "under the provision of the contract", "cn": "根据合同的规定"}
+    ],
+    "note": "最常见的搭配是 make provision for sth.（为……作准备）；法律语境中指合同的条款。",
+    "confusables": [
+      {"word": "provide", "cn": "提供", "note": "动词；名词 provision 不可数"}
+    ]
+  },
+  {
+    "word": "disclose",
+    "senses": [
+      {"pos": "vt.", "cn": "揭露；泄露"},
+      {"pos": "vt.", "cn": "透露；公开"}
+    ],
+    "glossEn": "to reveal information that was previously hidden or kept secret",
+    "examples": [
+      {"en": "The report disclosed that the company had ignored safety warnings for years.", "cn": "报告披露该公司多年来无视安全警告。"},
+      {"en": "She refused to disclose the source of the anonymous donation.", "cn": "她拒绝透露这笔匿名捐款的来源。"}
+    ],
+    "collocations": [
+      {"en": "disclose sth. to sb.", "cn": "向某人披露某事"},
+      {"en": "disclose the truth", "cn": "披露真相"},
+      {"en": "disclose information about sth.", "cn": "披露关于某事的信息"}
+    ],
+    "note": "比 reveal 更正式，多用于报告、调查和官方声明；名词为 disclosure。",
+    "confusables": [
+      {"word": "reveal", "cn": "揭示；透露", "note": "更通用，语气略轻"}
+    ]
+  },
+  {
+    "word": "devastate",
+    "senses": [
+      {"pos": "vt.", "cn": "摧毁；使遭受严重破坏"},
+      {"pos": "vt.", "cn": "使极为震惊；使心碎"}
+    ],
+    "glossEn": "to destroy completely, or to leave someone deeply shocked",
+    "examples": [
+      {"en": "The earthquake devastated large parts of the coastal region.", "cn": "地震严重摧毁了沿海地区的大部分。"},
+      {"en": "Her absence from the final devastated the team's morale.", "cn": "她缺席决赛使全队士气遭受重创。"}
+    ],
+    "collocations": [
+      {"en": "be devastated by sth.", "cn": "被……摧毁／深受……打击"},
+      {"en": "devastating consequences", "cn": "灾难性的后果"},
+      {"en": "a devastating blow", "cn": "毁灭性的一击"}
+    ],
+    "note": "名词 devastation，形容词 devastating；注意过去式是 devastated（-ed），不要写成 devastateed。",
+    "confusables": [
+      {"word": "destroy", "cn": "破坏", "note": "泛指毁坏，devastate 强调彻底摧毁"}
+    ]
+  },
+  {
+    "word": "primitive",
+    "senses": [
+      {"pos": "adj.", "cn": "原始的；早期的；未开化的"},
+      {"pos": "adj.", "cn": "简陋的；粗糙的"},
+      {"pos": "n.", "cn": "原始人"}
+    ],
+    "glossEn": "belonging to an early stage of development, or simple and basic in quality",
+    "examples": [
+      {"en": "The museum displays tools made by primitive hunter-gatherer communities.", "cn": "博物馆展出了原始狩猎采集群体制造的工具。"},
+      {"en": "The laboratory was equipped with very primitive equipment by modern standards.", "cn": "以现代标准看，那间实验室的设备相当简陋。"}
+    ],
+    "collocations": [
+      {"en": "primitive society", "cn": "原始社会"},
+      {"en": "primitive tools", "cn": "原始工具"},
+      {"en": "primitive man", "cn": "原始人"}
+    ],
+    "note": "形容人和社会时略带「原始」色彩，形容器物时指「简陋」；名词 primitive 指原始人。",
+    "confusables": [
+      {"word": "rudimentary", "cn": "基本的；初步的", "note": "偏中性，指「尚未完善」"}
+    ]
+  },
+  {
+    "word": "refund",
+    "senses": [
+      {"pos": "n.", "cn": "退款；退还的款项"},
+      {"pos": "vt.", "cn": "退还（款项）"}
+    ],
+    "glossEn": "money returned to a buyer, or the act of giving that money back",
+    "examples": [
+      {"en": "Customers who returned the item within a week received a full refund.", "cn": "一周内退货的顾客拿到了全额退款。"},
+      {"en": "The airline refunded passengers who were stranded overnight.", "cn": "航空公司为滞留在外的旅客退了款。"}
+    ],
+    "collocations": [
+      {"en": "a full refund", "cn": "全额退款"},
+      {"en": "refund a deposit", "cn": "退还押金"},
+      {"en": "issue a refund", "cn": "办理退款"}
+    ],
+    "note": "名词重音在前 /ˈriːfʌnd/，动词重音在后 /rɪˈfʌnd/；常与 fully / partially 连用。",
+    "confusables": [
+      {"word": "reimburse", "cn": "偿还；报销", "note": "更正式，保险公司常用"}
+    ]
+  },
+  {
+    "word": "bust",
+    "senses": [
+      {"pos": "vi.", "cn": "爆裂；胀破；破掉"},
+      {"pos": "vt.", "cn": "打破；砸破；破开"},
+      {"pos": "n.", "cn": "半身像；胸部像"}
+    ],
+    "glossEn": "to break apart suddenly, or a sculpted model of a person's head and shoulders",
+    "examples": [
+      {"en": "The old rubber pipe busted the moment the water was turned on.", "cn": "一打开水龙头，那根旧橡胶管就爆了。"},
+      {"en": "A marble bust of the philosopher stands on a pedestal in the corridor.", "cn": "走廊的基座上立着一尊哲学家的石雕半身像。"}
+    ],
+    "collocations": [
+      {"en": "go bust", "cn": "破产；倒闭"},
+      {"en": "bust open sth.", "cn": "强行打开某物"},
+      {"en": "a bronze bust of sb.", "cn": "某人的青铜半身像"}
+    ],
+    "note": "俚语 bust up / bust open 指「弄坏、强行打开」；go bust 表示破产。名词义「半身像」多用于雕像描述。",
+    "confusables": [
+      {"word": "burst", "cn": "爆裂；使胀破", "note": "强调「因内部压力而爆开」"}
+    ]
+  },
+  {
+    "word": "pledge",
+    "senses": [
+      {"pos": "n.", "cn": "誓言；保证；承诺"},
+      {"pos": "vt.", "cn": "保证；承诺；使发誓"},
+      {"pos": "n.", "cn": "抵押；质押（物）"}
+    ],
+    "glossEn": "a formal promise to do something, or the giving of such a promise",
+    "examples": [
+      {"en": "The company pledged to cut emissions by a third within five years.", "cn": "公司承诺在五年内把排放量削减三分之一。"},
+      {"en": "He pledged his support to the campaign before a crowd of supporters.", "cn": "他在支持者的人群面前承诺支持这项运动。"}
+    ],
+    "collocations": [
+      {"en": "pledge support", "cn": "承诺支持"},
+      {"en": "make a pledge", "cn": "作出承诺"},
+      {"en": "fulfil a pledge", "cn": "履行承诺"},
+      {"en": "pledge oneself to sth.", "cn": "把自己献身于某事"}
+    ],
+    "note": "名词 pledge of support 是六级作文高频搭配；动词既可接 pledge to do sth. 也可接 pledge sth.。另有「抵押、质押」义。",
+    "confusables": [
+      {"word": "promise", "cn": "承诺", "note": "更口语，pledge 更正式且带庄重感"}
+    ]
+  },
+  {
+    "word": "redundant",
+    "senses": [
+      {"pos": "adj.", "cn": "多余的；冗余的"},
+      {"pos": "adj.", "cn": "被裁员的；失业的"}
+    ],
+    "glossEn": "no longer needed or useful, or describing a worker whose job has ended",
+    "examples": [
+      {"en": "The final section repeats arguments made earlier, so it is largely redundant.", "cn": "最后一部分重复了前面已提出的论点，因此基本是多余的。"},
+      {"en": "Hundreds of textile workers were made redundant when the factory moved abroad.", "cn": "工厂迁往海外后，数百名纺织工人被裁汰。"}
+    ],
+    "collocations": [
+      {"en": "be redundant", "cn": "是多余的；冗余的"},
+      {"en": "make sb. redundant", "cn": "裁汰某人"},
+      {"en": "redundant information", "cn": "冗余信息"}
+    ],
+    "note": "英式用法中 redundant 形容被裁员的员工；比 unnecessary 更强调「重复、冗余」。",
+    "confusables": [
+      {"word": "superfluous", "cn": "多余的", "note": "更正式，冗余程度更高"}
+    ]
+  },
+  {
+    "word": "refuge",
+    "senses": [
+      {"pos": "n.", "cn": "避难所；庇护所"},
+      {"pos": "n.", "cn": "庇护；安宁"}
+    ],
+    "glossEn": "a place or person that provides safety from danger or trouble",
+    "examples": [
+      {"en": "Hundreds of families sought refuge in the school gymnasium during the flood.", "cn": "洪灾期间，数百个家庭到学校体育馆避难。"},
+      {"en": "The small bookshop became a refuge for writers in the neighbourhood.", "cn": "那家小书店成了这一带写作者的一方安宁之地。"}
+    ],
+    "collocations": [
+      {"en": "seek refuge in/inside sth.", "cn": "在……中避难"},
+      {"en": "take refuge in sth.", "cn": "躲入……避难"},
+      {"en": "a place of refuge", "cn": "避难之地"}
+    ],
+    "note": "常说 seek / take refuge in 或 inside，不说 refuge to；与 resort 搭配不同，resort to sth. 指「求助于」。",
+    "confusables": [
+      {"word": "asylum", "cn": "庇护；避难", "note": "更正式，指政治庇护"}
+    ]
+  },
+  {
+    "word": "testimony",
+    "senses": [
+      {"pos": "n.", "cn": "证词；证言"},
+      {"pos": "n.", "cn": "证明；表明"}
+    ],
+    "glossEn": "a statement given as evidence, or something that clearly proves a fact",
+    "examples": [
+      {"en": "Her testimony convinced the court that the witness had been telling the truth.", "cn": "她的证词使法庭相信那位证人一直在说实话。"},
+      {"en": "The festival's popularity is clear testimony to the town's cultural revival.", "cn": "这个节庆的火爆 popularity 是该镇文化复兴的明证。"}
+    ],
+    "collocations": [
+      {"en": "give testimony", "cn": "作证；提供证词"},
+      {"en": "testimony to the fact that", "cn": "……的事实的证明"},
+      {"en": "bear witness", "cn": "作证；证明"}
+    ],
+    "note": "表示「证明」时固定用 testimony to sth.（不加 of）；名词不可数，动词是 testify。",
+    "confusables": [
+      {"word": "testify", "cn": "作证；证明", "note": "动词，testimony 是其名词"}
+    ]
+  },
+  {
+    "word": "discard",
+    "senses": [
+      {"pos": "vt.", "cn": "丢弃；抛弃"},
+      {"pos": "vt.", "cn": "摒弃；否决（想法、计划）"}
+    ],
+    "glossEn": "to throw away or get rid of something that is no longer wanted",
+    "examples": [
+      {"en": "Please discard the packaging in the bin provided rather than recycling it.", "cn": "请把包装纸放入提供的垃圾桶，不要回收。"},
+      {"en": "The committee discarded several proposals before reaching a final decision.", "cn": "委员会在作出最终决定前否决了好几个提案。"}
+    ],
+    "collocations": [
+      {"en": "discard sth. as unnecessary", "cn": "认为某物不必要而丢弃"},
+      {"en": "discard a plan", "cn": "放弃一项计划"},
+      {"en": "discard waste", "cn": "丢弃废弃物"}
+    ],
+    "note": "比 throw away 正式，宾语常是具体物品或想法；试卷里常考 discard / dispose of / abandon 的语气差别。",
+    "confusables": [
+      {"word": "dispose of", "cn": "处理掉；解决", "note": "强调「处理掉」，也用于抽象事务"}
+    ]
+  },
+  {
+    "word": "verge",
+    "senses": [
+      {"pos": "n.", "cn": "边缘；边界"},
+      {"pos": "vi.", "cn": "接近；濒临"}
+    ],
+    "glossEn": "the edge of something, or to be very close to a state or limit",
+    "examples": [
+      {"en": "The child was standing on the verge of the diving pool, hesitating.", "cn": "那个孩子站在跳水池边缘，迟迟不敢跳。"},
+      {"en": "Several species are now on the verge of extinction.", "cn": "有几个物种目前已濒临灭绝。"}
+    ],
+    "collocations": [
+      {"en": "on the verge of sth.", "cn": "濒临；接近"},
+      {"en": "on the verge of doing sth.", "cn": "正要……；濒于……"},
+      {"en": "the verge of the road", "cn": "路边"}
+    ],
+    "note": "「濒临」只用 on the verge of，后接名词或动名词；不能说 verge to do sth.。名词义「地理边缘」也很常用。",
+    "confusables": [
+      {"word": "brink", "cn": "边缘；濒临", "note": "on the brink of 语气更强烈"}
+    ]
+  },
+  {
+    "word": "discern",
+    "senses": [
+      {"pos": "vt.", "cn": "识别；看出；察觉"},
+      {"pos": "vt.", "cn": "辨别；分辨"}
+    ],
+    "glossEn": "to notice or understand something that is not obvious",
+    "examples": [
+      {"en": "It is hard to discern any pattern in the data from only ten samples.", "cn": "仅凭十个样本很难看出数据中的任何规律。"},
+      {"en": "From the tone of his voice she discerned that he was annoyed.", "cn": "从他的语气里她察觉到他生气了。"}
+    ],
+    "collocations": [
+      {"en": "discern a difference between A and B", "cn": "辨别 A 与 B 的差别"},
+      {"en": "discern the truth", "cn": "辨明真相"},
+      {"en": "discernible difference", "cn": "可辨别的差异"}
+    ],
+    "note": "比 recognize 更强调「看出细微差别」，后面可接 that 从句；形容词 discernible 表示「可辨别的」。",
+    "confusables": [
+      {"word": "distinguish", "cn": "区分；辨别", "note": "强调「把两者区分开」"}
+    ]
+  },
+  {
+    "word": "slum",
+    "senses": [
+      {"pos": "n.", "cn": "贫民窟；棚户区"}
+    ],
+    "glossEn": "a poor, overcrowded area where housing is in bad condition",
+    "examples": [
+      {"en": "Volunteers brought books to children in the slums on the edge of the city.", "cn": "志愿者把书送到城市边缘贫民窟的孩子们手里。"},
+      {"en": "The charity helps families move out of the slums into subsidised housing.", "cn": "这家慈善机构帮助家庭搬出贫民窟，住进补贴住房。"}
+    ],
+    "collocations": [
+      {"en": "in the slums", "cn": "在贫民窟里"},
+      {"en": "slum housing", "cn": "贫民窟住房"},
+      {"en": "slum clearance", "cn": "贫民窟清理"}
+    ],
+    "note": "可数名词，单数 slum，复数 slums；作定语用 slum（slum housing）。注意与 slump（经济衰退）拼写读音都相近。",
+    "confusables": [
+      {"word": "slump", "cn": "暴跌；萧条", "note": "经济下滑，词尾是 p 不发音"}
+    ]
+  },
+  {
+    "word": "collide",
+    "senses": [
+      {"pos": "vi.", "cn": "相撞；碰撞"},
+      {"pos": "vi.", "cn": "冲突；抵触"}
+    ],
+    "glossEn": "to hit each other, or to have sharply opposing views",
+    "examples": [
+      {"en": "The two buses collided at the junction, blocking traffic for an hour.", "cn": "两辆公交车在路口相撞，堵住交通达一小时。"},
+      {"en": "Their views on the reform collided sharply during the debate.", "cn": "辩论中他们对改革的对立观点正面碰撞。"}
+    ],
+    "collocations": [
+      {"en": "collide with sth.", "cn": "与……相撞／与……冲突"},
+      {"en": "collide head-on", "cn": "正面相撞"},
+      {"en": "a collision of interests", "cn": "利益的冲突"}
+    ],
+    "note": "搭配固定用 collide with，不用 collide to；名词 collision 指碰撞或冲突。物理事故也可用 crash。",
+    "confusables": [
+      {"word": "clash", "cn": "冲突；撞击", "note": "更泛化；collision 是名词"}
+    ]
+  },
+  {
+    "word": "spite",
+    "senses": [
+      {"pos": "n.", "cn": "恶意；怨恨"},
+      {"pos": "vt.", "cn": "刁难；故意使难堪"}
+    ],
+    "glossEn": "a wish to hurt or annoy someone, or the attempt to do so",
+    "examples": [
+      {"en": "The insulting remark was written purely out of spite.", "cn": "那句侮辱人的话纯粹是出于恶意写的。"},
+      {"en": "She was driven by spite to withdraw her offer at the last minute.", "cn": "她出于泄愤在最后一刻撤回了提议。"}
+    ],
+    "collocations": [
+      {"en": "out of spite", "cn": "出于恶意；泄愤"},
+      {"en": "in spite of sth.", "cn": "尽管；不管"},
+      {"en": "do sth. from spite", "cn": "出于恶意做某事"}
+    ],
+    "note": "两个固定搭配要分清：out of spite（出于恶意）和 in spite of（尽管）。动词 spite 表示「故意刁难」，宾语是人。",
+    "confusables": [
+      {"word": "malice", "cn": "恶意；坏心眼", "note": "更强调内在的恶念"}
+    ]
+  },
+  {
+    "word": "settlement",
+    "senses": [
+      {"pos": "n.", "cn": "解决；和解"},
+      {"pos": "n.", "cn": "协议；达成协议"},
+      {"pos": "n.", "cn": "定居点；聚居地"}
+    ],
+    "glossEn": "an agreement that ends a dispute, or the process of reaching such an agreement",
+    "examples": [
+      {"en": "The two sides reached a settlement after months of negotiation.", "cn": "经过数月谈判，双方达成了协议。"},
+      {"en": "The company agreed to a settlement that compensated the injured workers.", "cn": "公司同意达成一项向受伤工人赔偿的和解协议。"}
+    ],
+    "collocations": [
+      {"en": "reach a settlement", "cn": "达成协议"},
+      {"en": "a settlement agreement", "cn": "和解协议"},
+      {"en": "a peace settlement", "cn": "和平协议"}
+    ],
+    "note": "名词来自 settle；「达成协议」是六级作文常用搭配 reach a settlement。另有一义为「定居点」，读音相同。",
+    "confusables": [
+      {"word": "resolution", "cn": "解决；决议", "note": "更正式，可指争端化解这一过程"}
+    ]
+  },
+  {
+    "word": "toxic",
+    "senses": [
+      {"pos": "adj.", "cn": "有毒的；含毒的"},
+      {"pos": "adj.", "cn": "（比喻）有害的；充满敌意的"}
+    ],
+    "glossEn": "containing poison, or extremely harmful to people or the environment",
+    "examples": [
+      {"en": "The factory was fined for dumping toxic waste into the river.", "cn": "那家工厂因向河里倾倒有毒废料而被罚款。"},
+      {"en": "Social media can be toxic for young people who spend hours on it every day.", "cn": "对每天泡在社交媒体上数小时的年轻人来说，它可能是有害的。"}
+    ],
+    "collocations": [
+      {"en": "toxic waste", "cn": "有毒废料"},
+      {"en": "toxic substances", "cn": "有毒物质"},
+      {"en": "a toxic environment", "cn": "充满敌意／有害的环境"}
+    ],
+    "note": "比 poisonous 更偏工业、化学和比喻语境；名词 toxicity 指「毒性」。六级环保话题的常用词。",
+    "confusables": [
+      {"word": "poisonous", "cn": "有毒的", "note": "多形容食物、动物"}
+    ]
+  },
+  {
+    "word": "subsidy",
+    "senses": [
+      {"pos": "n.", "cn": "补助金；补贴"},
+      {"pos": "n.", "cn": "津贴"}
+    ],
+    "glossEn": "money paid by a government to support an industry or to keep prices low",
+    "examples": [
+      {"en": "The government increased farm subsidies to help rural incomes recover.", "cn": "政府增加了农业补贴，以帮助农村收入恢复。"},
+      {"en": "Without the subsidy for public transport, fares would rise sharply.", "cn": "如果没有公共交通补贴，票价就会大幅上涨。"}
+    ],
+    "collocations": [
+      {"en": "a government subsidy", "cn": "政府补贴"},
+      {"en": "a subsidy on sth.", "cn": "对……的补贴"},
+      {"en": "receive a subsidy", "cn": "领取补贴"}
+    ],
+    "note": "搭配是 subsidy on sth.（对……的补贴），英式也见 subsidy for sth.；复数为 subsidies，动词 subsidise / subsidize。",
+    "confusables": [
+      {"word": "allowance", "cn": "津贴；补助", "note": "多指发给个人的定额津贴"}
+    ]
+  },
+  {
+    "word": "segment",
+    "senses": [
+      {"pos": "n.", "cn": "部分；片段；段"},
+      {"pos": "n.", "cn": "（市场的）细分；细分市场"},
+      {"pos": "vt.", "cn": "把……分段；划分"}
+    ],
+    "glossEn": "a separate part of a whole, such as a portion of a market or a line",
+    "examples": [
+      {"en": "Each segment of the market responds differently to price changes.", "cn": "市场的每个细分部分对价格变化的反应各不相同。"},
+      {"en": "The survey divides young adults into three segments according to how they use the internet.", "cn": "这项调查按使用互联网的方式把年轻人分成三个群体。"}
+    ],
+    "collocations": [
+      {"en": "a market segment", "cn": "细分市场"},
+      {"en": "a segment of the population", "cn": "人口的一个群体"},
+      {"en": "break sth. into segments", "cn": "把某物分成若干段"}
+    ],
+    "note": "市场语境常用 market segment；作动词时指把整体分段，是名词义的延伸。",
+    "confusables": [
+      {"word": "section", "cn": "部分；区域", "note": "更泛化，不特指市场细分"}
+    ]
+  },
+  {
+    "word": "rein",
+    "senses": [
+      {"pos": "n.", "cn": "缰绳"},
+      {"pos": "n.", "cn": "控制；约束（缰绳的引申义）"},
+      {"pos": "vt.", "cn": "控制；抑制"}
+    ],
+    "glossEn": "a strap used to control a horse, or the action of holding something back",
+    "examples": [
+      {"en": "She tightened the rein and the horse slowed to a walk.", "cn": "她拉紧缰绳，马放慢脚步，改成缓步。"},
+      {"en": "The central bank reined in lending to cool the housing market.", "cn": "央行收紧了信贷，以给房地产市场降温。"}
+    ],
+    "collocations": [
+      {"en": "rein in sth.", "cn": "控制；抑制"},
+      {"en": "give free rein to sb.", "cn": "让某人自由发挥"},
+      {"en": "hold the reins", "cn": "掌舵；掌握控制权"}
+    ],
+    "note": "rein in 表示「控制、限制」，语气比 restrain 温和；give free rein to sb. 意为「任由某人施展」。注意与 reign（统治）分清。",
+    "confusables": [
+      {"word": "reign", "cn": "统治；支配", "note": "拼写相近，意为「当政」"}
+    ]
+  },
+  {
+    "word": "prominent",
+    "senses": [
+      {"pos": "adj.", "cn": "突出的；显著的；引人注目的"},
+      {"pos": "adj.", "cn": "著名的；杰出的"}
+    ],
+    "glossEn": "easy to notice or important, especially in a position or role",
+    "examples": [
+      {"en": "Social media plays a prominent role in shaping public opinion.", "cn": "社交媒体在塑造公众舆论方面起着突出的作用。"},
+      {"en": "The report gives prominent attention to housing costs in big cities.", "cn": "这份报告突出关注了大城市的住房成本。"}
+    ],
+    "collocations": [
+      {"en": "play a prominent role in sth.", "cn": "在……中起突出作用"},
+      {"en": "a prominent position", "cn": "显赫的地位"},
+      {"en": "a prominent figure in sth.", "cn": "……中的杰出人物"}
+    ],
+    "note": "修饰人时指「有名望的」，修饰事物时指「显著的、引人注目的」。固定搭配 play a prominent role in sth.",
+    "confusables": [
+      {"word": "promising", "cn": "有希望的；前途光明的", "note": "指「有潜力」，不是「出名」"}
+    ]
+  },
+  {
+    "word": "virtue",
+    "senses": [
+      {"pos": "n.", "cn": "美德；德行"},
+      {"pos": "n.", "cn": "优点；长处"}
+    ],
+    "glossEn": "behaviour that is morally good, or a quality that makes something valuable",
+    "examples": [
+      {"en": "Patience is a virtue that pays off in advanced research.", "cn": "耐心是一种在高级研究中会得到回报的美德。"},
+      {"en": "One virtue of the method is that it requires no special equipment.", "cn": "这种方法的优点之一是不需要任何专门设备。"}
+    ],
+    "collocations": [
+      {"en": "a virtue of sth.", "cn": "……的优点"},
+      {"en": "the virtue of simplicity", "cn": "简单的好处"},
+      {"en": "cultivate virtues", "cn": "培养美德"}
+    ],
+    "note": "现代用法更常指「优点」，与 merit 近义；形容词为 virtuous（品德高尚的）。写作中 the virtue of sth. 表示「……的长处」。",
+    "confusables": [
+      {"word": "merit", "cn": "优点；价值", "note": "更强调可衡量的长处"}
+    ]
+  },
+  {
+    "word": "signify",
+    "senses": [
+      {"pos": "vt.", "cn": "表示；象征；意味着"},
+      {"pos": "vi.", "cn": "有重要意义；要紧"}
+    ],
+    "glossEn": "to mean or represent something, or to be a sign of something important",
+    "examples": [
+      {"en": "The green light signifies that the road ahead is clear.", "cn": "绿灯表示前方道路畅通。"},
+      {"en": "In her writing, silence signifies disagreement.", "cn": "在她的写作中，沉默象征着不同意。"}
+    ],
+    "collocations": [
+      {"en": "signify sth.", "cn": "表示某物"},
+      {"en": "signify that...", "cn": "表明……"},
+      {"en": "signify the end of an era", "cn": "标志着一个时代的结束"}
+    ],
+    "note": "比 mean 正式，多用于书面语和标志、信号类语境；后接从句用 signify that。名词 significance 指「重要性、意义」，注意区分。",
+    "confusables": [
+      {"word": "insignify", "cn": "（无）", "note": "不存在，不要误拼；易与 signify 混淆"}
+    ]
+  },
+  {
+    "word": "ingenious",
+    "senses": [
+      {"pos": "adj.", "cn": "巧妙的；有独创性的"},
+      {"pos": "adj.", "cn": "灵巧的；足智多谋的"}
+    ],
+    "glossEn": "showing clever and original thinking in the making or doing of something",
+    "examples": [
+      {"en": "The engineers devised an ingenious way of storing heat without costly equipment.", "cn": "工程师们设计出无需昂贵设备就能储存热量的巧妙办法。"},
+      {"en": "Her solution to the scheduling problem was simple and ingenious.", "cn": "她解决排课问题的办法既简单又巧妙。"}
+    ],
+    "collocations": [
+      {"en": "an ingenious idea", "cn": "巧妙的想法"},
+      {"en": "an ingenious device", "cn": "精巧的装置"},
+      {"en": "ingenious solution", "cn": "巧妙的解决办法"}
+    ],
+    "note": "与 ingenuous（天真的、不做作的）只差一个字母，六级辨析常考。指「聪明巧妙的」，不含贬义。",
+    "confusables": [
+      {"word": "ingenuous", "cn": "天真的；坦率的", "note": "只差一个字母，意思相反"}
+    ]
+  },
+  {
+    "word": "pasture",
+    "senses": [
+      {"pos": "n.", "cn": "牧场；牧草地"},
+      {"pos": "vt.", "cn": "放牧（牛羊）"}
+    ],
+    "glossEn": "land covered with grass where cattle or sheep are fed, or the act of grazing there",
+    "examples": [
+      {"en": "The farmer rotated the herd between pastures to keep the grass healthy.", "cn": "农民让牛群在牧场之间轮牧，以保持草场健康。"},
+      {"en": "In the summer they pasture the sheep on the upper slopes.", "cn": "夏天他们在较高的山坡上放羊。"}
+    ],
+    "collocations": [
+      {"en": "grazing pasture", "cn": "放牧的草场"},
+      {"en": "put sth. out to pasture", "cn": "让……退役；让……退居二线"},
+      {"en": "pasture land", "cn": "牧草地"}
+    ],
+    "note": "短语 put a horse out to pasture 意为「让马退役」，引申为「让人退居二线」。注意与 pastry（糕点）区分。",
+    "confusables": [
+      {"word": "pastry", "cn": "糕点；面团", "note": "词尾是 -ry 不发音"}
+    ]
+  },
+  {
+    "word": "formulate",
+    "senses": [
+      {"pos": "vt.", "cn": "制定；构想（计划、政策）"},
+      {"pos": "vt.", "cn": "系统地阐述；确切表达"}
+    ],
+    "glossEn": "to devise or state clearly and in an organised way a plan or idea",
+    "examples": [
+      {"en": "The committee formulated a detailed plan to reduce air pollution.", "cn": "委员会制定了一份减少空气污染的详细计划。"},
+      {"en": "Scientists are formulating new theories about how memory works.", "cn": "科学家们正在就记忆如何运作提出新的理论。"}
+    ],
+    "collocations": [
+      {"en": "formulate a policy", "cn": "制定政策"},
+      {"en": "formulate a plan", "cn": "制订计划"},
+      {"en": "formulate a strategy", "cn": "制定策略"}
+    ],
+    "note": "六级写作高频动词，常与 policy / plan / strategy / theory 搭配；名词为 formula（公式）和 formulation（表述、配方）。",
+    "confusables": [
+      {"word": "formal", "cn": "正式的", "note": "只差 -ulate，意思完全不同"}
+    ]
+  },
+  {
+    "word": "annoy",
+    "senses": [
+      {"pos": "vt.", "cn": "使恼怒；使生气"},
+      {"pos": "vt.", "cn": "打扰；使厌烦"}
+    ],
+    "glossEn": "to make someone slightly angry or irritated",
+    "examples": [
+      {"en": "His constant tapping on the table annoyed everyone in the library.", "cn": "他不停敲桌子，把图书馆里所有人都惹恼了。"},
+      {"en": "She was annoyed to find that her booking had been cancelled.", "cn": "发现自己的预订被取消了，她很恼火。"}
+    ],
+    "collocations": [
+      {"en": "annoy sb.", "cn": "使某人生气"},
+      {"en": "be annoyed with sb.", "cn": "生某人的气"},
+      {"en": "be annoyed at/about sth.", "cn": "因某事而恼火"},
+      {"en": "mildly annoying", "cn": "有点烦人的"}
+    ],
+    "note": "搭配分两种：be annoyed with sb.（生某人的气）与 be annoyed at / about sth.（因某事生气），介词别混。名词 annoyance。",
+    "confusables": [
+      {"word": "irritate", "cn": "使恼怒；刺激", "note": "语气更冲，常指反复打扰"}
+    ]
+  },
+  {
+    "word": "aspiration",
+    "senses": [
+      {"pos": "n.", "cn": "志向；抱负"},
+      {"pos": "n.", "cn": "强烈的愿望；渴望的目标"}
+    ],
+    "glossEn": "a strong hope or ambition to achieve something in the future",
+    "examples": [
+      {"en": "Her aspiration to become a surgeon shaped the choice of her university.", "cn": "她想成为外科医生的抱负决定了大学的选择。"},
+      {"en": "The programme supports students with high aspirations but limited resources.", "cn": "该项目支持那些志向高远却资源有限的学生。"}
+    ],
+    "collocations": [
+      {"en": "aspiration to do sth.", "cn": "想要做某事的抱负"},
+      {"en": "political aspirations", "cn": "政治抱负"},
+      {"en": "fulfil an aspiration", "cn": "实现抱负"}
+    ],
+    "note": "固定搭配是 aspiration to do sth. 或 aspiration for sth.；与 ambition 近义但更温和，指向理想化的愿望。",
+    "confusables": [
+      {"word": "inspiration", "cn": "灵感；激励", "note": "不要与 aspiration 拼混"}
+    ]
+  },
+  {
+    "word": "conspicuous",
+    "senses": [
+      {"pos": "adj.", "cn": "显眼的；引人注目的"},
+      {"pos": "adj.", "cn": "明显的（尤指缺席或缺乏）"}
+    ],
+    "glossEn": "so noticeable that people are likely to see and comment on it",
+    "examples": [
+      {"en": "The gap between the two lines is conspicuous in the chart.", "cn": "两条线之间的差距在图表中十分显眼。"},
+      {"en": "Her absence from the panel was conspicuous and raised questions about selection.", "cn": "她缺席评审小组十分引人注目，也引发了关于选拔的质疑。"}
+    ],
+    "collocations": [
+      {"en": "conspicuous absence", "cn": "明显的缺席"},
+      {"en": "conspicuous consumption", "cn": "炫耀性消费"},
+      {"en": "in a conspicuous place", "cn": "在显眼的位置"}
+    ],
+    "note": "比 obvious 更有「格外引人注目」的意味；固定搭配 the conspicuous absence of sth.（明显的缺席）。反义词 inconspicuous。",
+    "confusables": [
+      {"word": "obvious", "cn": "明显的", "note": "更中性，不带「引人注目」的画面感"}
+    ]
+  },
+  {
+    "word": "extraordinary",
+    "senses": [
+      {"pos": "adj.", "cn": "非同寻常的；异常的"},
+      {"pos": "adj.", "cn": "非凡的；极好的"},
+      {"pos": "adj.", "cn": "超出常规的；特别的"}
+    ],
+    "glossEn": "unusual or remarkable in a way that goes far beyond what is normal",
+    "examples": [
+      {"en": "The country has seen extraordinary growth in renewable energy over the past decade.", "cn": "过去十年这个国家的可再生能源增长非同寻常。"},
+      {"en": "Meeting the deadline under those conditions was an extraordinary achievement.", "cn": "在那种条件下按时完成任务是一项非凡的成就。"}
+    ],
+    "collocations": [
+      {"en": "extraordinary measures", "cn": "非常措施"},
+      {"en": "extraordinary powers", "cn": "特别权力"},
+      {"en": "extraordinary circumstances", "cn": "非常情况"}
+    ],
+    "note": "三个义项：异常的、非同寻常的、极好的；extra- 表示「超出常规」。常与 measures / powers / circumstances 搭配，表示「非常手段、非常时期」。",
+    "confusables": [
+      {"word": "ordinary", "cn": "普通的", "note": "加不加 extra- 意思相反"}
+    ]
+  }
+]

@@ -1,0 +1,242 @@
+[
+ {
+  "word": "hawk",
+  "band": "mid",
+  "pos": "n / vt",
+  "cn": "鹰，隼；“鹰派”人物；叫卖， 兜售",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "hazard",
+  "band": "mid",
+  "pos": "n / v / vt",
+  "cn": "危险；使遭危险；危险，公害；尝试着做， 冒…风险",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "heap",
+  "band": "mid",
+  "pos": "n",
+  "cn": "堆， 大量",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "heater",
+  "band": "mid",
+  "pos": "n",
+  "cn": "加热器",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "heave",
+  "band": "mid",
+  "pos": "v / n",
+  "cn": "（用力地）举起；抛；举起，提起；扔；发出；起伏，隆起；呕吐，恶心；举起， 升降",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "heel",
+  "band": "mid",
+  "pos": "n",
+  "cn": "脚后跟， 踵； 后跟",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "heir",
+  "band": "mid",
+  "pos": "n",
+  "cn": "继承人",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "herald",
+  "band": "mid",
+  "pos": "n",
+  "cn": "传令官；通报者",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "herb",
+  "band": "mid",
+  "pos": "n",
+  "cn": "草本植物；香草；药草， 香草； 草本植物",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "herd",
+  "band": "mid",
+  "pos": "v",
+  "cn": "成群；放牧",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "heritage",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 遗产；传统",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "hesitate",
+  "band": "mid",
+  "pos": "v / vi",
+  "cn": "犹豫；犹豫；迟疑不决；犹豫， 踌躇， 含糊； 不情愿",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "highlight",
+  "band": "mid",
+  "pos": "vt / n",
+  "cn": "强调，突出，使显著；最精彩的部分， 最重要的事件",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "hike",
+  "band": "mid",
+  "pos": "v / vi / n / vt",
+  "cn": "作长途徒步旅行；徒步旅行；徒步旅行；增加，上升；提高",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "historian",
+  "band": "mid",
+  "pos": "n",
+  "cn": "历史学家；编史家；历史学家， 史学工作者",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "historic",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "历史的；历史性的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "hollow",
+  "band": "mid",
+  "pos": "v",
+  "cn": "凿空，挖空",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "horizon",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 地平线；眼界",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "hose",
+  "band": "mid",
+  "pos": "n / vt",
+  "cn": "软管；袜类（包括连裤袜、长筒袜、短袜）；软管，水龙带；用软管淋浇",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "hospitality",
+  "band": "mid",
+  "pos": "n",
+  "cn": "友好；好客，殷勤；友好款待， 好客",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "hostess",
+  "band": "mid",
+  "pos": "n",
+  "cn": "女主人；旅馆女老板",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "hostile",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "有敌意的；敌对的；不友好的；敌方的， 不友善的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "hostility",
+  "band": "mid",
+  "pos": "n",
+  "cn": "敌意",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "hound",
+  "band": "mid",
+  "pos": "n / vt",
+  "cn": "猎犬；追逼， 烦恼， 纠缠",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "household",
+  "band": "mid",
+  "pos": "n / adj",
+  "cn": "n. 家庭；一户  adj. 家庭的",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "howl",
+  "band": "mid",
+  "pos": "n / n&vi",
+  "cn": "嚎叫；哀号；吠；嗥叫； 呼啸； 吼叫， 哀号",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "hull",
+  "band": "mid",
+  "pos": "n",
+  "cn": "外壳，豆荚；薄膜",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "hum",
+  "band": "mid",
+  "pos": "n / v / vi / vt",
+  "cn": "嗡嗡声；哼曲子；哼曲子；发嗡嗡声；哼；嗡嗡声， 营营声， 嘈杂声",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "humanitarian",
+  "band": "mid",
+  "pos": "adj / n",
+  "cn": "博爱的；慈善家",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "hurrah",
+  "band": "mid",
+  "pos": "int",
+  "cn": "好哇，万岁，乌拉",
+  "lvl": "c6",
+  "tier": ""
+ }
+]

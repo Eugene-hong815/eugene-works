@@ -1,0 +1,242 @@
+[
+ {
+  "word": "server",
+  "band": "mid",
+  "pos": "n",
+  "cn": "服务器",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "setback",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 挫折；倒退",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "settlement",
+  "band": "mid",
+  "pos": "n",
+  "cn": "调停；（尤指拓荒者居住的）定居点，村落；解决； 协议； 居留地， 小社区",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "sew",
+  "band": "mid",
+  "pos": "v",
+  "cn": "缝上，缝纫",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "shabby",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "破旧的；褴褛的；破旧的， 衣衫褴褛的； 卑鄙的； 不公正的",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "shade",
+  "band": "mid",
+  "pos": "v / n",
+  "cn": "掩盖；（色彩的）浓淡，深浅",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "shady",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "阴凉的；可疑的，靠不住的",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "shaft",
+  "band": "mid",
+  "pos": "n",
+  "cn": "（工具的）柄，杆状物；柄， 杆； 束， 光线； 轴； 竖井， 升降井",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "sham",
+  "band": "mid",
+  "pos": "n / v",
+  "cn": "假冒；膺品；假装",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "shameful",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "可耻的；不道德的",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "sharply",
+  "band": "mid",
+  "pos": "adv",
+  "cn": "严厉地，苛刻地",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "shatter",
+  "band": "mid",
+  "pos": "v / vi / vt",
+  "cn": "粉碎，破碎；毁坏；碎裂；使粉碎，砸碎；使破灭；使震惊",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "sheer",
+  "band": "mid",
+  "pos": "adj / adv / vi",
+  "cn": "纯粹的；纯粹的；全然的；垂直地，陡峭地；急转向， 偏离；完全的，十足的；陡峭的，垂直的；极薄的，透明的",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "shepherd",
+  "band": "mid",
+  "pos": "v / n / vt",
+  "cn": "引导，带领；牧羊人，羊倌；带领， 引导",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "shipment",
+  "band": "mid",
+  "pos": "n",
+  "cn": "装载的货物；装货；装运， 装船； 装载的货物",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "shortage",
+  "band": "mid",
+  "pos": "n",
+  "cn": "短缺，不足额",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "shortcut",
+  "band": "mid",
+  "pos": "n",
+  "cn": "近路；捷径",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "shovel",
+  "band": "mid",
+  "pos": "n / v",
+  "cn": "铲，铁铲；铲",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "shrimp",
+  "band": "mid",
+  "pos": "n",
+  "cn": "（小）虾，河虾，褐虾",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "shrine",
+  "band": "mid",
+  "pos": "n",
+  "cn": "神殿，神龛，圣祠",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "shrink",
+  "band": "mid",
+  "pos": "v / vi",
+  "cn": "缩减，缩小；起皱； 收缩； 退缩， 畏缩",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "shutter",
+  "band": "mid",
+  "pos": "n",
+  "cn": "百叶窗；（相机）快门；百叶窗； 快门",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "shuttle",
+  "band": "mid",
+  "pos": "n / vi / vt",
+  "cn": "航天飞机；（织机的）梭；穿梭般来回；短程穿梭运行的飞机；航天飞机；梭子；短程穿梭运送",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "sideways",
+  "band": "mid",
+  "pos": "adv",
+  "cn": "斜向一边地",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "siege",
+  "band": "mid",
+  "pos": "n",
+  "cn": "包围，围攻，围困；包围， 围困",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "simplicity",
+  "band": "mid",
+  "pos": "n",
+  "cn": "单纯，质朴",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "simultaneously",
+  "band": "mid",
+  "pos": "adv",
+  "cn": "同步地，同时地",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "sincerity",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 真诚，诚意",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "sip",
+  "band": "mid",
+  "pos": "v / n",
+  "cn": "小口地喝，抿，呷；小口喝， 一小口的量",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "skeleton",
+  "band": "mid",
+  "pos": "n",
+  "cn": "骨骼，骷髅；骨架；骨骼； 框架， 骨干； 梗概， 提要",
+  "lvl": "c6",
+  "tier": ""
+ }
+]

@@ -1,0 +1,242 @@
+[
+ {
+  "word": "environmental",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "adj. 环境的",
+  "lvl": "c6",
+  "tier": "often"
+ },
+ {
+  "word": "epidemic",
+  "band": "mid",
+  "pos": "n",
+  "cn": "流行病",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "equality",
+  "band": "mid",
+  "pos": "n",
+  "cn": "等同； 平等； 相等",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "equation",
+  "band": "mid",
+  "pos": "n",
+  "cn": "平衡；反应式",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "equivalent",
+  "band": "mid",
+  "pos": "adj / n",
+  "cn": "等面（体）积的；相等的，等量的；相等物， 等价物",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "errand",
+  "band": "mid",
+  "pos": "n",
+  "cn": "差使，差事",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "essence",
+  "band": "mid",
+  "pos": "n",
+  "cn": "本质，本体；本质， 实质， 要素； 精髓， 精华",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "essential",
+  "band": "mid",
+  "pos": "adj / n",
+  "cn": "adj. 必不可少的；本质的",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "establish",
+  "band": "mid",
+  "pos": "v / vt",
+  "cn": "使…被接受；建立， 设立； 确立； 证实",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "estimate",
+  "band": "mid",
+  "pos": "vt / n",
+  "cn": "vt. 估计  n. 估计值",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "ethnic",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "种族的",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "evaluation",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 评估；评价",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "everlasting",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "永久的；持久的",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "evolution",
+  "band": "mid",
+  "pos": "n",
+  "cn": "演变；进化；发展；进化；进化， 演化； 发展",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "evolve",
+  "band": "mid",
+  "pos": "v",
+  "cn": "进化",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "exaggerate",
+  "band": "mid",
+  "pos": "v",
+  "cn": "夸张；夸大， 夸张",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "exception",
+  "band": "mid",
+  "pos": "n",
+  "cn": "例外， 除外",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "exceptional",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "例外的；优越的；例外的；优越的， 杰出的； 例外的， 独特的， 异常的",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "excess",
+  "band": "mid",
+  "pos": "n / adj",
+  "cn": "过量，过度；过度行为，暴行；过量的， 额外的；超越，过量，过度['3ks3s]",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "excessive",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "adj. 过多的；过度的",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "exclusive",
+  "band": "mid",
+  "pos": "adj / n",
+  "cn": "除外的；奢华的，高级的；独有的；排斥的；不包括…的；独家新闻",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "execute",
+  "band": "mid",
+  "pos": "vt",
+  "cn": "将…处死； 实施",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "execution",
+  "band": "mid",
+  "pos": "n",
+  "cn": "实行，执行；处死刑；死刑； 实行， 执行， 履行； 演奏， 表演",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "exhaust",
+  "band": "mid",
+  "pos": "vt / n",
+  "cn": "vt. 使疲惫；耗尽  n. 废气",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "exhibit",
+  "band": "mid",
+  "pos": "vt / n",
+  "cn": "显示；陈列，展览；展览品",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "exile",
+  "band": "mid",
+  "pos": "v / n / vt",
+  "cn": "流放；被流放者；流放，流亡；被流放者，流亡国外者；流放， 放逐， 使流亡",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "exotic",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "异域的，外国的；外来的， 异国情调的； 奇异的",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "expand",
+  "band": "mid",
+  "pos": "v",
+  "cn": "v. 扩大，膨胀",
+  "lvl": "c4",
+  "tier": "hot"
+ },
+ {
+  "word": "expansion",
+  "band": "mid",
+  "pos": "n",
+  "cn": "扩大；扩大； 扩充； 扩张； 膨胀",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "expectation",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 期望；预期",
+  "lvl": "c4",
+  "tier": "often"
+ }
+]

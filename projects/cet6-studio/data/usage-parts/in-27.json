@@ -1,0 +1,242 @@
+[
+ {
+  "word": "slight",
+  "band": "high",
+  "pos": "adj / v",
+  "cn": "adj. 轻微的，微小的；v. 轻视",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "slightly",
+  "band": "high",
+  "pos": "adv",
+  "cn": "adv. 轻微地",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "slip",
+  "band": "high",
+  "pos": "v / n",
+  "cn": "v. 滑跤；滑落；溜；悄悄放；n. 差错",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "smart",
+  "band": "high",
+  "pos": "v",
+  "cn": "adj. 聪明的；智能的；漂亮时髦的",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "smash",
+  "band": "high",
+  "pos": "v / vi / vt / n",
+  "cn": "v. 打碎；猛撞；n. 猛击；轰动",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "snap",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 猛咬；突然折断；拍照；n. 快照",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "sneak",
+  "band": "high",
+  "pos": "v / vi / vt",
+  "cn": "v. 偷偷地走；溜；偷偷地做",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "sober",
+  "band": "high",
+  "pos": "adj / v",
+  "cn": "adj. 未醉的；严肃的；素淡的；v. 清醒",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "solar",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 利用太阳光的；太阳的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "solid",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 坚实的；稳固的；n. 固体",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "solo",
+  "band": "high",
+  "pos": "n / adv / adj",
+  "cn": "n. 独唱，独奏；adj. 单独的",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "solution",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 解决办法；溶液",
+  "lvl": "c4",
+  "tier": "hot"
+ },
+ {
+  "word": "species",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 物种；种类",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "specific",
+  "band": "high",
+  "pos": "adj / n",
+  "cn": "adj. 具体的；明确的；特有的",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "split",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 分裂；分化；v. 分开",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "spoil",
+  "band": "high",
+  "pos": "v / vi / vt / n",
+  "cn": "v. 损坏；宠坏；变质",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "spot",
+  "band": "high",
+  "pos": "n / v",
+  "cn": "n. 地点；斑点；v. 发现；辨认",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "spread",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 传播，扩散；展开；n. 范围",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "spy",
+  "band": "high",
+  "pos": "vi / n / vt",
+  "cn": "vi. 当间谍；暗中监视；n. 间谍；vt. 看见",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "squad",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 班；小队",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "squeeze",
+  "band": "high",
+  "pos": "v / n",
+  "cn": "v. 压榨；挤；榨取；n. 拥挤",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "stab",
+  "band": "high",
+  "pos": "n&v",
+  "cn": "n./v. 刺，戳；一阵疼痛",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "stable",
+  "band": "high",
+  "pos": "adj / n",
+  "cn": "adj. 稳定的；沉稳的；n. 马厩",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "start",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 开始；着手；开动；n. 开端",
+  "lvl": "c6",
+  "tier": "hot"
+ },
+ {
+  "word": "statement",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 陈述，声明；报表",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "status",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 地位，身份；情形，状况",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "steady",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 稳定的；扎实的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "steak",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 牛排；大块肉",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "steal",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 窃取；偷偷地做；n. 便宜货",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "stock",
+  "band": "high",
+  "pos": "v / adj / n",
+  "cn": "v. 储备；n. 库存；股票；汤汁",
+  "lvl": "c4",
+  "tier": "seen"
+ }
+]

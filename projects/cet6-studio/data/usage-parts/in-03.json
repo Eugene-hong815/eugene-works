@@ -1,0 +1,242 @@
+[
+ {
+  "word": "attempt",
+  "band": "high",
+  "pos": "vt",
+  "cn": "v. 尝试，试图；n. 企图",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "attitude",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 态度，看法；姿势",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "attorney",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 律师；代理人",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "attractive",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 有吸引力的；诱人的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "audience",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 观众；听众；读者；受众",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "authorities",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 当局；官方；权威人士",
+  "lvl": "c6",
+  "tier": "often"
+ },
+ {
+  "word": "authority",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 权力；当局；权威",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "available",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 可获得的；可用的；有空的",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "avoid",
+  "band": "high",
+  "pos": "vt",
+  "cn": "v. 避免；躲开",
+  "lvl": "c4",
+  "tier": "hot"
+ },
+ {
+  "word": "awake",
+  "band": "high",
+  "pos": "v",
+  "cn": "adj. 醒着的；v. 意识到",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "award",
+  "band": "high",
+  "pos": "n / vt",
+  "cn": "n. 奖，奖品；vt. 授予，判给",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "aware",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 知道的，意识到的",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "awesome",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 极好的；令人敬畏的",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "awful",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 糟糕的；令人不快的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "awkward",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 尴尬的；棘手的；难操作的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "baby",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 婴儿；（家中）最小的孩子",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "background",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 背景；出身，经历",
+  "lvl": "c4",
+  "tier": "hot"
+ },
+ {
+  "word": "backup",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 备份；后补，支援",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "bacon",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 咸猪肉，熏肉",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "badge",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 徽章；证章；标记",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "bait",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 饵；诱饵；v. 逗弄",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "band",
+  "band": "high",
+  "pos": "n / vt",
+  "cn": "n. 乐队；一群；带子；波段",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "bang",
+  "band": "high",
+  "pos": "v / n",
+  "cn": "v. 猛击；发出砰声；n. 巨响",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "bank",
+  "band": "high",
+  "pos": "v",
+  "cn": "n. 银行；河岸；v. 存入银行",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "barely",
+  "band": "high",
+  "pos": "adv",
+  "cn": "adv. 几乎不；仅仅，勉强",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "bargain",
+  "band": "high",
+  "pos": "vi / n",
+  "cn": "n. 便宜货；协议；vi. 讨价还价",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "baron",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 男爵；（比喻）大亨",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "baseball",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 棒球；棒球运动",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "basement",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 地下室；底层",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "basis",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 基础；根据；原则",
+  "lvl": "c4",
+  "tier": "often"
+ }
+]

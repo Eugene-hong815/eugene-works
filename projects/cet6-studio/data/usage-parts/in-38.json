@@ -1,0 +1,242 @@
+[
+ {
+  "word": "bulletin",
+  "band": "mid",
+  "pos": "n",
+  "cn": "告示，公告，公报；简明新闻， 最新消息； 公告， 布告， 公报； 学报， 期刊",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "bully",
+  "band": "mid",
+  "pos": "n / vt",
+  "cn": "恃强欺弱者；威吓， 欺负",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "burglar",
+  "band": "mid",
+  "pos": "n",
+  "cn": "夜盗，窃贼",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "burial",
+  "band": "mid",
+  "pos": "n",
+  "cn": "埋葬；安葬，埋葬；埋藏；葬， 掩埋； 葬礼",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "burner",
+  "band": "mid",
+  "pos": "n",
+  "cn": "煤气头",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "bypass",
+  "band": "mid",
+  "pos": "n / v / vt",
+  "cn": "旁通管；绕过；旁道，迂回道；绕过， 绕…走； 越过， 置…于不顾",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "cafeteria",
+  "band": "mid",
+  "pos": "n",
+  "cn": "自助餐厅；自助餐馆， 自助食堂",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "calcium",
+  "band": "mid",
+  "pos": "n",
+  "cn": "钙",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "calculate",
+  "band": "mid",
+  "pos": "v",
+  "cn": "计算， 推算； 计划， 打算",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "cane",
+  "band": "mid",
+  "pos": "n",
+  "cn": "（藤等）茎；手杖；手杖； 茎",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "canvas",
+  "band": "mid",
+  "pos": "n",
+  "cn": "帆布； 帆布画布， 油画",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "capacity",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 容量；容纳人数；能力",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "cape",
+  "band": "mid",
+  "pos": "n",
+  "cn": "披肩，斗篷；海角；斗篷， 披肩； 海角， 岬",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "capsule",
+  "band": "mid",
+  "pos": "n",
+  "cn": "胶囊； 航天舱， 密封舱",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "captive",
+  "band": "mid",
+  "pos": "adj / n",
+  "cn": "被俘虏的；被俘虏的，被捕获的；俘虏",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "cardinal",
+  "band": "mid",
+  "pos": "adj / n",
+  "cn": "最重要的； 基本的；红衣主教；【数】基数",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "carpenter",
+  "band": "mid",
+  "pos": "n",
+  "cn": "木匠",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "cartoon",
+  "band": "mid",
+  "pos": "n",
+  "cn": "动画片；漫画",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "carve",
+  "band": "mid",
+  "pos": "vt",
+  "cn": "切， 把…切碎； 雕刻， 刻",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "casual",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "偶然的； 非正式的； 临时的， 不定期的； 漠不关心的， 冷淡的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "casualty",
+  "band": "mid",
+  "pos": "n",
+  "cn": "伤亡人数；伤亡人员， 死伤者； 受害人， 损失的东西",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "catalogue",
+  "band": "mid",
+  "pos": "v",
+  "cn": "为…编目录",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "catastrophe",
+  "band": "mid",
+  "pos": "n",
+  "cn": "大灾难， 灾祸",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "category",
+  "band": "mid",
+  "pos": "n",
+  "cn": "种类；种类，类目；范畴",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "cathedral",
+  "band": "mid",
+  "pos": "n",
+  "cn": "大教堂",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "caution",
+  "band": "mid",
+  "pos": "n / v / vt",
+  "cn": "n. 谨慎；告诫；v. 警告",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "cautious",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "谨慎的；小心的，谨慎的；十分小心的， 谨慎的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "cavity",
+  "band": "mid",
+  "pos": "n",
+  "cn": "洞，穴，空腔；洞， 穴， 凹处； 龋洞",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "cellar",
+  "band": "mid",
+  "pos": "n",
+  "cn": "地窖， 地下室； 酒窖",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "cement",
+  "band": "mid",
+  "pos": "v",
+  "cn": "粘结",
+  "lvl": "c4",
+  "tier": ""
+ }
+]

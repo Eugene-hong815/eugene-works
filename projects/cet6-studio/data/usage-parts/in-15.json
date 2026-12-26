@@ -1,0 +1,242 @@
+[
+ {
+  "word": "guitar",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 吉他，六弦琴",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "hail",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 向…欢呼，招呼；下冰雹；n. 冰雹",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "ham",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 火腿；（戏）拙劣表演",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "handle",
+  "band": "high",
+  "pos": "n",
+  "cn": "v. 处理，操作；n. 把手",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "hard",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 困难的；结实的；adv. 努力地",
+  "lvl": "c4",
+  "tier": "hot"
+ },
+ {
+  "word": "harsh",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 严酷的，严峻的；粗糙的；严厉的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "hatred",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 憎恶，仇恨",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "head",
+  "band": "high",
+  "pos": "v",
+  "cn": "n. 头；领导；v. 朝…行进；领导",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "heading",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 标题，题词",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "headquarters",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 总部，司令部",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "Heaven",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 天堂；上帝，神",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "helicopter",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 直升飞机",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "hide",
+  "band": "high",
+  "pos": "n",
+  "cn": "v. 隐藏，躲避；n. 兽皮，皮革",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "hip",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 臀部，髋",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "hit",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 轰动一时的人（或事）；打击；v. 打，击中",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "hook",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. （使）钩住，挂住；n. 钩；陷阱",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "hop",
+  "band": "high",
+  "pos": "v / vi / vt / n",
+  "cn": "v. （人）单足跳；跳上；n. 短程飞行",
+  "lvl": "c6",
+  "tier": "often"
+ },
+ {
+  "word": "horn",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. （动物的）角；喇叭；号角",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "host",
+  "band": "high",
+  "pos": "v",
+  "cn": "n. 主人；东道主；v. 主办",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "hostage",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 人质",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "house",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 房子；议院；机构；v. 给…住房",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "hug",
+  "band": "high",
+  "pos": "v / n / vi / vt",
+  "cn": "v./n. 拥抱；紧抱",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "humanity",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 人类；人性；人道；人文学科",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "humble",
+  "band": "high",
+  "pos": "adj / vt",
+  "cn": "adj. 谦逊的；地位低下的；简陋的；vt. 使谦恭",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "hurt",
+  "band": "high",
+  "pos": "n",
+  "cn": "v. 伤害；疼痛；n. （感情的）创伤",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "ice",
+  "band": "high",
+  "pos": "v",
+  "cn": "n. 冰；v. 使成冰，结冰；覆糖霜",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "ideal",
+  "band": "high",
+  "pos": "adj / n",
+  "cn": "n. 理想；adj. 理想的",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "identify",
+  "band": "high",
+  "pos": "v / vt",
+  "cn": "v. 认出，识别；确定；把…等同于",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "idiot",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 傻子；白痴",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "ignore",
+  "band": "high",
+  "pos": "v / vt",
+  "cn": "v. 忽视，不理",
+  "lvl": "c4",
+  "tier": "often"
+ }
+]

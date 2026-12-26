@@ -1,0 +1,19 @@
+%% 开卷·省页版：双栏，10.5pt/1.30，15mm 页边距
+%% 约束：一栏 ≤25 汉字；表格最多 3 列，4 列必崩，拆表或改单栏
+%% 用法：复制本文件与 review-common.sty 到 source/，把正文写入 content.tex
+\documentclass[UTF8,a4paper,10.5pt,twocolumn,fontset=none]{ctexart}
+\usepackage{review-common}
+
+\geometry{top=15mm,bottom=15mm,left=15mm,right=15mm,headsep=5mm,footskip=10mm}
+\setlength{\columnsep}{8mm}
+\linespread{1.30}
+\setcounter{secnumdepth}{0}
+\setlength{\parskip}{2pt}
+
+\setcourse{课程名}{开卷版}
+
+\begin{document}
+
+\input{content}
+
+\end{document}

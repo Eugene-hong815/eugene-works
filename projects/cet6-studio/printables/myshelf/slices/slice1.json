@@ -1,0 +1,1059 @@
+[
+ {
+  "index": 0,
+  "word": "compatible",
+  "original": "Compatible",
+  "pos": "adj",
+  "band": "mid",
+  "tier": "seen",
+  "tierLabel": "偶考",
+  "count": 1,
+  "sets": 1,
+  "level": "c6",
+  "ipa": {
+   "uk": "/kəmpˈætəbəl/",
+   "us": "/kəmˈpætəbəɫ/"
+  },
+  "glossRaw": "兼容的；能和睦相处的；合得来的",
+  "overlay": null,
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": {
+   "ant": [
+    "incompatible"
+   ]
+  },
+  "inWordList": true
+ },
+ {
+  "index": 1,
+  "word": "solitary",
+  "original": "Solitary",
+  "pos": "adj",
+  "band": "mid",
+  "tier": null,
+  "tierLabel": "",
+  "count": 0,
+  "sets": 0,
+  "level": "c6",
+  "ipa": {
+   "uk": "/sˈɒlɪtəɹi/",
+   "us": "/ˈsɑɫəˌtɛɹi/"
+  },
+  "glossRaw": "单独的；独自的；单个的；唯一的；孤独的；隐居的",
+  "overlay": null,
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": null,
+  "inWordList": true
+ },
+ {
+  "index": 2,
+  "word": "graze",
+  "original": "graze",
+  "pos": "v / vi / vt / n",
+  "band": "low",
+  "tier": "seen",
+  "tierLabel": "偶考",
+  "count": 1,
+  "sets": 1,
+  "level": "c6",
+  "ipa": {
+   "uk": "/ɡɹˈeɪz/",
+   "us": "/ˈɡɹeɪz/"
+  },
+  "glossRaw": "喂草；放牧（牲畜）；吃青草；放牧；擦伤；擦过；掠过；擦破",
+  "overlay": null,
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": {
+   "syn": [
+    "range",
+    "pasture"
+   ]
+  },
+  "inWordList": true
+ },
+ {
+  "index": 3,
+  "word": "weird",
+  "original": "Weird",
+  "pos": "adj",
+  "band": "high",
+  "tier": "seen",
+  "tierLabel": "偶考",
+  "count": 2,
+  "sets": 2,
+  "level": "c6",
+  "ipa": {
+   "uk": "/wˈiəd/",
+   "us": "/ˈwɪɹd/"
+  },
+  "glossRaw": "古怪的；离奇的；怪诞的；神秘而可怕的",
+  "overlay": {
+   "gloss": "adj. 古怪的；离奇的",
+   "ex": "The file has a weird but fixable bug.",
+   "excn": "这个文件有个古怪但能修的故障。"
+  },
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": null,
+  "inWordList": true
+ },
+ {
+  "index": 4,
+  "word": "endure",
+  "original": "Endure",
+  "pos": "v",
+  "band": "mid",
+  "tier": "seen",
+  "tierLabel": "偶考",
+  "count": 4,
+  "sets": 4,
+  "level": "c4",
+  "ipa": {
+   "uk": "/ɛndjˈɔː/",
+   "us": "/ɛnˈdjʊɹ/, /ɪnˈdʊɹ/"
+  },
+  "glossRaw": "忍受；容忍；持久；持续",
+  "overlay": {
+   "gloss": "v. 忍受；持续",
+   "ex": "The old bridge endures heavy traffic.",
+   "excn": "这座老桥承受着密集的车流。"
+  },
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": {
+   "near": [
+    "survive",
+    "prevail",
+    "persist"
+   ]
+  },
+  "inWordList": true
+ },
+ {
+  "index": 5,
+  "word": "penalty",
+  "original": "Penalty",
+  "pos": "n",
+  "band": "high",
+  "tier": "seen",
+  "tierLabel": "偶考",
+  "count": 3,
+  "sets": 3,
+  "level": "c4",
+  "ipa": {
+   "uk": "/pˈɛnəlti/",
+   "us": "/ˈpɛnəɫti/"
+  },
+  "glossRaw": "惩罚；处罚；刑罚；罚款；罚金",
+  "overlay": {
+   "gloss": "n. 惩罚；罚金；处罚",
+   "ex": "A late return carries a small penalty.",
+   "excn": "逾期归还要交少量罚金。"
+  },
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": {
+   "ant": [
+    "reward"
+   ]
+  },
+  "inWordList": true
+ },
+ {
+  "index": 6,
+  "word": "extinct",
+  "original": "Extinct",
+  "pos": "adj",
+  "band": "mid",
+  "tier": "seen",
+  "tierLabel": "偶考",
+  "count": 1,
+  "sets": 1,
+  "level": "c6",
+  "ipa": {
+   "uk": "/ɛkstˈɪŋkt/",
+   "us": "/ɪkˈstɪŋkt/"
+  },
+  "glossRaw": "绝种的；灭绝的；不再活跃的；熄灭了的；已废弃的",
+  "overlay": null,
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": null,
+  "inWordList": true
+ },
+ {
+  "index": 7,
+  "word": "conference",
+  "original": "Conference",
+  "pos": "n",
+  "band": "high",
+  "tier": "seen",
+  "tierLabel": "偶考",
+  "count": 1,
+  "sets": 1,
+  "level": "c4",
+  "ipa": {
+   "uk": "/kˈɒnfɹəns/",
+   "us": "/ˈkɑnfɝəns/, /ˈkɑnfɹəns/"
+  },
+  "glossRaw": "会议；讨论会；讨论；商谈",
+  "overlay": {
+   "gloss": "n. 会议，讨论会",
+   "ex": "The conference runs for three days.",
+   "excn": "这次会期三天。"
+  },
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": {
+   "drv": [
+    "confer"
+   ]
+  },
+  "inWordList": true
+ },
+ {
+  "index": 8,
+  "word": "confront",
+  "original": "Confront",
+  "pos": "v / vt",
+  "band": "mid",
+  "tier": "seen",
+  "tierLabel": "偶考",
+  "count": 8,
+  "sets": 5,
+  "level": "c4",
+  "ipa": {
+   "uk": "/kənfɹˈʌnt/",
+   "us": "/kənˈfɹənt/"
+  },
+  "glossRaw": "使面对；使对证；迎面遇到；遭遇；勇敢地面对；正视；使对质；使当面对证",
+  "overlay": {
+   "gloss": "vt. 面对；正视",
+   "ex": "The town must confront its water debt.",
+   "excn": "这座城镇必须正视欠水问题。"
+  },
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": {
+   "near": [
+    "present"
+   ],
+   "ant": [
+    "avoid"
+   ]
+  },
+  "inWordList": true
+ },
+ {
+  "index": 9,
+  "word": "initiative",
+  "original": "Initiative",
+  "pos": "n",
+  "band": "mid",
+  "tier": "seen",
+  "tierLabel": "偶考",
+  "count": 7,
+  "sets": 5,
+  "level": "c4",
+  "ipa": {
+   "uk": "/ɪnˈɪʃiətˌɪv/",
+   "us": "/ˌɪˈnɪʃətɪv/, /ˌɪˈnɪʃjətɪv/"
+  },
+  "glossRaw": "主动性；倡议；新方案；首创精神；主动的行动；主动权",
+  "overlay": {
+   "gloss": "n. 倡议；新方案；主动性",
+   "ex": "The city launched a green initiative.",
+   "excn": "市里发起了一项绿色行动。"
+  },
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": {
+   "syn": [
+    "enterprise"
+   ]
+  },
+  "inWordList": true
+ },
+ {
+  "index": 10,
+  "word": "hazy",
+  "original": "Hazy",
+  "pos": "",
+  "band": "",
+  "tier": null,
+  "tierLabel": "",
+  "count": 0,
+  "sets": 0,
+  "level": "",
+  "ipa": {
+   "uk": "/hˈeɪzi/",
+   "us": "/ˈheɪzi/"
+  },
+  "glossRaw": "",
+  "overlay": null,
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": null,
+  "inWordList": false
+ },
+ {
+  "index": 11,
+  "word": "dwarf",
+  "original": "Dwarf",
+  "pos": "n / adj / vt",
+  "band": "mid",
+  "tier": null,
+  "tierLabel": "",
+  "count": 0,
+  "sets": 0,
+  "level": "c6",
+  "ipa": {
+   "uk": "/dwˈɔːf/",
+   "us": "/ˈdwɔɹf/"
+  },
+  "glossRaw": "矮子；侏儒；矮小的；发育不全的；使显得矮小；使相形见绌",
+  "overlay": null,
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": null,
+  "inWordList": true
+ },
+ {
+  "index": 12,
+  "word": "bunch",
+  "original": "Bunch",
+  "pos": "",
+  "band": "",
+  "tier": null,
+  "tierLabel": "",
+  "count": 0,
+  "sets": 0,
+  "level": "",
+  "ipa": {
+   "uk": "/bˈʌntʃ/",
+   "us": "/ˈbəntʃ/"
+  },
+  "glossRaw": "",
+  "overlay": null,
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": null,
+  "inWordList": false
+ },
+ {
+  "index": 13,
+  "word": "bizarre",
+  "original": "Bizarre",
+  "pos": "adj",
+  "band": "mid",
+  "tier": "seen",
+  "tierLabel": "偶考",
+  "count": 2,
+  "sets": 2,
+  "level": "c6",
+  "ipa": {
+   "uk": "/bɪzˈɑː/",
+   "us": "/bəˈzɑɹ/, /bɪˈzɑɹ/"
+  },
+  "glossRaw": "古怪的；奇怪的；奇形怪状的；怪诞的",
+  "overlay": null,
+  "adv": null,
+  "customMeta": {
+   "ipa": "/bəˈzɑː(ɹ)/",
+   "example": "The rumor sounded bizarre, but it turned out to be true."
+  },
+  "siteRelations": null,
+  "inWordList": true
+ },
+ {
+  "index": 14,
+  "word": "haze",
+  "original": "Haze",
+  "pos": "",
+  "band": "",
+  "tier": null,
+  "tierLabel": "",
+  "count": 0,
+  "sets": 0,
+  "level": "",
+  "ipa": {
+   "uk": "/hˈeɪz/",
+   "us": "/ˈheɪz/"
+  },
+  "glossRaw": "",
+  "overlay": null,
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": null,
+  "inWordList": false
+ },
+ {
+  "index": 15,
+  "word": "gaze",
+  "original": "Gaze",
+  "pos": "n&vi",
+  "band": "mid",
+  "tier": null,
+  "tierLabel": "",
+  "count": 0,
+  "sets": 0,
+  "level": "c4",
+  "ipa": {
+   "uk": "/ɡˈeɪz/",
+   "us": "/ˈɡeɪz/"
+  },
+  "glossRaw": "凝视；注视",
+  "overlay": null,
+  "adv": null,
+  "customMeta": {
+   "ipa": "/ɡeɪz/",
+   "example": "In fact, for Antonioni this gazing is probably the most fundamental of all cognitive activities ... (from Thinking in the Absence of Image)"
+  },
+  "siteRelations": null,
+  "inWordList": true
+ },
+ {
+  "index": 16,
+  "word": "emit",
+  "original": "Emit",
+  "pos": "",
+  "band": "",
+  "tier": null,
+  "tierLabel": "",
+  "count": 0,
+  "sets": 0,
+  "level": "",
+  "ipa": {
+   "uk": "/ɪmˈɪt/",
+   "us": "/ɪˈmɪt/"
+  },
+  "glossRaw": "",
+  "overlay": null,
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": null,
+  "inWordList": false
+ },
+ {
+  "index": 17,
+  "word": "discourse",
+  "original": "Discourse",
+  "pos": "n",
+  "band": "low",
+  "tier": "seen",
+  "tierLabel": "偶考",
+  "count": 1,
+  "sets": 1,
+  "level": "c6",
+  "ipa": {
+   "uk": "",
+   "us": "/ˈdɪskɔɹs/"
+  },
+  "glossRaw": "讲话；演说；讲道",
+  "overlay": null,
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": {
+   "near": [
+    "sermon"
+   ]
+  },
+  "inWordList": true
+ },
+ {
+  "index": 18,
+  "word": "ample",
+  "original": "Ample",
+  "pos": "adj",
+  "band": "low",
+  "tier": "seen",
+  "tierLabel": "偶考",
+  "count": 1,
+  "sets": 1,
+  "level": "c6",
+  "ipa": {
+   "uk": "/ˈæmpəl/",
+   "us": "/ˈæmpəɫ/"
+  },
+  "glossRaw": "足够的；宽敞的",
+  "overlay": null,
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": null,
+  "inWordList": true
+ },
+ {
+  "index": 19,
+  "word": "grey",
+  "original": "Grey",
+  "pos": "",
+  "band": "",
+  "tier": null,
+  "tierLabel": "",
+  "count": 0,
+  "sets": 0,
+  "level": "",
+  "ipa": {
+   "uk": "/ɡɹˈeɪ/",
+   "us": "/ˈɡɹeɪ/"
+  },
+  "glossRaw": "",
+  "overlay": null,
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": null,
+  "inWordList": false
+ },
+ {
+  "index": 20,
+  "word": "equivalent",
+  "original": "Equivalent",
+  "pos": "adj / n",
+  "band": "mid",
+  "tier": "seen",
+  "tierLabel": "偶考",
+  "count": 2,
+  "sets": 2,
+  "level": "c4",
+  "ipa": {
+   "uk": "/ɪkwˈɪvələnt/",
+   "us": "/ɪˈkwɪvəɫənt/"
+  },
+  "glossRaw": "等面（体）积的；相等的；等量的；相等物；等价物",
+  "overlay": null,
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": null,
+  "inWordList": true
+ },
+ {
+  "index": 21,
+  "word": "impetus",
+  "original": "Impetus",
+  "pos": "n",
+  "band": "low",
+  "tier": "seen",
+  "tierLabel": "偶考",
+  "count": 1,
+  "sets": 1,
+  "level": "c6",
+  "ipa": {
+   "uk": "/ˈɪmpɛtəs/",
+   "us": "/ˈɪmpətəs/"
+  },
+  "glossRaw": "推动；促进；刺激；推动力",
+  "overlay": null,
+  "adv": null,
+  "customMeta": {
+   "ipa": "/ˈɪm.pə.təs/",
+   "example": "The outbreak of World War II in 1939 gave a new impetus to receiver development."
+  },
+  "siteRelations": {
+   "syn": [
+    "drift"
+   ],
+   "near": [
+    "impulse"
+   ]
+  },
+  "inWordList": true
+ },
+ {
+  "index": 22,
+  "word": "exert",
+  "original": "Exert",
+  "pos": "v / vt",
+  "band": "low",
+  "tier": "often",
+  "tierLabel": "常考",
+  "count": 11,
+  "sets": 10,
+  "level": "c4",
+  "ipa": {
+   "uk": "/ɛɡzˈɜːt/",
+   "us": "/ɪɡˈzɝt/"
+  },
+  "glossRaw": "施加；发挥（威力）；运用；行使",
+  "overlay": {
+   "gloss": "v. 施加；发挥",
+   "ex": "Ads exert quiet pressure on children.",
+   "excn": "广告对孩子施加着无形的压力。"
+  },
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": {
+   "near": [
+    "maintain",
+    "wield"
+   ],
+   "drv": [
+    "exertion"
+   ]
+  },
+  "inWordList": true
+ },
+ {
+  "index": 23,
+  "word": "premium",
+  "original": "Premium",
+  "pos": "n / adj",
+  "band": "mid",
+  "tier": "seen",
+  "tierLabel": "偶考",
+  "count": 1,
+  "sets": 1,
+  "level": "c6",
+  "ipa": {
+   "uk": "/pɹˈiːmiəm/",
+   "us": "/ˈpɹimiəm/"
+  },
+  "glossRaw": "奖金；高级的；优质的；售价高的；保险金；额外费用；加付款；奖品；赠品；额外津贴",
+  "overlay": null,
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": null,
+  "inWordList": true
+ },
+ {
+  "index": 24,
+  "word": "prime",
+  "original": "Prime",
+  "pos": "adj / n / vt",
+  "band": "high",
+  "tier": "seen",
+  "tierLabel": "偶考",
+  "count": 2,
+  "sets": 2,
+  "level": "c4",
+  "ipa": {
+   "uk": "/pɹˈaɪm/",
+   "us": "/ˈpɹaɪm/"
+  },
+  "glossRaw": "首要的；最好的；青春；全盛时期；使准备好",
+  "overlay": {
+   "gloss": "adj. 首要的；最好的；n. 全盛时期；v. 使准备好",
+   "ex": "The book was written in his prime years.",
+   "excn": "这本书写于他的创作盛年。"
+  },
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": null,
+  "inWordList": true
+ },
+ {
+  "index": 25,
+  "word": "emerge",
+  "original": "Emerge",
+  "pos": "v / vi",
+  "band": "mid",
+  "tier": "seen",
+  "tierLabel": "偶考",
+  "count": 2,
+  "sets": 2,
+  "level": "c4",
+  "ipa": {
+   "uk": "/ɪmˈɜːdʒ/",
+   "us": "/ˈimɝdʒ/, /ɪˈmɝdʒ/"
+  },
+  "glossRaw": "出现；浮现；显露；涌现；冒出",
+  "overlay": {
+   "gloss": "v. 出现；浮现",
+   "ex": "New jobs emerged in two sectors.",
+   "excn": "两个行业出现了新的岗位。"
+  },
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": {
+   "near": [
+    "issue"
+   ]
+  },
+  "inWordList": true
+ },
+ {
+  "index": 26,
+  "word": "profile",
+  "original": "Profile",
+  "pos": "n./v.",
+  "band": "",
+  "tier": null,
+  "tierLabel": "",
+  "count": 0,
+  "sets": 0,
+  "level": "",
+  "ipa": {
+   "uk": "/pɹˈəʊfaɪl/",
+   "us": "/ˈpɹoʊˌfaɪɫ/"
+  },
+  "glossRaw": "",
+  "overlay": null,
+  "adv": null,
+  "customMeta": {
+   "ipa": "/ˈpɹəʊfaɪl/",
+   "example": "His fingers traced the profile of the handle."
+  },
+  "siteRelations": null,
+  "inWordList": false
+ },
+ {
+  "index": 27,
+  "word": "initial",
+  "original": "Initial",
+  "pos": "adj / n",
+  "band": "mid",
+  "tier": "often",
+  "tierLabel": "常考",
+  "count": 12,
+  "sets": 7,
+  "level": "c4",
+  "ipa": {
+   "uk": "/ɪnˈɪʃəl/",
+   "us": "/ˌɪˈnɪʃəɫ/"
+  },
+  "glossRaw": "初步的；最初的；词首的；开始的；首字母",
+  "overlay": {
+   "gloss": "adj. 最初的；开始的",
+   "ex": "The initial report missed the strongest cause.",
+   "excn": "最初的报告漏掉了最主要的原因。"
+  },
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": null,
+  "inWordList": true
+ },
+ {
+  "index": 28,
+  "word": "bound",
+  "original": "Bound",
+  "pos": "adj / v / n",
+  "band": "high",
+  "tier": "often",
+  "tierLabel": "常考",
+  "count": 8,
+  "sets": 7,
+  "level": "c4",
+  "ipa": {
+   "uk": "/bˈaʊnd/",
+   "us": "/ˈbaʊnd/"
+  },
+  "glossRaw": "应当的；必定的；一定的；有义务的；跳跃；弹回；反跃；成为…的界限；给…划界；界限；限制",
+  "overlay": {
+   "gloss": "adj. 一定的；有义务的；v. 跳跃",
+   "ex": "Prices are bound to rise if supply stays low.",
+   "excn": "供应一直不足，价格必然上涨。"
+  },
+  "adv": null,
+  "customMeta": {
+   "ipa": "/ˈbaʊnd/",
+   "example": "Just to make the cheese more binding"
+  },
+  "siteRelations": null,
+  "inWordList": true
+ },
+ {
+  "index": 29,
+  "word": "considerable",
+  "original": "Considerable",
+  "pos": "adj",
+  "band": "mid",
+  "tier": "seen",
+  "tierLabel": "偶考",
+  "count": 5,
+  "sets": 4,
+  "level": "c4",
+  "ipa": {
+   "uk": "/kənsˈɪdəɹəbəl/",
+   "us": "/kənˈsɪdɝəbəɫ/"
+  },
+  "glossRaw": "相当多的；相当大的；重要的",
+  "overlay": null,
+  "adv": null,
+  "customMeta": {
+   "ipa": "/kənˈsɪdəɹəbl̩/",
+   "example": "I've spent a considerable amount of time on this."
+  },
+  "siteRelations": null,
+  "inWordList": true
+ },
+ {
+  "index": 30,
+  "word": "identical",
+  "original": "Identical",
+  "pos": "adj",
+  "band": "mid",
+  "tier": null,
+  "tierLabel": "",
+  "count": 0,
+  "sets": 0,
+  "level": "c4",
+  "ipa": {
+   "uk": "/aɪdˈɛntɪkəl/",
+   "us": "/aɪˈdɛntɪkəɫ/"
+  },
+  "glossRaw": "相同的；同一的；恒等的；完全相同的",
+  "overlay": null,
+  "adv": null,
+  "customMeta": {
+   "ipa": "/aɪˈdɛntɪkl̩/",
+   "example": "The two reports were identical except for the date."
+  },
+  "siteRelations": null,
+  "inWordList": true
+ },
+ {
+  "index": 31,
+  "word": "hazard",
+  "original": "Hazard",
+  "pos": "n / v / vt",
+  "band": "mid",
+  "tier": "seen",
+  "tierLabel": "偶考",
+  "count": 2,
+  "sets": 2,
+  "level": "c4",
+  "ipa": {
+   "uk": "/hˈæzəd/",
+   "us": "/ˈhæzɝd/"
+  },
+  "glossRaw": "危险；使遭危险；公害；尝试着做；冒…风险",
+  "overlay": null,
+  "adv": null,
+  "customMeta": {
+   "ipa": "/ˈhazəd/",
+   "example": "He encountered the enemy at the hazard of his reputation and life."
+  },
+  "siteRelations": {
+   "syn": [
+    "peril"
+   ]
+  },
+  "inWordList": true
+ },
+ {
+  "index": 32,
+  "word": "brief",
+  "original": "Brief",
+  "pos": "adj / vt / n",
+  "band": "high",
+  "tier": "often",
+  "tierLabel": "常考",
+  "count": 7,
+  "sets": 7,
+  "level": "c4",
+  "ipa": {
+   "uk": "/bɹˈiːf/",
+   "us": "/ˈbɹif/"
+  },
+  "glossRaw": "简短的；短暂的；向…介绍基本情况；做…的提要；概要；摘要",
+  "overlay": {
+   "gloss": "adj. 简短的；v. 介绍情况；n. 概要",
+   "ex": "Give me a brief summary, not a full report.",
+   "excn": "给我一个简短的概述，不要整份报告。"
+  },
+  "adv": null,
+  "customMeta": {
+   "ipa": "/bɹiːf/",
+   "example": "We got a news brief."
+  },
+  "siteRelations": null,
+  "inWordList": true
+ },
+ {
+  "index": 33,
+  "word": "chip",
+  "original": "Chip",
+  "pos": "n",
+  "band": "high",
+  "tier": "seen",
+  "tierLabel": "偶考",
+  "count": 10,
+  "sets": 2,
+  "level": "c4",
+  "ipa": {
+   "uk": "/tʃˈɪp/",
+   "us": "/ˈtʃɪp/"
+  },
+  "glossRaw": "薄片；碎片；屑片；炸土豆条；集成电路片；集成块；缺口；瑕疵",
+  "overlay": {
+   "gloss": "n. 碎片；薯条；芯片；瑕疵",
+   "ex": "A chip fell off the cup this morning.",
+   "excn": "今天早上杯子掉了一小块。"
+  },
+  "adv": null,
+  "customMeta": {
+   "ipa": "/tʃɪp/",
+   "example": "This cup has a chip in it."
+  },
+  "siteRelations": {
+   "syn": [
+    "scrap",
+    "flake"
+   ],
+   "near": [
+    "check",
+    "crisp"
+   ]
+  },
+  "inWordList": true
+ },
+ {
+  "index": 34,
+  "word": "breed",
+  "original": "Breed",
+  "pos": "v / n",
+  "band": "mid",
+  "tier": "seen",
+  "tierLabel": "偶考",
+  "count": 7,
+  "sets": 4,
+  "level": "c4",
+  "ipa": {
+   "uk": "/bɹˈiːd/",
+   "us": "/ˈbɹid/"
+  },
+  "glossRaw": "繁殖；导致；（动物）品种；养育；培育；酿成；产生；品种",
+  "overlay": null,
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": {
+   "near": [
+    "cover",
+    "multiply"
+   ]
+  },
+  "inWordList": true
+ },
+ {
+  "index": 35,
+  "word": "principal",
+  "original": "Principal",
+  "pos": "adj / n",
+  "band": "high",
+  "tier": "seen",
+  "tierLabel": "偶考",
+  "count": 5,
+  "sets": 5,
+  "level": "c4",
+  "ipa": {
+   "uk": "/pɹˈɪnsɪpəl/",
+   "us": "/ˈpɹɪnsəpəɫ/"
+  },
+  "glossRaw": "最重要的；主要的；负责人；校长；资本；本金；主要演员；主角",
+  "overlay": {
+   "gloss": "adj. 最重要的；n. 校长；本金；主角",
+   "ex": "The principal reason is a missing source.",
+   "excn": "最主要的原因是缺一个来源。"
+  },
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": null,
+  "inWordList": true
+ },
+ {
+  "index": 36,
+  "word": "readily",
+  "original": "Readily",
+  "pos": "adv",
+  "band": "low",
+  "tier": "seen",
+  "tierLabel": "偶考",
+  "count": 5,
+  "sets": 5,
+  "level": "c4",
+  "ipa": {
+   "uk": "/ɹˈɛdɪli/",
+   "us": "/ˈɹɛdəɫi/"
+  },
+  "glossRaw": "乐意地；欣然地；容易地；很快地；立即",
+  "overlay": {
+   "gloss": "adv. 容易地；乐意地",
+   "ex": "The facts are readily checked online.",
+   "excn": "这些事实很容易在网上查到。"
+  },
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": {
+   "near": [
+    "promptly"
+   ]
+  },
+  "inWordList": true
+ },
+ {
+  "index": 37,
+  "word": "violent",
+  "original": "Violent",
+  "pos": "adj",
+  "band": "high",
+  "tier": "seen",
+  "tierLabel": "偶考",
+  "count": 1,
+  "sets": 1,
+  "level": "c4",
+  "ipa": {
+   "uk": "/vˈaɪələnt/",
+   "us": "/ˈvaɪəɫənt/, /ˈvaɪɫənt/"
+  },
+  "glossRaw": "暴力的；狂暴的；暴力引起的；强暴的；猛烈的；剧烈的",
+  "overlay": {
+   "gloss": "adj. 暴力的；猛烈的",
+   "ex": "The film ends without a violent scene.",
+   "excn": "这部电影结尾没有暴力场面。"
+  },
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": null,
+  "inWordList": true
+ },
+ {
+  "index": 38,
+  "word": "metropolitan",
+  "original": "Metropolitan",
+  "pos": "adj / n",
+  "band": "mid",
+  "tier": "seen",
+  "tierLabel": "偶考",
+  "count": 3,
+  "sets": 1,
+  "level": "c6",
+  "ipa": {
+   "uk": "/mˌɛtɹəpˈɒlɪtən/",
+   "us": "/ˌmɛtɹəˈpɑɫətən/"
+  },
+  "glossRaw": "大都市的；主要都市的；（东正教和天主教的）大主教；大都会的；首都的",
+  "overlay": null,
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": null,
+  "inWordList": true
+ },
+ {
+  "index": 39,
+  "word": "flip",
+  "original": "Flip",
+  "pos": "adj / vt / n",
+  "band": "high",
+  "tier": "seen",
+  "tierLabel": "偶考",
+  "count": 2,
+  "sets": 2,
+  "level": "c6",
+  "ipa": {
+   "uk": "/flˈɪp/",
+   "us": "/ˈfɫɪp/"
+  },
+  "glossRaw": "〈口〉无理的；轻率的；轻浮的；快速翻动；转动；捻掷；轻抛；轻拍",
+  "overlay": {
+   "gloss": "vt. 快速翻动；轻抛；adj. 轻率的；n. 轻掷",
+   "ex": "He flipped through the last two pages.",
+   "excn": "他快速翻过最后两页。"
+  },
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": null,
+  "inWordList": true
+ }
+]

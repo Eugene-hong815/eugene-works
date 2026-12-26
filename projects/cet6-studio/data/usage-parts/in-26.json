@@ -1,0 +1,242 @@
+[
+ {
+  "word": "set",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 集，组；布景；v. 放置",
+  "lvl": "c6",
+  "tier": "hot"
+ },
+ {
+  "word": "settle",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 解决；安家；沉淀；停留",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "severe",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 严重的；严厉的；简朴的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "shame",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 使羞愧；n. 羞耻；遗憾",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "shark",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 鲨鱼；诈骗者",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "shed",
+  "band": "high",
+  "pos": "v / vt / n",
+  "cn": "v. 流出；脱落；散发；n. 棚",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "shell",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 壳；炮弹；v. 剥壳",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "shelter",
+  "band": "high",
+  "pos": "v / n",
+  "cn": "v. 掩蔽，躲避；n. 庇护所",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "sheriff",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 郡长；治安官",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "shield",
+  "band": "high",
+  "pos": "n / vt",
+  "cn": "n. 盾；防护物；vt. 保护",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "shift",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 转变；换班；n. 轮班；变化",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "shot",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 照片；射击；尝试；v. 拍摄",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "should",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 应该；竟然会",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "shoulder",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 承担；挑起；n. 肩膀",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "shove",
+  "band": "high",
+  "pos": "v / vi / vt / n",
+  "cn": "v. 推，猛推；n. 猛推",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "shower",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 下阵雨；使湿透；n. 淋浴；一阵",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "sight",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 景象；视力；名胜；v. 看见",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "sign",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 征兆，迹象；标志；手势；v. 签署",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "signal",
+  "band": "high",
+  "pos": "v / adj / n / vt",
+  "cn": "v. 标志，表示；n. 信号；adj. 显著的",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "significant",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 重要的；相当数量的",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "similar",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 相似的，类似的",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "simple",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 简单的；朴素的；迟钝的",
+  "lvl": "c6",
+  "tier": "often"
+ },
+ {
+  "word": "sink",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. （厨房）洗涤槽；v. 下沉",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "siren",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 汽笛；警报器",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "situation",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 情况；（建筑物的）位置",
+  "lvl": "c4",
+  "tier": "hot"
+ },
+ {
+  "word": "skip",
+  "band": "high",
+  "pos": "v / vi / vt / n",
+  "cn": "v. 跳过；略过；蹦跳；n. 跳过",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "skull",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 颅骨，脑壳",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "slap",
+  "band": "high",
+  "pos": "v / n / vt",
+  "cn": "v. 掴，掌击；啪地放；n. 巴掌",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "slave",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 作苦工；n. 奴隶",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "slide",
+  "band": "high",
+  "pos": "n / v",
+  "cn": "n. 滑动；幻灯片；滑道；v. 滑动",
+  "lvl": "c4",
+  "tier": "seen"
+ }
+]

@@ -1,0 +1,439 @@
+# exam-review-booklet 用户配置 v1.2.0
+# 修改规则：用户当轮指令 > SKILL.md > 本文件 > references
+# 每次改完在 references/09_变更记录.md 记一行
+
+version: 1.2.0
+updated: 2026-12-26
+owner: 期末复习使用者
+
+output_defaults:
+  mode: recite            # recite | closed | brief | sprint | open | scope | examples | exam | exercises | predict | errors | flashcards
+  produce:                # 默认只出背诵主本；详版/例题册按需再生成
+    - recite
+  page_targets:
+    recite: 10-15
+    closed: 60-100                     # 整体资料详解：完整覆盖 PPT，六到十章约 60–100 页
+    open: 30-40
+    examples: 20-30
+    scope: 8-15
+    exam: 3-6               # 100 分卷目标 4 页
+    brief: 4-12             # 核心考点精简册：每章 1 页，整册约等于章数
+    exercises: 30-60        # 有答案详解版
+    exercises-blank: 15-30  # 无答案版（题面 + 作答线）
+    predict: 8-16           # 含答案与解析
+    predict-blank: 4-10     # 题面版
+    sprint: 1-4             # 考前速查冲刺册：只留最后一遍要看的
+    errors: 4-30            # 错题回访册：分条卡片，按 1/3/7/14 天回访
+    flashcards: 2-16        # 可打印闪卡（8 张/页）；Anki TSV 不限页
+  cover:
+    recite: title_and_usage_same_page   # 不单独做满页封面
+    closed: compact_chapter_header      # 第一页紧凑章首，不铺装饰封面
+    scope: none                         # 直接题目/答案
+    exam: none                          # 课堂卷面直接进题目
+    brief: none                         # 每章一页，不设封面/目录
+    exercises: title_and_usage_same_page
+    exercises-blank: title_and_usage_same_page
+    predict: title_and_usage_same_page
+    predict-blank: title_and_usage_same_page
+    sprint: none
+    errors: compact_title_and_usage
+    flashcards: none
+  on_request:
+    full_set: [recite, closed, examples]
+    detail_book: [closed]
+    brief_book: [brief]
+    exercise_set: [exercises, exercises-blank]
+    prediction_set: [predict, predict-blank]
+    range_book: [scope]
+    exam_paper: [exam]
+    sprint_sheet: [sprint]
+    error_log: [errors]
+    flashcard_deck: [flashcards]
+    learning_loop: [closed, recite, exercises-blank, errors, flashcards, sprint]
+
+intake:
+  slide_audit: true                # 课件先跑 slide_audit.py，再按信号/布局抽读
+  export_ppt_assets: true          # 导出 PPT 内嵌图片/表格/图表数据到 ppt_assets/
+  atom_max_chars: 110              # atomize.py 长句拆分阈值；超过按句号/分号拆分
+  atom_dedupe: true                # 相同文本标 merge_candidate，不自动删除
+  keep_raw: true                   # extract_text 的 raw/ 只增不改，保留定位
+
+terminology:
+  chinese_first: true
+  english_in_parentheses: true
+  pattern: "中文（English，缩写）"       # 例：常设机构（Permanent Establishment，PE）
+  no_bare_abbreviation: true
+  unknown_abbrev_explain_nearby: true
+  one_concept_one_name: true
+  first_mention_only: true
+  known_exceptions: [PPT, PDF, AI, GDP]   # 课程内通用且首次可中文展开
+
+layout:
+  full_book:
+    body_pt: 11
+    line_spread: 1.45
+    parskip_pt: 4
+    margin_mm: 19
+    table_row_stretch: 1.30
+  recite:
+    body_pt: 10.5
+    line_spread: 1.30
+    parskip_pt: 2.5
+    margin_mm: 17
+  examples:
+    body_pt: 11
+    line_spread: 1.40
+    parskip_pt: 4
+    margin_mm: 19
+  brief:
+    body_pt: 10.5
+    line_spread: 1.28
+    parskip_pt: 1.5
+    margin_mm: 15
+    columns: 2
+    one_page_per_chapter: true
+  exercises:
+    body_pt: 11
+    line_spread: 1.38
+    parskip_pt: 3
+    margin_mm: 19
+  exercises-blank:
+    body_pt: 11
+    line_spread: 1.38
+    parskip_pt: 3
+    margin_mm: 19
+    answer_lines: true
+  predict:
+    body_pt: 11
+    line_spread: 1.35
+    parskip_pt: 3
+    margin_mm: 19
+  predict-blank:
+    body_pt: 11
+    line_spread: 1.35
+    parskip_pt: 3
+    margin_mm: 19
+    answer_lines: true
+  sprint:
+    body_pt: 10.5
+    line_spread: 1.32
+    parskip_pt: 2
+    margin_mm: 16
+    max_pages: 4
+  errors:
+    body_pt: 11
+    line_spread: 1.38
+    parskip_pt: 3
+    margin_mm: 19
+    per_entry: [题干, 错答, 正解, 错因, 回访]
+  flashcards:
+    printable: true
+    cards_per_page: 8
+    max_front_chars: 100
+    max_back_chars: 220
+    deck_pattern: "<课程>::期末"
+  open:
+    body_pt: 10.5
+    line_spread: 1.30
+    parskip_pt: 3
+    margin_mm: 15
+  open-loose:
+    body_pt: 10.5
+    line_spread: 1.50
+    parskip_pt: 4
+    margin_mm: 25
+  scope:
+    body_pt: 11
+    line_spread: 1.35
+    parskip_pt: 3
+    margin_mm: 19
+    palette: black_white               # 只留黑/#333/白
+  exam:
+    body_pt: 11
+    line_spread: 1.30
+    parskip_pt: 3
+    margin_mm: 19
+    palette: plain
+    max_figures: 1
+    cover: none
+    toc: none
+    header_right: none
+  tables:
+    style: solid_grid                   # 实线网格，不斑马纹
+    row_stretch: 1.30
+  colors:
+    paper: "#FDFBF6"
+    ink: "#1A1A1A"
+    navy: "#1F3A5F"
+    red: "#C62828"
+    orange: "#B45309"
+    green: "#2E7D32"
+    scope_bw_only: true
+  readability_first: true               # 不靠缩字号/压行距换页数
+
+language:
+  style: formal_compact                # 书面、短句、动词开头
+  max_lines_per_paragraph: 3
+  no_mnemonic: true                    # 不写口诀/顺口溜/手势锚/五数字表
+  no_ai_tone: true
+  no_defensive_disclaimer: true
+  no_story: true
+  banned_words:
+    - 注意
+    - 通常
+    - 题目给什么
+    - 不要
+    - 其实
+    - 本质上
+    - 显然
+    - 一句话
+    - 如考试
+    - 以老师为准
+    - 值得注意的是
+    - 综上所述
+    - 暂定
+    - 必考
+    - 高频
+    - 不是……而是……
+    - 仅供参考
+    - 非标准答案
+    - 若老师不同
+    - 未用课件
+    - 故事
+    - 取舍过程
+  source_line:
+    detailed: front_matter_or_first_block       # 不在每章文末重复来源表
+    recite: chapter_end_only
+    brief: none
+    exercises: section_once
+    exercises-blank: section_once
+    predict: blueprint_or_meta
+    predict-blank: blueprint_or_meta
+    scope: none
+    exam: none
+  ai_label_required: true
+  ai_label:
+    exam: only_if_ai_authored_question
+
+question_types:
+  choice:
+    options: 4
+    one_answer_only: true
+    avoid_all_of_above: true
+    separate_answer_page: false
+    answer_style: key_plus_one_line_explain
+    one_point_per_item: true
+  multiple_choice:
+    options: 4-5
+    answer_style: key_only
+    partial_credit: as_stated_in_paper
+    one_point_per_item: true
+  matching:
+    answer_style: paired_letters
+    one_to_one: true
+  error_correction:
+    structure: [定位错误, 改正, 理由]
+    one_point_per_item: true
+  discrimination:
+    structure: [明确判断, 分句或分概念辨析, 结论]
+    verdict_must_be_clear: true
+  true_false:
+    answer_style: answer_plus_one_line_correction
+    avoid_double_negative: true
+  fill_blank:
+    max_blanks: 4
+  term:
+    length_chars: 50-120
+    structure: [定义, 构成或条件, 一句边界或例子]
+    prefix: "答："
+  short_answer:
+    points: 3-5
+    structure: [总句, 分点, 收束或边界]
+    point_style: "（1）（2）（3）"
+  essay:
+    points: 3-4
+    structure: [论点, 论据或机制, 结论或政策含义]
+  calculation:
+    structure: [已知, 方法, 步骤, 结论]
+    formula_first: true
+    units_required: true
+    early_rounding: false
+  material_analysis:
+    structure: [审设问, 材料分层提取, 理论或规则, 材料证据, 分点结论]
+    material_linked: true
+    no_copy_whole: true
+  case:
+    structure: [Who/Where/How/What, 规则, 事实适用, 结论]
+    legal_basis_required: false
+  proof:
+    structure: [已知或求证, 依据, 每步推导, 结论]
+    every_step_reasoned: true
+  design_experiment:
+    structure: [目的或原理, 器材或约束, 步骤或变量, 记录与处理, 误差或验证, 结论]
+  coding:
+    structure: [输入输出与约束, 算法或数据结构, 代码或伪代码, 边界测试, 复杂度]
+    test_cases_required: true
+  translation:
+    structure: [术语统一, 句法转换, 核对专名数字逻辑]
+    term_consistency: true
+  writing:
+    structure: [审题立意, 提纲, 成文, 检查]
+    word_count_required: true
+  comprehensive:
+    structure: [拆分设问, 逐问作答, 汇总结论]
+  journal_entry:
+    no_subject_codes: true
+    government_two_columns: true
+    specialized_subject_bold: true
+  medical_mcq:
+    formats: [A1, A2, A3, B1]
+    use_only_if_course_uses: true
+  scope_answer:
+    prefix: "答："
+    use_exam_format: true
+    no_bullet_dots: true
+    no_colored_boxes: true
+    no_sources: true
+  exam_answer:
+    prefix: ""                         # 直接作答；scope 才强制“答：”
+    question_source: paper_only        # 只抽题目；原答案只作对照
+    no_study_aids: true
+    no_boxes: true
+    no_source_lines: true
+    no_ai_label_unless_ai_question: true
+    max_figures: 1
+    length_budget:
+      term: "2-3句 / 40-90字"
+      short: "4-8行 / 2-4点"
+      calculation: "仅公式+代入+结果，0.8-1.2页"
+      essay: "5-7点，0.6-0.9页"
+
+answer_norms:
+  # 习题整理 / 预测题答案规范（来自作业与习题批改反馈）
+  common:
+    answer_the_asked_question: true          # 审题：问什么答什么，不扩写没问的内容
+    point_first: true                        # 每点首句给结论/关键词
+    no_padding: true                         # 不写背景铺垫、空泛总结
+    no_fabricated_law_or_data: true
+    disputed_mark: "*"                       # 命题/教材口径有分歧时在题号后标 *，正文说明
+  choice:
+    detailed: "答案字母 + 解析：对项为何对、主要干扰项为何错（各 1 句）"
+    quick: "只写字母；多选连写（如 ABD）"
+    blank_forbidden: [答案, 解析]
+  true_false:
+    detailed: "答案对/错 + 一句依据；错题给改正句"
+    quick: "对/错"
+  term:
+    structure: [定义, 构成或条件, 边界或最小例]
+    detailed: "2–4 句，50–120 字；可加一句区分"
+    exam: "2–3 句，40–90 字"
+    no_history: true
+  short_answer:
+    structure: [总句, "（一）（二）…", 收束或边界]
+    points_match_question: true              # 设问有几点就答几点
+    per_point_sentences: 1-2                 # 约束：每点 1–2 句概括
+    list_not_table: true                     # 简答与论述用分点，不把答案改成表格
+    numeric_detail_only_if_asked: true       # 问“特征/方向”只给要点，不带数值
+    max_points: 5
+    no_unasked_content: true
+  essay:
+    structure: [审题, 观点或分块, 论据或机制, 结论回题干]
+    answer_the_set_question: true            # 约束：回答契合题设，不跑题
+    viewpoint_first: true
+    material_data_first_if_given: true
+    blocks: 3-4
+    sentences_per_block: 2-4
+    not_verbose: true
+    no_fabricated_data: true
+  calculation:
+    structure: [公式, 代入, 分步结果, 结论与单位]
+    no_early_rounding: true
+    unit_required: true
+    allowed_credit_min: true
+    check_with_total_burden: true
+  journal_entry:
+    no_subject_codes: true
+    government_two_columns: true
+    specialized_subject_bold: true
+    note_only_if_needed: true
+  case:
+    structure: [定性, 规则, 事实适用, 结论]
+    cite_only_known_rules: true
+  labels:
+    original_answer: "参考答案（按老师答案键整理）"
+    ai_answer: "AI 自造答案"                 # 材料无答案、由 AI 重做时必须保留
+    predicted_question: "AI 自编预测题"      # 预测题必须标注；不写必考/高频
+  quick_table:
+    only_in_answer_version: true
+  blank_version:
+    suppress_macros: [ans, answeronly]      # 空模板丢弃答案/解析/答案速查
+    keep: [题面, 题型, 题号, 用法说明, 作答区]
+    verify_pdf_blank: true
+    forbidden_in_pdf: [答案速查, 答案与解析, 答案解析, 参考答案, 正确答案, "【答案】", "答案：", "解析：", "易错：", 回查, 遮住答案, 对照解析, 查看答案, 核对答案, 答案见, 翻到答案]
+
+exam_contexts:
+  closed:
+    focus: [recall, understanding, application]
+    default_mode: recite
+  open:
+    focus: [lookup, template, application]
+    default_mode: open
+  non_standard:
+    focus: [argument, evidence, tradeoff]
+    rubric_based: true
+    avoid_single_answer_assumption: true
+
+workflow:
+  outline_first: true                  # 新课程先给一次章纲
+  exam_question_only: true             # 试卷解答只抽题目，原答案仅对照
+  build_smoke_before_full: true        # 新模板/字体先编译 1 页烟雾测试
+  fresh_eyes_verification: on_request  # 长材料/高风险改动可派独立上下文复核
+  confirm_once: true
+  draft_sample_first: true             # 大改前先出 2 页真实样张
+  use_ppt_highlights: true
+  allow_ai_self_test: true
+  mark_ai_answers: true
+  no_frequency_claim_without_past_papers: true
+  source_files_readonly: true
+  keep_latest_only: true
+  save_final_pdfs_to_desktop_root: true
+
+quality:
+  difficulty_tiers: {must: 0.5, understand: 0.3, basic: 0.2}
+  review_loop: [brief, recite, self_test, exercises, examples, error_log]
+  glyph_gates: [compile, missing_chars, overfull_5pt, undefined_refs, straight_quotes]
+  content_gates: [scan_text, coverage_check, number_audit, blueprint, answer_lint]
+  design_gates: [pdf_metadata, pdf_bookmarks, embedded_fonts, a4_pages, layout_gap_hint, low_res_image]
+  visual_review: spot_checked
+  stranger_test: not_run
+  review_cycle_days: [1, 3, 7, 14]
+  answer_lint: true
+  blueprint_required_for_books: true
+
+learning_design:
+  # 吸收检索练习、间隔重复、交错练习、示例学习与双编码
+  principles:
+    - retrieval_practice        # 闭卷回忆、无答案版自测、闪卡
+    - spaced_repetition         # 1/3/7/14 天错题回访
+    - interleaving              # 预测题与综合题混排不同章节
+    - worked_examples            # 例题册先方法后步骤；习题答案给可复算步骤
+    - dual_coding                # 图/表 + 文字解释；图必须回答考点
+    - cognitive_load             # 一页一主线、一卡一问、简答每点 1–2 句
+  sprint_max_pages: 4
+  flashcard_one_question: true
+  error_log_fields: [题干, 错答, 正解, 错因, 回访]
+
+accessibility:
+  pdf_lang: zh-CN
+  metadata_required: [title, subject, keywords]
+  bookmarks_required_for_multipage: true
+  min_image_dpi: 110
+  no_color_only_meaning: true
+
+delivery:
+  workspace_dir_pattern: "./workspace/<课程>-<YYYYMMDD>"
+  desktop_folder_pattern: "%USERPROFILE%/Desktop/<课程>-复习资料-<YYYYMMDD>"
+  desktop_root_pdf_pattern: "%USERPROFILE%/Desktop/<课程>_<册名>_<YYYYMMDD>.pdf"
+  wps_sync_on_request: true
+  verify_sha256: true
+  archive_old_to: "_旧版"

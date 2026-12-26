@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dashboard 四选一 · 风格样例</title>
+<style>
+  :root {
+    --bg: #F6F2E8;
+    --ink: #191713;
+    --muted: #6E675A;
+    --line: #DCD4C3;
+    --accent: #A8422A;
+    --radius: 2px;
+    --ease: cubic-bezier(.22, 1, .36, 1);
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+         font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+         font-size: 14px; line-height: 1.7; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; text-decoration: none; }
+  h1, h2, p { margin: 0; }
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 56px 40px 72px; }
+
+  header.top { display: flex; justify-content: space-between; align-items: baseline;
+               border-bottom: 1.5px solid var(--ink); padding-bottom: 12px; }
+  .top b { font-size: 12px; letter-spacing: .2em; text-transform: uppercase; font-weight: 600; }
+  .top span { font-size: 10.5px; letter-spacing: .14em; color: var(--muted); }
+
+  .lead { display: flex; align-items: flex-end; justify-content: space-between;
+          gap: 40px; padding: 44px 0 40px; }
+  .lead h1 { font-family: Georgia, "Songti SC", "SimSun", serif; font-weight: 400;
+             font-size: clamp(38px, 5vw, 62px); line-height: 1.05; letter-spacing: -.03em; }
+  .lead p { max-width: 300px; font-size: 12px; line-height: 1.95; color: var(--muted);
+            border-left: 1px solid var(--line); padding-left: 16px; }
+  .lead p b { display: block; color: var(--ink); font-weight: 500; margin-bottom: 5px; }
+
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 30px 28px; }
+
+  .item { display: flex; flex-direction: column; }
+  .thumb { position: relative; aspect-ratio: 16 / 10; overflow: hidden;
+           border: 1px solid var(--line); background: #FFFDF8; border-radius: var(--radius); }
+  .thumb iframe { position: absolute; top: 0; left: 0; width: 1440px; height: 900px;
+                  border: 0; transform: scale(.3722); transform-origin: top left;
+                  pointer-events: none; }
+  .thumb::after { content: ""; position: absolute; inset: 0; box-shadow: inset 0 0 0 1px rgba(25,23,19,.04); }
+  .item:hover .thumb { border-color: var(--ink); }
+
+  .meta { display: flex; align-items: baseline; gap: 12px; padding-top: 12px; }
+  .no { font-family: Georgia, serif; font-size: 11px; letter-spacing: .12em; color: var(--muted); }
+  .meta h2 { font-family: Georgia, "Songti SC", "SimSun", serif; font-weight: 400;
+             font-size: 22px; letter-spacing: -.02em; }
+  .meta .go { margin-left: auto; font-size: 11px; color: var(--muted); }
+  .item:hover .go { color: var(--accent); }
+  .desc { font-size: 12.5px; color: var(--muted); margin-top: 4px; }
+  .tags { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 9px; }
+  .tags span { font-size: 10px; letter-spacing: .06em; padding: 3px 8px;
+               border: 1px solid var(--line); border-radius: 999px; color: var(--muted); }
+  .swatches { display: flex; gap: 3px; margin-left: auto; }
+  .swatches i { width: 9px; height: 9px; border-radius: 2px; display: block; }
+
+  footer { margin-top: 46px; padding-top: 14px; border-top: 1px solid var(--line);
+           display: flex; justify-content: space-between; gap: 24px;
+           font-size: 10.5px; color: var(--muted); line-height: 1.9; }
+  footer code { font-family: Consolas, monospace; font-size: 10.5px; }
+
+  @media (max-width: 900px) {
+    .wrap { padding: 32px 20px 48px; }
+    .grid { grid-template-columns: 1fr; gap: 26px; }
+    .lead { flex-direction: column; align-items: flex-start; gap: 20px; padding: 32px 0 28px; }
+    .lead p { border-left: 0; border-top: 1px solid var(--line); padding: 12px 0 0; max-width: none; }
+    .thumb iframe { transform: scale(.62); }
+  }
+  @media (prefers-reduced-motion: reduce) { .thumb iframe { transition: none; } }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="top">
+      <b>Dashboard Styles</b>
+      <span>BEAUTIFY-WEB-PDF / 4 STYLES</span>
+    </header>
+
+    <section class="lead">
+      <h1>四种工作台，<br>先选一种，再动手。</h1>
+      <p>
+        <b>怎么用</b>
+        打开任一 demo → 换成你的数据与文案 → 需要换色只改 tokens.css 对应一段。
+        每个 demo 的交互都能直接跑，不是静态图。
+      </p>
+    </section>
+
+    <div class="grid">
+      <a class="item" href="01-glass-collab.html">
+        <div class="thumb"><iframe src="01-glass-collab.html" loading="lazy" tabindex="-1" title="通透协作型预览"></iframe></div>
+        <div class="meta">
+          <span class="no">01</span>
+          <h2>通透协作型</h2>
+          <span class="go">打开 →</span>
+        </div>
+        <p class="desc">照片背景 + 半透明玻璃面板，彩色时间轴管理多项目任务。</p>
+        <div class="tags">
+          <span>项目管理</span><span>团队协作</span><span>点击进度筛选 / 再点恢复</span>
+          <span class="swatches"><i style="background:#7DE3C2"></i><i style="background:#FFC777"></i><i style="background:#93B4FF"></i><i style="background:#FFA0AC"></i></span>
+        </div>
+      </a>
+
+      <a class="item" href="02-clear-analytics.html">
+        <div class="thumb"><iframe src="02-clear-analytics.html" loading="lazy" tabindex="-1" title="清透分析型预览"></iframe></div>
+        <div class="meta">
+          <span class="no">02</span>
+          <h2>清透分析型</h2>
+          <span class="go">打开 →</span>
+        </div>
+        <p class="desc">三栏、大字号数字、细线图表与充足留白，数据自己说话。</p>
+        <div class="tags">
+          <span>数据分析</span><span>运营管理</span><span>月度 / 季度同步切换</span>
+          <span class="swatches"><i style="background:#1D1B14"></i><i style="background:#E2A32C"></i><i style="background:#D25E3C"></i></span>
+        </div>
+      </a>
+
+      <a class="item" href="03-editorial-split.html">
+        <div class="thumb"><iframe src="03-editorial-split.html" loading="lazy" tabindex="-1" title="编辑分栏型预览"></iframe></div>
+        <div class="meta">
+          <span class="no">03</span>
+          <h2>编辑分栏型</h2>
+          <span class="go">打开 →</span>
+        </div>
+        <p class="desc">杂志式大标题与不对称分栏，渐变面板承接当日详情。</p>
+        <div class="tags">
+          <span>内容管理</span><span>创作平台</span><span>点页数 → 趋势柱高亮</span>
+          <span class="swatches"><i style="background:#E5E9DB"></i><i style="background:#A9BFA2"></i><i style="background:#E4D3BC"></i></span>
+        </div>
+      </a>
+
+      <a class="item" href="04-warm-fitness.html">
+        <div class="thumb"><iframe src="04-warm-fitness.html" loading="lazy" tabindex="-1" title="暖色运动风预览"></iframe></div>
+        <div class="meta">
+          <span class="no">04</span>
+          <h2>暖色运动风</h2>
+          <span class="go">打开 →</span>
+        </div>
+        <p class="desc">大幅运动照片 + 珊瑚橙 + 圆润卡片，深色导航压住画面。</p>
+        <div class="tags">
+          <span>运动健康</span><span>个人管理</span><span>弹层记录 → 全局同步</span>
+          <span class="swatches"><i style="background:#201C18"></i><i style="background:#F0663F"></i><i style="background:#FFE3D6"></i></span>
+        </div>
+      </a>
+    </div>
+
+    <footer>
+      <span>缩略图为真实页面缩放渲染，改了 demo 会自动同步。示例数据均在 HTML 内，替换 <code>data-demo</code> 标记区块即可。</span>
+      <span>tokens.css · patterns.css</span>
+    </footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,242 @@
+[
+ {
+  "word": "souvenir",
+  "band": "mid",
+  "pos": "n",
+  "cn": "纪念品",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "sovereign",
+  "band": "mid",
+  "pos": "n / adj",
+  "cn": "君主；统治的；拥有最高统治权的， 至高无上的； 具有独立主权的；君主，元首",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "soy",
+  "band": "mid",
+  "pos": "n",
+  "cn": "大豆，黄豆；酱油",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "span",
+  "band": "mid",
+  "pos": "n / vt",
+  "cn": "（桥墩间的）墩距；跨距，一段时间；持续， 贯穿， 包括； 横跨， 跨越",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "spark",
+  "band": "mid",
+  "pos": "n",
+  "cn": "火花",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "sparkle",
+  "band": "mid",
+  "pos": "vi / n",
+  "cn": "发光，闪耀，闪烁；活跃，焕发；闪光， 闪耀， 闪烁； 活力， 生气",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "specialist",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 专家；专科医生",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "specialty",
+  "band": "mid",
+  "pos": "n",
+  "cn": "特产， 名产， 特色菜； 专业， 专长",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "specimen",
+  "band": "mid",
+  "pos": "n",
+  "cn": "抽样，样品",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "spectacle",
+  "band": "mid",
+  "pos": "n",
+  "cn": "景象；场面，景象；奇观；演出， 场面； 景象， 壮观； 眼镜",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "spectrum",
+  "band": "mid",
+  "pos": "n",
+  "cn": "系列，范围；波谱；谱， 光谱， 频谱； 范围， 幅度， 系列",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "spice",
+  "band": "mid",
+  "pos": "n / vt",
+  "cn": "香料，调味品；香料，调味品；趣味，情趣，风味；使增添趣味； 加香料于",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "spill",
+  "band": "mid",
+  "pos": "n",
+  "cn": "（人）摔下，跌下",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "spine",
+  "band": "mid",
+  "pos": "n",
+  "cn": "脊柱， 脊椎； 刺， 刺毛； 书脊",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "spiral",
+  "band": "mid",
+  "pos": "adj / vi / n",
+  "cn": "螺旋（形）的，盘旋的；盘旋上升； 不断急剧地上升；螺旋的；螺旋，螺旋式的上升",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "spite",
+  "band": "mid",
+  "pos": "n / vt",
+  "cn": "n. 恶意；怨恨",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "splash",
+  "band": "mid",
+  "pos": "v / n",
+  "cn": "溅泼；泼水；溅泼声；溅，泼；溅泼声； 溅出的水； 斑点",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "sponge",
+  "band": "mid",
+  "pos": "v / n",
+  "cn": "用湿海绵擦， 揩； 过寄生生活；海绵",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "sponsor",
+  "band": "mid",
+  "pos": "v",
+  "cn": "赞助, 赞助商",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "spontaneous",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "自发的， 无意识的； 自然的， 天真率直的",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "spouse",
+  "band": "mid",
+  "pos": "n",
+  "cn": "配偶",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "squash",
+  "band": "mid",
+  "pos": "v / n",
+  "cn": "压碎；果汁饮料",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "squat",
+  "band": "mid",
+  "pos": "v",
+  "cn": "（使）蹲下",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "stability",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 稳定；稳固",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "stack",
+  "band": "mid",
+  "pos": "n / vt",
+  "cn": "堆，垛；堆积， 堆放于",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "stain",
+  "band": "mid",
+  "pos": "n",
+  "cn": "污渍，污点",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "staircase",
+  "band": "mid",
+  "pos": "n",
+  "cn": "楼梯",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "stalk",
+  "band": "mid",
+  "pos": "n / vi / vt",
+  "cn": "主茎，叶柄；高视阔步地走；茎，梗，柄；悄悄地跟踪",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "stall",
+  "band": "mid",
+  "pos": "n / v",
+  "cn": "货摊，书摊；马厩；熄火； 拖延， 推迟；货摊；",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "statistics",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 统计数字；统计学",
+  "lvl": "c4",
+  "tier": "often"
+ }
+]

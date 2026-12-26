@@ -1,0 +1,242 @@
+[
+ {
+  "word": "insect",
+  "band": "mid",
+  "pos": "n",
+  "cn": "昆虫， 虫",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "insert",
+  "band": "mid",
+  "pos": "v / vt",
+  "cn": "插入，放进；插入， 嵌入； 登载",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "insight",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 洞察力；见识",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "insignificant",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "无意义的；低微的",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "inspiration",
+  "band": "mid",
+  "pos": "n",
+  "cn": "灵感；妙想；鼓舞；灵感； 鼓舞人心的人",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "inspire",
+  "band": "mid",
+  "pos": "v / vt",
+  "cn": "鼓励；鼓舞； 给…以灵感",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "install",
+  "band": "mid",
+  "pos": "vt",
+  "cn": "安装， 设置； 使就职， 任命",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "instinct",
+  "band": "mid",
+  "pos": "n",
+  "cn": "本能； 直觉， 生性",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "institute",
+  "band": "mid",
+  "pos": "n / vt",
+  "cn": "n. 研究所；学院  vt. 建立",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "institution",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 机构；制度；习俗",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "instruct",
+  "band": "mid",
+  "pos": "vt",
+  "cn": "教， 指示； 通知； 教育",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "instructor",
+  "band": "mid",
+  "pos": "n",
+  "cn": "指导者，教员",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "instrument",
+  "band": "mid",
+  "pos": "n",
+  "cn": "仪器， 工具； 乐器",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "intact",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "完整无缺的； 未经触动的； 未受损伤的",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "integrity",
+  "band": "mid",
+  "pos": "n",
+  "cn": "正直；诚实，正直；正直， 诚实， 诚恳； 完整， 完全， 完善",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "intellect",
+  "band": "mid",
+  "pos": "n",
+  "cn": "理智，智力，才智；智力， 理解力； 才智非凡的人",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "intellectual",
+  "band": "mid",
+  "pos": "adj / n",
+  "cn": "adj. 智力的；知识的  n. 知识分子",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "intensive",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "加强的； 精耕细作的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "intent",
+  "band": "mid",
+  "pos": "adj / n",
+  "cn": "目不转睛的，热切的；专心的， 专注的； 急切的；意图，意向，目的",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "interact",
+  "band": "mid",
+  "pos": "v / vi",
+  "cn": "v. 互动；相互影响",
+  "lvl": "c6",
+  "tier": "often"
+ },
+ {
+  "word": "interaction",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 互动；相互作用",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "intercourse",
+  "band": "mid",
+  "pos": "n",
+  "cn": "交际，往来，交流；性交； 交流， 交往， 交际",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "interference",
+  "band": "mid",
+  "pos": "n",
+  "cn": "干涉",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "interior",
+  "band": "mid",
+  "pos": "n / adj",
+  "cn": "内部；内部的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "interpret",
+  "band": "mid",
+  "pos": "v",
+  "cn": "v. 解释；口译",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "interpretation",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 解释；解读；口译",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "intersection",
+  "band": "mid",
+  "pos": "n",
+  "cn": "道路交叉口， 交点",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "intervene",
+  "band": "mid",
+  "pos": "v / vi",
+  "cn": "干涉；干涉，干预；干涉， 干预； 干扰， 阻挠",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "intervention",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 干预；介入",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "intimate",
+  "band": "mid",
+  "pos": "adj / n / vt",
+  "cn": "亲密的；亲密的，个人的；至交， 密友；暗示， 提示",
+  "lvl": "c4",
+  "tier": "seen"
+ }
+]

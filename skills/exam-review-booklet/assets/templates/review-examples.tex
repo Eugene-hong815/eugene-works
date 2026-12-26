@@ -1,0 +1,34 @@
+%% 例题册：单栏，11pt/1.40，19mm 页边距
+%% 约束：每题“题干→方法→解答→结论/提醒”；AI 自造答案必须标注；不把长公式塞入表格
+%% 用法：复制本文件与 review-common.sty 到 source/，把正文写入 content.tex
+\documentclass[UTF8,a4paper,11pt,fontset=none]{ctexart}
+\usepackage{review-common}
+\usepackage{multicol}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{makecell}
+
+\geometry{top=18mm,bottom=18mm,left=19mm,right=19mm,headsep=5mm,footskip=11mm}
+\linespread{1.40}
+\setlength{\parskip}{4pt}
+\setcounter{secnumdepth}{0}
+\setcounter{tocdepth}{1}
+
+\setcourse{课程名}{例题册}
+\fancyfoot[R]{}
+
+\newtcolorbox{solbox}{enhanced, breakable,
+  colback=black!2, colframe=black!12, boxrule=0.4pt, arc=1mm,
+  left=7pt,right=7pt,top=4pt,bottom=4pt, before skip=2pt, after skip=4pt}
+\newcommand{\exheader}[2]{%
+  \par\needspace{8\baselineskip}\vspace{4pt}%
+  \noindent{\sffamily\bfseries\color{rvnavy}#1\quad #2}\par\nopagebreak\vspace{1pt}%
+}
+\newcommand{\ansitem}[2]{%
+  \par\noindent{\sffamily\bfseries\color{rvnavy}#1}#2\par
+}
+\newcommand{\hl}[1]{\textcolor{rvred}{\ifmmode\mathbf{#1}\else\bfseries #1\fi}}
+
+\begin{document}
+\input{content}
+\end{document}

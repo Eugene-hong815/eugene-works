@@ -1,0 +1,59 @@
+%% 核心考点精简册（brief）：每章一页，两栏速览
+%% 用法：一节一章，\bchapter 后接 bcols 环境，块用 \bblock/\bit，最后 \bkey。
+%% 约束：每章 1 页；8–14 条核心考点；不写例题、答案、来源表；不靠缩字号硬塞。
+\documentclass[UTF8,a4paper,10.5pt,fontset=none]{ctexart}
+\usepackage{review-common}
+\usepackage{multicol}
+\geometry{top=17mm,bottom=16mm,left=15mm,right=15mm,headheight=22pt,headsep=4mm,footskip=9mm}
+\linespread{1.28}
+\setlength{\parskip}{1.5pt}
+\setcounter{secnumdepth}{0}
+\renewcommand{\arraystretch}{1.20}
+
+\setcourse{课程名}{核心考点精简册}
+\fancyhead[L]{\footnotesize\sffamily\color{rvgray}\rvcourse・核心考点精简册}
+\fancyhead[R]{\footnotesize\sffamily\color{rvgray}\nouppercase{\leftmark}}
+\fancyfoot[L]{}
+\fancyfoot[R]{}
+
+% \bchapter{章号}{章名}{主线}{核心考点条数}
+\newcommand{\bchapter}[4]{%
+  \clearpage
+  \phantomsection\addcontentsline{toc}{section}{第 #1 章\quad #2}%
+  \markboth{#1 #2}{#1 #2}%
+  \noindent
+  \begin{minipage}[b]{0.12\linewidth}
+    {\sffamily\bfseries\color{rvnavy!35}\fontsize{31}{31}\selectfont #1}
+  \end{minipage}%
+  \begin{minipage}[b]{0.72\linewidth}
+    {\sffamily\bfseries\fontsize{16.5}{20}\selectfont\color{rvink}#2}\par\vspace{2pt}
+    {\footnotesize\color{rvgray}第 #1 章\quad 主线：#3}
+  \end{minipage}%
+  \begin{minipage}[b]{0.15\linewidth}\raggedleft
+    {\footnotesize\color{rvgray}核心考点}\\[1pt]
+    {\sffamily\bfseries\color{rvnavy}#4 条}
+  \end{minipage}\par\vspace{4pt}
+  {\color{rvnavy!45}\rule{\linewidth}{0.8pt}}\par\vspace{3pt}
+  \small
+}
+
+\newenvironment{bcols}
+  {\begin{multicols}{2}\raggedcolumns\setlength{\columnsep}{6mm}}
+  {\end{multicols}}
+
+\newcommand{\bblock}[2]{%
+  \par\needspace{3\baselineskip}\vspace{1pt}%
+  \noindent{\sffamily\bfseries\color{rvnavy}#1\quad\color{rvink}#2}\par\nopagebreak\vspace{0.5pt}%
+}
+\newcommand{\bit}[1]{%
+  \par\noindent\hangindent=1.05em\hangafter=1{\color{rvnavy}\textbullet}\enspace #1\par
+}
+\newcommand{\bkey}[1]{%
+  \par\normalsize\vspace{3pt}%
+  {\color{rvnavy!45}\rule{\linewidth}{0.5pt}}\par\vspace{2pt}%
+  \noindent{\sffamily\bfseries\color{rvnavy}要点：}{\small #1}\par
+}
+
+\begin{document}
+\input{content}
+\end{document}

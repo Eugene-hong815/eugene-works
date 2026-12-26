@@ -1,0 +1,242 @@
+[
+ {
+  "word": "subtle",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "adj. 细微的；微妙的；不易察觉的",
+  "lvl": "c6",
+  "tier": "often"
+ },
+ {
+  "word": "suburban",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "郊区的",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "successor",
+  "band": "mid",
+  "pos": "n",
+  "cn": "继承人，继任者；接替的人或事物， 继任者",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "suffice",
+  "band": "mid",
+  "pos": "v / vi",
+  "cn": "足够",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "sufficient",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "足够的， 充分的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "summit",
+  "band": "mid",
+  "pos": "n",
+  "cn": "顶点，最高点；极度；最高点， 峰顶； 最高级会议",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "summon",
+  "band": "mid",
+  "pos": "v / vt",
+  "cn": "召唤；鼓起（勇气）；召唤， 传唤； 鼓起， 振作； 召集， 召开",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "superb",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "壮丽的；超等的",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "superficial",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "表面的；表面的；肤浅的；表面的， 肤浅的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "superintendent",
+  "band": "mid",
+  "pos": "n",
+  "cn": "主管人， 监管人， 负责人； 警长",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "superstition",
+  "band": "mid",
+  "pos": "n",
+  "cn": "迷信，迷信行为",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "supervisor",
+  "band": "mid",
+  "pos": "n",
+  "cn": "督导",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "suppress",
+  "band": "mid",
+  "pos": "v / vt",
+  "cn": "镇压，压制；镇压；抑制；禁止发表；封锁；查禁；压制， 镇压； 禁止发表， 查禁； 抑制， 忍住； 阻止…的生长",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "surge",
+  "band": "mid",
+  "pos": "vi / n",
+  "cn": "蜂拥而出；洋溢，奔放；汹涌，奔腾；洋溢， 奔放； 急剧上升， 猛增； 浪涛般汹涌奔腾",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "surgical",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "手术的",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "survey",
+  "band": "mid",
+  "pos": "v / n",
+  "cn": "n. 调查；v. 调查；审视",
+  "lvl": "c4",
+  "tier": "hot"
+ },
+ {
+  "word": "suspend",
+  "band": "mid",
+  "pos": "v",
+  "cn": "暂停",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "suspension",
+  "band": "mid",
+  "pos": "n",
+  "cn": "暂停， 中止； 暂令停止参加， 暂时剥夺； 悬架， 悬置机构； 悬浮液； 悬， 挂， 吊",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "suspicion",
+  "band": "mid",
+  "pos": "n",
+  "cn": "怀疑， 疑心， 猜疑； 一点儿， 少量",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "sustain",
+  "band": "mid",
+  "pos": "vt",
+  "cn": "vt. 保持；维持；支撑",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "swamp",
+  "band": "mid",
+  "pos": "n / vt",
+  "cn": "沼泽；淹没， 浸没； 难倒， 压倒",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "swap",
+  "band": "mid",
+  "pos": "n&v",
+  "cn": "交换",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "sway",
+  "band": "mid",
+  "pos": "v",
+  "cn": "影响",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "sweetness",
+  "band": "mid",
+  "pos": "n",
+  "cn": "甜蜜，芬芳；愉悦，美好",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "symbolic",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "符号的； 象征性的",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "sympathetic",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "同情的；同情的； 和谐的； 赞同的， 支持的； 合意的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "sympathy",
+  "band": "mid",
+  "pos": "n",
+  "cn": "同情； 一致； 支持， 赞同",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "symphony",
+  "band": "mid",
+  "pos": "n",
+  "cn": "交响乐；交响乐团；交响乐， 交响曲； 和谐， 协调",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "symptom",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 症状；征兆",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "syndrome",
+  "band": "mid",
+  "pos": "n",
+  "cn": "综合病症， 综合症状； 一系列表现",
+  "lvl": "c6",
+  "tier": "seen"
+ }
+]

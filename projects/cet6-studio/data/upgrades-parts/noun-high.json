@@ -1,0 +1,2453 @@
+{
+  "abuse": {
+    "to": [
+      [
+        "misuse",
+        "滥用"
+      ],
+      [
+        "exploitation",
+        "剥削"
+      ]
+    ],
+    "n": "abuse 可指滥用、虐待；按语境选，不要一律替换。"
+  },
+  "account": {
+    "to": [
+      [
+        "report",
+        "记述"
+      ],
+      [
+        "description",
+        "描述"
+      ]
+    ],
+    "n": "account 作名词表「叙述」时可用 report / description；表「账户」不换。"
+  },
+  "action": {
+    "to": [
+      [
+        "measure",
+        "措施"
+      ],
+      [
+        "initiative",
+        "行动方案"
+      ]
+    ]
+  },
+  "advantage": {
+    "to": [
+      [
+        "benefit",
+        "好处"
+      ],
+      [
+        "merit",
+        "优点"
+      ]
+    ]
+  },
+  "adventure": {
+    "to": [
+      [
+        "expedition",
+        "探险"
+      ],
+      [
+        "escapade",
+        "冒险经历"
+      ]
+    ],
+    "n": "expedition 偏有组织的探险；adventure 更泛。"
+  },
+  "agent": {
+    "to": [
+      [
+        "representative",
+        "代表"
+      ],
+      [
+        "proxy",
+        "代理人"
+      ]
+    ]
+  },
+  "alarm": {
+    "to": [
+      [
+        "concern",
+        "忧虑"
+      ],
+      [
+        "panic",
+        "恐慌"
+      ]
+    ],
+    "n": "alarm 表「警报」时不换；表「担忧」时用 concern。"
+  },
+  "alternative": {
+    "to": [
+      [
+        "option",
+        "选项"
+      ],
+      [
+        "substitute",
+        "替代方案"
+      ]
+    ]
+  },
+  "analysis": {
+    "to": [
+      [
+        "examination",
+        "审视"
+      ],
+      [
+        "assessment",
+        "评估"
+      ]
+    ]
+  },
+  "appeal": {
+    "to": [
+      [
+        "attraction",
+        "吸引力"
+      ],
+      [
+        "request",
+        "呼吁"
+      ]
+    ],
+    "n": "appeal 表「吸引力」或「呼吁」；按语境选 attraction / request。"
+  },
+  "appearance": {
+    "to": [
+      [
+        "look",
+        "外表"
+      ],
+      [
+        "arrival",
+        "出现"
+      ]
+    ]
+  },
+  "approach": {
+    "to": [
+      [
+        "method",
+        "方法"
+      ],
+      [
+        "strategy",
+        "策略"
+      ]
+    ]
+  },
+  "assault": {
+    "to": [
+      [
+        "attack",
+        "攻击"
+      ],
+      [
+        "violation",
+        "侵犯"
+      ]
+    ]
+  },
+  "award": {
+    "to": [
+      [
+        "prize",
+        "奖项"
+      ],
+      [
+        "honor",
+        "荣誉"
+      ]
+    ]
+  },
+  "basis": {
+    "to": [
+      [
+        "foundation",
+        "基础"
+      ],
+      [
+        "groundwork",
+        "基础工作"
+      ]
+    ]
+  },
+  "battle": {
+    "to": [
+      [
+        "struggle",
+        "斗争"
+      ],
+      [
+        "conflict",
+        "冲突"
+      ]
+    ]
+  },
+  "boom": {
+    "to": [
+      [
+        "surge",
+        "激增"
+      ],
+      [
+        "expansion",
+        "扩张"
+      ]
+    ]
+  },
+  "budget": {
+    "to": [
+      [
+        "funding",
+        "资金"
+      ],
+      [
+        "allocation",
+        "拨款"
+      ]
+    ]
+  },
+  "burden": {
+    "to": [
+      [
+        "load",
+        "负担"
+      ],
+      [
+        "responsibility",
+        "责任"
+      ]
+    ]
+  },
+  "campaign": {
+    "to": [
+      [
+        "movement",
+        "运动"
+      ],
+      [
+        "initiative",
+        "倡议"
+      ]
+    ]
+  },
+  "challenge": {
+    "to": [
+      [
+        "difficulty",
+        "困难"
+      ],
+      [
+        "test",
+        "考验"
+      ]
+    ]
+  },
+  "character": {
+    "to": [
+      [
+        "personality",
+        "性格"
+      ],
+      [
+        "nature",
+        "本性"
+      ]
+    ]
+  },
+  "charge": {
+    "to": [
+      [
+        "accusation",
+        "指控"
+      ],
+      [
+        "fee",
+        "费用"
+      ]
+    ],
+    "n": "charge 义项多；表指控用 accusation，表费用用 fee。"
+  },
+  "charm": {
+    "to": [
+      [
+        "appeal",
+        "吸引力"
+      ],
+      [
+        "attraction",
+        "魅力"
+      ]
+    ]
+  },
+  "clue": {
+    "to": [
+      [
+        "hint",
+        "线索"
+      ],
+      [
+        "evidence",
+        "证据"
+      ]
+    ]
+  },
+  "combination": {
+    "to": [
+      [
+        "blend",
+        "融合"
+      ],
+      [
+        "integration",
+        "整合"
+      ]
+    ]
+  },
+  "command": {
+    "to": [
+      [
+        "order",
+        "命令"
+      ],
+      [
+        "direction",
+        "指挥"
+      ]
+    ]
+  },
+  "commitment": {
+    "to": [
+      [
+        "dedication",
+        "投入"
+      ],
+      [
+        "obligation",
+        "义务"
+      ]
+    ]
+  },
+  "committee": {
+    "to": [
+      [
+        "panel",
+        "专门小组"
+      ],
+      [
+        "board",
+        "委员会"
+      ]
+    ]
+  },
+  "communication": {
+    "to": [
+      [
+        "interaction",
+        "互动"
+      ],
+      [
+        "exchange",
+        "交流"
+      ]
+    ]
+  },
+  "community": {
+    "to": [
+      [
+        "society",
+        "社会"
+      ],
+      [
+        "neighborhood",
+        "社区"
+      ]
+    ]
+  },
+  "competition": {
+    "to": [
+      [
+        "rivalry",
+        "竞争"
+      ],
+      [
+        "contest",
+        "比赛"
+      ]
+    ]
+  },
+  "complaint": {
+    "to": [
+      [
+        "grievance",
+        "不满"
+      ],
+      [
+        "protest",
+        "抗议"
+      ]
+    ]
+  },
+  "concept": {
+    "to": [
+      [
+        "notion",
+        "观念"
+      ],
+      [
+        "idea",
+        "想法"
+      ]
+    ]
+  },
+  "concern": {
+    "to": [
+      [
+        "worry",
+        "担忧"
+      ],
+      [
+        "issue",
+        "关注的问题"
+      ]
+    ]
+  },
+  "conference": {
+    "to": [
+      [
+        "convention",
+        "大会"
+      ],
+      [
+        "meeting",
+        "会议"
+      ]
+    ]
+  },
+  "confidence": {
+    "to": [
+      [
+        "assurance",
+        "自信"
+      ],
+      [
+        "self-belief",
+        "自我信念"
+      ]
+    ]
+  },
+  "conflict": {
+    "to": [
+      [
+        "dispute",
+        "争端"
+      ],
+      [
+        "clash",
+        "冲突"
+      ]
+    ]
+  },
+  "connection": {
+    "to": [
+      [
+        "link",
+        "联系"
+      ],
+      [
+        "relationship",
+        "关系"
+      ]
+    ]
+  },
+  "construction": {
+    "to": [
+      [
+        "building",
+        "建造"
+      ],
+      [
+        "creation",
+        "创建"
+      ]
+    ]
+  },
+  "contact": {
+    "to": [
+      [
+        "communication",
+        "沟通"
+      ],
+      [
+        "touch",
+        "联系"
+      ]
+    ]
+  },
+  "contest": {
+    "to": [
+      [
+        "competition",
+        "竞赛"
+      ],
+      [
+        "rivalry",
+        "角逐"
+      ]
+    ]
+  },
+  "contribution": {
+    "to": [
+      [
+        "input",
+        "投入"
+      ],
+      [
+        "donation",
+        "捐赠"
+      ]
+    ]
+  },
+  "council": {
+    "to": [
+      [
+        "board",
+        "委员会"
+      ],
+      [
+        "assembly",
+        "议事机构"
+      ]
+    ]
+  },
+  "counsel": {
+    "to": [
+      [
+        "advice",
+        "建议"
+      ],
+      [
+        "guidance",
+        "指导"
+      ]
+    ]
+  },
+  "creation": {
+    "to": [
+      [
+        "invention",
+        "发明"
+      ],
+      [
+        "production",
+        "创作"
+      ]
+    ]
+  },
+  "credit": {
+    "to": [
+      [
+        "recognition",
+        "认可"
+      ],
+      [
+        "praise",
+        "赞扬"
+      ]
+    ],
+    "n": "credit 表「赞扬、功劳」时用 recognition；表「信贷、学分」不换。"
+  },
+  "crime": {
+    "to": [
+      [
+        "offense",
+        "违法行为"
+      ],
+      [
+        "wrongdoing",
+        "不法行为"
+      ]
+    ]
+  },
+  "crisis": {
+    "to": [
+      [
+        "emergency",
+        "紧急情况"
+      ],
+      [
+        "crossroads",
+        "关键转折点"
+      ]
+    ]
+  },
+  "criticism": {
+    "to": [
+      [
+        "censure",
+        "谴责"
+      ],
+      [
+        "review",
+        "评论"
+      ]
+    ]
+  },
+  "crowd": {
+    "to": [
+      [
+        "throng",
+        "人群"
+      ],
+      [
+        "mass",
+        "群体"
+      ]
+    ]
+  },
+  "culture": {
+    "to": [
+      [
+        "tradition",
+        "传统"
+      ],
+      [
+        "civilization",
+        "文明"
+      ]
+    ]
+  },
+  "debate": {
+    "to": [
+      [
+        "discussion",
+        "讨论"
+      ],
+      [
+        "argument",
+        "争论"
+      ]
+    ]
+  },
+  "defeat": {
+    "to": [
+      [
+        "loss",
+        "失败"
+      ],
+      [
+        "failure",
+        "挫败"
+      ]
+    ]
+  },
+  "deposit": {
+    "to": [
+      [
+        "down payment",
+        "首付"
+      ],
+      [
+        "pledge",
+        "押金"
+      ]
+    ]
+  },
+  "destruction": {
+    "to": [
+      [
+        "devastation",
+        "毁灭"
+      ],
+      [
+        "ruin",
+        "毁坏"
+      ]
+    ]
+  },
+  "detail": {
+    "to": [
+      [
+        "particular",
+        "细节"
+      ],
+      [
+        "specifics",
+        "具体细节"
+      ]
+    ]
+  },
+  "device": {
+    "to": [
+      [
+        "instrument",
+        "器械"
+      ],
+      [
+        "gadget",
+        "小装置"
+      ]
+    ]
+  },
+  "dignity": {
+    "to": [
+      [
+        "honor",
+        "尊严"
+      ],
+      [
+        "self-respect",
+        "自尊"
+      ]
+    ]
+  },
+  "disaster": {
+    "to": [
+      [
+        "catastrophe",
+        "大灾难"
+      ],
+      [
+        "calamity",
+        "灾祸"
+      ]
+    ]
+  },
+  "disease": {
+    "to": [
+      [
+        "illness",
+        "疾病"
+      ],
+      [
+        "condition",
+        "病症"
+      ]
+    ]
+  },
+  "display": {
+    "to": [
+      [
+        "exhibition",
+        "展览"
+      ],
+      [
+        "showcase",
+        "展示"
+      ]
+    ]
+  },
+  "division": {
+    "to": [
+      [
+        "split",
+        "分裂"
+      ],
+      [
+        "separation",
+        "分离"
+      ]
+    ]
+  },
+  "emergency": {
+    "to": [
+      [
+        "crisis",
+        "危机"
+      ],
+      [
+        "urgency",
+        "紧急"
+      ]
+    ]
+  },
+  "emotion": {
+    "to": [
+      [
+        "feeling",
+        "感受"
+      ],
+      [
+        "sentiment",
+        "情绪"
+      ]
+    ]
+  },
+  "engagement": {
+    "to": [
+      [
+        "involvement",
+        "参与"
+      ],
+      [
+        "appointment",
+        "约定"
+      ]
+    ]
+  },
+  "entertainment": {
+    "to": [
+      [
+        "amusement",
+        "娱乐"
+      ],
+      [
+        "recreation",
+        "消遣"
+      ]
+    ]
+  },
+  "entry": {
+    "to": [
+      [
+        "admission",
+        "进入"
+      ],
+      [
+        "entrance",
+        "入口"
+      ]
+    ]
+  },
+  "environment": {
+    "to": [
+      [
+        "surroundings",
+        "周围环境"
+      ],
+      [
+        "setting",
+        "环境背景"
+      ]
+    ]
+  },
+  "episode": {
+    "to": [
+      [
+        "incident",
+        "事件"
+      ],
+      [
+        "installment",
+        "一期"
+      ]
+    ]
+  },
+  "estate": {
+    "to": [
+      [
+        "property",
+        "地产"
+      ],
+      [
+        "assets",
+        "资产"
+      ]
+    ]
+  },
+  "evidence": {
+    "to": [
+      [
+        "proof",
+        "证据"
+      ],
+      [
+        "testimony",
+        "证词"
+      ]
+    ]
+  },
+  "evil": {
+    "to": [
+      [
+        "wickedness",
+        "邪恶"
+      ],
+      [
+        "wrongdoing",
+        "恶行"
+      ]
+    ]
+  },
+  "exchange": {
+    "to": [
+      [
+        "interchange",
+        "交换"
+      ],
+      [
+        "swap",
+        "互换"
+      ]
+    ]
+  },
+  "excuse": {
+    "to": [
+      [
+        "justification",
+        "正当理由"
+      ],
+      [
+        "pretext",
+        "借口"
+      ]
+    ]
+  },
+  "existence": {
+    "to": [
+      [
+        "presence",
+        "存在"
+      ],
+      [
+        "being",
+        "生存"
+      ]
+    ]
+  },
+  "expectation": {
+    "to": [
+      [
+        "anticipation",
+        "预期"
+      ],
+      [
+        "outlook",
+        "前景"
+      ]
+    ]
+  },
+  "expression": {
+    "to": [
+      [
+        "utterance",
+        "言辞"
+      ],
+      [
+        "phrase",
+        "表达方式"
+      ]
+    ]
+  },
+  "facility": {
+    "to": [
+      [
+        "amenity",
+        "便利设施"
+      ],
+      [
+        "infrastructure",
+        "基础设施"
+      ]
+    ]
+  },
+  "faith": {
+    "to": [
+      [
+        "belief",
+        "信念"
+      ],
+      [
+        "trust",
+        "信任"
+      ]
+    ]
+  },
+  "fault": {
+    "to": [
+      [
+        "flaw",
+        "缺陷"
+      ],
+      [
+        "defect",
+        "瑕疵"
+      ]
+    ]
+  },
+  "favor": {
+    "to": [
+      [
+        "kindness",
+        "善意"
+      ],
+      [
+        "goodwill",
+        "好意"
+      ]
+    ]
+  },
+  "feast": {
+    "to": [
+      [
+        "banquet",
+        "宴席"
+      ],
+      [
+        "spread",
+        "丰盛的一餐"
+      ]
+    ]
+  },
+  "figure": {
+    "to": [
+      [
+        "statistic",
+        "数据"
+      ],
+      [
+        "personage",
+        "人物"
+      ]
+    ]
+  },
+  "flight": {
+    "to": [
+      [
+        "escape",
+        "逃跑"
+      ],
+      [
+        "getaway",
+        "逃离"
+      ]
+    ]
+  },
+  "force": {
+    "to": [
+      [
+        "strength",
+        "力量"
+      ],
+      [
+        "coercion",
+        "强制"
+      ]
+    ]
+  },
+  "foundation": {
+    "to": [
+      [
+        "basis",
+        "基础"
+      ],
+      [
+        "groundwork",
+        "根基"
+      ]
+    ]
+  },
+  "fraud": {
+    "to": [
+      [
+        "deception",
+        "欺骗"
+      ],
+      [
+        "scam",
+        "骗局"
+      ]
+    ]
+  },
+  "function": {
+    "to": [
+      [
+        "role",
+        "作用"
+      ],
+      [
+        "purpose",
+        "功能"
+      ]
+    ]
+  },
+  "fund": {
+    "to": [
+      [
+        "financing",
+        "融资"
+      ],
+      [
+        "capital",
+        "资金"
+      ]
+    ]
+  },
+  "furniture": {
+    "to": [
+      [
+        "furnishings",
+        "家具陈设"
+      ]
+    ]
+  },
+  "garbage": {
+    "to": [
+      [
+        "waste",
+        "废弃物"
+      ],
+      [
+        "refuse",
+        "垃圾（正式）"
+      ]
+    ]
+  },
+  "gossip": {
+    "to": [
+      [
+        "rumor",
+        "传言"
+      ],
+      [
+        "hearsay",
+        "道听途说"
+      ]
+    ]
+  },
+  "grief": {
+    "to": [
+      [
+        "sorrow",
+        "悲伤"
+      ],
+      [
+        "mourning",
+        "哀悼"
+      ]
+    ]
+  },
+  "guilt": {
+    "to": [
+      [
+        "culpability",
+        "罪责"
+      ],
+      [
+        "remorse",
+        "悔意"
+      ]
+    ]
+  },
+  "headquarters": {
+    "to": [
+      [
+        "base",
+        "总部"
+      ],
+      [
+        "center",
+        "中心"
+      ]
+    ]
+  },
+  "humanity": {
+    "to": [
+      [
+        "humankind",
+        "人类"
+      ],
+      [
+        "compassion",
+        "人道"
+      ]
+    ]
+  },
+  "impact": {
+    "to": [
+      [
+        "effect",
+        "影响"
+      ],
+      [
+        "influence",
+        "作用"
+      ]
+    ]
+  },
+  "incident": {
+    "to": [
+      [
+        "event",
+        "事件"
+      ],
+      [
+        "occurrence",
+        "发生的事"
+      ]
+    ]
+  },
+  "influence": {
+    "to": [
+      [
+        "effect",
+        "影响"
+      ],
+      [
+        "sway",
+        "支配力"
+      ]
+    ]
+  },
+  "insurance": {
+    "to": [
+      [
+        "coverage",
+        "保险范围"
+      ],
+      [
+        "protection",
+        "保障"
+      ]
+    ]
+  },
+  "item": {
+    "to": [
+      [
+        "article",
+        "物品"
+      ],
+      [
+        "entry",
+        "条目"
+      ]
+    ]
+  },
+  "justice": {
+    "to": [
+      [
+        "fairness",
+        "公平"
+      ],
+      [
+        "equity",
+        "公正"
+      ]
+    ]
+  },
+  "legend": {
+    "to": [
+      [
+        "myth",
+        "神话"
+      ],
+      [
+        "folklore",
+        "民间传说"
+      ]
+    ]
+  },
+  "location": {
+    "to": [
+      [
+        "site",
+        "地点"
+      ],
+      [
+        "position",
+        "位置"
+      ]
+    ]
+  },
+  "loyalty": {
+    "to": [
+      [
+        "allegiance",
+        "效忠"
+      ],
+      [
+        "fidelity",
+        "忠实"
+      ]
+    ]
+  },
+  "management": {
+    "to": [
+      [
+        "administration",
+        "管理"
+      ],
+      [
+        "oversight",
+        "监管"
+      ]
+    ]
+  },
+  "market": {
+    "to": [
+      [
+        "marketplace",
+        "市场"
+      ],
+      [
+        "sector",
+        "行业"
+      ]
+    ]
+  },
+  "matter": {
+    "to": [
+      [
+        "issue",
+        "问题"
+      ],
+      [
+        "affair",
+        "事务"
+      ]
+    ]
+  },
+  "measure": {
+    "to": [
+      [
+        "step",
+        "措施"
+      ],
+      [
+        "action",
+        "行动"
+      ]
+    ]
+  },
+  "message": {
+    "to": [
+      [
+        "communication",
+        "信息"
+      ],
+      [
+        "note",
+        "留言"
+      ]
+    ]
+  },
+  "miracle": {
+    "to": [
+      [
+        "wonder",
+        "奇迹"
+      ],
+      [
+        "marvel",
+        "令人惊叹之事"
+      ]
+    ]
+  },
+  "mission": {
+    "to": [
+      [
+        "task",
+        "任务"
+      ],
+      [
+        "objective",
+        "目标"
+      ]
+    ]
+  },
+  "motive": {
+    "to": [
+      [
+        "reason",
+        "原因"
+      ],
+      [
+        "incentive",
+        "动机"
+      ]
+    ]
+  },
+  "mystery": {
+    "to": [
+      [
+        "enigma",
+        "谜"
+      ],
+      [
+        "puzzle",
+        "难题"
+      ]
+    ]
+  },
+  "network": {
+    "to": [
+      [
+        "system",
+        "系统"
+      ],
+      [
+        "web",
+        "网络"
+      ]
+    ]
+  },
+  "number": {
+    "to": [
+      [
+        "figure",
+        "数字"
+      ],
+      [
+        "quantity",
+        "数量"
+      ]
+    ]
+  },
+  "objection": {
+    "to": [
+      [
+        "opposition",
+        "反对"
+      ],
+      [
+        "protest",
+        "抗议"
+      ]
+    ]
+  },
+  "observation": {
+    "to": [
+      [
+        "remark",
+        "评论"
+      ],
+      [
+        "finding",
+        "观察结果"
+      ]
+    ]
+  },
+  "operation": {
+    "to": [
+      [
+        "procedure",
+        "程序"
+      ],
+      [
+        "surgery",
+        "手术"
+      ]
+    ]
+  },
+  "option": {
+    "to": [
+      [
+        "alternative",
+        "替代方案"
+      ],
+      [
+        "choice",
+        "选择"
+      ]
+    ]
+  },
+  "origin": {
+    "to": [
+      [
+        "source",
+        "来源"
+      ],
+      [
+        "root",
+        "根源"
+      ]
+    ]
+  },
+  "outcome": {
+    "to": [
+      [
+        "result",
+        "结果"
+      ],
+      [
+        "consequence",
+        "后果"
+      ]
+    ]
+  },
+  "package": {
+    "to": [
+      [
+        "bundle",
+        "一揽子"
+      ],
+      [
+        "parcel",
+        "包裹"
+      ]
+    ]
+  },
+  "panic": {
+    "to": [
+      [
+        "fear",
+        "恐惧"
+      ],
+      [
+        "alarm",
+        "惊慌"
+      ]
+    ]
+  },
+  "paradise": {
+    "to": [
+      [
+        "heaven",
+        "天堂"
+      ],
+      [
+        "utopia",
+        "乌托邦"
+      ]
+    ]
+  },
+  "passion": {
+    "to": [
+      [
+        "enthusiasm",
+        "热情"
+      ],
+      [
+        "zeal",
+        "热忱"
+      ]
+    ]
+  },
+  "pattern": {
+    "to": [
+      [
+        "model",
+        "模式"
+      ],
+      [
+        "regularity",
+        "规律"
+      ]
+    ]
+  },
+  "penalty": {
+    "to": [
+      [
+        "punishment",
+        "处罚"
+      ],
+      [
+        "sanction",
+        "制裁"
+      ]
+    ]
+  },
+  "performance": {
+    "to": [
+      [
+        "achievement",
+        "成绩"
+      ],
+      [
+        "execution",
+        "执行"
+      ]
+    ]
+  },
+  "personality": {
+    "to": [
+      [
+        "character",
+        "性格"
+      ],
+      [
+        "temperament",
+        "气质"
+      ]
+    ]
+  },
+  "perspective": {
+    "to": [
+      [
+        "viewpoint",
+        "观点"
+      ],
+      [
+        "outlook",
+        "视角"
+      ]
+    ]
+  },
+  "phase": {
+    "to": [
+      [
+        "stage",
+        "阶段"
+      ],
+      [
+        "period",
+        "时期"
+      ]
+    ]
+  },
+  "plot": {
+    "to": [
+      [
+        "storyline",
+        "情节"
+      ],
+      [
+        "conspiracy",
+        "阴谋"
+      ]
+    ]
+  },
+  "possession": {
+    "to": [
+      [
+        "ownership",
+        "所有权"
+      ],
+      [
+        "asset",
+        "财产"
+      ]
+    ]
+  },
+  "possibility": {
+    "to": [
+      [
+        "likelihood",
+        "可能性"
+      ],
+      [
+        "prospect",
+        "前景"
+      ]
+    ]
+  },
+  "poverty": {
+    "to": [
+      [
+        "deprivation",
+        "匮乏"
+      ],
+      [
+        "hardship",
+        "困苦"
+      ]
+    ]
+  },
+  "practice": {
+    "to": [
+      [
+        "custom",
+        "惯例"
+      ],
+      [
+        "exercise",
+        "练习"
+      ]
+    ]
+  },
+  "preference": {
+    "to": [
+      [
+        "inclination",
+        "倾向"
+      ],
+      [
+        "priority",
+        "优先"
+      ]
+    ]
+  },
+  "pressure": {
+    "to": [
+      [
+        "strain",
+        "压力"
+      ],
+      [
+        "stress",
+        "紧张"
+      ]
+    ]
+  },
+  "principle": {
+    "to": [
+      [
+        "tenet",
+        "信条"
+      ],
+      [
+        "doctrine",
+        "原则"
+      ]
+    ]
+  },
+  "priority": {
+    "to": [
+      [
+        "precedence",
+        "优先地位"
+      ],
+      [
+        "emphasis",
+        "重点"
+      ]
+    ]
+  },
+  "privacy": {
+    "to": [
+      [
+        "seclusion",
+        "私密"
+      ],
+      [
+        "confidentiality",
+        "保密"
+      ]
+    ]
+  },
+  "procedure": {
+    "to": [
+      [
+        "process",
+        "流程"
+      ],
+      [
+        "protocol",
+        "规程"
+      ]
+    ]
+  },
+  "process": {
+    "to": [
+      [
+        "procedure",
+        "程序"
+      ],
+      [
+        "progression",
+        "进程"
+      ]
+    ]
+  },
+  "profession": {
+    "to": [
+      [
+        "occupation",
+        "职业"
+      ],
+      [
+        "career",
+        "职业生涯"
+      ]
+    ]
+  },
+  "proof": {
+    "to": [
+      [
+        "evidence",
+        "证据"
+      ],
+      [
+        "verification",
+        "核实"
+      ]
+    ]
+  },
+  "property": {
+    "to": [
+      [
+        "asset",
+        "资产"
+      ],
+      [
+        "estate",
+        "地产"
+      ]
+    ]
+  },
+  "quantity": {
+    "to": [
+      [
+        "amount",
+        "数量"
+      ],
+      [
+        "volume",
+        "总量"
+      ]
+    ]
+  },
+  "question": {
+    "to": [
+      [
+        "query",
+        "疑问"
+      ],
+      [
+        "issue",
+        "问题"
+      ]
+    ]
+  },
+  "range": {
+    "to": [
+      [
+        "scope",
+        "范围"
+      ],
+      [
+        "extent",
+        "程度"
+      ]
+    ]
+  },
+  "rate": {
+    "to": [
+      [
+        "pace",
+        "速度"
+      ],
+      [
+        "proportion",
+        "比例"
+      ]
+    ]
+  },
+  "reaction": {
+    "to": [
+      [
+        "response",
+        "反应"
+      ],
+      [
+        "feedback",
+        "反馈"
+      ]
+    ]
+  },
+  "reason": {
+    "to": [
+      [
+        "rationale",
+        "理由"
+      ],
+      [
+        "cause",
+        "原因"
+      ]
+    ]
+  },
+  "recognition": {
+    "to": [
+      [
+        "acknowledgment",
+        "承认"
+      ],
+      [
+        "appreciation",
+        "赏识"
+      ]
+    ]
+  },
+  "recovery": {
+    "to": [
+      [
+        "recuperation",
+        "康复"
+      ],
+      [
+        "rebound",
+        "回升"
+      ]
+    ]
+  },
+  "region": {
+    "to": [
+      [
+        "area",
+        "地区"
+      ],
+      [
+        "district",
+        "区域"
+      ]
+    ]
+  },
+  "relief": {
+    "to": [
+      [
+        "comfort",
+        "安慰"
+      ],
+      [
+        "alleviation",
+        "缓解"
+      ]
+    ]
+  },
+  "religion": {
+    "to": [
+      [
+        "faith",
+        "信仰"
+      ],
+      [
+        "belief system",
+        "信仰体系"
+      ]
+    ]
+  },
+  "reputation": {
+    "to": [
+      [
+        "standing",
+        "声望"
+      ],
+      [
+        "prestige",
+        "威望"
+      ]
+    ]
+  },
+  "response": {
+    "to": [
+      [
+        "reaction",
+        "反应"
+      ],
+      [
+        "reply",
+        "答复"
+      ]
+    ]
+  },
+  "responsibility": {
+    "to": [
+      [
+        "duty",
+        "职责"
+      ],
+      [
+        "accountability",
+        "问责"
+      ]
+    ]
+  },
+  "revenge": {
+    "to": [
+      [
+        "retaliation",
+        "报复"
+      ],
+      [
+        "vengeance",
+        "复仇"
+      ]
+    ]
+  },
+  "reward": {
+    "to": [
+      [
+        "benefit",
+        "益处"
+      ],
+      [
+        "compensation",
+        "回报"
+      ]
+    ]
+  },
+  "rhythm": {
+    "to": [
+      [
+        "pattern",
+        "规律"
+      ],
+      [
+        "cadence",
+        "节奏"
+      ]
+    ]
+  },
+  "rule": {
+    "to": [
+      [
+        "regulation",
+        "规定"
+      ],
+      [
+        "principle",
+        "原则"
+      ]
+    ]
+  },
+  "sacrifice": {
+    "to": [
+      [
+        "offering",
+        "献出"
+      ],
+      [
+        "loss",
+        "损失"
+      ]
+    ]
+  },
+  "scale": {
+    "to": [
+      [
+        "extent",
+        "程度"
+      ],
+      [
+        "magnitude",
+        "规模"
+      ]
+    ]
+  },
+  "scandal": {
+    "to": [
+      [
+        "controversy",
+        "争议"
+      ],
+      [
+        "disgrace",
+        "丑闻"
+      ]
+    ]
+  },
+  "score": {
+    "to": [
+      [
+        "result",
+        "结果"
+      ],
+      [
+        "tally",
+        "计数"
+      ]
+    ]
+  },
+  "section": {
+    "to": [
+      [
+        "segment",
+        "部分"
+      ],
+      [
+        "portion",
+        "份额"
+      ]
+    ]
+  },
+  "security": {
+    "to": [
+      [
+        "safety",
+        "安全"
+      ],
+      [
+        "protection",
+        "保障"
+      ]
+    ]
+  },
+  "series": {
+    "to": [
+      [
+        "sequence",
+        "序列"
+      ],
+      [
+        "succession",
+        "一连串"
+      ]
+    ]
+  },
+  "session": {
+    "to": [
+      [
+        "meeting",
+        "会议"
+      ],
+      [
+        "sitting",
+        "会期"
+      ]
+    ]
+  },
+  "shelter": {
+    "to": [
+      [
+        "refuge",
+        "避难所"
+      ],
+      [
+        "housing",
+        "住所"
+      ]
+    ]
+  },
+  "sight": {
+    "to": [
+      [
+        "vision",
+        "视力"
+      ],
+      [
+        "view",
+        "景象"
+      ]
+    ]
+  },
+  "signal": {
+    "to": [
+      [
+        "indication",
+        "迹象"
+      ],
+      [
+        "sign",
+        "信号"
+      ]
+    ]
+  },
+  "situation": {
+    "to": [
+      [
+        "circumstance",
+        "情形"
+      ],
+      [
+        "condition",
+        "状况"
+      ]
+    ]
+  },
+  "solution": {
+    "to": [
+      [
+        "remedy",
+        "补救办法"
+      ],
+      [
+        "resolution",
+        "解决办法"
+      ]
+    ]
+  },
+  "species": {
+    "to": [
+      [
+        "kind",
+        "种类"
+      ],
+      [
+        "type",
+        "类型"
+      ]
+    ]
+  },
+  "spot": {
+    "to": [
+      [
+        "site",
+        "地点"
+      ],
+      [
+        "location",
+        "位置"
+      ]
+    ]
+  },
+  "status": {
+    "to": [
+      [
+        "standing",
+        "地位"
+      ],
+      [
+        "position",
+        "位置"
+      ]
+    ]
+  },
+  "storm": {
+    "to": [
+      [
+        "tempest",
+        "暴风雨"
+      ],
+      [
+        "upheaval",
+        "动荡"
+      ]
+    ]
+  },
+  "strategy": {
+    "to": [
+      [
+        "approach",
+        "方针"
+      ],
+      [
+        "plan",
+        "规划"
+      ]
+    ]
+  },
+  "strength": {
+    "to": [
+      [
+        "power",
+        "力量"
+      ],
+      [
+        "fortitude",
+        "坚毅"
+      ]
+    ]
+  },
+  "subject": {
+    "to": [
+      [
+        "topic",
+        "主题"
+      ],
+      [
+        "theme",
+        "题材"
+      ]
+    ]
+  },
+  "suit": {
+    "to": [
+      [
+        "outfit",
+        "套装"
+      ],
+      [
+        "ensemble",
+        "全套服装"
+      ]
+    ]
+  },
+  "survival": {
+    "to": [
+      [
+        "existence",
+        "生存"
+      ],
+      [
+        "endurance",
+        "持续"
+      ]
+    ]
+  },
+  "symbol": {
+    "to": [
+      [
+        "emblem",
+        "象征"
+      ],
+      [
+        "sign",
+        "标志"
+      ]
+    ]
+  },
+  "tension": {
+    "to": [
+      [
+        "strain",
+        "紧张"
+      ],
+      [
+        "friction",
+        "摩擦"
+      ]
+    ]
+  },
+  "territory": {
+    "to": [
+      [
+        "region",
+        "区域"
+      ],
+      [
+        "domain",
+        "领域"
+      ]
+    ]
+  },
+  "theory": {
+    "to": [
+      [
+        "hypothesis",
+        "假说"
+      ],
+      [
+        "framework",
+        "理论框架"
+      ]
+    ]
+  },
+  "therapy": {
+    "to": [
+      [
+        "treatment",
+        "治疗"
+      ],
+      [
+        "counseling",
+        "辅导"
+      ]
+    ]
+  },
+  "threat": {
+    "to": [
+      [
+        "menace",
+        "威胁"
+      ],
+      [
+        "danger",
+        "危险"
+      ]
+    ]
+  },
+  "trial": {
+    "to": [
+      [
+        "test",
+        "试验"
+      ],
+      [
+        "hearing",
+        "听证"
+      ]
+    ]
+  },
+  "tribe": {
+    "to": [
+      [
+        "group",
+        "群体"
+      ],
+      [
+        "community",
+        "共同体"
+      ]
+    ]
+  },
+  "trick": {
+    "to": [
+      [
+        "tactic",
+        "手段"
+      ],
+      [
+        "deception",
+        "欺骗"
+      ]
+    ]
+  },
+  "unity": {
+    "to": [
+      [
+        "solidarity",
+        "团结"
+      ],
+      [
+        "cohesion",
+        "凝聚力"
+      ]
+    ]
+  },
+  "version": {
+    "to": [
+      [
+        "edition",
+        "版本"
+      ],
+      [
+        "variant",
+        "变体"
+      ]
+    ]
+  },
+  "victim": {
+    "to": [
+      [
+        "sufferer",
+        "受害者"
+      ],
+      [
+        "casualty",
+        "伤亡者"
+      ]
+    ]
+  },
+  "vision": {
+    "to": [
+      [
+        "foresight",
+        "远见"
+      ],
+      [
+        "insight",
+        "洞察力"
+      ]
+    ]
+  },
+  "warning": {
+    "to": [
+      [
+        "alert",
+        "警报"
+      ],
+      [
+        "caution",
+        "警示"
+      ]
+    ]
+  },
+  "wealth": {
+    "to": [
+      [
+        "affluence",
+        "富裕"
+      ],
+      [
+        "prosperity",
+        "繁荣"
+      ]
+    ]
+  },
+  "wisdom": {
+    "to": [
+      [
+        "insight",
+        "智慧"
+      ],
+      [
+        "prudence",
+        "审慎"
+      ]
+    ]
+  }
+}

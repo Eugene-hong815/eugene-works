@@ -1,0 +1,242 @@
+[
+ {
+  "word": "vast",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 巨大的；浩瀚的",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "vault",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 拱顶；金库；地下墓室",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "vehicle",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 车辆；传播媒介，手段",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "version",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 版本；译文；说法",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "vessel",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 船；血管；容器",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "vice",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 恶习；缺点；虎钳",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "victim",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 受害者；牺牲者",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "video",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 录像的；n. 视频",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "view",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 看待；n. 观点；景色",
+  "lvl": "c4",
+  "tier": "hot"
+ },
+ {
+  "word": "villa",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 别墅",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "violent",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 暴力的；猛烈的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "virgin",
+  "band": "high",
+  "pos": "n / adj",
+  "cn": "adj. 未经开发的；n. 处女",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "virus",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 病毒",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "vision",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 视力；想象力；梦幻",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "visit",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 拜访；参观；n. 访问",
+  "lvl": "c6",
+  "tier": "often"
+ },
+ {
+  "word": "visual",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 看的；视觉的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "vital",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 极其重要的；有生命力的",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "volunteer",
+  "band": "high",
+  "pos": "n / v",
+  "cn": "n. 志愿者；v. 自愿做",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "vulnerable",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 脆弱的；易受攻击的",
+  "lvl": "c6",
+  "tier": "often"
+ },
+ {
+  "word": "wade",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 趟（河）；跋涉",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "wallet",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 皮夹子",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "ward",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 病房；监房；受监护人",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "warehouse",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 仓库，货栈",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "warning",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 警告，告诫",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "warrant",
+  "band": "high",
+  "pos": "n / vt",
+  "cn": "n. 令状；理由；vt. 证明…正当",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "way",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 路；方式；（特定）状态",
+  "lvl": "c6",
+  "tier": "hot"
+ },
+ {
+  "word": "wealth",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 财富；财产；丰富",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "web",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 网；网状物；网络",
+  "lvl": "c6",
+  "tier": "often"
+ },
+ {
+  "word": "weird",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 古怪的；离奇的",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "whale",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 鲸",
+  "lvl": "c4",
+  "tier": ""
+ }
+]

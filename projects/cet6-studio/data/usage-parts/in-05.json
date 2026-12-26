@@ -1,0 +1,242 @@
+[
+ {
+  "word": "box",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 盒子；（法庭）专席；包厢；v. 装箱",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "branch",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 分支；分公司；树枝",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "brand",
+  "band": "high",
+  "pos": "v / n / vt",
+  "cn": "n. 品牌，牌子；v. 使铭刻；打上烙印",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "breakfast",
+  "band": "high",
+  "pos": "v",
+  "cn": "n. 早餐；v. 吃早餐",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "bride",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 新娘",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "bridge",
+  "band": "high",
+  "pos": "v",
+  "cn": "n. 桥；桥梁；差距；v. 弥合",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "brief",
+  "band": "high",
+  "pos": "adj / vt / n",
+  "cn": "adj. 简短的；v. 介绍情况；n. 概要",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "brilliant",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 才华出众的；极好的；明亮的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "buck",
+  "band": "high",
+  "pos": "v / n / vi",
+  "cn": "n. 美元（口语）；雄鹿；v. 反对",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "bud",
+  "band": "high",
+  "pos": "vi / n",
+  "cn": "vi. 发芽；n. 芽，花蕾",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "budget",
+  "band": "high",
+  "pos": "n / v / adj",
+  "cn": "n. 预算；v. 编制预算；adj. 廉价的",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "bug",
+  "band": "high",
+  "pos": "n / vt",
+  "cn": "n. 虫子；故障；窃听器；vt. 烦扰",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "bull",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 公牛；（俚）胡说；看涨的人",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "bump",
+  "band": "high",
+  "pos": "v / vi",
+  "cn": "v. 碰，撞；颠簸；n. 碰撞；小幅增加",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "burden",
+  "band": "high",
+  "pos": "n / vt",
+  "cn": "n. 负担；v. 使负重",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "bust",
+  "band": "high",
+  "pos": "vi / vt / n",
+  "cn": "vt. 打破；查抄；n. 半身像；胸围",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "butt",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 大酒桶；（俚）屁股",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "buzz",
+  "band": "high",
+  "pos": "v / vi / n",
+  "cn": "vi. 嗡嗡叫；忙乱；n. 嗡嗡声；议论",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "cabin",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 小屋；机舱；船舱",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "cabinet",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 橱柜；内阁",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "cable",
+  "band": "high",
+  "pos": "n / vt",
+  "cn": "n. 电缆；缆索；电报；vt. 发电报",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "campaign",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 活动；运动；战役",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "can",
+  "band": "high",
+  "pos": "v",
+  "cn": "aux. 能，可以；n. 罐头；vt. 装罐",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "cancel",
+  "band": "high",
+  "pos": "v / vt",
+  "cn": "v. 取消；撤销",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "cancer",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 癌症；（比喻）弊病",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "candidate",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 候选人；应试者；求职者",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "cannon",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 大炮，加农炮",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "capable",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 有能力的，有才能的",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "capital",
+  "band": "high",
+  "pos": "adj",
+  "cn": "n. 首都；资本；大写字母；adj. 资本的；首要的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "capture",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 俘获；夺得；吸引；n. 捕获",
+  "lvl": "c4",
+  "tier": "seen"
+ }
+]

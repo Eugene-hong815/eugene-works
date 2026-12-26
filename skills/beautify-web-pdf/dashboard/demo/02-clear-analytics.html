@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="dash-clear">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>清透分析型 · 营收概览</title>
+<link rel="stylesheet" href="../tokens.css">
+<link rel="stylesheet" href="../patterns.css">
+<style>
+  .clear-shell { background: var(--bg); }
+
+  .wrap { display: grid; grid-template-columns: 224px minmax(0, 1fr) 316px;
+          max-width: var(--container); margin: 0 auto; min-height: 100vh; }
+
+  /* ---------- 左栏 ---------- */
+  .rail { padding: 34px 26px 28px; border-right: 1px solid var(--border);
+          display: flex; flex-direction: column; gap: 40px; }
+  .brand { display: flex; align-items: baseline; gap: 8px; }
+  .brand b { font-family: var(--font-display); font-size: 30px; font-weight: 600;
+             letter-spacing: -.06em; line-height: 1; }
+  .brand span { font-size: 10px; letter-spacing: .18em; color: var(--text-muted); }
+
+  .nav { display: flex; flex-direction: column; }
+  .nav a { display: flex; align-items: center; justify-content: space-between;
+           padding: 11px 0; font-size: 13px; color: var(--text-muted);
+           border-bottom: 1px solid transparent; }
+  .nav a:hover { color: var(--text); }
+  .nav a[aria-current="page"] { color: var(--text); border-bottom-color: var(--text); }
+  .nav a i { font-style: normal; font-size: 10px; letter-spacing: .1em; opacity: .5; }
+
+  .rail-foot { margin-top: auto; font-size: 10.5px; line-height: 1.9; color: var(--text-muted); }
+  .rail-foot b { display: block; color: var(--text); font-weight: 500; letter-spacing: .02em; }
+
+  /* ---------- 中栏 ---------- */
+  .main { padding: 46px 48px 30px; display: flex; flex-direction: column; gap: 30px; min-width: 0; }
+  .head { display: flex; align-items: flex-start; justify-content: space-between; gap: 24px; }
+  .head h1 { font-size: 15px; font-weight: 500; letter-spacing: .01em; margin-top: 8px; }
+  .head h1 span { color: var(--text-muted); font-weight: 400; }
+
+  .hero { display: flex; align-items: baseline; flex-wrap: wrap; gap: 10px 14px; }
+  .hero-num { font-size: clamp(54px, 6.6vw, 92px); line-height: .92; font-weight: 500;
+              letter-spacing: -.05em; display: flex; align-items: baseline; gap: 6px; }
+  .hero-num small { font-size: .22em; font-weight: 400; letter-spacing: 0; color: var(--text-muted); }
+  .delta { font-size: 13px; color: var(--data-coral); font-variant-numeric: tabular-nums; }
+  .delta.up { color: var(--data-olive); }
+
+  .figure { min-width: 0; }
+  .figure figcaption { display: flex; justify-content: space-between; align-items: center;
+                       gap: 16px; margin-top: 10px; font-size: 10.5px;
+                       color: var(--text-muted); letter-spacing: .04em; }
+  .chart { width: 100%; height: auto; display: block; overflow: visible; }
+  .grid-line { stroke: var(--border); stroke-width: 1; }
+  .axis-text { fill: var(--text-muted); font-size: 10px; font-family: var(--font-body); }
+  .line-main { fill: none; stroke: var(--data-warm); stroke-width: 1.8; stroke-linejoin: round; }
+  .line-main.draw { animation: draw 640ms cubic-bezier(.22,1,.36,1) both; }
+  @keyframes draw { from { stroke-dasharray: 2600; stroke-dashoffset: 2600; }
+                    to { stroke-dasharray: 2600; stroke-dashoffset: 0; } }
+  .line-prev.fade { animation: fadein 520ms cubic-bezier(.22,1,.36,1) both; }
+  @keyframes fadein { from { opacity: 0; } to { opacity: .85; } }
+  .line-prev { fill: none; stroke: var(--data-coral); stroke-width: 1.2;
+               stroke-dasharray: 4 4; opacity: .85; }
+  .dot-main { fill: var(--data-warm); }
+
+  .legend { display: flex; gap: 18px; font-size: 11px; color: var(--text-muted); }
+  .legend span { display: inline-flex; align-items: center; gap: 7px; }
+  .legend i { width: 16px; height: 2px; background: var(--data-warm); display: block; }
+  .legend .prev i { background: repeating-linear-gradient(90deg,var(--data-coral) 0 4px,transparent 4px 8px); }
+
+  .channels { display: flex; flex-direction: column; max-width: 560px; }
+  .ch-row { display: grid; grid-template-columns: 56px minmax(0, 1fr) 46px; align-items: center;
+            gap: 14px; padding: 10px 0; }
+  .ch-row span { font-size: 11.5px; color: var(--text-muted); }
+  .ch-row i { height: 3px; background: var(--border); display: block; }
+  .ch-row i b { display: block; height: 100%; background: var(--data-warm); }
+  .ch-row em { font-style: normal; font-size: 12.5px; text-align: right;
+               font-variant-numeric: tabular-nums; }
+
+  .footnote { font-size: 10.5px; color: var(--text-muted); line-height: 1.9;
+              border-top: 1px solid var(--border); padding-top: 12px; margin-top: auto; }
+
+  /* ---------- 右栏 ---------- */
+  .side { padding: 46px 34px 30px; border-left: 1px solid var(--border);
+          display: flex; flex-direction: column; gap: 26px; }
+  .side h2 { font-size: 11px; letter-spacing: .14em; text-transform: uppercase;
+             color: var(--text-muted); font-weight: 500; }
+  .stats { display: flex; flex-direction: column; transition: opacity var(--dur-base) var(--ease); }
+  .stats.is-swap { opacity: .25; }
+  .stats div { display: flex; align-items: baseline; justify-content: space-between; gap: 12px;
+               padding: 15px 0; border-bottom: 1px solid var(--border); }
+  .stats div:first-child { border-top: 1px solid var(--border); }
+  .stats dt { font-size: 12px; color: var(--text-muted); }
+  .stats dd { font-size: 17px; font-variant-numeric: tabular-nums; letter-spacing: -.02em; }
+
+  .insight { border-left: 2px solid var(--text); padding-left: 14px; font-size: 12.5px;
+             line-height: 1.85; color: var(--text); }
+  .insight b { font-weight: 600; background: linear-gradient(transparent 62%, #F3D79B 62%); }
+
+  @media (max-width: 1200px) {
+    .wrap { grid-template-columns: 200px minmax(0, 1fr); }
+    .side { grid-column: 1 / -1; border-left: 0; border-top: 1px solid var(--border);
+            padding: 30px 26px; }
+    .stats { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0 32px; }
+  }
+  @media (max-width: 780px) {
+    .wrap { grid-template-columns: 1fr; }
+    .rail { flex-direction: row; flex-wrap: wrap; align-items: center; gap: 10px 18px;
+            border-right: 0; border-bottom: 1px solid var(--border); padding: 16px 20px; }
+    .nav { flex-direction: row; width: 100%; justify-content: space-between; gap: 10px; margin-left: 0; }
+    .nav a { border-bottom: 0; padding: 4px 0; white-space: nowrap; }
+    .nav a i { display: none; }
+    .rail-foot { display: none; }
+    .main { padding: 28px 20px 24px; gap: 26px; }
+    .side { padding: 24px 20px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .stats { transition: none; }
+  }
+</style>
+</head>
+<body class="clear-shell">
+  <main class="wrap">
+    <aside class="rail">
+      <div class="brand"><b>衡</b><span>METRICS</span></div>
+      <nav class="nav" aria-label="模块">
+        <a href="#" aria-current="page">营收概览 <i>01</i></a>
+        <a href="#">渠道拆分 <i>02</i></a>
+        <a href="#">留存曲线 <i>03</i></a>
+        <a href="#">成本结构 <i>04</i></a>
+      </nav>
+      <div class="rail-foot">
+        <b>统计口径</b>
+        中国大陆 · 直营渠道<br>
+        含税，已剔除退款<br>
+        更新于 11.22 06:00
+      </div>
+    </aside>
+
+    <section class="main">
+      <header class="head">
+        <div>
+          <p class="label">营收概览 · 中国区</p>
+          <h1>净收入 <span>／ 已剔除退款与折扣</span></h1>
+        </div>
+        <div class="seg" role="group" aria-label="统计周期">
+          <button type="button" data-period="month" aria-pressed="true">月度</button>
+          <button type="button" data-period="quarter" aria-pressed="false">季度</button>
+        </div>
+      </header>
+
+      <div class="hero">
+        <p class="hero-num num"><span id="heroNum">4,286,900</span><small>元</small></p>
+        <p class="delta up" id="heroDelta">同比 +12.4%</p>
+      </div>
+
+      <figure class="figure">
+        <svg class="chart" id="chart" viewBox="0 0 900 340" role="img" aria-labelledby="chartTitle">
+          <title id="chartTitle">营收趋势：本期与去年同期对比</title>
+          <g id="gridGroup"></g>
+          <path class="line-prev" id="pathPrev" d=""/>
+          <path class="line-main" id="pathMain" d=""/>
+          <circle class="dot-main" id="dotMain" r="3.5" cx="0" cy="0"/>
+          <g id="xLabels"></g>
+        </svg>
+        <figcaption>
+          <span class="legend">
+            <span><i></i>本期</span>
+            <span class="prev"><i></i>去年同期</span>
+          </span>
+          <span id="periodNote">2026 年 1–11 月 · 月度</span>
+        </figcaption>
+      </figure>
+
+      <section class="channels" aria-label="渠道结构">
+        <div class="ch-row"><span>直营</span><i><b style="width:62%"></b></i><em>62%</em></div>
+        <div class="ch-row"><span>分销</span><i><b style="width:27%"></b></i><em>27%</em></div>
+        <div class="ch-row"><span>海外</span><i><b style="width:11%"></b></i><em>11%</em></div>
+      </section>
+
+      <p class="footnote">
+        单位：万元。折线为净收入，未做季节性调整；去年同期为可比口径重述值。<br>
+        示例数据，接入时替换 <code>DATA</code> 对象即可，图表刻度与数值联动自动重算。
+      </p>
+    </section>
+
+    <aside class="side">
+      <h2>关键指标</h2>
+      <dl class="stats" id="stats">
+        <div><dt>客单价</dt><dd>¥328</dd></div>
+        <div><dt>复购率</dt><dd>42.1%</dd></div>
+        <div><dt>退款率</dt><dd>1.8%</dd></div>
+        <div><dt>毛利率</dt><dd>38.2%</dd></div>
+      </dl>
+      <p class="insight" id="insight">
+        11 月客单价与复购率同时上行，增量主要来自<b>老客加购</b>，而非新客拉新。
+      </p>
+      <p class="sr-only" id="live" aria-live="polite">当前为月度视图</p>
+    </aside>
+  </main>
+
+  <script>
+    const DATA = {
+      month: {
+        value: 4286900,
+        delta: '同比 +12.4%',
+        up: true,
+        series: [268, 291, 305, 288, 322, 349, 334, 371, 392, 378, 429],
+        prev:  [238, 255, 270, 262, 290, 301, 296, 320, 338, 331, 381],
+        labels: ['1月','2月','3月','4月','5月','6月','7月','8月','9月','10月','11月'],
+        note: '2026 年 1–11 月 · 月度',
+        stats: [['客单价','¥328'],['复购率','42.1%'],['退款率','1.8%'],['毛利率','38.2%']],
+        insight: '11 月客单价与复购率同时上行，增量主要来自<b>老客加购</b>，而非新客拉新。'
+      },
+      quarter: {
+        value: 11284000,
+        delta: '环比 +8.1%',
+        up: true,
+        series: [922, 986, 1043, 1128],
+        prev:  [812, 870, 934, 1002],
+        labels: ['Q1','Q2','Q3','Q4'],
+        note: '2026 年 Q1–Q4 · 季度',
+        stats: [['客单价','¥341'],['复购率','44.6%'],['退款率','2.1%'],['毛利率','37.4%']],
+        insight: 'Q4 增速主要由<b>大客户续约</b>拉动，毛利率因折扣加深小幅回落。'
+      }
+    };
+
+    const NS = 'http://www.w3.org/2000/svg';
+    const box = { w: 900, h: 340, l: 46, r: 14, t: 22, b: 40 };
+    const plotW = box.w - box.l - box.r;
+    const plotH = box.h - box.t - box.b;
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    const el = id => document.getElementById(id);
+    const chart = el('chart'), gridGroup = el('gridGroup'), xLabels = el('xLabels');
+    const pathMain = el('pathMain'), pathPrev = el('pathPrev'), dotMain = el('dotMain');
+    const heroNum = el('heroNum'), heroDelta = el('heroDelta');
+    const periodNote = el('periodNote'), stats = el('stats'), insight = el('insight'), live = el('live');
+    let current = 'month', heroValue = DATA.month.value;
+
+    function fmt(n) { return Math.round(n).toLocaleString('en-US'); }
+
+    function drawGrid(max) {
+      gridGroup.innerHTML = '';
+      [0, .25, .5, .75, 1].forEach(t => {
+        const y = box.t + plotH - plotH * t;
+        const line = document.createElementNS(NS, 'line');
+        line.setAttribute('x1', box.l); line.setAttribute('x2', box.w - box.r);
+        line.setAttribute('y1', y); line.setAttribute('y2', y);
+        line.setAttribute('class', 'grid-line');
+        gridGroup.appendChild(line);
+        const text = document.createElementNS(NS, 'text');
+        text.setAttribute('x', 0); text.setAttribute('y', y + 3.5);
+        text.setAttribute('class', 'axis-text');
+        text.textContent = t === 0 ? '0' : Math.round(max * t).toLocaleString('en-US');
+        gridGroup.appendChild(text);
+      });
+    }
+
+    function points(series, yOf) {
+      const step = series.length > 1 ? plotW / (series.length - 1) : 0;
+      return series.map((v, i) => [box.l + step * i, yOf(v)]);
+    }
+
+    function toPath(pts) {
+      return pts.map((p, i) => (i ? 'L' : 'M') + p[0].toFixed(1) + ',' + p[1].toFixed(1)).join(' ');
+    }
+
+    function renderX(labels) {
+      xLabels.innerHTML = '';
+      const step = labels.length > 1 ? plotW / (labels.length - 1) : 0;
+      labels.forEach((lab, i) => {
+        const t = document.createElementNS(NS, 'text');
+        t.setAttribute('x', box.l + step * i);
+        t.setAttribute('y', box.h - 10);
+        t.setAttribute('class', 'axis-text');
+        t.setAttribute('text-anchor', i === 0 ? 'start' : i === labels.length - 1 ? 'end' : 'middle');
+        t.textContent = lab;
+        xLabels.appendChild(t);
+      });
+    }
+
+    function animatePaths() {
+      pathMain.classList.remove('draw');
+      pathPrev.classList.remove('fade');
+      void pathMain.getBoundingClientRect();
+      pathMain.classList.add('draw');
+      pathPrev.classList.add('fade');
+    }
+
+    function tween(from, to) {
+      if (reduce) { heroValue = to; heroNum.textContent = fmt(to); return; }
+      const start = performance.now(), dur = 460;
+      let done = false;
+      const finish = () => {
+        if (done) return;
+        done = true;
+        heroValue = to;
+        heroNum.textContent = fmt(to);
+      };
+      function frame(now) {
+        if (done) return;
+        const p = Math.min(1, (now - start) / dur);
+        const eased = 1 - Math.pow(1 - p, 3);
+        heroValue = from + (to - from) * eased;
+        heroNum.textContent = fmt(heroValue);
+        if (p < 1) requestAnimationFrame(frame); else finish();
+      }
+      requestAnimationFrame(frame);
+      // 后台标签页会暂停 rAF：兜底保证最终值一定落到 DOM
+      setTimeout(finish, dur + 120);
+    }
+
+    function render(key) {
+      const d = DATA[key];
+      const all = [...d.series, ...d.prev];
+      const max = Math.max(...all) * 1.12;
+      const yOf = v => box.t + plotH - (v / max) * plotH;
+
+      drawGrid(max);
+      renderX(d.labels);
+      pathMain.setAttribute('d', toPath(points(d.series, yOf)));
+      pathPrev.setAttribute('d', toPath(points(d.prev, yOf)));
+      const last = points(d.series, yOf).at(-1);
+      dotMain.setAttribute('cx', last[0]);
+      dotMain.setAttribute('cy', last[1]);
+      animatePaths();
+
+      tween(heroValue, d.value);
+      heroDelta.textContent = d.delta;
+      heroDelta.classList.toggle('up', d.up);
+      periodNote.textContent = d.note;
+
+      stats.classList.add('is-swap');
+      setTimeout(() => {
+        stats.innerHTML = d.stats.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join('');
+        stats.classList.remove('is-swap');
+      }, reduce ? 0 : 130);
+      insight.innerHTML = d.insight;
+      live.textContent = key === 'month' ? '已切换为月度视图，指标与图表同步更新' : '已切换为季度视图，指标与图表同步更新';
+    }
+
+    document.querySelectorAll('.seg button').forEach(btn => {
+      btn.addEventListener('click', () => {
+        if (btn.dataset.period === current) return;
+        current = btn.dataset.period;
+        document.querySelectorAll('.seg button').forEach(b =>
+          b.setAttribute('aria-pressed', String(b === btn)));
+        render(current);
+      });
+    });
+
+    render('month');
+  </script>
+</body>
+</html>

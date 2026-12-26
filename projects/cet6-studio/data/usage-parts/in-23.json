@@ -1,0 +1,242 @@
+[
+ {
+  "word": "punch",
+  "band": "high",
+  "pos": "v / n",
+  "cn": "v. 拳打；打孔；n. 一拳；冲压机",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "puppy",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 小狗；幼小的动物",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "question",
+  "band": "high",
+  "pos": "v",
+  "cn": "n. 问题；疑问；v. 质疑",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "quote",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 引用；报（价）；n. 引语",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "raise",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 提高；举起；筹集；提出",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "ranch",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. （北美洲的）大牧场",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "random",
+  "band": "high",
+  "pos": "n / adj",
+  "cn": "adj. 任意的，随机的；n. 随机",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "range",
+  "band": "high",
+  "pos": "v",
+  "cn": "n. 范围；一系列；v. 在一定范围内变动",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "rap",
+  "band": "high",
+  "pos": "n / v / vi / vt",
+  "cn": "n./v. 敲击；说唱音乐；突然厉声说出",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "rape",
+  "band": "high",
+  "pos": "n / n&vt",
+  "cn": "n./vt. 强奸",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "rare",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 罕见的，稀少的；珍贵的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "rate",
+  "band": "high",
+  "pos": "n / v",
+  "cn": "n. 比率；速度；费用；v. 评级",
+  "lvl": "c4",
+  "tier": "hot"
+ },
+ {
+  "word": "reaction",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 反应；反作用",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "ready",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 准备好的；乐意的",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "rear",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 抚养；饲养；培植；n. 后部",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "reason",
+  "band": "high",
+  "pos": "v",
+  "cn": "n. 原因；理由；v. 推理",
+  "lvl": "c4",
+  "tier": "hot"
+ },
+ {
+  "word": "recall",
+  "band": "high",
+  "pos": "v / vt",
+  "cn": "v. 回忆起；召回；收回；n. 回忆",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "reception",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 接待；招待会；接受；接收效果",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "reckon",
+  "band": "high",
+  "pos": "v / vt",
+  "cn": "v. 认为，估计；指望；计算",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "recognize",
+  "band": "high",
+  "pos": "vt",
+  "cn": "v. 认出；承认；认可",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "recommend",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 推荐；建议",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "recover",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 恢复；找回；重新获得",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "recovery",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 恢复，痊愈；追回；复苏",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "regarding",
+  "band": "high",
+  "pos": "prep",
+  "cn": "prep. 关于",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "region",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 地区，地带；范围",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "register",
+  "band": "high",
+  "pos": "v / n",
+  "cn": "v. 登记，注册；表达；n. 登记簿",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "rehearsal",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 排练，排演",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "relative",
+  "band": "high",
+  "pos": "adj / n",
+  "cn": "adj. 相对的，有关系的；n. 亲戚",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "release",
+  "band": "high",
+  "pos": "v / n&vt",
+  "cn": "v. 发布；释放；n. 发布；发行",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "relief",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 轻松，宽慰；缓解；调剂",
+  "lvl": "c4",
+  "tier": "seen"
+ }
+]

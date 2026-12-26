@@ -1,0 +1,242 @@
+[
+ {
+  "word": "savage",
+  "band": "mid",
+  "pos": "adj / n / vt",
+  "cn": "残暴的，凶猛的，粗鲁的；未开化的，野蛮的；野蛮人，粗鲁的人；乱咬； 激烈抨击",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "scarlet",
+  "band": "mid",
+  "pos": "n / adj",
+  "cn": "猩红色；猩红的",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "scatter",
+  "band": "mid",
+  "pos": "vt",
+  "cn": "撒， 散播； 使散开， 驱散",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "scent",
+  "band": "mid",
+  "pos": "n / vt",
+  "cn": "味道；香味，气味；臭迹；踪迹，线索；香水；嗅到， 察觉",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "scheme",
+  "band": "mid",
+  "pos": "v / n",
+  "cn": "计划，搞阴谋；密谋， 策划；计划，方案；阴谋",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "scholarship",
+  "band": "mid",
+  "pos": "n",
+  "cn": "奖学金；学问，学识",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "scoop",
+  "band": "mid",
+  "pos": "v / n",
+  "cn": "舀出； 抢在之前报道新闻；勺子；抢先报道的新闻",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "scope",
+  "band": "mid",
+  "pos": "n",
+  "cn": "（学科、活动、书籍等的）范围；（发挥能力的）机会，施展余地；眼界；范围； 余地， 机会",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "scramble",
+  "band": "mid",
+  "pos": "v / n / vi / vt",
+  "cn": "爬行，攀登；攀登，爬；争夺，抢夺；扰乱，搞乱；攀登， 爬行； 争夺， 抢夺",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "scrap",
+  "band": "mid",
+  "pos": "n / v / vt",
+  "cn": "碎片；废料；废弃；碎片，碎屑；废金属；残羹剩饭；少量，点滴；废弃， 抛弃",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "scrape",
+  "band": "mid",
+  "pos": "v / n",
+  "cn": "刮，擦；勉强过日子；刮， 擦； 刮擦声",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "scrub",
+  "band": "mid",
+  "pos": "v / n",
+  "cn": "擦洗，擦净；擦洗；用力擦洗，把…擦净；取消；矮树丛， 灌木丛",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "sculpture",
+  "band": "mid",
+  "pos": "n",
+  "cn": "雕塑；雕刻品；雕刻（术）；雕刻， 雕塑； 雕刻作品， 雕塑品",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "seaside",
+  "band": "mid",
+  "pos": "n",
+  "cn": "海滨（胜地）；海边",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "sector",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 部门；领域",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "seemingly",
+  "band": "mid",
+  "pos": "adv",
+  "cn": "表面上，外表上；表面上， 看上去",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "segment",
+  "band": "mid",
+  "pos": "n",
+  "cn": "切片，部分；段，节；部分， 片段； 瓣",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "selection",
+  "band": "mid",
+  "pos": "n",
+  "cn": "选择；精选的东西",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "semester",
+  "band": "mid",
+  "pos": "n",
+  "cn": "学期",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "seminar",
+  "band": "mid",
+  "pos": "n",
+  "cn": "研究班， 研讨会",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "sensation",
+  "band": "mid",
+  "pos": "n",
+  "cn": "感觉，知觉；轰动；感觉能力； 感觉， 知觉； 轰动， 引起轰动的事件",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "sensational",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "轰动的， 耸人听闻的； 使人感动的， 非常好的",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "senseless",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "愚蠢的，无意义的",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "sensible",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "理智的；明显的，感觉得到的；明智的， 合情理的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "sensitivity",
+  "band": "mid",
+  "pos": "n",
+  "cn": "敏感（性）；灵敏性",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "sensor",
+  "band": "mid",
+  "pos": "n",
+  "cn": "传感器，灵敏元件",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "sentiment",
+  "band": "mid",
+  "pos": "n",
+  "cn": "感情；情绪；意见， 观点； 感情， 情绪",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "sequence",
+  "band": "mid",
+  "pos": "n",
+  "cn": "序列，顺序；连续， 接续， 一连串； 次序， 顺序",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "sermon",
+  "band": "mid",
+  "pos": "n",
+  "cn": "布道，讲道；说教",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "serpent",
+  "band": "mid",
+  "pos": "n",
+  "cn": "蛇（尤指大蛇或毒蛇）",
+  "lvl": "c6",
+  "tier": ""
+ }
+]

@@ -1,0 +1,163 @@
+{% include "_cover.html" %}
+<section class="chapter">
+  <div class="chapter-head">
+    <div class="chapter-kicker">VOCABULARY · FIELD NOTES</div>
+    <h2>单词随身册</h2>
+    <p class="lead">40 个精讲词、27 个高级词和 58 条短语。每个词保留音标、核心义、辨析、搭配、易混、词族、同反义和一句作文用法；先认词，再把它放进作文句子里。</p>
+  </div>
+  <div class="howto">
+    <div class="card"><span class="step-no">01</span><h3>先认</h3><p>遮住中文，读单词和音标，能说出核心义再往下看。一轮 10–15 个。</p></div>
+    <div class="card"><span class="step-no">02</span><h3>再辨</h3><p>重点看“辨析”和“易混”。把总混的两个词写在一起，比单独背有效。</p></div>
+    <div class="card"><span class="step-no">03</span><h3>最后用</h3><p>读一遍作文用法，把句子里的关键词换掉，造一句自己的。</p></div>
+  </div>
+  <h3>词表索引</h3>
+  <div class="index-grid">
+    {% for w in words %}
+    <div class="index-row"><span class="num">{{ "%02d"|format(loop.index) }}</span><span class="word">{{ w.word }}</span><span class="cn">{{ w.senses[0].cn }}</span></div>
+    {% endfor %}
+  </div>
+  <h3>一遍怎么过</h3>
+  <div class="grid-4">
+    <div class="card"><h4>第一遍 · 认</h4><p class="small">遮住中文，读词和音标；能说出核心义，再看例句。</p></div>
+    <div class="card"><h4>第二遍 · 辨</h4><p class="small">只看“辨析”和“易混”，把总混的两个词写在一起。</p></div>
+    <div class="card"><h4>第三遍 · 用</h4><p class="small">读作文用法，把例句关键词换成你的题目，造一句。</p></div>
+    <div class="card"><h4>遮页 · 测</h4><p class="small">遮住整页，只看单词说出搭配和一个作文场景。</p></div>
+  </div>
+  <div class="note-line" style="margin-top:5mm"><strong>打印建议：</strong>双面打印，沿左侧装订；每天带 2–3 页，复习完在页边写日期。</div>
+</section>
+
+{% for pair in word_pairs %}
+<section class="word-page">
+  {% for w in pair.words %}
+  <article class="word-card">
+    <div class="word-head">
+      <div class="word-head-main">
+        <h2 class="word-title">{{ w.word }}</h2>
+        <div class="word-ipa">UK {{ w.phonetic.uk }} &nbsp;·&nbsp; US {{ w.phonetic.us }}</div>
+      </div>
+      <span class="word-pos">{{ w.pos }}</span>
+      <span class="word-no">{{ "%02d"|format(pair.start + loop.index) }}</span>
+    </div>
+    <div class="word-body">
+      <div class="word-col">
+        <h4>核心义</h4>
+        {% for s in w.senses %}
+        <div class="sense"><span class="pos">{{ s.pos }}</span>{{ s.cn }}{% if s.en and loop.first %}<div class="def">{{ s.en }}</div>{% endif %}</div>
+        {% endfor %}
+        {% if w.nuance %}<div class="nuance"><strong>辨析 · </strong>{{ w.nuance }}</div>{% endif %}
+        {% for ex in w.examples %}
+        <div class="example"><div class="en">{{ ex.en }}</div><div class="cn">{{ ex.cn }}</div></div>
+        {% endfor %}
+      </div>
+      <div class="word-col">
+        <h4>高频搭配</h4>
+        <div class="chips">{% for c in w.collocations %}<span class="chip"><span class="en">{{ c.en }}</span> · {{ c.cn }}</span>{% endfor %}</div>
+        {% if w.confusables %}
+        <h4 style="margin-top:2.4mm">形近 / 易混</h4>
+        <ul class="mini-list">{% for c in w.confusables[:2] %}<li><b>{{ c.word }}</b> · {{ c.note }}</li>{% endfor %}</ul>
+        {% endif %}
+        <h4 style="margin-top:2.2mm">词族</h4>
+        <ul class="mini-list">{% for f in w.family[:3] %}<li><b>{{ f.word }}</b> <span class="faint">{{ f.pos }}</span> · {{ f.cn }}</li>{% endfor %}</ul>
+        <h4 style="margin-top:2.2mm">同义 / 反义</h4>
+        <ul class="mini-list">
+          {% for s in w.synonyms[:2] %}<li><b>{{ s.word }}</b> · {{ s.cn }}</li>{% endfor %}
+          {% for a in w.antonyms[:1] %}<li><b>反 · {{ a.word }}</b> · {{ a.cn }}</li>{% endfor %}
+        </ul>
+        {% if w.writing %}
+        {% set wr = w.writing[0] %}
+        <div class="word-writing">
+          <div class="label">作文用法 · {{ prompt_map.get(wr.promptId, {}).get('yearLabel', '写作场景') }}</div>
+          <div class="en">{{ wr.sentence }}</div>
+          <div class="meta">{{ wr.use }}{% if wr.note %} · {{ wr.note }}{% endif %}</div>
+        </div>
+        {% endif %}
+      </div>
+    </div>
+    <div class="word-foot">
+      <span>{% if w.mnemonic %}记忆 · {{ w.mnemonic }}{% endif %}</span>
+      <span>{% if w.exam %}{{ w.exam }}{% endif %}</span>
+    </div>
+  </article>
+  {% endfor %}
+</section>
+{% endfor %}
+
+<section class="chapter">
+  <div class="chapter-head">
+    <div class="chapter-kicker">ADVANCED · WRITING WORDS</div>
+    <h2>写作高级词</h2>
+    <p class="lead">27 个从手写笔记里整理出的写作词。先看中文和用法提示，再读例句；考场只调用你能改写的部分。</p>
+  </div>
+  <div class="two-col">
+    {% for w in advanced_words %}
+    <div class="card" style="margin-bottom:3mm">
+      <div class="word-head-main" style="display:flex;align-items:baseline;gap:3mm;flex-wrap:wrap">
+        <h3 style="margin:0;font-family:var(--en);font-size:11.5pt">{{ w.word }}</h3>
+        <span class="faint" style="font-size:7pt">{{ w.pos }} · {{ w.themeLabel }}</span>
+      </div>
+      <p class="small" style="margin-top:1mm">{{ w.cn }}</p>
+      {% if w.note %}<p class="small" style="margin-top:.6mm">{{ w.note }}</p>{% endif %}
+      {% if w.example %}<div class="en" style="margin-top:1.2mm;font-size:8pt;line-height:1.45">{{ w.example }}</div><div class="small">{{ w.exampleCn }}</div>{% endif %}
+    </div>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="chapter">
+  <div class="chapter-head">
+    <div class="chapter-kicker">PHRASES · BY FUNCTION</div>
+    <h2>短语库</h2>
+    <p class="lead">58 条短语，按学习成长、社会措施、态度行动分组。每条都有中文、用法和一句能改写的例句。</p>
+  </div>
+  {% for g in phrase_groups %}
+  <h3>{{ g.title }} <span class="faint" style="font-size:7pt">{{ g["items"]|length }} 条</span></h3>
+  <p class="small" style="margin-bottom:1.5mm">{{ g.hint }}</p>
+  <div class="two-col">
+    {% for x in g["items"] %}
+    <div class="phrase-card">
+      <div class="en">{{ x.en }}</div>
+      <div class="cn">{{ x.cn }}</div>
+      <div class="use">{{ x.use }}</div>
+      {% if x.example %}<div class="small" style="margin-top:.6mm">{{ x.example }}</div>{% endif %}
+    </div>
+    {% endfor %}
+  </div>
+  {% endfor %}
+</section>
+
+<section class="chapter">
+  <div class="chapter-head">
+    <div class="chapter-kicker">SWAPS · CONFUSABLES</div>
+    <h2>同义替换与易混辨析</h2>
+    <p class="lead">先换准，再换难。同义替换按身份和语境分组；易混辨析只记差别，不背长解释。</p>
+  </div>
+  {% for g in synonym_groups %}
+  <div class="card" style="margin-bottom:3mm">
+    <h4>{{ g.title }} · {{ g.hint }}</h4>
+    <table>
+      <thead><tr><th style="width:28%">表达</th><th style="width:22%">中文</th><th>提示</th></tr></thead>
+      <tbody>{% for x in g["items"] %}<tr><td class="en">{{ x.word }}</td><td>{{ x.cn }}</td><td class="small">{{ x.note }}</td></tr>{% endfor %}</tbody>
+    </table>
+  </div>
+  {% endfor %}
+  <h3>易混辨析</h3>
+  <table>
+    <thead><tr><th style="width:20%">词组</th><th style="width:16%">中文</th><th style="width:34%">差别</th><th>例句</th></tr></thead>
+    <tbody>{% for x in confusables %}<tr><td class="en">{{ x.pair }}</td><td>{{ x.cn }}</td><td class="small">{{ x.diff }}</td><td class="small en">{{ x.example }}</td></tr>{% endfor %}</tbody>
+  </table>
+</section>
+
+<section class="chapter">
+  <div class="chapter-head">
+    <div class="chapter-kicker">MY WORDS · BLANK PAGES</div>
+    <h2>我的生词</h2>
+    <p class="lead">把新遇到的词手写在这里。每行只记一件事：卡住你的那个搭配、那句例句，或那道题。</p>
+  </div>
+  <table class="blank-table">
+    <thead><tr><th>单词 / 音标</th><th>释义</th><th>搭配或例句</th><th>复习日期</th></tr></thead>
+    <tbody>
+      {% for i in range(24) %}<tr><td></td><td></td><td></td><td></td></tr>{% endfor %}
+    </tbody>
+  </table>
+  <div class="page-bottom-note">在线版可在“我的生词”里添加、发音和抽背；这里留出手写位置，方便脱离设备复习。</div>
+</section>

@@ -1,0 +1,242 @@
+[
+ {
+  "word": "further",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 增进；adj./adv. 更远的；进一步的",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "fuss",
+  "band": "high",
+  "pos": "n / v",
+  "cn": "n. 小题大做；忙乱；v. 大惊小怪",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "galaxy",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 星系；银河系；一群",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "gallery",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 美术馆；走廊；观众席",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "garage",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 车库；汽车修理站",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "garbage",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 垃圾，废物；废话",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "gather",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 聚集；收集；推测",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "gear",
+  "band": "high",
+  "pos": "n / vt",
+  "cn": "n. 齿轮；挡；用具，设备；vt. 使适应",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "generous",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 慷慨的，宽厚的；大量的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "genius",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 天才；天赋",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "ginger",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 姜，生姜",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "given",
+  "band": "high",
+  "pos": "adj / prep",
+  "cn": "adj. 规定的；假设的；prep. 考虑到",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "global",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 全球的；全面的",
+  "lvl": "c4",
+  "tier": "hot"
+ },
+ {
+  "word": "glory",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 光荣，荣誉",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "goddess",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 女神",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "goodness",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 善良，善行，美德",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "gorgeous",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 极其漂亮的；华丽的；极好的",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "gossip",
+  "band": "high",
+  "pos": "n / vi",
+  "cn": "n. 流言蜚语；闲谈；vi. 说闲话",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "grab",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 攫取，抓取；抓紧",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "grand",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 壮丽的；极好的；重大的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "grant",
+  "band": "high",
+  "pos": "n / vt",
+  "cn": "v. 授予；n. 补助金",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "grateful",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 感激的，感谢的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "grave",
+  "band": "high",
+  "pos": "adj / n",
+  "cn": "adj. 严重的；严肃的；n. 坟墓",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "grief",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 悲哀，悲痛；悲伤的事",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "grip",
+  "band": "high",
+  "pos": "n / vt",
+  "cn": "n. 抓住；紧握；控制；vt. 紧握；吸引",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "gross",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 总的；粗俗的；严重的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "guarantee",
+  "band": "high",
+  "pos": "v / n / vt",
+  "cn": "v./n. 保证，担保；保修单",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "guard",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 保护，保卫；n. 警卫",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "guardian",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 监护人；守卫者",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "guilt",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 内疚；有罪，犯罪",
+  "lvl": "c4",
+  "tier": "seen"
+ }
+]

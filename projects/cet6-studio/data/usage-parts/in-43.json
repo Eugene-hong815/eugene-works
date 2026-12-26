@@ -1,0 +1,242 @@
+[
+ {
+  "word": "coordinate",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "同等的",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "cope",
+  "band": "mid",
+  "pos": "vi",
+  "cn": "应付， 处理",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "cord",
+  "band": "mid",
+  "pos": "n",
+  "cn": "细绳， 粗线， 索； 灯芯绒裤",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "cork",
+  "band": "mid",
+  "pos": "n / vt",
+  "cn": "软木，软木塞；用瓶塞塞住",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "corps",
+  "band": "mid",
+  "pos": "n",
+  "cn": "队， 部队； 一组",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "correctly",
+  "band": "mid",
+  "pos": "adv",
+  "cn": "正确地，恰当地",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "correspondence",
+  "band": "mid",
+  "pos": "n",
+  "cn": "通信；相关；相似；信件， 函件； 通信， 通信联系； 符合， 一致， 相似",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "corrupt",
+  "band": "mid",
+  "pos": "v / adj / vt",
+  "cn": "使腐化；腐败的；堕落的，腐败的，贪赃舞弊的；腐蚀， 使堕落",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "corruption",
+  "band": "mid",
+  "pos": "n",
+  "cn": "腐败",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "cosmic",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "宇宙的；广大无边的，极大的",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "cosmos",
+  "band": "mid",
+  "pos": "n",
+  "cn": "宇宙",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "courageous",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "勇敢的，无畏的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "courtesy",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 礼貌；谦恭",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "coverage",
+  "band": "mid",
+  "pos": "n",
+  "cn": "报道；新闻报道； 覆盖范围",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "cozy",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "舒适的；舒适的； 亲切友好的",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "crab",
+  "band": "mid",
+  "pos": "n / v",
+  "cn": "蟹；蟹肉；捕蟹",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "cradle",
+  "band": "mid",
+  "pos": "n / vt",
+  "cn": "摇篮；发源地；摇篮；策源地，发源地；轻轻地抱， 捧",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "craft",
+  "band": "mid",
+  "pos": "n / v",
+  "cn": "n. 手艺；行业；v. 精巧地制作",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "crank",
+  "band": "mid",
+  "pos": "n / v",
+  "cn": "曲柄；用曲柄转动",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "crawl",
+  "band": "mid",
+  "pos": "n&v",
+  "cn": "爬行， 蠕动； 缓慢行进",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "credible",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "可信的， 可靠的",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "cripple",
+  "band": "mid",
+  "pos": "n / vt",
+  "cn": "残疾，跛子；跛子，伤残人；使跛， 使受伤致残； 严重削弱， 使陷入瘫痪",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "crisp",
+  "band": "mid",
+  "pos": "adj / n",
+  "cn": "脆的；脆的，鲜脆的；挺括的；清新的，干冷的；简明扼要的，利落的；油炸土豆片",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "critic",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 批评家；爱挑剔的人",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "criticism",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 批评；评论",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "criticize",
+  "band": "mid",
+  "pos": "vt",
+  "cn": "批评， 评论， 非难",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "crooked",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "弯的，歪的；畸形的",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "crucial",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "adj. 至关重要的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "cruelty",
+  "band": "mid",
+  "pos": "n",
+  "cn": "残酷；残酷行为",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "crumble",
+  "band": "mid",
+  "pos": "vi / vt",
+  "cn": "崩溃， 瓦解；弄碎",
+  "lvl": "c6",
+  "tier": ""
+ }
+]

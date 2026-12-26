@@ -1,0 +1,242 @@
+[
+ {
+  "word": "cuckoo",
+  "band": "mid",
+  "pos": "n",
+  "cn": "杜鹃，布谷鸟",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "cucumber",
+  "band": "mid",
+  "pos": "n",
+  "cn": "黄瓜",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "curb",
+  "band": "mid",
+  "pos": "v / vt / n",
+  "cn": "限制，控制；控制，约束；控制， 约束； 路缘",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "curly",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "卷曲的；有卷毛的",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "currency",
+  "band": "mid",
+  "pos": "n",
+  "cn": "货币；通货；货币",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "custom",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 习俗；惯例；adj. 定制的",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "customary",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "通常的；照惯例的；习惯上的， 惯常的， 合乎习俗的",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "cutter",
+  "band": "mid",
+  "pos": "n",
+  "cn": "用于切割的器械",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "cylinder",
+  "band": "mid",
+  "pos": "n",
+  "cn": "圆筒；柱（面）；汽缸；圆柱体， 圆筒； 气缸， 泵体",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "cynical",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "愤世嫉俗的， 怀疑的",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "dart",
+  "band": "mid",
+  "pos": "vi / vt / n",
+  "cn": "猛冲，飞奔；投射；飞镖， 飞镖游戏； 急驰， 飞奔",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "database",
+  "band": "mid",
+  "pos": "n",
+  "cn": "数据库",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "deadline",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 最后期限",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "debris",
+  "band": "mid",
+  "pos": "n",
+  "cn": "残骸，碎片",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "decade",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 十年，十年期",
+  "lvl": "c4",
+  "tier": "hot"
+ },
+ {
+  "word": "decay",
+  "band": "mid",
+  "pos": "v / vi / n",
+  "cn": "使腐朽，使腐烂；腐烂，衰败；腐烂， 衰败状态",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "deceive",
+  "band": "mid",
+  "pos": "vi / vt",
+  "cn": "行骗；欺骗，蒙蔽",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "decency",
+  "band": "mid",
+  "pos": "n",
+  "cn": "得体；宽容，大方；正派，合乎礼仪，体面；",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "decisive",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "决定性的；决定性的；果断的；决定性的； 坚定的， 果断的， 决断的",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "declaration",
+  "band": "mid",
+  "pos": "n",
+  "cn": "宣布，宣言",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "decline",
+  "band": "mid",
+  "pos": "v",
+  "cn": "v. 下降；婉拒  n. 衰退",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "decorate",
+  "band": "mid",
+  "pos": "vt",
+  "cn": "装饰， 装潢， 修饰",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "decree",
+  "band": "mid",
+  "pos": "n / vt",
+  "cn": "法令，政令；法令，政令；判决，裁决；判决， 命令",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "dedicate",
+  "band": "mid",
+  "pos": "v / vt",
+  "cn": "v. 奉献；把…用于",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "default",
+  "band": "mid",
+  "pos": "n / v",
+  "cn": "n. 违约；默认；v. 拖欠；默认设置",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "defect",
+  "band": "mid",
+  "pos": "n / vi",
+  "cn": "缺点；变节， 叛变；缺点，缺陷，欠缺[dI'fekt]",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "defensive",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "防守的，防御的",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "define",
+  "band": "mid",
+  "pos": "v / vt",
+  "cn": "v. 给…下定义；限定",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "definite",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "一定的，确切的",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "definition",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 定义；清晰",
+  "lvl": "c4",
+  "tier": "seen"
+ }
+]

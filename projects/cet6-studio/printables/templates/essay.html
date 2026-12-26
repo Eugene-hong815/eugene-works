@@ -1,0 +1,363 @@
+{% include "_cover.html" %}
+<section class="chapter">
+  <div class="chapter-head">
+    <div class="chapter-kicker">WRITING · FIELD NOTES</div>
+    <h2>作文随身册</h2>
+    <p class="lead">一册把六级写作拆成可执行的动作：先判断题型，再搭骨架，用 PEE 落地，最后用句式和素材把文章写具体。每个部分都能单独复习。</p>
+  </div>
+  <div class="howto">
+    <div class="card"><span class="step-no">01</span><h3>看骨架</h3><p>先读“结构”和“题型”，弄清第一段接什么、主体写几段、结尾怎么收。</p></div>
+    <div class="card"><span class="step-no">02</span><h3>背句型</h3><p>从 44 个句型里挑开头 2 个、观点 2 个、让步 2 个、结尾 2 个，换关键词练。</p></div>
+    <div class="card"><span class="step-no">03</span><h3>限时写</h3><p>30 分钟整篇，写完按检查表改；下一篇只盯一个错误标签。</p></div>
+  </div>
+  <h3>目录</h3>
+  <div class="toc">
+    <div class="toc-item"><span>评分、时间与 6 周路线</span><span>01</span></div>
+    <div class="toc-item"><span>结构：三段式与 PEE</span><span>02</span></div>
+    <div class="toc-item"><span>题型：判断与骨架</span><span>03</span></div>
+    <div class="toc-item"><span>首句续写与过渡</span><span>04</span></div>
+    <div class="toc-item"><span>句子升级与插入语</span><span>05</span></div>
+    <div class="toc-item"><span>24 个完整句</span><span>06</span></div>
+    <div class="toc-item"><span>句型与例句</span><span>06B</span></div>
+    <div class="toc-item"><span>连接词与逻辑</span><span>06C</span></div>
+    <div class="toc-item"><span>整段示范</span><span>06D</span></div>
+    <div class="toc-item"><span>主题素材库</span><span>07</span></div>
+    <div class="toc-item"><span>名言与人物</span><span>08</span></div>
+    <div class="toc-item"><span>书信与应用文</span><span>08B</span></div>
+    <div class="toc-item"><span>{{ model_count }} 篇批注范文</span><span>09</span></div>
+    <div class="toc-item"><span>{{ correction_count }} 题个人改错</span><span>10</span></div>
+    <div class="toc-item"><span>题库索引</span><span>11</span></div>
+    <div class="toc-item"><span>交卷检查与最后 3 天</span><span>12</span></div>
+  </div>
+  <h3>按时间选一档</h3>
+  <div class="grid-3">
+    <div class="card"><h4>20 分钟</h4><p class="small">抽背 10 个词 + 作文 1 节 / 翻译 1 句。</p></div>
+    <div class="card"><h4>40 分钟</h4><p class="small">抽背 20 个词 + 作文 1 节 + 翻译 1 句。</p></div>
+    <div class="card"><h4>60 分钟</h4><p class="small">抽背 20 个词 + 作文 1 节 + 限时写 1 篇 / 译 1 段。</p></div>
+  </div>
+  <div class="note-line" style="margin-top:5mm"><strong>来源说明：</strong>真题题干来自公开考试回忆，按整理版呈现；批改样本已隐去姓名、日期和分数。范文用于对照，不作为官方答案。</div>
+</section>
+
+<section class="chapter">
+  <div class="chapter-head"><div class="chapter-kicker">01 · SCORE &amp; ROUTE</div><h2>评分、时间与 6 周路线</h2><p class="lead">先知道分数从哪里来，再决定每天练什么。</p></div>
+  <table>
+    <thead><tr><th>维度</th><th>600 分表现</th><th>常见失分</th></tr></thead>
+    <tbody>
+      <tr><td>内容</td><td>回应题目的每个要求；至少一个具体论据</td><td>漏掉第二个问题；只有口号</td></tr>
+      <tr><td>结构</td><td>三段或四段，每段一个中心；连接自然</td><td>段落没有推进；连接词堆砌</td></tr>
+      <tr><td>语言</td><td>语法错误少；搭配准确；有 1–2 处高级表达</td><td>主谓不一致；拼写错误；逐字直译</td></tr>
+      <tr><td>时间</td><td>150–200 词；留出检查和补例子的时间</td><td>前松后紧；字数不足</td></tr>
+    </tbody>
+  </table>
+  <h3>30 分钟怎么切</h3>
+  <div class="grid-2">
+    <div class="card"><h4>0–4 分钟 · 审题</h4><p class="small">圈出题目里的每个要求；写 3 行提纲：立场 + 两个理由/例子。给定首句先照抄一遍。</p></div>
+    <div class="card"><h4>4–23 分钟 · 写</h4><p class="small">开头 3 句，主体 2–3 段，结尾 2–3 句。主体第一段完整 PEE，后两段 P + 一个 E。</p></div>
+    <div class="card"><h4>23–27 分钟 · 查</h4><p class="small">主谓一致、时态、冠词、单复数、拼写；重点看第一段和最后一段。</p></div>
+    <div class="card"><h4>27–30 分钟 · 收</h4><p class="small">数词数；不足 150 补一个具体场景；超过 200 删掉重复形容词。</p></div>
+  </div>
+  <h3>考前 6 周路线</h3>
+  <div class="grid-2">
+    {% for st in essay.roadmap %}
+    <div class="card {% if loop.first %}wash{% endif %}">
+      <div class="type-head"><h3>{{ st.phase }} · {{ st.title }}</h3><span class="logic">{{ st.date }}</span></div>
+      <p class="small"><strong>目标：</strong>{{ st.goal }}</p>
+      <ul class="mini-list" style="margin-top:1.5mm">{% for a in st.actions %}<li>· {{ a }}</li>{% endfor %}</ul>
+      <div class="note-line" style="margin-top:1.5mm"><strong>达标：</strong>{{ st.standard }}</div>
+    </div>
+    {% endfor %}
+  </div>
+  <div class="page-bottom-note"><strong>每日 30 分钟：</strong>单日“首句 + 改错”，双日“PEE + 翻译”；周末保留一次 30 分钟整篇。</div>
+</section>
+
+<section class="chapter">
+  <div class="chapter-head"><div class="chapter-kicker">02 · STRUCTURE</div><h2>结构：三段式与 PEE</h2><p class="lead">四种骨架共用一条主线：第一段接题并给出立场，主体 2–3 个论点，第一个写完整 PEE，结尾总结并给出行动。</p></div>
+  <div class="grid-2">
+    {% for f in essay.frameworks %}
+    <div class="framework-card">
+      <h3>{{ f.title }}</h3>
+      <div class="when">{{ f.when }}</div>
+      <div class="row"><b>第一段</b> {{ f.material }}</div>
+      <div class="row"><b>一句三论点</b> <span class="en">{{ f.thesis }}</span></div>
+      <div class="row"><b>主体</b> {{ f.body }}</div>
+      <div class="row"><b>结尾</b> {{ f.conclusion }}</div>
+      {% if f.sample %}<div class="sample">{{ f.sample }}</div>{% endif %}
+      {% if f.tip %}<div class="small" style="margin-top:1mm">提示：{{ f.tip }}</div>{% endif %}
+    </div>
+    {% endfor %}
+  </div>
+  <div class="page-bottom-note">骨架只负责让前 5 分钟不慌。真正拉开差距的是主体里的具体论据：一个人、一个场景、一个机制。</div>
+</section>
+
+<section class="chapter">
+  <div class="chapter-head"><div class="chapter-kicker">02B · PEE</div><h2>主体段：PEE 拆解</h2><p class="lead">{{ essay.pee.intro }}</p></div>
+  <div class="grid-3">
+    <div class="card"><h4>P · Point</h4><p class="small">{{ essay.pee.full.point }}</p></div>
+    <div class="card"><h4>E · Explain</h4><p class="small">{{ essay.pee.full.explain }}</p></div>
+    <div class="card"><h4>E · Example</h4><p class="small">{{ essay.pee.full.example }}</p></div>
+  </div>
+  <h3>完整 PEE · 第一段</h3>
+  <div class="card en" style="font-size:9.2pt;line-height:1.7">{{ essay.pee.full.paragraph }}</div>
+  <div class="grid-2" style="margin-top:4mm">
+    <div class="card"><h4>{{ essay.pee.lightExplain.label }}</h4><p class="en" style="font-size:8.5pt;line-height:1.6">{{ essay.pee.lightExplain.paragraph }}</p></div>
+    <div class="card"><h4>{{ essay.pee.lightExample.label }}</h4><p class="en" style="font-size:8.5pt;line-height:1.6">{{ essay.pee.lightExample.paragraph }}</p></div>
+  </div>
+  <div class="note-line" style="margin-top:5mm">{{ essay.pee.note }}</div>
+</section>
+
+<section class="chapter">
+  <div class="chapter-head"><div class="chapter-kicker">03 · TASK TYPES</div><h2>题型：判断与骨架</h2><p class="lead">先看题目要求你完成的动作：选一方、解释名言、分析现象、提出措施。动作决定骨架。</p></div>
+  <div class="grid-2">
+    {% for t in essay.taskTypes %}
+    <div class="type-card">
+      <div class="type-head"><h3>{{ t.title }}</h3><span class="logic">{{ t.logic }}</span></div>
+      <div class="when">{{ t.when }}</div>
+      <ol>{% for s in t.structure %}<li>{{ s }}</li>{% endfor %}</ol>
+      {% for m in t.moves[:3] %}<div class="move"><b>{{ m.h }}</b> <span class="en">{{ m.text }}</span></div>{% endfor %}
+      <div class="excerpt">{{ t.exampleLabel or "讲义示例" }}<br>{{ t.excerpt }}</div>
+      <div class="small" style="margin-top:1mm">{{ t.excerptCn }}</div>
+    </div>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="chapter">
+  <div class="chapter-head"><div class="chapter-kicker">03B · TYPE PHRASES</div><h2>按题型取句</h2><p class="lead">先判断题目动作，再从对应题型里取句子。每句都标了用途，换关键词即可。</p></div>
+  <div class="grid-2">
+    {% for t in essay.typeMaterials %}
+    <div class="card">
+      <h4>{{ t.title }} · {{ t.logic }}</h4>
+      {% for line in t.lines %}<div style="padding:1mm 0;border-bottom:1px dashed var(--line)"><span class="tag">{{ line.use }}</span><div class="en" style="font-size:7.7pt;line-height:1.45">{{ line.en }}</div></div>{% endfor %}
+      <div class="small" style="margin-top:1mm">适用：{% for x in t.themes %}{{ x.label }}{% if not loop.last %} · {% endif %}{% endfor %}</div>
+    </div>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="chapter">
+  <div class="chapter-head"><div class="chapter-kicker">04 · FIRST SENTENCE</div><h2>首句续写与过渡</h2><p class="lead">给定句放在最前面，一字不差；接着用同位语、定语从句或 This + 名词回指，把它接到自己的立场上。</p></div>
+  <div class="grid-3">
+    {% for h in essay.hooks %}
+    <div class="card"><h4>{{ h.direction }} · {{ h.label }}</h4><p class="small">{{ h.when }}</p><p class="en" style="margin-top:1.5mm;font-size:7.7pt">{{ h.opening }}</p></div>
+    {% endfor %}
+  </div>
+  <h3>首句续写 · 万能骨架</h3>
+  <div class="card" style="margin-bottom:3mm">
+    <p class="small"><b>第一段</b>：给定句 + 用 This / 名词回指或 Rather than 衔接 + 一句三论点或明确方向。</p>
+    <p class="small"><b>主体</b>：To begin with, P + E 机制 + E 场景。Equally important is P2 + E。</p>
+    <p class="small"><b>结尾</b>：In short, 重申趋势; those who 行动 today will 结果 tomorrow.</p>
+    <div class="en" style="margin-top:1.5mm;font-size:8pt;line-height:1.5">As requirements for job applications are getting increasingly higher, college students ought to be better prepared for their future career. Rather than waiting until graduation to confront a fiercely competitive market, students should take proactive steps throughout their university years.</div>
+  </div>
+  <h3>过渡句库</h3>
+  <div class="grid-2">
+    {% for t in essay.transitions %}
+    <div class="card"><span class="tag">{{ t.tag }}</span><p class="en" style="margin-top:1mm;font-size:8pt;line-height:1.45">{{ t.en }}</p><p class="small">{{ t.cn }} · {{ t.use }}</p></div>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="chapter">
+  <div class="chapter-head"><div class="chapter-kicker">05 · SENTENCE</div><h2>句子升级与插入语</h2><p class="lead">高级感来自信息重新组织：把动作变成名词主语、用分词压缩两句、用强调或让步制造反差。</p></div>
+  {% for g in upgrade_groups %}
+  <h3>{{ g.title }}</h3>
+  <div class="grid-2">
+    {% for c in g["items"] %}
+    <div class="card">
+      <div class="small" style="color:var(--danger)">原句 · {{ c.bad }}</div>
+      <div class="en" style="margin-top:1mm;font-size:8.2pt;line-height:1.5">{{ c.good }}</div>
+      <div class="small" style="margin-top:1mm">{{ c.why }}</div>
+    </div>
+    {% endfor %}
+  </div>
+  {% endfor %}
+  <h3>七种插入语</h3>
+  <div class="grid-2">
+    {% for ins in essay.insertions %}
+    <div class="card"><h4>{{ ins.type }}</h4><p class="small">{{ ins.form }}</p>{% for ex in ins.examples[:1] %}<p class="en" style="margin-top:1mm;font-size:7.7pt">{{ ex.en }}</p>{% endfor %}<p class="small" style="margin-top:1mm">{{ ins.note }}</p></div>
+    {% endfor %}
+  </div>
+  <h3>四个易错点</h3>
+  <ul class="mini-list">
+    {% for m in essay.insertionMistakes %}<li><b>{{ m.h }}</b> · {{ m.text }} <span class="small">改法：{{ m.fix }}</span></li>{% endfor %}
+  </ul>
+</section>
+
+<section class="chapter">
+  <div class="chapter-head"><div class="chapter-kicker">06 · COMPLETE SENTENCES</div><h2>24 个完整句</h2><p class="lead">先挑开头 2 句、观点 2 句、让步 2 句、结尾 2 句，练到能替换关键词。背的时候连同场景一起记。</p></div>
+  <div class="two-col">
+    {% for p in essay.phrases %}
+    <div class="phrase-card"><span class="tag">{{ p.tag }}</span><span class="use">{{ p.use }}</span><div class="en">{{ p.en }}</div><div class="cn">{{ p.cn }}</div></div>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="chapter">
+  <div class="chapter-head"><div class="chapter-kicker">06B · PATTERNS</div><h2>句型与例句</h2><p class="lead">按开头、观点、论证、让步、结尾分组。先看骨架，再看填好的例子；考场只调用你能改写的部分。</p></div>
+  <div class="two-col">
+    {% for p in essay.patterns %}
+    <div class="card" style="margin-bottom:2.6mm">
+      <div class="row" style="justify-content:space-between"><span class="tag">{{ p.func }}</span><span class="faint" style="font-size:6.4pt">{{ "%02d"|format(loop.index) }}</span></div>
+      <div class="en" style="font-size:8.2pt;line-height:1.45;margin-top:1mm">{{ p.en }}</div>
+      <div class="small" style="margin-top:.6mm">{{ p.cn }}</div>
+      <div class="small" style="margin-top:.8mm;color:var(--accent)">{{ p.note }}</div>
+      <div class="en" style="margin-top:1mm;font-size:7.6pt;line-height:1.4">{{ p.example }}</div>
+    </div>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="chapter">
+  <div class="chapter-head"><div class="chapter-kicker">06C · CONNECTORS</div><h2>连接词与逻辑</h2><p class="lead">连接词不是越多越好。一段里有一个转折、一个因果或一个递进就够；剩下的靠内容推进。</p></div>
+  <div class="grid-2">
+    {% for g in essay.connectors %}
+    <div class="card">
+      <h4>{{ g.func }}</h4>
+      <p class="small" style="margin-bottom:1mm">{{ g.hint }}</p>
+      <table>{% for x in g["items"] %}<tr><td class="en" style="width:46%">{{ x.en }}</td><td class="small">{{ x.cn }}</td></tr>{% endfor %}</table>
+    </div>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="chapter">
+  <div class="chapter-head"><div class="chapter-kicker">06D · PARAGRAPHS</div><h2>整段示范</h2><p class="lead">三段都按“背景—观点—论证—收束”展开。先看每句承担什么功能，再把主题词换掉。</p></div>
+  {% for para in essay.paragraphs %}
+  <div class="card" style="margin-bottom:4mm">
+    <div class="row" style="justify-content:space-between"><h3 style="margin:0">{{ para.title }}</h3><span class="tag">{{ para.use }}</span></div>
+    {% for part in para.parts %}
+    <div style="display:grid;grid-template-columns:16mm 1fr;gap:3mm;padding:1.6mm 0;border-top:1px dashed var(--line)">
+      <div class="small gold">{{ part.role }}</div>
+      <div><div class="en">{{ part.en }}</div><div class="small">{{ part.cn }}</div></div>
+    </div>
+    {% endfor %}
+    <div class="note-line" style="margin-top:2mm">{{ para.takeaway }}</div>
+  </div>
+  {% endfor %}
+</section>
+
+<section class="chapter">
+  <div class="chapter-head"><div class="chapter-kicker">06E · NOTE FIXES</div><h2>笔记校正</h2><p class="lead">这些是手写笔记里容易带进考场的写法。左边是常见笔误，右边是可以放心用的版本。</p></div>
+  <table>
+    <thead><tr><th style="width:36%">常见笔误</th><th style="width:34%">改法</th><th>原因</th></tr></thead>
+    <tbody>{% for x in essay.noteCorrections %}<tr><td class="en" style="color:var(--danger)">{{ x.wrong }}</td><td class="en">{{ x.right }}</td><td class="small">{{ x.why }}</td></tr>{% endfor %}</tbody>
+  </table>
+</section>
+
+<section class="chapter">
+  <div class="chapter-head"><div class="chapter-kicker">07 · THEMES</div><h2>主题素材库</h2><p class="lead">八个主题，每个主题保留真题角度、开头/主体/结尾句、PEE 示范和主题词。先选主题，再挑能改写的句子。</p></div>
+  {% for theme in essay.libraryThemes %}
+  <div class="card" style="margin-bottom:4mm">
+    <div class="row" style="justify-content:space-between"><h3 style="margin:0">{{ theme.title }} <span class="faint" style="font-size:7pt">{{ theme.en }}</span></h3><span class="tag">{{ theme.angles|length }} 个角度</span></div>
+    <div class="thesis" style="margin-top:1mm">{{ theme.thesis }}</div>
+    <div class="small" style="margin-top:1.5mm"><b>真题角度</b>{% for a in theme.angles %} · {{ a.label }}{% if a.angle %}（{{ a.angle }}）{% endif %}{% endfor %}</div>
+    <div class="small" style="margin-top:1.2mm"><b>开头 / 主体 / 结尾句</b></div>
+    <ul class="mini-list">{% for sent in theme.sentences[:6] %}<li><span class="tag">{{ sent.use }}</span> <span class="en">{{ sent.en }}</span></li>{% endfor %}</ul>
+    {% if theme.pee %}<div class="note-line" style="margin-top:1.5mm"><b>PEE</b> · {{ theme.pee.point }} / {{ theme.pee.explain }} / {{ theme.pee.example }}</div>{% endif %}
+    <div class="pill-row" style="margin-top:1.3mm">{% for w in theme.words %}<span class="pill">{{ w.word }} · {{ w.cn }}</span>{% endfor %}</div>
+  </div>
+  {% endfor %}
+</section>
+
+<section class="chapter">
+  <div class="chapter-head"><div class="chapter-kicker">08 · VOICES</div><h2>{{ essay.quotes|length }} 句名言与 {{ essay.figures|length }} 个人物</h2><p class="lead">引用名言时，先用一句话解释，再接到论点上。人物例子写到一个人、一个动作、一个结果。</p></div>
+  <h3>名言</h3>
+  <div class="quote-grid">
+    {% for q in essay.quotes %}
+    <div class="quote-card"><span class="tag">{% if q.kind %}{{ q.kind }}{% elif q.tag %}{{ q.tag }}{% endif %}{% if q.confidence %} · {{ q.confidence }}{% endif %}</span><blockquote>{{ q.en }}</blockquote><div class="cn">{{ q.cn }}</div><div class="source">— {{ q.source }}</div></div>
+    {% endfor %}
+  </div>
+  <h3>人物</h3>
+  <div class="quote-grid">
+    {% for f in essay.figures %}
+    <div class="figure-card"><span class="name">{{ f.name }}</span><span class="en-name">{{ f.en }}</span><div class="ach">{{ f.achievement }}</div><div class="example">{{ f.example }}</div><div class="use">{{ f.use }}</div></div>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="chapter">
+  <div class="chapter-head"><div class="chapter-kicker">08B · LETTERS</div><h2>书信与应用文</h2><p class="lead">先看对象，再决定称呼和语气。三段最稳：说明来意、给出理由或建议、礼貌收尾。</p></div>
+  <div class="grid-2">
+    {% for st in essay.letters.structure %}
+    <div class="card"><h4>{{ "%02d"|format(loop.index) }} · {{ st.step }}</h4><p class="small">{{ st.text }}</p></div>
+    {% endfor %}
+  </div>
+  <h3>常用句式</h3>
+  <div class="grid-2">
+    {% for g in essay.letters.formulas %}
+    <div class="card"><h4>{{ g.group }}</h4>{% for x in g["items"] %}<div style="padding:1mm 0;border-bottom:1px dashed var(--line)"><div class="en" style="font-size:7.8pt">{{ x.en }}</div><div class="small">{{ x.cn }}</div></div>{% endfor %}</div>
+    {% endfor %}
+  </div>
+  <h3>六类常见书信</h3>
+  <div class="grid-2">
+    {% for sc in essay.letters.scenarios %}
+    <div class="card"><h4>{{ sc.title }}</h4><p class="small">{{ sc.purpose }}</p><div class="small" style="margin-top:1mm"><b>开头</b> {{ sc.opening }}</div><div class="small"><b>正文</b> {{ sc.body }}</div><div class="small"><b>收尾</b> {{ sc.closing }}</div></div>
+    {% endfor %}
+  </div>
+  <h3>{{ essay.letters.sample.title }}</h3>
+  <p class="small" style="margin-bottom:2mm">{{ essay.letters.sample.prompt }}</p>
+  <div class="card">{% for p in essay.letters.sample.paragraphs %}<div style="padding:1.4mm 0;border-bottom:1px dashed var(--line)"><div class="small gold">{{ p.label }}</div><div class="en">{{ p.en }}</div><div class="small">{{ p.note }}</div></div>{% endfor %}</div>
+</section>
+
+<section class="chapter">
+  <div class="chapter-head"><div class="chapter-kicker">09 · MODELS</div><h2>{{ model_count }} 篇批注范文</h2><p class="lead">看结构，记可复用的句子。每篇前面是题目，段后有批注；先读一遍，再遮住英文复述结构。</p></div>
+  {% for m in essay.models %}
+  {% if not loop.first %}<div style="break-before:page"></div>{% endif %}
+  <article class="model">
+    <div class="model-head"><h3>{{ m.title }}</h3><div class="meta">{{ m.label }}</div></div>
+    {% for p in m.paragraphs %}<p>{{ p.en }}</p>{% if p.note %}<div class="note">批注：{{ p.note }}</div>{% endif %}{% endfor %}
+    {% if m.takeaways %}<div class="takeaways"><strong>可复用：</strong>{% for t in m.takeaways %}{{ t }}{% if not loop.last %}；{% endif %}{% endfor %}</div>{% endif %}
+    <div class="model-practice"><div class="label">仿写 / 换题：从这篇借一个开头、一个 PEE 或一个结尾，写在自己的题目上</div><div class="write-lines">{% for i in range(10) %}<span></span>{% endfor %}</div></div>
+  </article>
+  {% endfor %}
+</section>
+
+<section class="chapter">
+  <div class="chapter-head"><div class="chapter-kicker">10 · CORRECTIONS</div><h2>{{ correction_count }} 题个人改错</h2><p class="lead">先看原句，自己改一遍，再看答案。改对标签指出的问题即可，答案用来对照。</p></div>
+  <div class="grid-2">
+    {% for c in essay.corrections %}
+    <div class="card" style="padding:2.4mm 2.8mm"><div class="small" style="color:var(--gold)">{{ c.tag }}</div><div class="en" style="margin-top:.8mm;font-size:7.5pt;line-height:1.4">{{ c.q }}</div><div class="small" style="margin-top:1mm;color:var(--accent)">改：{{ c.a }}</div><div class="small" style="margin-top:.6mm">{{ c.why }}</div></div>
+    {% endfor %}
+  </div>
+  <div class="error-practice">
+    <h3>把这 {{ correction_count }} 句再过一遍</h3>
+    <p class="small">先遮住答案，每句只改一个最关键的错误；改完在下面写今天复发的标签。</p>
+    <div class="write-lines">{% for i in range(10) %}<span></span>{% endfor %}</div>
+  </div>
+</section>
+
+<section class="chapter">
+  <div class="chapter-head"><div class="chapter-kicker">11 · INDEX</div><h2>题库索引</h2></div>
+  <div class="two-col">
+    {% for p in essay.prompts %}
+    <div class="phrase-card"><span class="use">{{ p.yearLabel }}</span><div class="en" style="font-size:7.5pt">{{ p.promptCn }}</div></div>
+    {% endfor %}
+  </div>
+  <div class="page-bottom-note">题库用于查题型和主题；写完整篇再回来对照。</div>
+</section>
+
+<section class="chapter">
+  <div class="chapter-head"><div class="chapter-kicker">12 · FINAL CHECK</div><h2>交卷检查与最后 3 天</h2><p class="lead">写作 30 分钟，目标 600：结构稳、例证具体、语言准确。先做到准确，再追求漂亮。</p></div>
+  <h3>交卷前 60 秒</h3>
+  <div class="checklist">
+    <div class="check-item">题目给定的句子一字不差抄在开头了吗？</div>
+    <div class="check-item">抄完之后顺接话题，没有另起一句？</div>
+    <div class="check-item">主谓一致、时态、冠词、单复数检查了吗？</div>
+    <div class="check-item">每个分论点都有具体例子或机制？</div>
+    <div class="check-item">有没有至少一个让步句？</div>
+    <div class="check-item">词数在 150–200 之间？</div>
+    <div class="check-item">第一段和最后一段没有明显拼写错误？</div>
+    <div class="check-item">结尾给出了方法或行动，没有引入新观点？</div>
+  </div>
+  <h3>最后 3 天</h3>
+  <div class="grid-3">
+    <div class="card"><h4>D-3</h4><p class="small">看 2 篇自己的改稿，只读结构和具体例子；不做新题。</p></div>
+    <div class="card"><h4>D-2</h4><p class="small">过 6 个开头、6 个结尾、6 个让步句；写一份 3 行提纲。</p></div>
+    <div class="card"><h4>D-1</h4><p class="small">早睡。考场上先审题 4 分钟，再动笔；不临时换结构。</p></div>
+  </div>
+  <div class="practice-box">
+    <h3>我的考场计划</h3>
+    <p class="small">写下这一篇的时间分配、开头第一句和交卷前必查的一项。</p>
+    <div class="write-lines">{% for i in range(8) %}<span></span>{% endfor %}</div>
+  </div>
+  <div class="page-bottom-note">这一册到这里。考前只翻错题、检查表和两篇自己的改稿。</div>
+</section>

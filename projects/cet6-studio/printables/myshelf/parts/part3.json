@@ -1,0 +1,861 @@
+[
+  {
+    "word": "implication",
+    "senses": [
+      {"pos": "n.", "cn": "含义；涵义"},
+      {"pos": "n.", "cn": "暗示；言外之意"},
+      {"pos": "n.", "cn": "（复数）潜在影响；重大意义"}
+    ],
+    "glossEn": "a result or effect that is suggested but not directly stated",
+    "examples": [
+      {"en": "The findings have important implications for future policy.", "cn": "这些发现对未来政策具有重要意义。"},
+      {"en": "He was careful not to read too much implication into her reply.", "cn": "他很谨慎，没有从她的回信里读出太多言外之意。"}
+    ],
+    "collocations": [
+      {"en": "have implications for sth.", "cn": "对……有影响／有重要意义"},
+      {"en": "by implication", "cn": "凭暗示；言下之意"},
+      {"en": "the wider implications", "cn": "更广泛的影响"}
+    ],
+    "note": "implication 是名词，imply 是动词。固定搭配是 have implications for sth. 或 the implications of sth.；学术写作里常用复数 implications 表示「潜在的重大影响」。法律语境下还可指「牵连」，六级主要考「含义、影响」义。",
+    "confusables": [
+      {"word": "imply", "cn": "暗示；意味着（动词）", "note": "imply 是动词，后接名词或从句；名词形式才是 implication。"}
+    ]
+  },
+  {
+    "word": "handicap",
+    "senses": [
+      {"pos": "vt.", "cn": "妨碍；对……不利；使处于不利地位"},
+      {"pos": "n.", "cn": "障碍；不利条件"},
+      {"pos": "n.", "cn": "（体育比赛中的）让分；让球"}
+    ],
+    "glossEn": "to put someone at a disadvantage in ability, skill or opportunity",
+    "examples": [
+      {"en": "Illiteracy used to handicap thousands of rural workers.", "cn": "文盲过去使成千上万的农村劳动者处于不利地位。"},
+      {"en": "A serious injury handicapped him for the whole season.", "cn": "严重伤病使他整个赛季都处于劣势。"}
+    ],
+    "collocations": [
+      {"en": "be handicapped by sth.", "cn": "受……制约；处于不利地位"},
+      {"en": "a serious handicap", "cn": "严重障碍"},
+      {"en": "handicap sb.", "cn": "使某人处于不利地位"}
+    ],
+    "note": "最常用的是系表结构 be handicapped by sth.，可指残障、贫困、教育缺失等具体劣势。体育语境里 handicap 另指给弱者让分。名词也可作定语，如 a handicap for small firms。",
+    "confusables": [
+      {"word": "hamper", "cn": "妨碍；阻碍", "note": "hamper 更偏「拖累进度」，handicap 更偏「先天或长期的不利条件」。"}
+    ]
+  },
+  {
+    "word": "segregate",
+    "senses": [
+      {"pos": "vt.", "cn": "使隔离；使分开"},
+      {"pos": "vt.", "cn": "实行种族隔离；隔离开"}
+    ],
+    "glossEn": "to separate people or things from each other into distinct groups",
+    "examples": [
+      {"en": "The city decided to segregate waste from recyclables.", "cn": "该市决定把垃圾与可回收物分开处理。"},
+      {"en": "Authorities segregated the two groups of passengers.", "cn": "当局把两组乘客隔离开来。"}
+    ],
+    "collocations": [
+      {"en": "segregate A from B", "cn": "把 A 与 B 分开"},
+      {"en": "racial segregation", "cn": "种族隔离"},
+      {"en": "segregated society", "cn": "实行隔离的社会"}
+    ],
+    "note": "只作及物动词，必须带宾语；固定搭配是 segregate sth from sth.。名词 segregation 高频出现在种族隔离、男女隔离等社会议题的阅读中。",
+    "confusables": [
+      {"word": "isolate", "cn": "隔离；使孤立", "note": "isolate 常指把个体单独隔出来，segregate 更强调系统地把两类群体分开。"}
+    ]
+  },
+  {
+    "word": "setback",
+    "senses": [
+      {"pos": "n.", "cn": "挫折；倒退"},
+      {"pos": "n.", "cn": "失败；受挫"}
+    ],
+    "glossEn": "an event that delays progress or undoes earlier success",
+    "examples": [
+      {"en": "The delay in funding was a serious setback for the project.", "cn": "资金到位延迟对该项目是一次严重挫折。"},
+      {"en": "The team recovered from the setback and finished second.", "cn": "队伍从挫折中恢复过来，最终获得第二名。"}
+    ],
+    "collocations": [
+      {"en": "a serious/major setback", "cn": "严重／重大挫折"},
+      {"en": "suffer a setback", "cn": "遭受挫折"},
+      {"en": "a temporary setback", "cn": "暂时的倒退"}
+    ],
+    "note": "可数名词，用 a setback 表示「一次挫折」；侧重已经发生的挫折事件，而 obstacle 更像「挡住去路的障碍物」。作文中常用 setback/hold back progress 描述发展受阻。",
+    "confusables": [
+      {"word": "obstacle", "cn": "障碍物；阻碍", "note": "obstacle 是静态的障碍，setback 是已经发生、造成倒退的事件。"}
+    ]
+  },
+  {
+    "word": "sheer",
+    "senses": [
+      {"pos": "adj.", "cn": "完全的；十足的；纯粹的"},
+      {"pos": "adj.", "cn": "陡峭的；几乎垂直的"},
+      {"pos": "adv. & vi.", "cn": "垂直地；（航行中）突然转向；偏离"}
+    ],
+    "glossEn": "complete or absolute in amount, or steep and almost vertical",
+    "examples": [
+      {"en": "The sheer number of applicants overwhelmed the committee.", "cn": "申请人的绝对数量让委员会不堪重负。"},
+      {"en": "The path climbs sheer to the ridge.", "cn": "小路陡峭地直上山顶。"}
+    ],
+    "collocations": [
+      {"en": "sheer luck", "cn": "纯属运气"},
+      {"en": "the sheer volume of sth.", "cn": "某物的巨大数量"},
+      {"en": "a sheer drop", "cn": "陡降；落差"}
+    ],
+    "note": "sheer + 名词表示「纯粹、彻底」，如 sheer waste、sheer coincidence；作副词时与 steep 同源，表示「垂直地」，也可用作不及物动词表示船「偏航」。",
+    "confusables": [
+      {"word": "shear", "cn": "剪；剪毛", "note": "shear 是剪切，只差一个字母，多用于技术或牧业语境。"}
+    ]
+  },
+  {
+    "word": "slack",
+    "senses": [
+      {"pos": "adj.", "cn": "松弛的；不紧的"},
+      {"pos": "adj.", "cn": "萧条的；不活跃的；懈怠的；马虎的"},
+      {"pos": "vi.", "cn": "松懈；偷懒"}
+    ],
+    "glossEn": "not tight enough, or showing little activity and careless effort",
+    "examples": [
+      {"en": "His grip on the rope went slack as he grew tired.", "cn": "他累了，握绳的手松了。"},
+      {"en": "Competition in the market is slack during the holidays.", "cn": "假期市场竞争不活跃。"}
+    ],
+    "collocations": [
+      {"en": "go slack", "cn": "松弛下来；松懈"},
+      {"en": "slack demand", "cn": "需求疲软"},
+      {"en": "slack attention", "cn": "马虎、不够专注"}
+    ],
+    "note": "表「不景气」时常说 a period of slack、slack demand；作动词的固定说法是 slack off，指偷懒磨洋工。形容工作态度不认真时常用 slack，而 serious 则相反。",
+    "confusables": [
+      {"word": "lax", "cn": "松懈的；不严格的", "note": "lax 多用于管理、纪律不严，slack 更多形容松紧或经济不活跃。"}
+    ]
+  },
+  {
+    "word": "terrify",
+    "senses": [
+      {"pos": "vt.", "cn": "使恐惧；吓坏"},
+      {"pos": "vi.", "cn": "使人极度害怕"}
+    ],
+    "glossEn": "to make someone extremely frightened",
+    "examples": [
+      {"en": "The sudden noise terrified the baby.", "cn": "突然的响声吓坏了婴儿。"},
+      {"en": "He was terrified of speaking in public.", "cn": "他害怕在公众面前讲话。"}
+    ],
+    "collocations": [
+      {"en": "be terrified of sth.", "cn": "害怕某事"},
+      {"en": "be terrified to do sth.", "cn": "不敢做某事"},
+      {"en": "be terrified that...", "cn": "非常担心……"}
+    ],
+    "note": "几乎总用被动或 be terrified 形容词形式；be terrified of doing 与 be terrified to do 都可以，但同一句中不要混用。程度比 frighten 强得多。",
+    "confusables": [
+      {"word": "frighten", "cn": "使害怕；吓唬", "note": "frighten 程度较轻，terrify 强调极度恐惧。"}
+    ]
+  },
+  {
+    "word": "contest",
+    "senses": [
+      {"pos": "n.", "cn": "比赛；竞赛"},
+      {"pos": "n.", "cn": "争论；争议"},
+      {"pos": "vt. & vi.", "cn": "对……提出质疑；争论；争取；竞争"}
+    ],
+    "glossEn": "an event where people compete, or a disagreement over something",
+    "examples": [
+      {"en": "The novel won a literary contest organized by a local magazine.", "cn": "这部小说在一场当地杂志举办的文学比赛中获奖。"},
+      {"en": "Rival companies contested the decision made by the regulator.", "cn": "竞争企业对该监管机构作出的决定提出了异议。"}
+    ],
+    "collocations": [
+      {"en": "win/lose a contest", "cn": "赢得／输掉比赛"},
+      {"en": "contest a decision", "cn": "对决定提出异议"},
+      {"en": "a close contest", "cn": "势均力敌的比赛"}
+    ],
+    "note": "重音辨析：名词重音在前 /ˈkɒntest/（比赛），动词重音在后 /kənˈtest/（质疑、争辩）。名词多用于竞赛，动词多用于「提出异议、争夺」。",
+    "confusables": [
+      {"word": "competition", "cn": "竞争；比赛", "note": "competition 泛指竞争活动，contest 更像一个有奖项和赛制的具体比赛。"}
+    ]
+  },
+  {
+    "word": "turnover",
+    "senses": [
+      {"pos": "n.", "cn": "营业额；销售额；成交量"},
+      {"pos": "n.", "cn": "人员流动率；更替率"}
+    ],
+    "glossEn": "the total money a business takes in over a period, or the rate of staff leaving",
+    "examples": [
+      {"en": "Annual turnover reached three million pounds last year.", "cn": "去年年营业额达到三百万英镑。"},
+      {"en": "The company has a high turnover of staff.", "cn": "这家公司员工流动率很高。"}
+    ],
+    "collocations": [
+      {"en": "annual turnover", "cn": "年营业额"},
+      {"en": "staff turnover", "cn": "员工流动率"},
+      {"en": "turnover in sales", "cn": "销售额变化"}
+    ],
+    "note": "商业语境中营业额与人员流动率共用一个词，是新闻与商业类阅读的高频点。注意 turnover 指收入总额而不是利润；「推翻、颠覆」是 overturn，不要混。",
+    "confusables": [
+      {"word": "overturn", "cn": "推翻；颠覆", "note": "overturn 是「推翻（判决、政权）」，与营业额毫无关系。"}
+    ]
+  },
+  {
+    "word": "chamber",
+    "senses": [
+      {"pos": "n.", "cn": "房间；办公室；密室"},
+      {"pos": "n.", "cn": "议院；（立法机构的）一院"},
+      {"pos": "n.", "cn": "商会；同业公会"}
+    ],
+    "glossEn": "a room for a special purpose, a legislative house, or a trade association",
+    "examples": [
+      {"en": "The debate took place in the upper chamber of parliament.", "cn": "辩论在议会上院举行。"},
+      {"en": "The Chamber of Commerce welcomed the new trade agreement.", "cn": "商会欢迎这项新的贸易协定。"}
+    ],
+    "collocations": [
+      {"en": "the upper/lower chamber", "cn": "上院／下院"},
+      {"en": "chamber of commerce", "cn": "商会"},
+      {"en": "in chambers", "cn": "在（律师）事务所内办案"}
+    ],
+    "note": "义项虽多但有规律：空间上是「房间」，机构上是「议院、商会」。in chambers 是法律英语，指律师在事务所内办理案件，不在法庭。",
+    "confusables": [
+      {"word": "chambermaid", "cn": "女服务员", "note": "仅供识别，无义项重叠风险。"}
+    ]
+  },
+  {
+    "word": "transcend",
+    "senses": [
+      {"pos": "vt.", "cn": "超越；超出（界限、范围）"},
+      {"pos": "vt.", "cn": "胜过；凌驾于……之上"}
+    ],
+    "glossEn": "to rise above or go beyond ordinary limits and boundaries",
+    "examples": [
+      {"en": "Her music transcends national and cultural boundaries.", "cn": "她的音乐超越了国界与文化的界限。"},
+      {"en": "Few leaders can transcend their own political interests.", "cn": "很少有领导人能超越自身的政治利益。"}
+    ],
+    "collocations": [
+      {"en": "transcend boundaries", "cn": "跨越界限"},
+      {"en": "transcend human limitations", "cn": "超越人的局限"},
+      {"en": "transcend the ordinary", "cn": "超凡脱俗"}
+    ],
+    "note": "比 exceed 更抽象，多用于精神、境界、时代层面的超越；exceed 多用于数量超出限额。作文中 transcend limitations/boundaries 是很好用的高级表达。",
+    "confusables": [
+      {"word": "exceed", "cn": "超过；超出", "note": "exceed 用于具体数量或限度，transcend 用于抽象的超越与提升。"}
+    ]
+  },
+  {
+    "word": "cricket",
+    "senses": [
+      {"pos": "n.", "cn": "板球（运动）"},
+      {"pos": "n.", "cn": "蟋蟀"}
+    ],
+    "glossEn": "a game played with bat and ball, or the small insect that chirps at night",
+    "examples": [
+      {"en": "A cricket started chirping outside the tent.", "cn": "一只蟋蟀在帐篷外开始鸣叫。"},
+      {"en": "He plays cricket for his university every weekend.", "cn": "他每个周末都为学校打板球。"}
+    ],
+    "collocations": [
+      {"en": "play cricket", "cn": "打板球"},
+      {"en": "a cricket match", "cn": "板球比赛"},
+      {"en": "the sound of crickets", "cn": "蟋蟀的鸣叫声"}
+    ],
+    "note": "两个义项拼写完全相同，靠语境区分：英式英语中 cricket 首选指板球运动。指昆虫时多用复数 crickets，表示泛指或声音；作定语时是 cricket chirp。",
+    "confusables": [
+      {"word": "cricketer", "cn": "板球运动员", "note": "只在运动语境出现，可帮助区分两个义项。"}
+    ]
+  },
+  {
+    "word": "cable",
+    "senses": [
+      {"pos": "n.", "cn": "电缆；缆索；缆线"},
+      {"pos": "n.", "cn": "电报"},
+      {"pos": "vt.", "cn": "给……发电报；用电报传送"}
+    ],
+    "glossEn": "a thick wire carrying electricity or messages, and a rope for holding things",
+    "examples": [
+      {"en": "A thick cable carries power across the valley.", "cn": "一根粗电缆把电输送过山谷。"},
+      {"en": "She cabled the news to her family overseas.", "cn": "她用电报把消息发给了海外的家人。"}
+    ],
+    "collocations": [
+      {"en": "power cable", "cn": "电力电缆"},
+      {"en": "cable car", "cn": "缆车"},
+      {"en": "cable television", "cn": "有线电视"}
+    ],
+    "note": "现代最常用义是「电缆、缆索」，也保留在 cable car、cable TV 等复合词里。作动词「发电报」是旧义，现代只在历史叙述或新闻年代背景中出现。",
+    "confusables": [
+      {"word": "cord", "cn": "细绳；电线", "note": "cord 比 cable 细，多指软电线或细绳。"}
+    ]
+  },
+  {
+    "word": "belly",
+    "senses": [
+      {"pos": "n.", "cn": "肚子；腹部"},
+      {"pos": "n.", "cn": "（船、容器等的）腹部；中间部分"}
+    ],
+    "glossEn": "the front part of the body below the chest, where food is digested",
+    "examples": [
+      {"en": "The baby slept with a round, full belly.", "cn": "婴儿圆鼓着肚子睡着了。"},
+      {"en": "He complained of a pain in his belly.", "cn": "他抱怨肚子疼。"}
+    ],
+    "collocations": [
+      {"en": "a full belly", "cn": "饱肚子；饱腹感"},
+      {"en": "an empty belly", "cn": "空肚子"},
+      {"en": "a bloated belly", "cn": "鼓胀的肚子"}
+    ],
+    "note": "belly 偏口语和外形，强调圆鼓的外形和「吃饱」的感觉；stomach 更偏消化器官和医学。健康类阅读中 pain in the belly 相当于 stomachache。",
+    "confusables": [
+      {"word": "stomach", "cn": "胃；肚子", "note": "stomach 是解剖学上的胃，belly 是腹部的通称。"}
+    ]
+  },
+  {
+    "word": "plague",
+    "senses": [
+      {"pos": "n.", "cn": "瘟疫；流行病"},
+      {"pos": "n.", "cn": "灾难；祸患"},
+      {"pos": "vt.", "cn": "折磨；使困扰；祸害"}
+    ],
+    "glossEn": "a widespread disease, or something that causes widespread suffering",
+    "examples": [
+      {"en": "The plague spread through the crowded port.", "cn": "瘟疫在那座拥挤的港口蔓延开来。"},
+      {"en": "Financial worries plagued the family for years.", "cn": "经济上的烦恼折磨着这个家庭多年。"}
+    ],
+    "collocations": [
+      {"en": "the plague", "cn": "瘟疫（尤指腺鼠疫）"},
+      {"en": "be plagued by sth.", "cn": "受……困扰"},
+      {"en": "a plague of sth.", "cn": "……的祸患；……成灾"}
+    ],
+    "note": "a plague of insects/locusts 是固定说法（虫害泛滥）。动词用法几乎都是被动 be plagued by sth. 或 be plagued with complaints（接连不断）。",
+    "confusables": [
+      {"word": "epidemic", "cn": "流行病", "note": "epidemic 更中性、范围更广，plague 特指造成大量死亡的严重瘟疫。"}
+    ]
+  },
+  {
+    "word": "plausible",
+    "senses": [
+      {"pos": "adj.", "cn": "貌似合理的；似有道理的"},
+      {"pos": "adj.", "cn": "可信的；说得通的"}
+    ],
+    "glossEn": "seeming reasonable and likely to be true, though not yet proved",
+    "examples": [
+      {"en": "That sounds like a plausible explanation for the delay.", "cn": "这听起来是对延误的一个合理解释。"},
+      {"en": "Investigators found no plausible reason for the accident.", "cn": "调查人员没有找到事故的任何合理原因。"}
+    ],
+    "collocations": [
+      {"en": "a plausible explanation", "cn": "说得通的解释"},
+      {"en": "a plausible reason", "cn": "合理的原因"},
+      {"en": "seem plausible", "cn": "听起来可信"}
+    ],
+    "note": "plausible 只表示「看起来说得通」，并不等于真实，语气比 possible 略强、但比 true 谨慎。学术写作里常用 it seems plausible that... 来做留有余地的表述。",
+    "confusables": [
+      {"word": "implausible", "cn": "难以置信的", "note": "加 in- 前缀即为反义词，用于否定 plausible 的说法。"}
+    ]
+  },
+  {
+    "word": "conserve",
+    "senses": [
+      {"pos": "vt.", "cn": "节约；节省（资源、时间）"},
+      {"pos": "vt.", "cn": "保护；保藏；保存"},
+      {"pos": "vi.", "cn": "节约；节省"}
+    ],
+    "glossEn": "to protect something from waste or loss, or to use it carefully",
+    "examples": [
+      {"en": "Turning off the tap while brushing your teeth conserves water.", "cn": "刷牙时关掉水龙头可以节约用水。"},
+      {"en": "The firm spends money to conserve energy in old buildings.", "cn": "这家公司花钱为老旧建筑进行节能改造。"}
+    ],
+    "collocations": [
+      {"en": "conserve energy/water", "cn": "节约能源／水"},
+      {"en": "conserve natural resources", "cn": "保护自然资源"},
+      {"en": "conserve time", "cn": "节省时间"}
+    ],
+    "note": "conserve 后接宾语，不加 for；派生的名词 conservation 在环保类阅读里出现率很高。要与 preserve（保存使不损坏）区分：conserve 侧重「省着用」。",
+    "confusables": [
+      {"word": "preserve", "cn": "保存；保护", "note": "preserve 是让某物不腐坏、不丢失；conserve 是尽量少用、少消耗。"}
+    ]
+  },
+  {
+    "word": "prescription",
+    "senses": [
+      {"pos": "n.", "cn": "处方；药方"},
+      {"pos": "n.", "cn": "处方药；药方所开之药"}
+    ],
+    "glossEn": "a doctor's written instruction for medicine, or the medicine itself",
+    "examples": [
+      {"en": "The doctor wrote out a prescription for antibiotics.", "cn": "医生开了一张抗生素的处方。"},
+      {"en": "This medicine is available on prescription only.", "cn": "这种药只能凭处方购买。"}
+    ],
+    "collocations": [
+      {"en": "write out a prescription", "cn": "开处方"},
+      {"en": "on prescription", "cn": "凭处方"},
+      {"en": "a prescription drug", "cn": "处方药"}
+    ],
+    "note": "prescription 是名词「处方」，prescribe 是动词「开处方」，不要混用。固定说法 fill a prescription 表示「按处方抓药」；英国处方药叫 prescription-only medicine。",
+    "confusables": [
+      {"word": "prescribe", "cn": "开处方；规定", "note": "动词 prescribe 给医生用，名词 prescription 给药剂师和病人用。"}
+    ]
+  },
+  {
+    "word": "appliance",
+    "senses": [
+      {"pos": "n.", "cn": "器具；电器；装置"},
+      {"pos": "n.", "cn": "家用电器；器械"}
+    ],
+    "glossEn": "a device or machine used for a particular task, especially at home",
+    "examples": [
+      {"en": "The kitchen is full of modern electrical appliances.", "cn": "厨房里摆满了现代电器。"},
+      {"en": "This appliance should be unplugged before you clean it.", "cn": "清洁这个电器之前应先把插头拔掉。"}
+    ],
+    "collocations": [
+      {"en": "household appliances", "cn": "家用电器"},
+      {"en": "electrical appliances", "cn": "电器；电气器具"},
+      {"en": "a kitchen appliance", "cn": "厨房用具"}
+    ],
+    "note": "多用于科技、消费类话题，读音重音在第二音节 /əˈplaɪəns/，写 -ance 不写 -ence。泛指工具时更常用 device 或 equipment。",
+    "confusables": [
+      {"word": "equipment", "cn": "设备；器材（不可数）", "note": "equipment 是不可数总称，appliance 指某一台具体机器。"}
+    ]
+  },
+  {
+    "word": "assure",
+    "senses": [
+      {"pos": "vt.", "cn": "向……保证；使确信"},
+      {"pos": "vt.", "cn": "使确信；使放心（assure oneself）"}
+    ],
+    "glossEn": "to tell someone confidently that something is certainly true",
+    "examples": [
+      {"en": "He assured us that repairs would finish before the deadline.", "cn": "他向我们保证维修会在截止日期前完成。"},
+      {"en": "Her calm voice assured me that everything was under control.", "cn": "她平静的语气让我相信一切都在掌控之中。"}
+    ],
+    "collocations": [
+      {"en": "assure sb that...", "cn": "向某人保证……"},
+      {"en": "assure sb of sth.", "cn": "使某人确信某事"},
+      {"en": "rest assured", "cn": "请放心"}
+    ],
+    "note": "人称对象是「人」：assure sb of sth / assure sb that...。务必与 ensure（确保某事发生）和 insure（给……投保）区分，介词搭配也不同。",
+    "confusables": [
+      {"word": "ensure", "cn": "确保；保证（某事发生）", "note": "ensure 不接人作直接宾语：ensure safety，而 assure sb of safety。"},
+      {"word": "insure", "cn": "给……投保", "note": "insure 用于保险业务，如 insure a car。"}
+    ]
+  },
+  {
+    "word": "spoil",
+    "senses": [
+      {"pos": "vt.", "cn": "宠坏；溺爱"},
+      {"pos": "vt. & vi.", "cn": "损坏；破坏；使变质"},
+      {"pos": "n.", "cn": "战利品；掠夺物"}
+    ],
+    "glossEn": "to damage something so that it is no longer good, or to over-indulge a child",
+    "examples": [
+      {"en": "Hot weather can spoil the milk easily.", "cn": "天热牛奶很容易变质。"},
+      {"en": "His parents spoiled him with too much pocket money.", "cn": "父母给太多零花钱，把他宠坏了。"}
+    ],
+    "collocations": [
+      {"en": "spoil sb.", "cn": "宠坏某人"},
+      {"en": "spoil the fun", "cn": "扫兴"},
+      {"en": "spoil a plan", "cn": "破坏计划"}
+    ],
+    "note": "两个常用义差别要注意：spoil a child / spoil sb. 是「宠坏」，spoil the fun / spoil the plan 是「破坏、搞砸」。vi. 变质须以食物或物品作主语。",
+    "confusables": [
+      {"word": "ruin", "cn": "毁掉；使报废", "note": "ruin 强调彻底毁坏（多为不可逆），spoil 既可指损坏变质，也可指宠坏。"}
+    ]
+  },
+  {
+    "word": "heel",
+    "senses": [
+      {"pos": "n.", "cn": "脚后跟；踵"},
+      {"pos": "n.", "cn": "鞋跟；后跟"},
+      {"pos": "n.", "cn": "（工具的）跟部；末端"}
+    ],
+    "glossEn": "the back part of the foot, or the part of a shoe that touches the ground",
+    "examples": [
+      {"en": "She wore high heels to the ceremony.", "cn": "她穿着高跟鞋去参加典礼。"},
+      {"en": "The heel of my shoe broke halfway up the stairs.", "cn": "我一只鞋的鞋跟在走到半楼梯时断了。"}
+    ],
+    "collocations": [
+      {"en": "a high heel", "cn": "高跟鞋"},
+      {"en": "the heel of the hand", "cn": "手掌根"},
+      {"en": "Achilles' heel", "cn": "致命弱点；唯一的破绽"}
+    ],
+    "note": "Achilles' heel（阿喀琉斯之踵）是极实用的习语，指一个人或一个方案唯一致命的弱点，很适合用在评论类六级作文里。",
+    "confusables": [
+      {"word": "hell", "cn": "地狱；极坏的经历", "note": "拼写只差一个字母，但发音差异大，注意区分。"}
+    ]
+  },
+  {
+    "word": "ferry",
+    "senses": [
+      {"pos": "n.", "cn": "渡船；渡轮"},
+      {"pos": "vt. & vi.", "cn": "摆渡；运送（渡）"}
+    ],
+    "glossEn": "a boat that carries people or goods across water, or the act of carrying them",
+    "examples": [
+      {"en": "We took the ferry across the harbour at sunset.", "cn": "日落时我们乘渡轮穿过港口。"},
+      {"en": "Volunteers ferry medicine to villages cut off by the flood.", "cn": "志愿者用船把药品送给被洪水围困的村庄。"}
+    ],
+    "collocations": [
+      {"en": "take the ferry", "cn": "乘渡轮"},
+      {"en": "ferry sb. across sth.", "cn": "摆渡某人过河"},
+      {"en": "a car ferry", "cn": "汽车渡轮"}
+    ],
+    "note": "动词搭配是 ferry sb. to/from somewhere，表示「摆渡运送」。名词复数是 ferries，动词第三人称单数也是 ferries。现代口语中 ferry 常作名词用。",
+    "confusables": [
+      {"word": "voyage", "cn": "航行；航海", "note": "voyage 指长距离的海上航行，ferry 多指往返两岸的短程摆渡。"}
+    ]
+  },
+  {
+    "word": "extensive",
+    "senses": [
+      {"pos": "adj.", "cn": "大量的；广泛的"},
+      {"pos": "adj.", "cn": "广大的；宽阔的；涉及面广的"}
+    ],
+    "glossEn": "large in amount, or covering a wide area or range of subjects",
+    "examples": [
+      {"en": "The library has an extensive collection of Chinese classics.", "cn": "图书馆收藏了大量中国古典文献。"},
+      {"en": "Extensive research showed that regular exercise improves sleep.", "cn": "大量研究表明经常运动能改善睡眠。"}
+    ],
+    "collocations": [
+      {"en": "extensive research", "cn": "大量研究"},
+      {"en": "an extensive range of sth.", "cn": "种类繁多的……"},
+      {"en": "extensive use of sth.", "cn": "对……的广泛使用"}
+    ],
+    "note": "与 intensive（集中的、密集的）成对记忆：extensive 是「面广量大」，intensive 是「强度集中」，如 intensive care。写作中常用 extensive research/knowledge 显得正式。",
+    "confusables": [
+      {"word": "intensive", "cn": "密集的；集中的；精读的", "note": "intensive training 强调强度大，extensive training 强调内容广。"}
+    ]
+  },
+  {
+    "word": "exceed",
+    "senses": [
+      {"pos": "vt.", "cn": "超过；超出（数量、限度）"},
+      {"pos": "vt.", "cn": "胜过；比……更优"}
+    ],
+    "glossEn": "to be greater in number, amount or degree than what is allowed",
+    "examples": [
+      {"en": "The final cost must not exceed the original budget.", "cn": "最终花费不得超过原预算。"},
+      {"en": "Her results exceeded everyone's expectations.", "cn": "她的成绩超出了所有人的预期。"}
+    ],
+    "collocations": [
+      {"en": "exceed expectations", "cn": "超出预期"},
+      {"en": "exceed the limit", "cn": "超出限度"},
+      {"en": "exceed sb.'s authority", "cn": "超越某人的权限"}
+    ],
+    "note": "及物动词，后直接接宾语，不加介词。exceed expectations 在六级作文里是很好用的加分表达；与 transcend 的差别见 transcend 条。",
+    "confusables": [
+      {"word": "exceed vs excel", "cn": "excel in", "note": "excel in sth. 表示「在某方面擅长」，是不及物用法，不能带宾语。"}
+    ]
+  },
+  {
+    "word": "venture",
+    "senses": [
+      {"pos": "vi.", "cn": "冒险；大胆行事"},
+      {"pos": "n.", "cn": "（商业）风险项目；风险企业"},
+      {"pos": "vt.", "cn": "敢于做；冒险做"}
+    ],
+    "glossEn": "to try something risky, or a new business that involves risk",
+    "examples": [
+      {"en": "Few companies venture into the market without careful testing.", "cn": "很少有公司在未经仔细测试的情况下贸然进入市场。"},
+      {"en": "The joint venture was set up to build a new rail line.", "cn": "这家合资企业是为修建一条新铁路而成立的。"}
+    ],
+    "collocations": [
+      {"en": "venture capital", "cn": "风险资本"},
+      {"en": "a joint venture", "cn": "合资企业"},
+      {"en": "venture to do sth.", "cn": "敢于做某事"}
+    ],
+    "note": "动词搭配是 venture into sth. 或 venture to do sth.，不能直接接宾语。名词义在商业报道中高频：joint venture（合资企业）、venture capital（风险投资）。",
+    "confusables": [
+      {"word": "adventure", "cn": "冒险经历；奇遇", "note": "adventure 是一次冒险的经历，venture 更偏「风险事业、项目」。"}
+    ]
+  },
+  {
+    "word": "speculate",
+    "senses": [
+      {"pos": "vi.", "cn": "推测；猜测；推断"},
+      {"pos": "vi.", "cn": "投机；做投机买卖"}
+    ],
+    "glossEn": "to guess about something without knowing the facts, or to risk money on prices",
+    "examples": [
+      {"en": "Reporters speculated about the reason for the sudden resignation.", "cn": "记者们猜测突然辞职的原因。"},
+      {"en": "Analysts speculated that demand would fall in the second quarter.", "cn": "分析师推测第二季度需求会下降。"}
+    ],
+    "collocations": [
+      {"en": "speculate about/on sth.", "cn": "猜测；就……投机"},
+      {"en": "speculate that...", "cn": "推测认为……"},
+      {"en": "widely speculated", "cn": "被广泛猜测的"}
+    ],
+    "note": "介词只能用 on 或 about，不能说 speculate about of。学术写作常用 it is widely speculated that...，但推测性表述要适度，避免被当成事实。",
+    "confusables": [
+      {"word": "speculative", "cn": "推测的；投机的", "note": "形容词形式，speculative remarks、speculative trading。"}
+    ]
+  },
+  {
+    "word": "threshold",
+    "senses": [
+      {"pos": "n.", "cn": "门槛；门口"},
+      {"pos": "n.", "cn": "界限；起点；临界点"},
+      {"pos": "n.", "cn": "（心理学）阈限"}
+    ],
+    "glossEn": "the level or point at which something begins to happen or change",
+    "examples": [
+      {"en": "The noise level is just below the pain threshold.", "cn": "噪声水平刚好低于疼痛阈值。"},
+      {"en": "We are on the threshold of a major scientific breakthrough.", "cn": "我们正站在重大科学突破的门槛上。"}
+    ],
+    "collocations": [
+      {"en": "on the threshold of sth.", "cn": "即将……；处于……的起点"},
+      {"en": "pain threshold", "cn": "疼痛阈值"},
+      {"en": "cross the threshold", "cn": "跨过门槛；进入新阶段"}
+    ],
+    "note": "抽象义固定搭配是 on the threshold of sth. 或 of doing sth.，介词用 of 不用 to。语气比 brink、verge 更正式，适合议论文和科普阅读。",
+    "confusables": [
+      {"word": "brink", "cn": "边缘；濒临（on the brink of）", "note": "on the brink of 强调危险边缘，on the threshold of 强调即将开始。"}
+    ]
+  },
+  {
+    "word": "dominant",
+    "senses": [
+      {"pos": "adj.", "cn": "占主导地位的；占优势的"},
+      {"pos": "adj.", "cn": "支配的；居高临下的"},
+      {"pos": "n.", "cn": "（生物）优势种；支配种"}
+    ],
+    "glossEn": "having more power, influence or importance than others in a group",
+    "examples": [
+      {"en": "The company remains the dominant player in the Asian market.", "cn": "该公司仍是亚洲市场的主导者。"},
+      {"en": "English has become the dominant language of scientific publishing.", "cn": "英语已成为科学出版中的主导语言。"}
+    ],
+    "collocations": [
+      {"en": "play a dominant role", "cn": "起主导作用"},
+      {"en": "the dominant force", "cn": "主导力量"},
+      {"en": "dominant in sth.", "cn": "在……方面占主导"}
+    ],
+    "note": "常与 role、factor、theme、position 连用；名词 dominant 指生物学的「优势种」，六级一般只考形容词义。比较级 dominant 读音重音后移 /ˈdɒmɪneɪt/，注意与动词 dominate 区分。",
+    "confusables": [
+      {"word": "predominant", "cn": "占优势的；主要的", "note": "predominant 偏「其中最主要的一个」，dominant 偏「压倒性占上风」。"}
+    ]
+  },
+  {
+    "word": "dictate",
+    "senses": [
+      {"pos": "vt.", "cn": "口述；听写（口授）"},
+      {"pos": "vt.", "cn": "规定；决定；支配"},
+      {"pos": "n.", "cn": "命令；规定；准则"}
+    ],
+    "glossEn": "to say words aloud for someone to write, or to set the terms and conditions",
+    "examples": [
+      {"en": "She dictated the letter to her assistant before the meeting.", "cn": "开会前她把这封信口述给助理。"},
+      {"en": "Financial worries often dictate the way families spend their holidays.", "cn": "经济上的压力往往决定着一家人的度假方式。"}
+    ],
+    "collocations": [
+      {"en": "dictate a letter", "cn": "口授一封信"},
+      {"en": "dictate terms", "cn": "发号施令；规定条件"},
+      {"en": "be dictated by sth.", "cn": "由……决定"}
+    ],
+    "note": "重音区分是重点：动词读 /dɪˈkteɪt/（口述、支配），名词「规定、命令」读 /ˈdɪkteɪt/。名词还可指某领域的准则，如 the dictates of fashion。",
+    "confusables": [
+      {"word": "dictator", "cn": "独裁者", "note": "派生名词，但含义与 dictate 的「口述、支配」都不同，注意区分。"}
+    ]
+  },
+  {
+    "word": "span",
+    "senses": [
+      {"pos": "n.", "cn": "（时间）一段时间；跨度"},
+      {"pos": "n.", "cn": "（空间）跨度；跨距；桥墩间距"},
+      {"pos": "vt.", "cn": "横跨；贯穿；持续"}
+    ],
+    "glossEn": "a continuous length of time, or the distance between two points",
+    "examples": [
+      {"en": "Her career spans more than twenty years.", "cn": "她的职业生涯跨越二十多年。"},
+      {"en": "The bridge spans a wide valley.", "cn": "这座桥横跨着一片宽阔的山谷。"}
+    ],
+    "collocations": [
+      {"en": "a span of sth.", "cn": "一段时间；一段距离"},
+      {"en": "span decades", "cn": "跨越几十年"},
+      {"en": "the time span", "cn": "时间跨度"}
+    ],
+    "note": "既指时间长度也指空间距离，是很能体现「一词多义」的好词。名词常用 a span of time/years；动词 span sth. 表示「横跨、贯穿某段时期或空间」。",
+    "confusables": [
+      {"word": "spin", "cn": "旋转；转动", "note": "spin 是旋转，span 是横跨；spun 是两者的过去式，极易写混。"}
+    ]
+  },
+  {
+    "word": "aggregate",
+    "senses": [
+      {"pos": "adj.", "cn": "总计的；合计的"},
+      {"pos": "n.", "cn": "总数；合计；总量"},
+      {"pos": "vt.", "cn": "合计；总计达；使聚集"}
+    ],
+    "glossEn": "a total amount formed by combining separate amounts together",
+    "examples": [
+      {"en": "In aggregate, the three changes produced a noticeable effect.", "cn": "综合来看，这三处改动产生了明显的效果。"},
+      {"en": "The city's aggregate spending on transport rose last year.", "cn": "该市在交通方面的总支出去年有所上升。"}
+    ],
+    "collocations": [
+      {"en": "in aggregate", "cn": "总计；综合地"},
+      {"en": "aggregate data", "cn": "汇总数据"},
+      {"en": "aggregate figures", "cn": "总计数字"}
+    ],
+    "note": "重音永远在第一音节：形容词/名词 /ˈæɡrɪɡət/，动词 /ˈæɡrɪɡeɪt/。写作中常用 in aggregate（= in total）来概括，名词用法相对少见。",
+    "confusables": [
+      {"word": "total", "cn": "总的；总数", "note": "total 是最普通说法，aggregate 略正式，强调「由各部分加总而成」。"}
+    ]
+  },
+  {
+    "word": "sneak",
+    "senses": [
+      {"pos": "vi.", "cn": "溜进；溜走；偷偷地走"},
+      {"pos": "vt.", "cn": "偷偷做；偷偷把……塞给"}
+    ],
+    "glossEn": "to move or do something quietly so as not to be noticed",
+    "examples": [
+      {"en": "She sneaked a copy of the report into her bag.", "cn": "她悄悄把一份报告塞进了包里。"},
+      {"en": "They sneaked into the theatre without paying.", "cn": "他们没买票就偷偷溜进了剧院。"}
+    ],
+    "collocations": [
+      {"en": "sneak into sth.", "cn": "溜进某处"},
+      {"en": "sneak sth. to sb.", "cn": "偷偷把某物塞给某人"},
+      {"en": "sneak a look at sth.", "cn": "偷看某物"}
+    ],
+    "note": "过去式有 sneaked 和 snuck 两种，snuck 更口语、snuck a look 极常见。形容词是 sneaky（鬼鬼祟祟的）；名词 sneak thief 指爱偷小东西的人。",
+    "confusables": [
+      {"word": "steal", "cn": "偷窃", "note": "steal 是偷走财物，sneak 强调偷偷摸摸地移动或做事。"}
+    ]
+  },
+  {
+    "word": "formal",
+    "senses": [
+      {"pos": "adj.", "cn": "正式的；正规的；合乎规程的"},
+      {"pos": "adj.", "cn": "形式的；名义上的"}
+    ],
+    "glossEn": "following official rules and conventions, or existing in form only",
+    "examples": [
+      {"en": "A formal complaint was filed against the company.", "cn": "有人向这家公司正式提出了投诉。"},
+      {"en": "The agreement is only formal; nothing has actually changed.", "cn": "该协议只是名义上的，实际上什么都没变。"}
+    ],
+    "collocations": [
+      {"en": "formal education", "cn": "正规教育"},
+      {"en": "a formal complaint", "cn": "正式投诉"},
+      {"en": "formal recognition", "cn": "正式认可"}
+    ],
+    "note": "与 informal（随意的）相对。第二个义项「形式的、名义上的」用于讨论名义与实质的差别，例如 a formal agreement，读时要看语境判断是褒是贬。",
+    "confusables": [
+      {"word": "informal", "cn": "非正式的；随意的", "note": "加 in- 即为反义词，用于对比正式与非正式场合。"}
+    ]
+  },
+  {
+    "word": "hygiene",
+    "senses": [
+      {"pos": "n.", "cn": "卫生；卫生学；卫生习惯"},
+      {"pos": "n.", "cn": "（食品、生产）卫生规范"}
+    ],
+    "glossEn": "the practice of keeping yourself and your surroundings clean and healthy",
+    "examples": [
+      {"en": "Good hand hygiene reduces the risk of spreading infection.", "cn": "良好的手部卫生可以降低传播感染的风险。"},
+      {"en": "The kitchen was inspected for food hygiene standards.", "cn": "厨房是按照食品卫生标准接受检查的。"}
+    ],
+    "collocations": [
+      {"en": "personal hygiene", "cn": "个人卫生"},
+      {"en": "food hygiene", "cn": "食品卫生"},
+      {"en": "hygiene standards", "cn": "卫生标准"}
+    ],
+    "note": "通常作不可数名词，不能加 a/an。健康类文章里 personal hygiene（个人卫生）与 food hygiene（食品卫生）都是固定搭配。",
+    "confusables": [
+      {"word": "sanitation", "cn": "公共卫生（设施）；环卫", "note": "sanitation 指公共供水、排污等环境卫生体系，hygiene 指个人和场所的清洁习惯。"}
+    ]
+  },
+  {
+    "word": "tragic",
+    "senses": [
+      {"pos": "adj.", "cn": "悲惨的；悲剧的"},
+      {"pos": "adj.", "cn": "令人遗憾的；可惜的"}
+    ],
+    "glossEn": "very sad and unfortunate, especially when it involves death or disaster",
+    "examples": [
+      {"en": "The tragic death of the young singer shocked the whole country.", "cn": "这位年轻歌手的不幸去世震动了全国。"},
+      {"en": "It is tragic that so many children still lack basic schooling.", "cn": "这么多孩子仍然缺乏基础教育，实在令人痛心。"}
+    ],
+    "collocations": [
+      {"en": "a tragic accident", "cn": "悲惨的事故"},
+      {"en": "tragic consequences", "cn": "悲剧性的后果"},
+      {"en": "a tragic death", "cn": "不幸身亡"}
+    ],
+    "note": "议论文常用句式 It is tragic that...，用来引出令人痛心的事实，比直接说 sad 更正式。名词是 tragedy，形容「悲剧的」时不要写成 tragedy。",
+    "confusables": [
+      {"word": "tragedy", "cn": "悲剧；惨事", "note": "名词形式，tragic 是其形容词。"}
+    ]
+  },
+  {
+    "word": "vaccine",
+    "senses": [
+      {"pos": "n.", "cn": "疫苗"},
+      {"pos": "n.", "cn": "（针对某种疾病的）疫苗制剂"}
+    ],
+    "glossEn": "a substance given to a person or animal to protect against a disease",
+    "examples": [
+      {"en": "The new vaccine was tested on thousands of volunteers.", "cn": "新疫苗在数千名志愿者身上进行了测试。"},
+      {"en": "Health workers in the region received the vaccine last week.", "cn": "该地区的卫生工作者上周接种了疫苗。"}
+    ],
+    "collocations": [
+      {"en": "a vaccine against sth.", "cn": "针对某疾病的疫苗"},
+      {"en": "develop a vaccine", "cn": "研发疫苗"},
+      {"en": "get vaccinated", "cn": "接种疫苗"}
+    ],
+    "note": "搭配固定用 against：a vaccine against malaria。动词 vaccinate、形容词 vaccinated（be vaccinated against sth.）常在新闻里与 vaccine 同现。",
+    "confusables": [
+      {"word": "virus", "cn": "病毒", "note": "vaccine 是疫苗，virus 是病毒本身，二者常同时出现在科普类阅读中。"}
+    ]
+  },
+  {
+    "word": "glamour",
+    "senses": [
+      {"pos": "n.", "cn": "魅力；吸引力；迷人之处"},
+      {"pos": "n.", "cn": "诱惑；华美；时髦"}
+    ],
+    "glossEn": "the exciting attraction and charm of something splendid or fashionable",
+    "examples": [
+      {"en": "The glamour of Hollywood faded in her memory.", "cn": "好莱坞的魅惑在她记忆里渐渐褪去。"},
+      {"en": "Old photos of the jazz clubs still hold a certain glamour.", "cn": "爵士俱乐部的老照片依然带着几分迷人魅力。"}
+    ],
+    "collocations": [
+      {"en": "the glamour of sth.", "cn": "……的魅力"},
+      {"en": "a certain glamour", "cn": "某种魅力"},
+      {"en": "the lure of glamour", "cn": "光鲜生活的诱惑"}
+    ],
+    "note": "英式拼 glamour，美式也常写 glamor，两种都可。名词是「吸引力」，形容词是 glamorous（迷人的）；注意不要把 glamour 当形容词用。",
+    "confusables": [
+      {"word": "glamorous", "cn": "迷人的；富有魅力的", "note": "glamorous 才是形容词，修饰人、事物或生活。"}
+    ]
+  },
+  {
+    "word": "imperial",
+    "senses": [
+      {"pos": "adj.", "cn": "帝国的；帝国的扩张"},
+      {"pos": "adj.", "cn": "皇帝的；皇家的"},
+      {"pos": "adj.", "cn": "英制的（英制单位）"}
+    ],
+    "glossEn": "relating to an empire or its ruler, or to the old British system of measurement",
+    "examples": [
+      {"en": "The palace was built in the grand imperial style of the 1890s.", "cn": "这座宫殿建于十九世纪九十年代宏伟的帝国风格。"},
+      {"en": "The empire expanded under imperial rule across three continents.", "cn": "帝国在帝王统治下扩张到了三个大洲。"}
+    ],
+    "collocations": [
+      {"en": "imperial palace", "cn": "皇宫"},
+      {"en": "imperial expansion", "cn": "帝国扩张"},
+      {"en": "imperial units", "cn": "英制单位"}
+    ],
+    "note": "最易漏的是第三义项「英制的」：旧制英寸、磅属于 imperial units，对应的是 metric（公制）。名词 empire 是「帝国」，imperial 是修饰它的形容词。",
+    "confusables": [
+      {"word": "royal", "cn": "王室的；皇家的", "note": "royal 指王室家族（royal family），imperial 指帝国或皇帝层级。"}
+    ]
+  },
+  {
+    "word": "hectic",
+    "senses": [
+      {"pos": "adj.", "cn": "忙乱的；紧张的；忙得不可开交的"},
+      {"pos": "adj.", "cn": "热闹的；令人兴奋的"}
+    ],
+    "glossEn": "full of frantic activity, leaving no time to relax",
+    "examples": [
+      {"en": "My schedule has been hectic since the new term began.", "cn": "新学期开始后我的日程一直忙得不可开交。"},
+      {"en": "The restaurant was hectic during the holiday weekend.", "cn": "假期周末这家餐厅里一片忙碌。"}
+    ],
+    "collocations": [
+      {"en": "a hectic schedule", "cn": "忙乱的日程"},
+      {"en": "a hectic day", "cn": "忙乱的一天"},
+      {"en": "a hectic pace", "cn": "紧张的节奏"}
+    ],
+    "note": "比 busy 程度更强，常带一点无奈的意味，典型搭配是 hectic schedule / hectic pace / hectic lifestyle。形容普通的「忙」用 busy 更保险。",
+    "confusables": [
+      {"word": "busy", "cn": "忙碌的", "note": "busy 是中性日常词，hectic 强调紧张到喘不过气。"}
+    ]
+  }
+]

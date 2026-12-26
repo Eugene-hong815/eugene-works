@@ -1,0 +1,242 @@
+[
+ {
+  "word": "gangster",
+  "band": "mid",
+  "pos": "n",
+  "cn": "匪徒，歹徒，暴徒",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "gap",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 差距；缺口；间隙",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "garlic",
+  "band": "mid",
+  "pos": "n",
+  "cn": "蒜，大蒜",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "garment",
+  "band": "mid",
+  "pos": "n",
+  "cn": "衣服；服装，衣着；衣服",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "gasp",
+  "band": "mid",
+  "pos": "vi / vt / n",
+  "cn": "喘气，倒抽气；喘着气说出；喘气， 倒抽气",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "gathering",
+  "band": "mid",
+  "pos": "n",
+  "cn": "集会，聚会，聚集",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "gauge",
+  "band": "mid",
+  "pos": "n / vt",
+  "cn": "测量仪表；厚度，直径；规格、尺寸；估计， 判断； 计量， 度量",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "gaze",
+  "band": "mid",
+  "pos": "n&vi",
+  "cn": "凝视， 盯， 注视",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "gender",
+  "band": "mid",
+  "pos": "n",
+  "cn": "性别",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "generate",
+  "band": "mid",
+  "pos": "v / vt",
+  "cn": "v. 产生；引起",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "generosity",
+  "band": "mid",
+  "pos": "n",
+  "cn": "慷慨，宽宏大量",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "genetic",
+  "band": "mid",
+  "pos": "adj / n",
+  "cn": "基因的；遗传的；[-s]遗传学",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "genuine",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "adj. 真正的；真诚的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "gesture",
+  "band": "mid",
+  "pos": "n / v",
+  "cn": "姿势，手势；（讲话时等）做手势",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "gigantic",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "巨大的；巨人似的；巨大的， 庞大的",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "giggle",
+  "band": "mid",
+  "pos": "n",
+  "cn": "咯咯笑， 傻笑",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "glamorous",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "有魅力的，迷人的",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "glance",
+  "band": "mid",
+  "pos": "vi / n",
+  "cn": "看一下；一瞥",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "glitter",
+  "band": "mid",
+  "pos": "vi / n",
+  "cn": "闪闪发光，闪耀；闪光， 灿烂的光辉； 耀眼， 辉煌",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "gloomy",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "adj. 忧郁的；昏暗的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "glow",
+  "band": "mid",
+  "pos": "vi / n",
+  "cn": "发光； 燃烧；白热光；脸红；激情",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "glue",
+  "band": "mid",
+  "pos": "v",
+  "cn": "粘牢",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "gorilla",
+  "band": "mid",
+  "pos": "n",
+  "cn": "大猩猩",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "govern",
+  "band": "mid",
+  "pos": "v",
+  "cn": "v. 管理；支配；控制",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "gown",
+  "band": "mid",
+  "pos": "n",
+  "cn": "长袍；女礼服， 女裙服； 长袍； 罩衣",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "gracious",
+  "band": "mid",
+  "pos": "adj / int",
+  "cn": "谦和的；亲切的，和蔼的；优美的；雅致的，雍容华贵的；天哪!",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "graduate",
+  "band": "mid",
+  "pos": "adj / v / n",
+  "cn": "v. 毕业；n. 毕业生；adj. 研究生的",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "grain",
+  "band": "mid",
+  "pos": "n",
+  "cn": "谷物， 谷粒， 颗粒； 少量， 微量",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "granite",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "花岗岩，花岗石",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "graphic",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "生动的， 形象的； 绘画的， 文字的， 图表的",
+  "lvl": "c6",
+  "tier": ""
+ }
+]

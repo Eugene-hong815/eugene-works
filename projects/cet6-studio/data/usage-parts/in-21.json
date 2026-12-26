@@ -1,0 +1,242 @@
+[
+ {
+  "word": "pearl",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 珍珠；珠状物；珍品",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "penalty",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 惩罚；罚金；处罚",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "perfect",
+  "band": "high",
+  "pos": "v",
+  "cn": "adj. 完美的；v. 使完善",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "performance",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 演出；表现；工作情况",
+  "lvl": "c4",
+  "tier": "hot"
+ },
+ {
+  "word": "perfume",
+  "band": "high",
+  "pos": "n / vt",
+  "cn": "n. 香水；香气；vt. 使充满芳香",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "permanent",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 永久的；固定的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "personality",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 人格，个性；名人",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "personnel",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 人事部门；全体人员",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "perspective",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 视角，观点；远景；透视法",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "petty",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 细小的，琐碎的；器量小的",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "phase",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 阶段；方面；相位",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "physically",
+  "band": "high",
+  "pos": "adv",
+  "cn": "adv. 身体上；体格上；实际上",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "pierce",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 刺穿；穿透",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "pipe",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 管子；管道；管乐器；烟斗",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "pitch",
+  "band": "high",
+  "pos": "n / v",
+  "cn": "n. 程度；球场；沥青；v. 投掷；搭（帐篷）",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "plain",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 清楚的；朴素的；n. 平原",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "planet",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 行星",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "plastic",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 塑料的；n. 塑料",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "plot",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 情节；示意图；v. 策划",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "poetry",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 诗歌；诗集",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "pole",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 杆；极，磁极，电极；两端",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "polish",
+  "band": "high",
+  "pos": "vt / n",
+  "cn": "vt. 磨光；修改，润色；n. 擦光剂；优美",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "politics",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 政治；政纲，政见；策略",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "pop",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. （意外地）出现；n. 砰；adj. 流行的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "pope",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. （罗马天主教的）教皇",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "position",
+  "band": "high",
+  "pos": "v / n",
+  "cn": "n. 位置；职位；立场；v. 安放",
+  "lvl": "c4",
+  "tier": "hot"
+ },
+ {
+  "word": "positive",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 积极的；肯定的；阳性的",
+  "lvl": "c4",
+  "tier": "hot"
+ },
+ {
+  "word": "possession",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 拥有；财产；所有物",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "possibility",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 可能；可能的事",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "potential",
+  "band": "high",
+  "pos": "adj / n",
+  "cn": "adj. 潜在的，可能的；n. 潜力",
+  "lvl": "c4",
+  "tier": "hot"
+ }
+]

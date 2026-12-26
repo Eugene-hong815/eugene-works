@@ -1,0 +1,154 @@
+{% include "_cover.html" %}
+<section class="chapter">
+  <div class="chapter-head">
+    <div class="chapter-kicker">MY WORD LIST · HOW TO USE</div>
+    <h2>这本词典怎么用</h2>
+    <p class="lead">{{ total }} 个词是你自己记下来的生词。册子按六级真题频度排序：越靠前的词越可能真的在卷面上碰到。每个词条都有音标、义项、英文释义、两条例句、常用搭配、词义关系和一条辨析提示。</p>
+  </div>
+  <div class="howto">
+    <div class="card"><span class="step-no">01</span><h3>先扫索引</h3><p>第 2 页是词条索引：编号、词、核心义、真题标签。先扫一遍，把不认识的圈出来。</p></div>
+    <div class="card"><span class="step-no">02</span><h3>遮住释义</h3><p>只看单词和音标，说出核心义再往下看。说不出的在页边画竖线，第二天只复习画线的。</p></div>
+    <div class="card"><span class="step-no">03</span><h3>读例句</h3><p>每条例句都是六级读写里能用的句子。出声读一遍，把关键词换成你的题目，造一句自己的。</p></div>
+    <div class="card"><span class="step-no">04</span><h3>收尾默写</h3><p>最后几页是空白默写页：只看中文写英文，写不出的回查对应编号的词条。</p></div>
+  </div>
+  <div class="grid-4">
+    <div class="card"><h4>排序口径</h4><p class="small">真题频度分档：频考 = 在 15 套以上卷子出现过，常考 = 6 套以上，偶考 = 出现过但更少，未统计 = 站内真题语料里没出现过。同档里先排六级新增词，再按覆盖套数从多到少。</p></div>
+    <div class="card"><h4>两条词频</h4><p class="small">「真题频度」是六级卷面口径；「通用词频」是英语里常不常见的口径（FrequencyWords 语料排名）。两个口径互不替代，标签上分开写。</p></div>
+    <div class="card"><h4>数据来源</h4><p class="small">音标取自 ipa-dict（MIT）；词义关系取自 Princeton WordNet 3.0；站内未收录的词，义项、例句、搭配与提示为人工撰写，例句全部原创。</p></div>
+    <div class="card"><h4>打印建议</h4><p class="small">双面打印、沿左侧装订。带 ★ 的是六级新增词，考前优先过这一批；每天两页，一周过完一轮。</p></div>
+  </div>
+  <h3>这一册里有什么</h3>
+  <div class="grid-4">
+    <div class="card"><h4>词条 {{ total }} 个</h4><p class="small">生词本原有 159 行，其中 exert 记了两次，词典按词条去重后是 {{ total }} 个。</p></div>
+    <div class="card"><h4>真题标签</h4><p class="small">常考 {{ often }} · 偶考 {{ seen }} · 未统计 {{ none }}。带 ★ 六级新增 {{ c6 }} 个，四级基础 {{ c4 }} 个。</p></div>
+    <div class="card"><h4>例句与搭配</h4><p class="small">每词 2 条例句（含中文）与 2–3 条常用搭配，全部原创，可直接搬进作文和翻译。</p></div>
+    <div class="card"><h4>词义关系</h4><p class="small">{{ rel_n }} 个词带同义、近义、派生或反义关系，帮你把一个词连成一串一起记。</p></div>
+  </div>
+  <div class="note-line" style="margin-top:5mm"><strong>怎么判断值不值得背：</strong>常考和带 ★ 的先背；偶考里已经在你熟词范围内的过一眼；未统计的 {{ none }} 个词多数是六级词汇表之外的偏词，先认到「看到能猜出意思」即可，别在它们身上花掉背常考的时间。</div>
+</section>
+
+<section class="chapter">
+  <div class="chapter-head">
+    <div class="chapter-kicker">INDEX · BY EXAM FREQUENCY</div>
+    <h2>词条索引</h2>
+    <p class="lead">按真题频度排序，与正文一一对应。编号就是词条号，默写时按编号回查。带 ★ 的是六级新增词。</p>
+  </div>
+  <div class="index-grid">
+    {% for w in entries %}
+    <div class="index-row"><span class="num">{{ "%03d"|format(loop.index) }}</span><span class="word">{{ w.word }}</span><span class="cn">{{ w.senses[0].cn }}{% if w.level == "c6" %} ★{% endif %}</span></div>
+    {% endfor %}
+  </div>
+  <h3>字母索引</h3>
+  <div class="ms-letters">
+    {% for g in letters %}
+    <div class="ms-letter">
+      <h4>{{ g.label }}</h4>
+      <div class="ms-letter-words">
+        {% for w in g.words %}<span><b>{{ w.word }}</b><i>{{ "%03d"|format(w.no) }}</i></span>{% endfor %}
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+  <div class="page-bottom-note">索引只给核心义；完整释义、例句与搭配在正文对应编号的词条里。★ = 六级新增词（本册 {{ c6 }} 个）。</div>
+</section>
+
+<section class="ms-flow">
+  {% for w in entries %}
+  <article class="ms-entry">
+    <div class="ms-head">
+      <div class="ms-head-main">
+        <span class="ms-no">{{ "%03d"|format(w.no) }}</span>
+        <h2 class="ms-word">{{ w.word }}</h2>
+        <span class="ms-pos">{{ w.pos_display }}</span>
+      </div>
+      <div class="ms-tags">
+        {% if w.tierLabel %}<span class="ms-tag {% if w.tier == 'often' %}hot{% else %}cold{% endif %}">{{ w.tierLabel }}{% if w.sets %} · {{ w.sets }} 套{% endif %}</span>{% else %}<span class="ms-tag mute">真题未统计</span>{% endif %}
+        {% if w.level == "c6" %}<span class="ms-tag star">六级新增 ★</span>{% elif w.level == "c4" %}<span class="ms-tag mute">四级基础</span>{% endif %}
+        {% if w.bandLabel %}<span class="ms-tag mute">{{ w.bandLabel }}</span>{% endif %}
+      </div>
+    </div>
+    <div class="ms-ipa en">UK {{ w.ipa.uk or "—" }} &nbsp;·&nbsp; US {{ w.ipa.us or "—" }}</div>
+
+    <div class="ms-block">
+      <h4>释义</h4>
+      <div class="ms-senses">
+        {% for s in w.senses %}<div class="ms-sense"><span class="en">{{ s.pos }}</span>{{ s.cn }}</div>{% endfor %}
+      </div>
+      <div class="ms-gloss en">{{ w.glossEn }}</div>
+    </div>
+
+    <div class="ms-block">
+      <h4>例句</h4>
+      {% for ex in w.examples %}
+      <div class="example"><div class="en">{{ ex.en }}</div><div class="cn">{{ ex.cn }}</div></div>
+      {% endfor %}
+    </div>
+
+    <div class="ms-block">
+      <h4>常用搭配</h4>
+      <div class="chips">
+        {% for c in w.collocations %}<span class="chip"><span class="en">{{ c.en }}</span> · {{ c.cn }}</span>{% endfor %}
+      </div>
+    </div>
+
+    {% if w.rel_text %}
+    <div class="ms-block">
+      <h4>词义关系</h4>
+      <div class="ms-rel">{{ w.rel_text }}</div>
+    </div>
+    {% endif %}
+
+    {% if w.note %}
+    <div class="ms-block">
+      <h4>提示</h4>
+      <div class="ms-note">{{ w.note }}</div>
+    </div>
+    {% endif %}
+
+    {% if w.confusables %}
+    <div class="ms-block">
+      <h4>易混</h4>
+      <div class="ms-conf">
+        {% for c in w.confusables %}<div class="ms-conf-item"><b class="en">{{ c.word }}</b><span class="cn">{{ c.cn }}</span>{% if c.note %}<span class="note">{{ c.note }}</span>{% endif %}</div>{% endfor %}
+      </div>
+    </div>
+    {% endif %}
+  </article>
+  {% endfor %}
+</section>
+
+<section class="chapter">
+  <div class="chapter-head">
+    <div class="chapter-kicker">SELF-TEST · WRITE IT OUT</div>
+    <h2>默写自测页</h2>
+    <p class="lead">只看中文写英文，再写一条搭配，右边打勾。写不出来的按编号回查前面的词条——这一栏留白是故意的，写不出来才说明这一遍没过。</p>
+  </div>
+  <div class="grid-2">
+    {% for g in test_groups %}
+    <div>
+      <h4>{{ g.title }}</h4>
+      <table class="blank-table">
+        <thead><tr><th style="width:24%">中文</th><th style="width:46%">英文（默写）</th><th style="width:22%">搭配</th><th style="width:8%">过</th></tr></thead>
+        <tbody>
+          {% for row in g.rows %}<tr><td>{{ row.cn }}</td><td></td><td></td><td></td></tr>{% endfor %}
+        </tbody>
+      </table>
+    </div>
+    {% endfor %}
+  </div>
+  <div class="page-bottom-note">默写时不要翻前页；写完统一核对，错的词圈起来，第二天先复习圈起来的部分。</div>
+</section>
+
+<section class="chapter">
+  <div class="chapter-head">
+    <div class="chapter-kicker">QUICK REFERENCE</div>
+    <h2>速查表</h2>
+    <p class="lead">默写完对照用：编号、单词、核心义与真题标签。</p>
+  </div>
+  <div class="index-grid">
+    {% for w in entries %}
+    <div class="index-row"><span class="num">{{ "%03d"|format(w.no) }}</span><span class="word">{{ w.word }}</span><span class="cn">{{ w.senses[0].cn }}{% if w.level == "c6" %} ★{% endif %}</span></div>
+    {% endfor %}
+  </div>
+  <div class="page-bottom-note">这页只给核心义；完整义项、例句与搭配见对应编号的词条页。</div>
+</section>

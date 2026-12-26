@@ -1,0 +1,50 @@
+%% 考前速查 · 冲刺册（sprint）：1–4 页，单栏 10.5pt/1.32/16mm
+%% 用法：\sprinthead{课程}{考前速查} → \sblock{01}{主题} → \sitem{关键词}{一句话}
+%% 约束：只收最后一遍要看的公式、数字、判断顺序、易错点；不写推导和长例题。
+\documentclass[UTF8,a4paper,10.5pt,fontset=none]{ctexart}
+\usepackage{review-common}
+\usepackage{booktabs}
+\usepackage{multicol}
+\usepackage{makecell}
+\geometry{top=16mm,bottom=15mm,left=16mm,right=16mm,headheight=22pt,headsep=4mm,footskip=10mm}
+\linespread{1.32}
+\setlength{\parskip}{2pt}
+\setcounter{secnumdepth}{0}
+\renewcommand{\arraystretch}{1.22}
+
+\setcourse{课程名}{考前速查 · 冲刺册}
+\fancyhead[L]{\footnotesize\sffamily\color{rvgray}\rvcourse・考前速查}
+\fancyhead[R]{}
+\fancyfoot[L]{}
+\fancyfoot[R]{}
+\titleformat{\section}{\sffamily\large\bfseries\color{rvnavy}}{}{0pt}{}[\vspace{-4pt}{\color{rvrule}\rule{\linewidth}{0.6pt}}]
+\titlespacing*{\section}{0pt}{7pt}{5pt}
+
+% \sprinthead{课程}{副标题}
+\newcommand{\sprinthead}[2]{%
+  \markboth{}{}%
+  \par\noindent{\sffamily\bfseries\fontsize{20}{24}\selectfont\color{rvnavy}#1\quad 考前速查}\par
+  \vspace{1pt}\noindent{\small\color{rvgray}#2}\par
+  \vspace{3pt}{\color{rvnavy!50}\rule{\linewidth}{0.8pt}}\par\vspace{2pt}
+}
+
+% \sblock{编号}{主题}
+\newcommand{\sblock}[2]{%
+  \par\needspace{4\baselineskip}\vspace{5pt}%
+  \noindent{\sffamily\bfseries\large\color{rvnavy}#1}\quad{\sffamily\bfseries\large\color{rvink}#2}\par
+  \vspace{1pt}{\color{rvrule}\rule{\linewidth}{0.4pt}}\par\vspace{1pt}\nopagebreak
+}
+
+% \sitem{关键词}{一句话}：关键词加粗深蓝，正文后接；整条悬挂缩进
+\newcommand{\sitem}[2]{%
+  \par\noindent\hangindent=1.1em\hangafter=1
+  {\sffamily\bfseries\color{rvnavy}#1}\quad #2\par
+}
+
+% 行内提醒：\salert{易错点}
+\newcommand{\salert}[1]{{\sffamily\bfseries\color{rvorange}#1}}
+\newcommand{\sfml}[1]{{\bfseries\color{rvred}#1}}
+
+\begin{document}
+\input{content}
+\end{document}

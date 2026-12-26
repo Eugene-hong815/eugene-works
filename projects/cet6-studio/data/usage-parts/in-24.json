@@ -1,0 +1,242 @@
+[
+ {
+  "word": "relieved",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 轻松的，缓解的",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "religion",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 宗教；宗教信仰",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "religious",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 宗教的；虔诚的",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "rely",
+  "band": "high",
+  "pos": "vi",
+  "cn": "vi. 依靠，依赖；指望",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "remain",
+  "band": "high",
+  "pos": "vi / n",
+  "cn": "vi. 剩下；仍然是；n. 残余",
+  "lvl": "c4",
+  "tier": "hot"
+ },
+ {
+  "word": "remarkable",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 显著的；杰出的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "remote",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 遥远的；关系疏远的；微乎其微的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "remove",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 消除，移除；去掉",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "replace",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 取代，替换；放回",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "report",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 报告；报道；v. 汇报",
+  "lvl": "c4",
+  "tier": "hot"
+ },
+ {
+  "word": "represent",
+  "band": "high",
+  "pos": "vt",
+  "cn": "v. 作为……的代表；表示；描绘",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "reputation",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 名誉，名气，名声",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "resist",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 抵制；抵抗；忍住",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "respond",
+  "band": "high",
+  "pos": "vi",
+  "cn": "vi. 回答；作出反应",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "response",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 回答；反应，响应",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "responsibility",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 责任；职责",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "responsible",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 有责任感的；责任重大的",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "reveal",
+  "band": "high",
+  "pos": "v / vt",
+  "cn": "v. 揭示；透露；展现",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "revenge",
+  "band": "high",
+  "pos": "n / vt",
+  "cn": "n. 报复，报仇；vt. 为…报仇",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "reverse",
+  "band": "high",
+  "pos": "adj / n / vi / vt",
+  "cn": "adj. 相反的；v. 颠倒，撤销；n. 反面",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "reward",
+  "band": "high",
+  "pos": "n / vt",
+  "cn": "n. 报酬；奖励；v. 奖励",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "rhythm",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 节奏；韵律",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "ridiculous",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 可笑的；荒谬的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "rip",
+  "band": "high",
+  "pos": "v / n",
+  "cn": "v. 撕，扯破；n. 裂口",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "robbery",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 抢劫",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "Roman",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 罗马人；古罗马人",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "romance",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 恋爱；爱情小说；传奇",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "romantic",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 爱情的；浪漫的；不切实际的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "routine",
+  "band": "high",
+  "pos": "adj / n",
+  "cn": "adj. 例行的；n. 常规，惯例",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "row",
+  "band": "high",
+  "pos": "v / n",
+  "cn": "v. 划船；n. 一排；争吵",
+  "lvl": "c4",
+  "tier": "seen"
+ }
+]

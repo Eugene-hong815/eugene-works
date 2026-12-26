@@ -1,0 +1,242 @@
+[
+ {
+  "word": "grasp",
+  "band": "mid",
+  "pos": "v",
+  "cn": "抓住，理解",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "gratitude",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 感激，感恩",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "gravel",
+  "band": "mid",
+  "pos": "n",
+  "cn": "砂跞；砂砾层；结石",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "grease",
+  "band": "mid",
+  "pos": "n / vt",
+  "cn": "动物脂，脂肪；油脂；润滑脂，润滑油；用油脂涂， 给…加润滑油",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "greed",
+  "band": "mid",
+  "pos": "n",
+  "cn": "贪心，贪婪",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "greedy",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "贪婪的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "grieve",
+  "band": "mid",
+  "pos": "vi / vt",
+  "cn": "感到悲痛，伤心；使伤心， 为…而伤心",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "grim",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "严厉的；讨厌的， 糟糕的； 严厉的； 冷酷的， 无情的",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "grin",
+  "band": "mid",
+  "pos": "v / n",
+  "cn": "咧着嘴笑；咧嘴笑",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "grind",
+  "band": "mid",
+  "pos": "v",
+  "cn": "磨碎，碾碎，把...磨成粉",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "groan",
+  "band": "mid",
+  "pos": "vi / n",
+  "cn": "呻吟，抱怨；发出呻吟般的声音；呻吟， 抱怨； 呻吟般的声音",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "grocery",
+  "band": "mid",
+  "pos": "n",
+  "cn": "杂货店",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "groove",
+  "band": "mid",
+  "pos": "n",
+  "cn": "槽；沟， 槽",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "grove",
+  "band": "mid",
+  "pos": "n",
+  "cn": "林子，小树林，园林",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "growl",
+  "band": "mid",
+  "pos": "v",
+  "cn": "（狗等）嗥叫；咆哮",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "grunt",
+  "band": "mid",
+  "pos": "v",
+  "cn": "作呼噜声；咕哝",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "gutter",
+  "band": "mid",
+  "pos": "n",
+  "cn": "沟，边沟；檐槽",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "hack",
+  "band": "mid",
+  "pos": "v",
+  "cn": "黑客攻击",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "handicap",
+  "band": "mid",
+  "pos": "v / n / vt",
+  "cn": "妨碍，使不利；缺陷；障碍，不利条件；妨碍， 使不利",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "handy",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "方便的；便于使用的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "harbour",
+  "band": "mid",
+  "pos": "v",
+  "cn": "怀着（不好的想法、恐惧或希望）；包含，藏有；窝藏",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "hardship",
+  "band": "mid",
+  "pos": "n",
+  "cn": "艰难",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "hardy",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "强壮的，耐劳的；能吃苦耐劳的， 坚强的； 耐寒的",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "harmony",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 和谐，协调",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "harness",
+  "band": "mid",
+  "pos": "v",
+  "cn": "管理，控制",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "harp",
+  "band": "mid",
+  "pos": "n",
+  "cn": "竖琴；天琴座",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "hasty",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "匆忙的；草率的， 轻率的； 急速的， 匆忙的， 仓促完成的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "hatch",
+  "band": "mid",
+  "pos": "v / vt / n",
+  "cn": "孵化；策划；密谋；孵出；筹划，；舱门； 开口； 孵化",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "haul",
+  "band": "mid",
+  "pos": "v / vt / n",
+  "cn": "拖曳；拖运；拖，拉；拖运，运送；拖， 拉， 托运； 一次获得的数量",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "haunt",
+  "band": "mid",
+  "pos": "v / vt / n",
+  "cn": "v. 常出没于；萦绕",
+  "lvl": "c6",
+  "tier": "seen"
+ }
+]

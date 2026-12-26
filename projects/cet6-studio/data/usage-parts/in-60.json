@@ -1,0 +1,242 @@
+[
+ {
+  "word": "intimidate",
+  "band": "mid",
+  "pos": "vt",
+  "cn": "恐吓， 威胁",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "intriguing",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "有趣的",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "intuition",
+  "band": "mid",
+  "pos": "n",
+  "cn": "直觉； 由直觉获知的信息",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "invalid",
+  "band": "mid",
+  "pos": "n / adj",
+  "cn": "病人；无效的，作废的；无可靠根据的，站不住脚的；病弱者， 残疾者",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "invasion",
+  "band": "mid",
+  "pos": "n",
+  "cn": "入侵",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "inventory",
+  "band": "mid",
+  "pos": "n",
+  "cn": "详细目录， 存货清单",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "invest",
+  "band": "mid",
+  "pos": "v",
+  "cn": "v. 投资，投入",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "involve",
+  "band": "mid",
+  "pos": "vt",
+  "cn": "vt. 涉及；包含",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "involvement",
+  "band": "mid",
+  "pos": "n",
+  "cn": "连累； 包含",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "irony",
+  "band": "mid",
+  "pos": "n",
+  "cn": "讽刺；反话， 冷嘲， 嘲弄； 具有讽刺意味的事",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "irrational",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "不合理的，不理性的",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "irrelevant",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "无关的",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "Islam",
+  "band": "mid",
+  "pos": "n",
+  "cn": "伊斯兰教，回教",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "isle",
+  "band": "mid",
+  "pos": "n",
+  "cn": "小岛， 岛",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "isolate",
+  "band": "mid",
+  "pos": "v / vt",
+  "cn": "vt. 使隔离；使孤立",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "isolation",
+  "band": "mid",
+  "pos": "n",
+  "cn": "隔绝，隔离",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "ivory",
+  "band": "mid",
+  "pos": "n",
+  "cn": "象牙（质）；乳白色；象牙； 象牙色， 乳白色",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "jealousy",
+  "band": "mid",
+  "pos": "n",
+  "cn": "妒忌，嫉妒，猜忌",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "jelly",
+  "band": "mid",
+  "pos": "n",
+  "cn": "冻，果冻；胶状物",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "jeopardize",
+  "band": "mid",
+  "pos": "v / vt",
+  "cn": "危害，危及；危及， 危害",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "jewellery",
+  "band": "mid",
+  "pos": "n",
+  "cn": "珠宝，珠宝饰物",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "jingle",
+  "band": "mid",
+  "pos": "v",
+  "cn": "（使）丁当响",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "jog",
+  "band": "mid",
+  "pos": "v / n&v",
+  "cn": "慢跑（尤作为锻炼）；慢跑； 轻轻碰撞",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "judicial",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "司法的",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "jug",
+  "band": "mid",
+  "pos": "n",
+  "cn": "带柄水罐，大壶",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "junction",
+  "band": "mid",
+  "pos": "n",
+  "cn": "连接点，汇合处；联结点， 交叉点， 枢纽",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "Jupiter",
+  "band": "mid",
+  "pos": "n",
+  "cn": "木星；丘庇特",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "justified",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "正当的",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "justify",
+  "band": "mid",
+  "pos": "vt",
+  "cn": "证明…是正当的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "juvenile",
+  "band": "mid",
+  "pos": "adj / n",
+  "cn": "少年的，少年特有的；幼稚的，不成熟的；未成年人， 少年",
+  "lvl": "c6",
+  "tier": ""
+ }
+]

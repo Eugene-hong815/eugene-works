@@ -1,0 +1,242 @@
+[
+ {
+  "word": "qualify",
+  "band": "mid",
+  "pos": "v",
+  "cn": "使有资格；限制，限定，修饰",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "quantity",
+  "band": "mid",
+  "pos": "n",
+  "cn": "数量",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "queer",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "奇怪的， 异常的； 不舒服的， 眩晕的",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "quest",
+  "band": "mid",
+  "pos": "v / n",
+  "cn": "寻找，追求；寻找， 搜索； 追求",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "questionable",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "可疑的，不可靠的",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "quota",
+  "band": "mid",
+  "pos": "n",
+  "cn": "配额，销售额；定额， 限额， 配额",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "racial",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "adj. 种族的",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "racket",
+  "band": "mid",
+  "pos": "n",
+  "cn": "喧嚷， 吵闹； 敲诈， 勒索， 诈骗； 球拍",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "radiant",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "容光焕发的；灿烂的；容光焕发的， 喜形于色的； 光芒四射的， 光辉灿烂的； 辐射的",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "radiator",
+  "band": "mid",
+  "pos": "n",
+  "cn": "暖气片；散热器",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "radical",
+  "band": "mid",
+  "pos": "adj / n",
+  "cn": "基本的；激进的；根本的，基本的；激进的，激进派的；激进分子",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "radioactive",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "放射性的， 有辐射能的",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "radius",
+  "band": "mid",
+  "pos": "n",
+  "cn": "半径距离，半径范围；半径， 半径范围",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "rally",
+  "band": "mid",
+  "pos": "n / v",
+  "cn": "集会；集合",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "randomly",
+  "band": "mid",
+  "pos": "adv",
+  "cn": "随机地",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "rank",
+  "band": "mid",
+  "pos": "v / vi / n / vt",
+  "cn": "v. 排列，列入；n. 等级",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "rarely",
+  "band": "mid",
+  "pos": "adv",
+  "cn": "adv. 很少；难得",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "rascal",
+  "band": "mid",
+  "pos": "n",
+  "cn": "流氓，恶棍，无赖",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "rash",
+  "band": "mid",
+  "pos": "adj / n",
+  "cn": "轻率的；鲁莽的；轻率的，鲁莽的；疹， 皮疹； 爆发的一连串",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "rating",
+  "band": "mid",
+  "pos": "n",
+  "cn": "等级， 品级， 评定结果； 收视率， 收听率",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "rational",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "合理的；适度的；理性的， 理智的； 合理的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "rattle",
+  "band": "mid",
+  "pos": "v",
+  "cn": "发出格格声",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "reactor",
+  "band": "mid",
+  "pos": "n",
+  "cn": "反应堆",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "realistic",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "adj. 现实的；实际可行的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "realm",
+  "band": "mid",
+  "pos": "n",
+  "cn": "领域，方面",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "reap",
+  "band": "mid",
+  "pos": "v / vt",
+  "cn": "v. 收割；获得",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "reassure",
+  "band": "mid",
+  "pos": "vt",
+  "cn": "使放心",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "rebel",
+  "band": "mid",
+  "pos": "vi / n",
+  "cn": "反叛， 造反； 反对， 不服从；反叛分子，反对者",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "rebellion",
+  "band": "mid",
+  "pos": "n",
+  "cn": "叛逆；反叛， 反抗",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "receipt",
+  "band": "mid",
+  "pos": "n",
+  "cn": "发票；发票， 收据； 收入， 进款； 收到， 接到",
+  "lvl": "c4",
+  "tier": ""
+ }
+]

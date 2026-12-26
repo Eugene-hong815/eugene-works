@@ -1,0 +1,242 @@
+[
+ {
+  "word": "carry",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 携带；运送；刊登；传播",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "cast",
+  "band": "high",
+  "pos": "v / vt / n",
+  "cn": "v. 投，扔；浇铸；选派角色；n. 演员阵容",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "Catholic",
+  "band": "high",
+  "pos": "adj / n",
+  "cn": "adj. 天主教的；n. 天主教徒",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "cemetery",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 墓地，公墓",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "chain",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 链条；一连串；连锁店；v. 拴住",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "challenge",
+  "band": "high",
+  "pos": "n / vt",
+  "cn": "n. 挑战；艰巨任务；质疑；vt. 向…挑战",
+  "lvl": "c4",
+  "tier": "hot"
+ },
+ {
+  "word": "champagne",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 香槟酒",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "champion",
+  "band": "high",
+  "pos": "v / n",
+  "cn": "n. 冠军；捍卫者；v. 支持，捍卫",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "chaos",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 混乱，杂乱",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "character",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 性格；角色；文字；特性",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "charge",
+  "band": "high",
+  "pos": "n / v",
+  "cn": "v. 收费；控告；充电；n. 费用",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "charm",
+  "band": "high",
+  "pos": "n / v",
+  "cn": "n. 魅力；妩媚；v. 吸引",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "chase",
+  "band": "high",
+  "pos": "n&vt",
+  "cn": "v. 追逐，追赶；追求；n. 追求",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "chatter",
+  "band": "high",
+  "pos": "v / n",
+  "cn": "v. 喋喋不休；（牙齿）打颤；n. 唠叨",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "cheat",
+  "band": "high",
+  "pos": "n",
+  "cn": "v. 欺骗；作弊；n. 骗子",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "check",
+  "band": "high",
+  "pos": "v / n",
+  "cn": "v. 检查；核对；阻止；n. 支票",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "chief",
+  "band": "high",
+  "pos": "adj / n",
+  "cn": "adj. 主要的；首席的；n. 首领",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "chill",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 感到寒冷；冷藏；n. 寒意",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "chip",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 碎片；薯条；芯片；瑕疵",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "choice",
+  "band": "high",
+  "pos": "n / adj",
+  "cn": "n. 选择；选择权；adj. 优等的",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "chop",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 一块排骨，肉块；v. 砍，劈",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "Christ",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 基督，耶稣",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "Christian",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 基督教的；n. 基督徒",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "circus",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 马戏；马戏团；喧闹场面",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "claim",
+  "band": "high",
+  "pos": "v / n / vt",
+  "cn": "v. 声称；索取；认领；n. 主张",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "clan",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 宗族，家族；帮派",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "classic",
+  "band": "high",
+  "pos": "n / adj",
+  "cn": "adj. 典型的；优秀的；n. 名著",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "client",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 客户；委托人",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "cliff",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 悬崖，峭壁",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "clinic",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 诊所，医务室；门诊时间",
+  "lvl": "c4",
+  "tier": ""
+ }
+]

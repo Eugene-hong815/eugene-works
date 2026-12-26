@@ -1,0 +1,471 @@
+/* =========================================================================
+   study-v2.css · 学习页「侧栏折叠 → 阅读舞台 → 容器字号」
+   -------------------------------------------------------------------------
+   最后加载。所有规则挂在 body.study-v2 下；出问题去掉 body 上的 study-v2
+   类即可回到旧版式，不需要回滚 JS。
+   三态：expanded 250 / rail 76 / hidden 0；专注模式额外隐藏全部 chrome。
+   舞台：780 / 980 / 1040 / 1080；字号只跟 .full-study-page 的容器宽度走。
+   ========================================================================= */
+
+:root {
+  --stage-w: 780px;
+  --type-scale: 1;
+  --dur-1: 120ms;
+  --dur-2: 200ms;
+  --dur-3: 260ms;
+  --ease-stage: cubic-bezier(.22, .68, .28, 1);
+}
+
+body.sidebar-collapsed { --stage-w: 980px; }
+body.study-hidden { --stage-w: 1040px; }
+body.study-focus { --stage-w: 1080px; }
+
+/* ---------- 1. 侧栏三态：图标栏不是全隐藏 ---------- */
+body.study-v2 .sidebar {
+  transition: width var(--dur-3) var(--ease-stage), padding var(--dur-3) var(--ease-stage),
+    transform var(--dur-3) var(--ease-stage), opacity var(--dur-2) var(--ease-stage);
+}
+body.study-v2 .main-wrap {
+  margin-left: var(--sidebar-w);
+  transition: margin-left var(--dur-3) var(--ease-stage);
+}
+
+body.study-v2.sidebar-collapsed { --sidebar-w: 76px; }
+body.study-v2.sidebar-collapsed .sidebar {
+  transform: none; visibility: visible; pointer-events: auto;
+  width: var(--sidebar-w); padding: 22px 8px 18px; gap: 14px;
+}
+body.study-v2.sidebar-collapsed .sidebar .brand { padding: 0; justify-content: center; }
+body.study-v2.sidebar-collapsed .sidebar .brand-text,
+body.study-v2.sidebar-collapsed .exam-chip,
+body.study-v2.sidebar-collapsed .side-note,
+body.study-v2.sidebar-collapsed .side-link,
+body.study-v2.sidebar-collapsed .side-nav a > span:not(.nav-badge),
+body.study-v2.sidebar-collapsed .nav-badge,
+body.study-v2.sidebar-collapsed #syncStatusText { display: none; }
+body.study-v2.sidebar-collapsed .side-nav { align-items: center; gap: 6px; overflow: visible; padding-right: 0; }
+body.study-v2.sidebar-collapsed .side-nav a {
+  width: 46px; height: 46px; padding: 0; justify-content: center;
+  position: relative;
+}
+body.study-v2.sidebar-collapsed .side-nav a.active { transform: none; }
+body.study-v2.sidebar-collapsed .sync-status { justify-content: center; padding: 10px 0; }
+body.study-v2.sidebar-collapsed .side-foot { flex-direction: column; align-items: center; gap: 6px; padding: 0; }
+body.study-v2.sidebar-collapsed .sidebar-reveal { display: none; }
+body.study-v2.sidebar-collapsed .sidebar-toggle svg { transform: rotate(180deg); }
+
+/* 图标栏悬停/聚焦提示：原生 title 之外再给一个可见的气泡 */
+body.study-v2.sidebar-collapsed [data-label] { position: relative; }
+body.study-v2.sidebar-collapsed [data-label]::after {
+  content: attr(data-label);
+  position: absolute; left: calc(100% + 10px); top: 50%;
+  transform: translateY(-50%) translateX(-4px);
+  padding: 5px 9px; border-radius: 8px;
+  background: var(--ink); color: var(--bg);
+  font-size: 12px; font-weight: 400; white-space: nowrap;
+  opacity: 0; pointer-events: none;
+  transition: opacity var(--dur-1) var(--ease-stage), transform var(--dur-1) var(--ease-stage);
+  z-index: 60;
+}
+body.study-v2.sidebar-collapsed [data-label]:hover::after,
+body.study-v2.sidebar-collapsed [data-label]:focus-visible::after {
+  opacity: 1; transform: translateY(-50%) translateX(0);
+}
+
+/* 完全隐藏：专注模式或设置里选“隐藏” */
+body.study-v2.study-hidden,
+body.study-v2.study-focus { --sidebar-w: 0px; }
+body.study-v2.study-hidden .sidebar,
+body.study-v2.study-focus .sidebar {
+  transform: translateX(-100%); visibility: hidden; pointer-events: none;
+  width: 0; padding: 0; border: 0;
+}
+body.study-v2.study-hidden .sidebar-reveal { display: grid; }
+body.study-v2.study-focus .sidebar-reveal { display: none; }
+
+/* ---------- 2. 舞台：宽度可变，字号随容器 ---------- */
+body.study-v2 #app { transition: max-width var(--dur-3) var(--ease-stage); }
+body.study-v2.route-study #app {
+  max-width: calc(var(--stage-w) + 120px);
+  padding-top: 10px;
+}
+body.study-v2.route-study .global-bar-inner { max-width: calc(var(--stage-w) + 120px); }
+
+body.study-v2 .full-study-page {
+  width: 100%;
+  max-width: min(100%, var(--stage-w));
+  margin-inline: auto;
+  container-type: inline-size;
+  transition: max-width var(--dur-3) var(--ease-stage);
+}
+body.study-v2 .full-study-card {
+  min-height: clamp(380px, 48cqw, 520px);
+  padding: clamp(24px, 5.2cqw, 56px);
+  gap: 0;
+}
+body.study-v2 .full-study-word {
+  font-size: clamp(42px, calc(9.6cqw * var(--type-scale)), calc(104px * var(--type-scale)));
+  line-height: 1.06;
+  letter-spacing: -.03em;
+  overflow-wrap: anywhere;
+  white-space: nowrap;
+}
+body.study-v2 .full-study-cn {
+  max-width: 28em;
+  margin-top: clamp(14px, 2.2cqw, 28px);
+  /* 比单词低一档就够：长释义不再靠 46px 的大字撑满卡片，给右侧明细留视觉重心 */
+  font-size: clamp(20px, calc(3.9cqw * var(--type-scale)), calc(40px * var(--type-scale)));
+  line-height: 1.45;
+  text-wrap: pretty;
+}
+body.study-v2 .full-study-ipa { margin-top: 10px; }
+body.study-v2 .full-study-ipa .ipa-line { font-size: clamp(15px, 1.7cqw, 18px); }
+body.study-v2 .full-study-pos { margin-top: 8px; font-size: 12.5px; }
+body.study-v2 .full-study-audio { margin-top: 10px; }
+body.study-v2 .full-study-audio .audio-pill { min-height: 36px; font-size: 12.5px; }
+body.study-v2 .three-hint { margin-top: 18px; font-size: 13px; }
+body.study-v2 .three-kicker { font-size: 12.5px; }
+body.study-v2 .full-study-ex-en { font-size: clamp(15px, 1.9cqw, 19px); line-height: 1.65; }
+body.study-v2 .full-study-ex-cn { font-size: clamp(13px, 1.5cqw, 15px); line-height: 1.7; color: var(--ink-2); }
+body.study-v2 .full-study-card::before { opacity: .45; }
+[data-theme="dark"] body.study-v2 .full-study-card {
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .04);
+}
+
+/* ---------- 2b. 明细区：宽屏并到词卡右侧，频率/音标/用法/笔记不再压到下一屏 ---------- */
+@media (min-width: 1024px) {
+  body.study-v2.sidebar-collapsed .fs-main.has-detail,
+  body.study-v2.study-hidden .fs-main.has-detail {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    column-gap: clamp(14px, 2.2cqw, 24px);
+    align-items: start;
+  }
+  body.study-v2.sidebar-collapsed .fs-main.has-detail > .fs-left,
+  body.study-v2.study-hidden .fs-main.has-detail > .fs-left { min-width: 0; }
+  body.study-v2.sidebar-collapsed .fs-main.has-detail .full-study-card,
+  body.study-v2.study-hidden .fs-main.has-detail .full-study-card {
+    min-height: clamp(340px, 42cqw, 470px);
+    padding: clamp(20px, 4.3cqw, 48px);
+  }
+  body.study-v2.sidebar-collapsed .fs-main.has-detail > .fs-detail,
+  body.study-v2.study-hidden .fs-main.has-detail > .fs-detail {
+    margin-top: 0;
+    padding: 0 16px;
+    column-count: 2;
+    column-gap: clamp(12px, 2cqw, 22px);
+  }
+  body.study-v2.sidebar-collapsed .fs-main.has-detail .fs-detail-row,
+  body.study-v2.study-hidden .fs-main.has-detail .fs-detail-row {
+    display: block;
+    break-inside: avoid;
+    padding: 9px 0;
+  }
+  body.study-v2.sidebar-collapsed .fs-main.has-detail .fs-detail-label,
+  body.study-v2.study-hidden .fs-main.has-detail .fs-detail-label {
+    display: block;
+    padding: 0 0 4px;
+  }
+  body.study-v2.sidebar-collapsed .fs-main.has-detail .fs-detail-note,
+  body.study-v2.study-hidden .fs-main.has-detail .fs-detail-note {
+    display: block; margin: 4px 0 0;
+  }
+  body.study-v2.sidebar-collapsed .fs-main.has-detail .use-chip,
+  body.study-v2.study-hidden .fs-main.has-detail .use-chip {
+    min-height: 26px; padding: 4px 9px; font-size: 11.5px;
+  }
+  body.study-v2.sidebar-collapsed .fs-main.has-detail .rel-chip,
+  body.study-v2.study-hidden .fs-main.has-detail .rel-chip {
+    padding: 4px 8px; gap: 5px;
+  }
+  body.study-v2.sidebar-collapsed .fs-main.has-detail .rel-chip b,
+  body.study-v2.study-hidden .fs-main.has-detail .rel-chip b { font-size: 13px; }
+}
+
+/* ---------- 2c. 超大屏：右栏拉平到词卡高度，薄资料在栏内居中 ----------
+   大屏上词卡与右栏等高，两栏读起来像一张对开的词条；薄资料（≤3 行）
+   在右栏内纵向居中，避免顶部一叠、底部一大片空。矮屏不启用，保证不出现竖滚动。 */
+@media (min-width: 1440px) and (min-height: 820px) {
+  body.study-v2.sidebar-collapsed .fs-main.has-detail,
+  body.study-v2.study-hidden .fs-main.has-detail {
+    grid-template-rows: auto auto;
+  }
+  body.study-v2.sidebar-collapsed .fs-main.has-detail > .fs-left,
+  body.study-v2.study-hidden .fs-main.has-detail > .fs-left { display: contents; }
+  body.study-v2.sidebar-collapsed .fs-main.has-detail > .fs-left > .full-study-card,
+  body.study-v2.study-hidden .fs-main.has-detail > .fs-left > .full-study-card {
+    grid-column: 1; grid-row: 1; align-self: stretch;
+  }
+  body.study-v2.sidebar-collapsed .fs-main.has-detail > .fs-left > .full-study-actions,
+  body.study-v2.study-hidden .fs-main.has-detail > .fs-left > .full-study-actions {
+    grid-column: 1; grid-row: 2;
+  }
+  body.study-v2.sidebar-collapsed .fs-main.has-detail > .fs-detail,
+  body.study-v2.study-hidden .fs-main.has-detail > .fs-detail {
+    grid-column: 2; grid-row: 1; align-self: stretch;
+  }
+  body.study-v2.sidebar-collapsed .fs-main.has-detail > .fs-detail.is-short,
+  body.study-v2.study-hidden .fs-main.has-detail > .fs-detail.is-short {
+    display: flex; flex-direction: column; justify-content: center;
+  }
+  body.study-v2.sidebar-collapsed .fs-main.has-detail > .fs-detail.is-short .fs-detail-row,
+  body.study-v2.study-hidden .fs-main.has-detail > .fs-detail.is-short .fs-detail-row {
+    flex: 0 0 auto; break-inside: auto;
+  }
+}
+
+/* 1366×768 这类矮屏：长释义换两行时整页会多出 7px 竖滚动。
+   只收词卡的上下内边距，把最后几像素让出来，不压字号。 */
+@media (min-width: 1024px) and (max-height: 800px) {
+  body.study-v2.sidebar-collapsed .fs-main.has-detail .full-study-card,
+  body.study-v2.study-hidden .fs-main.has-detail .full-study-card {
+    padding-block: clamp(16px, 3.6cqw, 34px);
+  }
+}
+
+/* ---------- 3. 顶部：44px 进度条 + 本组抽屉 ---------- */
+body.study-v2 .full-study-head {
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+body.study-v2 .full-study-head .back { min-height: 40px; }
+body.study-v2 .full-study-meta .row { font-size: 12.5px; }
+body.study-v2 .full-study-meta .progress { margin-top: 7px; height: 3px; }
+body.study-v2 .full-study-tools {
+  display: flex; align-items: center; gap: 6px; flex-wrap: wrap; justify-content: flex-end;
+}
+body.study-v2 .full-study-tools .btn { min-height: 40px; padding-inline: 12px; font-size: 13px; }
+body.study-v2 .full-study-tools .study-collect {
+  min-height: 40px; padding: 0 12px; border-radius: 10px;
+  display: inline-flex; align-items: center; gap: 6px;
+  border: 1px solid var(--line-strong); background: var(--surface-2);
+  font-size: 12.5px; font-weight: 600; color: var(--muted);
+}
+body.study-v2 .full-study-tools .study-collect svg { width: 16px; height: 16px; }
+body.study-v2 .full-study-tools .study-collect:hover { color: var(--accent); border-color: var(--accent); background: var(--accent-soft); }
+body.study-v2 .full-study-tools .study-collect.is-done { color: var(--accent); border-color: var(--accent-line); background: var(--accent-soft); }
+
+body.study-v2 .fs-strip { padding: 0; margin-top: 0; overflow: hidden; }
+body.study-v2 .fs-strip-main {
+  display: flex; align-items: center; gap: 12px;
+  height: 44px; padding: 0 14px;
+}
+body.study-v2 .fs-strip-count {
+  flex: 0 0 auto; font-family: var(--mono); font-size: 12px;
+  color: var(--muted); font-variant-numeric: tabular-nums;
+}
+body.study-v2 .fs-strip-count b { color: var(--ink); font-weight: 600; }
+body.study-v2 .fs-strip-bar {
+  flex: 1 1 auto; height: 2px; border-radius: 999px;
+  background: var(--line); overflow: hidden;
+}
+body.study-v2 .fs-strip-bar i {
+  display: block; height: 100%; border-radius: inherit;
+  background: var(--accent); transition: width var(--dur-2) var(--ease-stage);
+}
+body.study-v2 .fs-strip-toggle { min-height: 32px; padding: 4px 12px; font-size: 12.5px; }
+body.study-v2 .fs-chips {
+  display: grid; grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 6px; padding: 10px 12px 12px;
+  border-top: 1px solid var(--line);
+  max-height: 236px; overflow: auto;
+}
+body.study-v2 .fs-chips[hidden] { display: none !important; }
+body.study-v2 .fs-chip { height: 32px; font-size: 11.5px; padding: 0 4px; }
+
+/* ---------- 4. 评分：56px + 数字徽标 ---------- */
+body.study-v2 .full-study-actions { margin-top: 14px; gap: 12px; }
+body.study-v2 .full-study-actions .grade-btn {
+  position: relative;
+  min-height: 56px;
+  padding: 8px 16px;
+  flex: 1 1 0;
+  max-width: 220px;
+}
+body.study-v2 .full-study-actions .grade-btn strong { font-size: 16.5px; font-weight: 600; }
+body.study-v2 .full-study-actions .grade-btn span { font-size: 12.5px; color: var(--muted); }
+body.study-v2 .grade-btn .gk {
+  position: absolute; top: 6px; left: 8px;
+  width: 18px; height: 18px;
+  display: grid; place-items: center;
+  border-radius: 6px;
+  background: color-mix(in srgb, var(--ink) 8%, transparent);
+  color: var(--faint);
+  font-family: var(--mono); font-size: 11px; font-weight: 600;
+}
+body.study-v2 .grade-btn:active { transform: scale(.98); }
+
+body.study-v2 .study-foot { margin-top: 12px; font-size: 12.5px; }
+body.study-v2 .study-foot kbd,
+body.study-v2 .fs-help kbd {
+  display: inline-block; min-width: 20px; padding: 1px 5px;
+  border: 1px solid var(--line-strong); border-radius: 5px;
+  background: var(--surface-2); color: var(--ink-2);
+  font-family: var(--mono); font-size: 11px; line-height: 1.5; text-align: center;
+}
+
+/* ---------- 5. 专注模式 ---------- */
+body.study-v2 .fs-focus-progress { display: none; }
+body.study-v2 .fs-focus-exit { display: none; }
+
+body.study-v2.study-focus .global-bar,
+body.study-v2.study-focus .mobile-top,
+body.study-v2.study-focus .tabbar { display: none !important; }
+body.study-v2.study-focus #app {
+  max-width: calc(var(--stage-w) + 120px);
+  padding-top: 28px;
+  padding-bottom: 120px;
+}
+body.study-v2.study-focus .full-study-head,
+body.study-v2.study-focus .fs-strip,
+body.study-v2.study-focus .fs-banner,
+body.study-v2.study-focus .fs-detail,
+body.study-v2.study-focus .study-foot,
+body.study-v2.study-focus .full-study-tools { display: none !important; }
+body.study-v2.study-focus .full-study-card {
+  min-height: clamp(380px, 66vh, 600px);
+  padding: clamp(28px, 5.2cqw, 56px);
+}
+body.study-v2.study-focus .full-study-cn { max-width: 24em; }
+body.study-v2.study-focus .full-study-page,
+body.study-v2.study-focus .full-study-page .full-study-card { animation: none !important; transform: none !important; }
+body.study-v2.study-focus .full-study-actions {
+  position: fixed; left: 50%; bottom: calc(20px + env(safe-area-inset-bottom));
+  transform: translateX(-50%); z-index: 50;
+  width: min(680px, calc(100vw - 32px));
+  margin: 0; padding: 10px 12px;
+  border: 1px solid var(--line); border-radius: 18px;
+  background: color-mix(in srgb, var(--surface) 92%, transparent);
+  box-shadow: var(--shadow-soft);
+  backdrop-filter: blur(14px);
+}
+body.study-v2.study-focus .fs-focus-progress {
+  display: block; position: fixed; top: 0; left: 0; right: 0; height: 2px;
+  background: var(--line); z-index: 70;
+}
+body.study-v2.study-focus .fs-focus-progress i {
+  display: block; height: 100%; background: var(--accent);
+  transition: width var(--dur-2) var(--ease-stage);
+}
+body.study-v2.study-focus .fs-focus-exit {
+  display: inline-flex; align-items: center; justify-content: center;
+  position: fixed; top: 14px; right: 16px; z-index: 70;
+  min-height: 36px; padding: 0 14px;
+  border: 1px solid var(--line-strong); border-radius: 999px;
+  background: color-mix(in srgb, var(--surface) 88%, transparent);
+  color: var(--muted); font-size: 12.5px;
+  opacity: .28; transition: opacity var(--dur-2) var(--ease-stage);
+  backdrop-filter: blur(10px);
+}
+body.study-v2.study-focus .fs-focus-exit:hover,
+body.study-v2.study-focus .fs-focus-exit:focus-visible { opacity: 1; color: var(--ink); }
+
+/* 专注模式不抢读音：只在用户按 A / 点发音时读；按钮仍在 */
+body.study-v2.study-focus .full-study-card { cursor: default; }
+
+/* ---------- 6. 键位帮助 ---------- */
+body.study-v2 .fs-help {
+  margin-top: 12px; padding: 14px 16px;
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px 18px;
+  font-size: 12.5px; line-height: 1.8; color: var(--ink-2);
+}
+body.study-v2 .fs-help[hidden] { display: none !important; }
+body.study-v2 .fs-help strong { color: var(--ink); font-weight: 600; }
+
+/* ---------- 7. 窄屏：不改结构，只保字号下限与评分条位置 ---------- */
+@media (min-width: 1280px) and (max-width: 1439px) {
+  :root { --stage-w: 760px; }
+  body.sidebar-collapsed { --stage-w: 940px; }
+  body.study-hidden { --stage-w: 1000px; }
+  body.study-focus { --stage-w: 1040px; }
+}
+@media (min-width: 1100px) and (max-width: 1279px) {
+  :root { --stage-w: 760px; }
+  body.sidebar-collapsed { --stage-w: 900px; }
+  body.study-hidden { --stage-w: 960px; }
+  body.study-focus { --stage-w: 1000px; }
+}
+/* 超宽屏：把被浪费的右侧空间还给学习舞台，词卡与明细同步加宽 */
+@media (min-width: 1600px) {
+  body.sidebar-collapsed { --stage-w: 1240px; }
+  body.study-hidden { --stage-w: 1360px; }
+}
+@media (min-width: 1800px) {
+  body.sidebar-collapsed { --stage-w: 1480px; }
+  body.study-hidden { --stage-w: 1600px; }
+}
+@media (max-width: 1099px) {
+  body.study-v2.route-study #app { max-width: none; }
+}
+@media (max-width: 960px) {
+  body.study-v2,
+  body.study-v2.sidebar-collapsed { --sidebar-w: 0px; }
+  body.study-v2 .sidebar { display: none; }
+  body.study-v2 .main-wrap { margin-left: 0; }
+  body.study-v2.route-study #app { padding-top: 6px; }
+  body.study-v2 .full-study-page { max-width: 100%; }
+  body.study-v2 .full-study-head { flex-wrap: wrap; }
+  body.study-v2 .full-study-tools { width: 100%; justify-content: flex-start; }
+  body.study-v2 .full-study-actions .grade-btn { max-width: none; }
+  body.study-v2 .fs-chips { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  body.study-v2.study-focus #app { padding-top: 18px; padding-bottom: 116px; }
+}
+@media (max-width: 520px) {
+  body.study-v2 .full-study-card { min-height: 360px; padding: 24px 18px; }
+  body.study-v2 .full-study-word { font-size: clamp(42px, calc(11.8cqw * var(--type-scale)), 72px); }
+  body.study-v2 .full-study-cn { font-size: clamp(22px, 6.2cqw, 34px); }
+  body.study-v2 .full-study-actions { gap: 8px; }
+  body.study-v2 .full-study-actions .grade-btn { min-height: 52px; padding: 6px 6px; }
+  body.study-v2 .full-study-actions .grade-btn strong { font-size: 15px; }
+  body.study-v2 .full-study-actions .grade-btn span { font-size: 11px; }
+  body.study-v2 .fs-chips { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  body.study-v2.study-focus .full-study-actions {
+    bottom: calc(10px + env(safe-area-inset-bottom));
+    width: calc(100vw - 16px);
+  }
+}
+
+/* ---------- 8. 减少动效 ---------- */
+@media (prefers-reduced-motion: reduce) {
+  body.study-v2 .sidebar,
+  body.study-v2 .main-wrap,
+  body.study-v2 #app,
+  body.study-v2 .full-study-page,
+  body.study-v2 .full-study-word,
+  body.study-v2 .full-study-cn,
+  body.study-v2 .fs-strip-bar i,
+  body.study-v2 .fs-focus-progress i { transition: none !important; }
+  body.study-v2 .page { animation: none !important; }
+}
+body.study-v2.study-motion-reduced .sidebar,
+body.study-v2.study-motion-reduced .main-wrap,
+body.study-v2.study-motion-reduced #app,
+body.study-v2.study-motion-reduced .full-study-page,
+body.study-v2.study-motion-reduced .fs-strip-bar i,
+body.study-v2.study-motion-reduced .fs-focus-progress i { transition: none !important; }
+body.study-v2.study-motion-reduced .page { animation: none !important; }
+body.study-v2.study-motion-reduced .fs-detail,
+body.study-v2.study-motion-reduced .full-study-cn,
+body.study-v2.study-motion-reduced .full-study-actions .grade-btn { animation: none !important; }
+
+/* ---------- 9. 无障碍 ---------- */
+body.study-v2 .sr-only {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+}
+body.study-v2 .grade-btn:focus-visible,
+body.study-v2 .fs-chip:focus-visible,
+body.study-v2 .fs-strip-toggle:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+
+/* ---------- 10. 兼容容器查询不可用的浏览器 ---------- */
+@supports not (container-type: inline-size) {
+  @media (min-width: 1100px) {
+    body.study-v2 .full-study-word { font-size: 75px; }
+    body.study-v2 .full-study-cn { font-size: 34px; }
+    body.sidebar-collapsed .full-study-word { font-size: 94px; }
+    body.sidebar-collapsed .full-study-cn { font-size: 43px; }
+    body.study-focus .full-study-word { font-size: 104px; }
+    body.study-focus .full-study-cn { font-size: 46px; }
+  }
+}

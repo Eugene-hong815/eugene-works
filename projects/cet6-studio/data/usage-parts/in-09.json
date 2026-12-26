@@ -1,0 +1,242 @@
+[
+ {
+  "word": "counter",
+  "band": "high",
+  "pos": "adv / adj / n",
+  "cn": "n. 柜台；计数器；v. 反驳",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "court",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 法院；球场；宫廷；庭院；v. 追求",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "cover",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 覆盖；报道；包括；n. 封面",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "coward",
+  "band": "high",
+  "pos": "adj / n",
+  "cn": "n. 胆小鬼，懦夫；adj. 胆小的",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "crack",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 发出爆裂声；敲开；n. 裂缝",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "crash",
+  "band": "high",
+  "pos": "v / vi / vt / n",
+  "cn": "v. 碰撞；死机；暴跌；n. 事故",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "creation",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 创造，创建；作品；天地万物",
+  "lvl": "c6",
+  "tier": "often"
+ },
+ {
+  "word": "credit",
+  "band": "high",
+  "pos": "v / n / vt",
+  "cn": "n. 学分；信用；赞扬；v. 相信",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "crew",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 全体船员；机组；一队工作人员",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "crime",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 罪，罪行；犯罪",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "criminal",
+  "band": "high",
+  "pos": "adj / n",
+  "cn": "adj. 犯罪的，刑事的；n. 罪犯",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "crisis",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 危机；转折点",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "critical",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 关键的；批评的；挑剔的",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "cross",
+  "band": "high",
+  "pos": "adj",
+  "cn": "v. 穿过；交叉；adj. 恼怒的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "crowd",
+  "band": "high",
+  "pos": "vi / n / vt",
+  "cn": "n. 人群；v. 聚集，挤满",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "cruise",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 巡航；乘船游览",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "crush",
+  "band": "high",
+  "pos": "v / vt",
+  "cn": "v. 压碎；碾碎；镇压",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "culture",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 文化；教养；培养",
+  "lvl": "c4",
+  "tier": "hot"
+ },
+ {
+  "word": "current",
+  "band": "high",
+  "pos": "adj / n",
+  "cn": "adj. 当前的；通行的；n. 潮流；电流",
+  "lvl": "c4",
+  "tier": "hot"
+ },
+ {
+  "word": "currently",
+  "band": "high",
+  "pos": "adv",
+  "cn": "adv. 当前，现在",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "curse",
+  "band": "high",
+  "pos": "v / n",
+  "cn": "n. 诅咒；祸根；v. 咒骂",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "cute",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 漂亮的，可爱的；聪明的",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "cycle",
+  "band": "high",
+  "pos": "n&v",
+  "cn": "n. 循环；自行车；v. 骑车；循环",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "damn",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 谴责；咒骂；adj. 该死的",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "dare",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 勇敢，敢于做",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "deadly",
+  "band": "high",
+  "pos": "adv / adj",
+  "cn": "adj. 致死的；极度的；adv. 非常",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "deal",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 处理，应付；n. 交易；协议",
+  "lvl": "c4",
+  "tier": "hot"
+ },
+ {
+  "word": "dealer",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 商人；发牌者；（俚）毒贩",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "dean",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. （大学）院长，系主任；教长",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "debate",
+  "band": "high",
+  "pos": "n&v",
+  "cn": "n. 辩论，争论；v. 辩论",
+  "lvl": "c4",
+  "tier": "often"
+ }
+]

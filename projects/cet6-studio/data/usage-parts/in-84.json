@@ -1,0 +1,242 @@
+[
+ {
+  "word": "tickle",
+  "band": "mid",
+  "pos": "v / vi / vt / n",
+  "cn": "挠，胳肢；逗乐；发痒；使发痒；使高兴，逗乐；痒",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "tighten",
+  "band": "mid",
+  "pos": "v",
+  "cn": "（使）变紧",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "tightly",
+  "band": "mid",
+  "pos": "adv",
+  "cn": "紧地，牢固地",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "tile",
+  "band": "mid",
+  "pos": "n / vt",
+  "cn": "瓷砖；贴砖；瓦片；瓦，瓷砖；铺瓦于， 贴瓷砖于",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "tilt",
+  "band": "mid",
+  "pos": "v / n",
+  "cn": "（使）倾斜；倾斜，倾侧；倾斜， 倾侧",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "timid",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "羞怯的， 胆小的",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "toad",
+  "band": "mid",
+  "pos": "n",
+  "cn": "蟾蜍，癞蛤蟆",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "token",
+  "band": "mid",
+  "pos": "n / adj",
+  "cn": "辅币；象征；象征性的， 装样子的；筹码；信物，标志，纪念品；代金券，礼券",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "toll",
+  "band": "mid",
+  "pos": "v / n",
+  "cn": "敲；过路费，过桥费；伤亡人数，损失",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "torment",
+  "band": "mid",
+  "pos": "n / v",
+  "cn": "痛苦；折磨",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "torpedo",
+  "band": "mid",
+  "pos": "n",
+  "cn": "鱼雷，水雷",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "tow",
+  "band": "mid",
+  "pos": "v / n / n&vt",
+  "cn": "拖引，牵引；拖， 拉， 牵引",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "toxic",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "adj. 有毒的",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "trader",
+  "band": "mid",
+  "pos": "n",
+  "cn": "商人",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "tramp",
+  "band": "mid",
+  "pos": "v / n",
+  "cn": "以沉重的脚步走（过）；跋涉",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "transaction",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 交易；业务",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "transform",
+  "band": "mid",
+  "pos": "v / vt",
+  "cn": "v. 使转变；改造",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "transit",
+  "band": "mid",
+  "pos": "n",
+  "cn": "运输， 载运",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "transition",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 过渡；转变",
+  "lvl": "c6",
+  "tier": "often"
+ },
+ {
+  "word": "transmission",
+  "band": "mid",
+  "pos": "n",
+  "cn": "传播，传染；传播， 发射； 传送， 传递； 传染",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "transmit",
+  "band": "mid",
+  "pos": "v / vt",
+  "cn": "传播，传导；传送， 传递； 传染； 播送， 发射",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "transplant",
+  "band": "mid",
+  "pos": "v / vt / n",
+  "cn": "移植（器官、皮肤等）；移植，移种（植物）；移栽，移种；移植；使迁移，使移居；移植",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "tread",
+  "band": "mid",
+  "pos": "v",
+  "cn": "踩，踏，践踏",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "treaty",
+  "band": "mid",
+  "pos": "n",
+  "cn": "条约， 协议， 协定",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "tremendous",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "巨大的；极大的， 非常的； 精彩的， 了不起的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "trench",
+  "band": "mid",
+  "pos": "n",
+  "cn": "深沟；壕沟，战壕；沟， 沟渠",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "trend",
+  "band": "mid",
+  "pos": "n / vi",
+  "cn": "n. 趋势；vi. 倾向",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "tribute",
+  "band": "mid",
+  "pos": "n",
+  "cn": "献礼；贡物；颂词， 称赞， 礼物； 贡品",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "trifle",
+  "band": "mid",
+  "pos": "v / vi / n",
+  "cn": "玩忽；闲混；嬉耍；嘲笑； 轻视；琐事，小事，无价值的东西",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "trim",
+  "band": "mid",
+  "pos": "v",
+  "cn": "修剪",
+  "lvl": "c4",
+  "tier": ""
+ }
+]

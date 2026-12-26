@@ -1,0 +1,242 @@
+[
+ {
+  "word": "abandon",
+  "band": "high",
+  "pos": "vt",
+  "cn": "v. 放弃；遗弃；n. 放纵",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "absolutely",
+  "band": "high",
+  "pos": "adv",
+  "cn": "adv. 完全，绝对；（强调）当然，确实",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "absurd",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 荒谬的，荒唐的",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "abuse",
+  "band": "high",
+  "pos": "n / v / vt",
+  "cn": "n. 滥用；虐待；v. 滥用；辱骂",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "access",
+  "band": "high",
+  "pos": "v / n / vt",
+  "cn": "n. 通道；使用权；v. 访问，获取",
+  "lvl": "c4",
+  "tier": "hot"
+ },
+ {
+  "word": "accident",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 事故；意外",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "accidentally",
+  "band": "high",
+  "pos": "adv",
+  "cn": "adv. 意外地；不小心地",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "account",
+  "band": "high",
+  "pos": "vi / n",
+  "cn": "n. 账户；描述；vi. 说明……的原因",
+  "lvl": "c4",
+  "tier": "hot"
+ },
+ {
+  "word": "achieve",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 达到，实现；完成",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "acid",
+  "band": "high",
+  "pos": "adj / n",
+  "cn": "adj. 酸的；尖刻的；n. 酸",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "action",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 行动；措施；动作",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "addition",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 增加；加法；in addition 另外",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "address",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 处理，解决；n. 地址；演说",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "admit",
+  "band": "high",
+  "pos": "vi / vt",
+  "cn": "v. 承认；准许进入",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "advantage",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 优势；好处",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "adventure",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 冒险；奇遇",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "afford",
+  "band": "high",
+  "pos": "vt",
+  "cn": "vt. 买得起，负担得起；提供",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "agent",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 代理人；经纪人；药剂；动因",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "aggressive",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 有进取心的；好斗的；侵略的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "aid",
+  "band": "high",
+  "pos": "v / n / vt",
+  "cn": "n. 帮助；援助；辅助手段；v. 帮助",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "alarm",
+  "band": "high",
+  "pos": "n / vt",
+  "cn": "n. 警报；惊恐；vt. 使不安",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "album",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 相册；专辑；集邮册",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "alcohol",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 酒精；含酒精饮料",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "alert",
+  "band": "high",
+  "pos": "adj / v / vt / n",
+  "cn": "adj. 警觉的；n. 警报；v. 提醒",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "alien",
+  "band": "high",
+  "pos": "adj / n",
+  "cn": "adj. 陌生的；不相容的；n. 外侨；外星人",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "alliance",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 联盟；结盟",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "ally",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 盟友；同盟国；v. 与…结盟",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "alternative",
+  "band": "high",
+  "pos": "n / adj",
+  "cn": "n. 替代方案；adj. 可供替代的",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "ambassador",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 大使；形象代言人",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "analysis",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 分析；分析报告",
+  "lvl": "c4",
+  "tier": "seen"
+ }
+]

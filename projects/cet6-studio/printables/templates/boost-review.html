@@ -1,0 +1,439 @@
+<section class="chapter review-page review-p1">
+  <style>
+    .volume-boostreview { --accent: #55654a; --accent-soft: #e7ecde; --gold: #8a612b; }
+    .review-page { font-size: 8.1pt; }
+    .review-mast { padding: 0 0 4mm; border-bottom: 1.6px solid var(--accent); margin-bottom: 5mm; }
+    .review-mast h2 { margin: 2mm 0 2mm; font-size: 30pt; line-height: 1.15; }
+    .review-mast h2 .thin { color: var(--accent); }
+    .review-mast .review-sub { max-width: 150mm; font-size: 8.6pt; line-height: 1.7; color: var(--ink-2); }
+    .review-stats { display: flex; flex-wrap: wrap; gap: 2mm 6mm; margin-top: 3mm; font-family: var(--sans); font-size: 7.4pt; color: var(--muted); }
+    .review-stats b { font-family: var(--en); font-size: 11pt; color: var(--accent); font-weight: 600; margin-right: 1mm; }
+    .review-grid-2 { display: grid; grid-template-columns: 1.08fr .92fr; gap: 7mm; align-items: start; }
+    .review-page h3 { margin: 4mm 0 2mm; font-size: 11pt; }
+    .review-page h3:first-child { margin-top: 0; }
+    .review-page .small { font-size: 7.2pt; line-height: 1.55; color: var(--muted); }
+    .review-table { width: 100%; border-collapse: collapse; table-layout: fixed; font-size: 7.1pt; line-height: 1.45; }
+    .review-table th, .review-table td { text-align: left; vertical-align: top; padding: 1.5mm 1.4mm; border-bottom: 0.2mm solid var(--line); }
+    .review-table th { font-family: var(--sans); font-size: 6.4pt; letter-spacing: .04em; color: var(--faint); font-weight: 600; }
+    .review-table td:first-child { font-family: var(--en); color: var(--gold); white-space: nowrap; }
+    .review-table th:nth-child(1), .review-table td:nth-child(1) { width: 12mm; }
+    .review-table th:nth-child(2), .review-table td:nth-child(2) { width: 25mm; }
+    .review-table th:nth-child(4), .review-table td:nth-child(4) { width: 9mm; white-space: nowrap; font-size: 6.8pt; }
+    .review-exam { padding: 2.6mm 3mm; margin-bottom: 2.5mm; border: 1px solid var(--line); border-left: 2.5px solid var(--accent); border-radius: 1.5mm; background: var(--wash); }
+    .review-exam b { display: block; font-size: 9.4pt; color: var(--ink); }
+    .review-exam span { display: block; margin-top: 0.8mm; font-size: 7.2pt; color: var(--muted); }
+    .review-steps { margin: 0; padding: 0; list-style: none; counter-reset: rs; }
+    .review-steps li { counter-increment: rs; position: relative; padding: 1.3mm 0 1.3mm 7mm; border-bottom: 0.2mm dotted var(--line); font-size: 7.4pt; line-height: 1.55; }
+    .review-steps li::before { content: counter(rs); position: absolute; left: 0; top: 1.2mm; width: 4.6mm; height: 4.6mm; border-radius: 50%; background: var(--accent-soft); color: var(--accent); font-family: var(--en); font-size: 6.4pt; text-align: center; line-height: 4.6mm; }
+    .review-checks { display: grid; grid-template-columns: 1fr; gap: 0.6mm; }
+    .review-check { display: flex; gap: 1.6mm; font-size: 7.2pt; line-height: 1.5; }
+    .review-check::before { content: "□"; flex: 0 0 auto; color: var(--accent); font-family: var(--en); }
+    .review-cols-2 { columns: 2; column-gap: 6mm; }
+    .review-cols-3 { columns: 3; column-gap: 4.8mm; }
+    .review-group { break-inside: avoid; margin: 0 0 3.5mm; }
+    .review-group h3 { margin: 0 0 1.4mm; padding-bottom: 0.8mm; border-bottom: 0.4mm solid var(--line); font-size: 9.6pt; break-after: avoid; }
+    .review-group .small { margin: 0 0 1.2mm; break-after: avoid; }
+    .review-entry { break-inside: avoid; padding: 1.25mm 0 1.35mm; border-bottom: 0.2mm dotted var(--line); }
+    .review-entry-line { display: flex; flex-wrap: wrap; align-items: baseline; gap: 1.2mm 1.8mm; }
+    .review-entry-line b { font-family: var(--en); font-size: 8.7pt; font-weight: 600; }
+    .review-entry-line span { font-size: 7.2pt; color: var(--ink-2); }
+    .review-chunks { margin-top: 0.5mm; font-family: var(--en); font-size: 6.8pt; line-height: 1.45; color: var(--accent); }
+    .review-chunks span + span::before { content: " · "; color: var(--faint); }
+    .review-tip { margin-top: 0.4mm; font-size: 6.6pt; line-height: 1.42; color: var(--muted); }
+    .review-tip i { font-style: normal; color: var(--gold); font-weight: 600; margin-right: 1mm; }
+    .review-up { break-inside: avoid; padding: 1.4mm 0 1.5mm; border-bottom: 0.2mm dotted var(--line); }
+    .review-up-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 1.2mm 1.8mm; }
+    .review-up-head b { font-family: var(--en); font-size: 8.6pt; }
+    .review-up-head span { font-size: 7pt; color: var(--muted); }
+    .review-up-to { margin-top: 0.5mm; font-size: 7pt; line-height: 1.48; }
+    .review-up-to code { font-family: var(--en); font-size: 7.5pt; color: var(--accent); background: none; padding: 0; }
+    .review-up-to em { font-style: normal; color: var(--muted); font-size: 6.6pt; }
+    .review-up-note { margin-top: 0.4mm; font-size: 6.4pt; line-height: 1.38; color: var(--faint); }
+    .review-quote { break-inside: avoid; padding: 1.7mm 0 1.8mm; border-bottom: 0.2mm dotted var(--line); }
+    .review-quote-en { margin: 0; font-family: var(--en); font-size: 8pt; line-height: 1.46; font-style: italic; }
+    .review-quote-cn { margin: 0.4mm 0 0; font-size: 6.9pt; line-height: 1.42; color: var(--muted); }
+    .review-quote-meta { margin-top: 0.5mm; font-family: var(--en); font-size: 6.3pt; color: var(--gold); }
+    .review-quote-meta em { font-family: var(--zh); font-style: normal; color: var(--faint); }
+    .review-figure { break-inside: avoid; padding: 1.6mm 0 1.7mm; border-bottom: 0.2mm dotted var(--line); }
+    .review-figure-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 1mm 1.6mm; }
+    .review-figure-head b { font-size: 8.4pt; }
+    .review-figure-head span { font-family: var(--en); font-size: 6.7pt; color: var(--gold); }
+    .review-figure-head em { font-style: normal; font-size: 6.2pt; color: var(--faint); }
+    .review-figure p { margin: 0.5mm 0 0; font-size: 6.7pt; line-height: 1.42; color: var(--ink-2); }
+    .review-figure .review-figure-ex { font-family: var(--en); color: var(--muted); }
+    .review-figure .review-figure-use { font-size: 6.2pt; color: var(--faint); }
+    .review-pattern { break-inside: avoid; padding: 1.5mm 0 1.7mm; border-bottom: 0.2mm dotted var(--line); }
+    .review-pattern-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 1.2mm 2mm; }
+    .review-pattern-head span { font-family: var(--sans); font-size: 6.1pt; color: var(--gold); letter-spacing: .04em; }
+    .review-pattern code { font-family: var(--en); font-size: 7.7pt; color: var(--accent); background: none; padding: 0; }
+    .review-pattern p { margin: 0.5mm 0 0; font-size: 7pt; line-height: 1.45; color: var(--muted); }
+    .review-combo { margin-top: 3.5mm; padding: 2.5mm 3mm; border: 1px solid var(--line-strong); border-radius: 2mm; background: var(--wash); break-inside: avoid; }
+    .review-combo h3 { margin: 0 0 1.5mm; font-size: 9.4pt; }
+    .review-combo-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 3mm; }
+    .review-combo-card { font-size: 6.7pt; line-height: 1.46; }
+    .review-combo-card b { display: block; margin-bottom: 0.5mm; color: var(--gold); font-size: 6.8pt; }
+    .review-combo-card p { font-family: var(--en); margin: 0; color: var(--ink-2); }
+    .review-combo-card span { display: block; margin-top: 0.5mm; color: var(--faint); }
+    .review-redlines { margin-top: 2.5mm; font-size: 6.7pt; line-height: 1.5; color: var(--muted); }
+    .review-redlines b { color: var(--gold); }
+    .review-use { margin-top: 4mm; padding-top: 3mm; border-top: 1px solid var(--line); }
+    .review-use h3 { margin: 0 0 2mm; }
+    .review-use-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3mm; }
+    .review-use-card { padding: 2.4mm 2.8mm; border: 1px solid var(--line); border-radius: 1.5mm; background: var(--wash); font-size: 6.8pt; line-height: 1.5; }
+    .review-use-card b { display: block; margin-bottom: 0.8mm; font-size: 7.6pt; color: var(--accent); }
+    .review-use-card span { font-family: var(--en); color: var(--ink-2); }
+    .review-use-card em { display: block; margin-top: 0.8mm; font-style: normal; font-size: 6.2pt; color: var(--faint); }
+    .review-app { break-inside: avoid; margin: 0 0 3.6mm; }
+    .review-app h3 { margin: 0 0 1mm; padding-bottom: 0.7mm; border-bottom: 0.4mm solid var(--line); font-size: 9.4pt; break-after: avoid; }
+    .review-app h3 span { font-family: var(--sans); font-size: 5.9pt; font-weight: 400; letter-spacing: .08em; color: var(--faint); }
+    .review-pair { display: flex; align-items: baseline; gap: 1.2mm; padding: 0.55mm 0; font-size: 7pt; line-height: 1.42; }
+    .review-pair .plain { flex: 0 1 auto; color: var(--muted); }
+    .review-pair .arrow { flex: 0 0 auto; color: var(--gold); font-family: var(--en); font-size: 6.4pt; }
+    .review-pair .boost { flex: 1 1 auto; font-family: var(--en); color: var(--ink); }
+    .review-trans-workflow { margin: 0 0 3mm; padding: 2.2mm 3mm; border-left: 2.5px solid var(--accent); background: var(--wash); font-size: 7pt; line-height: 1.55; }
+    .review-trans-workflow b { color: var(--accent); }
+    .review-trans-workflow span { display: inline-block; margin-right: 3mm; }
+    .review-errors { margin-top: 2.5mm; padding: 2.4mm 3mm; border: 1px solid var(--line); border-radius: 1.5mm; font-size: 6.8pt; line-height: 1.55; }
+    .review-errors b { color: var(--gold); }
+    .review-errors div { margin-top: 0.5mm; }
+    .review-errors code { font-family: var(--en); background: none; padding: 0; font-size: 6.9pt; }
+    .review-tests { columns: 2; column-gap: 7mm; }
+    .review-test { break-inside: avoid; display: flex; gap: 1.5mm; padding: 1.4mm 0; border-bottom: 0.2mm dotted var(--line); font-size: 7.3pt; line-height: 1.46; }
+    .review-test-no { flex: 0 0 5mm; font-family: var(--en); color: var(--gold); }
+    .review-test p { margin: 0; }
+    .review-answers { columns: 2; column-gap: 6mm; }
+    .review-answer { break-inside: avoid; padding: 0.9mm 0; border-bottom: 0.2mm dotted var(--line); font-size: 7pt; line-height: 1.42; }
+    .review-answer span { margin-right: 1mm; color: var(--gold); }
+    .review-answer b { font-family: var(--en); font-weight: 500; }
+    .review-rework { width: 100%; border-collapse: collapse; margin-top: 2mm; font-size: 7pt; }
+    .review-rework th, .review-rework td { border: 0.25mm solid var(--line); padding: 1.8mm 1.4mm; text-align: left; }
+    .review-rework th { font-family: var(--sans); font-size: 6.4pt; color: var(--faint); font-weight: 600; background: var(--wash); }
+    .review-rework td { height: 7mm; }
+    .review-note { margin-top: 3mm; font-size: 6.5pt; line-height: 1.55; color: var(--faint); }
+    .review-skeleton { display: grid; grid-template-columns: 1.05fr .95fr; gap: 7mm; margin-top: 5mm; padding-top: 3mm; border-top: 1px solid var(--line); }
+    .review-skeleton h3 { margin: 0 0 2mm; font-size: 10pt; }
+    .review-skeleton-row { display: flex; gap: 2mm; padding: 1.3mm 0; border-bottom: 0.2mm dotted var(--line); font-size: 7.2pt; line-height: 1.5; }
+    .review-skeleton-row b { flex: 0 0 12mm; color: var(--accent); font-size: 7pt; }
+    .review-skeleton-row span { color: var(--ink-2); }
+    .review-model { margin-top: 2.5mm; padding: 3mm 3.5mm; border: 1px solid var(--line-strong); border-radius: 2mm; background: var(--wash); break-inside: avoid; }
+    .review-model-en { margin: 0; font-family: var(--en); font-size: 7.4pt; line-height: 1.62; }
+    .review-model-en b { color: var(--accent); font-weight: 600; }
+    .review-model-cn { margin: 1.2mm 0 0; font-size: 6.7pt; line-height: 1.5; color: var(--muted); }
+    .review-writing-space { margin-top: 5mm; }
+    .review-writing-space h3 { margin: 0 0 1mm; }
+    .review-lines { margin-top: 1.5mm; }
+    .review-lines div { height: 6.7mm; border-bottom: 0.25mm solid var(--line); }
+    .review-days { display: grid; grid-template-columns: repeat(7, 1fr); gap: 2mm; margin-top: 2mm; }
+    .review-day { border: 1px solid var(--line); border-radius: 1.5mm; padding: 1.6mm 1mm; text-align: center; font-size: 6.4pt; color: var(--muted); background: var(--wash); }
+    .review-day b { display: block; font-family: var(--en); font-size: 7.4pt; color: var(--gold); margin-bottom: 0.8mm; }
+    .review-day span { display: block; font-family: var(--en); font-size: 9pt; color: var(--accent); }
+    .review-day em { display: block; margin-top: 0.5mm; font-style: normal; font-size: 5.7pt; line-height: 1.35; color: var(--muted); }
+  </style>
+
+  <div class="review-mast">
+    <div class="chapter-kicker">CET-6 · WRITING &amp; TRANSLATION · 10-PAGE REVIEW</div>
+    <h2>作文翻译<br><span class="thin">考前速览</span></h2>
+    <p class="review-sub">遮住右侧回忆，先说出搭配或改写，再看答案。复习不是重读一遍，而是把「认得出」逼成「写得出」。</p>
+    <div class="review-stats">
+      <span><b>{{ phrase_n }}</b>条高级短语</span>
+      <span><b>{{ upgrade_n }}</b>组替换</span>
+      <span><b>{{ quote_n }}</b>句名言 · <b>{{ figure_n }}</b>位人物</span>
+      <span><b>{{ pattern_n }}</b>个句式</span>
+      <span><b>{{ essay_apps|length }}</b>个作文主题</span>
+      <span><b>{{ translation_apps|length }}</b>类翻译</span>
+      <span><b>{{ test_n }}</b>题自测</span>
+    </div>
+  </div>
+
+  <div class="review-grid-2">
+    <div>
+      <h3>7 天复习路线</h3>
+      <table class="review-table">
+        <thead><tr><th>日</th><th>重点</th><th>当天任务</th><th>时长</th></tr></thead>
+        <tbody>
+          {% for p in plan %}
+          <tr><td>{{ p.day }}</td><td>{{ p.title }}</td><td>{{ p.task }}</td><td>{{ p.time|replace('分钟', '′') }}</td></tr>
+          {% endfor %}
+        </tbody>
+      </table>
+      <p class="small" style="margin-top:2mm">每天只做一件事：先回忆，再对照；错题当天回炉，不攒到最后。</p>
+    </div>
+    <div>
+      <h3>两场考试，先保基本盘</h3>
+      <div class="review-exam"><b>写作 · 30 分钟</b><span>150–200 词 · 15%（106.5 分）· 三段或四段，每段一个中心</span></div>
+      <div class="review-exam"><b>翻译 · 30 分钟</b><span>{{ trans_exam }} · 先定主谓，再挂修饰</span></div>
+      <h3>写作 30 分钟怎么切</h3>
+      <ol class="review-steps">
+        {% for s in write_steps[:4] %}
+        <li>{{ s|md }}</li>
+        {% endfor %}
+      </ol>
+      <h3>交卷前 60 秒</h3>
+      <div class="review-checks">
+        {% for c in write_checks[:5] %}
+        <div class="review-check"><span>{{ c }}</span></div>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+
+  <div class="review-skeleton">
+    <div>
+      <h3>作文骨架：三段就够</h3>
+      <div class="review-skeleton-row"><b>开头</b><span>2–3 句：交代现象或争议，给出明确立场；不复述题目，不写万能句。</span></div>
+      <div class="review-skeleton-row"><b>主体</b><span>2 段：每段一个理由，配一个具体场景、机制或对比；至少一处让步。</span></div>
+      <div class="review-skeleton-row"><b>结尾</b><span>1–2 句：回到题目，收束立场；不引入新观点，不喊口号。</span></div>
+      <div class="review-skeleton-row"><b>语言</b><span>每段只放 1–2 个升级点；其余句子保持准确、清楚、可读。</span></div>
+    </div>
+    <div>
+      <h3>600 分作文的 5 个硬指标</h3>
+      <div class="review-checks">
+        <div class="review-check"><span>题目里的每个要求都回应了。</span></div>
+        <div class="review-check"><span>主体段有一个具体例子或机制，不是三句口号。</span></div>
+        <div class="review-check"><span>至少有一个让步句（Admittedly / Critics rightly point out）。</span></div>
+        <div class="review-check"><span>至少两个准确搭配，而不是两个生僻大词。</span></div>
+        <div class="review-check"><span>词数 150–200；第一段和最后一段没有明显语法、拼写错。</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="chapter review-page">
+  <div class="chapter-head">
+    <div class="chapter-kicker">01 · PHRASES 1 / 2</div>
+    <h2>高级短语 <span class="thin">1–18</span></h2>
+    <p class="lead">先读英文和中文，遮住搭配回忆；介词、可数性看「易错」。写作时一段只用 1–2 条，不堆砌。</p>
+  </div>
+  <div class="review-cols-2">
+    {% for g in phrase_groups[:3] %}
+    <div class="review-group">
+      <h3>{{ g.title }} <span class="small">{{ g['items']|length }} 条</span></h3>
+      <p class="small">{{ g.hint }}</p>
+      {% for x in g['items'] %}
+      <div class="review-entry">
+        <div class="review-entry-line"><b>{{ x.en }}</b><span>{{ x.cn }}</span></div>
+        {% if x.chunks %}<div class="review-chunks">{% for c in x.chunks[:2] %}<span>{{ c }}</span>{% endfor %}</div>{% endif %}
+        {% if x.tip %}<div class="review-tip"><i>易错</i>{{ x.tip }}</div>{% endif %}
+      </div>
+      {% endfor %}
+    </div>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="chapter review-page">
+  <div class="chapter-head">
+    <div class="chapter-kicker">01 · PHRASES 2 / 2</div>
+    <h2>高级短语 <span class="thin">19–36</span></h2>
+    <p class="lead">因果、观点、文化三组最容易在议论文里拉开差距。先记搭配，再把它们放进自己的主题句。</p>
+  </div>
+  <div class="review-cols-2">
+    {% for g in phrase_groups[3:6] %}
+    <div class="review-group">
+      <h3>{{ g.title }} <span class="small">{{ g['items']|length }} 条</span></h3>
+      <p class="small">{{ g.hint }}</p>
+      {% for x in g['items'] %}
+      <div class="review-entry">
+        <div class="review-entry-line"><b>{{ x.en }}</b><span>{{ x.cn }}</span></div>
+        {% if x.chunks %}<div class="review-chunks">{% for c in x.chunks[:2] %}<span>{{ c }}</span>{% endfor %}</div>{% endif %}
+        {% if x.tip %}<div class="review-tip"><i>易错</i>{{ x.tip }}</div>{% endif %}
+      </div>
+      {% endfor %}
+    </div>
+    {% endfor %}
+  </div>
+  <div class="review-redlines"><b>短语红线：</b>先确认介词和搭配对象，再往句子里放；不确定的短语宁可不用。写作不是展示词汇量，是让阅卷人一眼看懂你的判断。</div>
+</section>
+
+<section class="chapter review-page">
+  <div class="chapter-head">
+    <div class="chapter-kicker">02 · UPGRADES</div>
+    <h2>高级替换 <span class="thin">{{ upgrade_n }} 组</span></h2>
+    <p class="lead">遮住右栏，先给每个源词说 1–2 个替换；再看语气、语域和搭配差别。替换词只在语境成立时使用。</p>
+  </div>
+  <div class="review-cols-3">
+    {% for u in upgrades %}
+    <div class="review-up">
+      <div class="review-up-head"><b>{{ u.from }}</b><span>{{ u.cn }}</span></div>
+      <div class="review-up-to">{% for t in u.to %}<code>{{ t.en }}</code> <em>{{ t.cn }}</em>{% if not loop.last %} / {% endif %}{% endfor %}</div>
+      {% if u.note %}<div class="review-up-note">{{ u.note }}</div>{% endif %}
+    </div>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="chapter review-page">
+  <div class="chapter-head">
+    <div class="chapter-kicker">03 · QUOTES &amp; PEOPLE</div>
+    <h2>名言 {{ quote_n }} 句 · 人物 {{ figure_n }} 位</h2>
+    <p class="lead">名言只记「能用在哪」，人物只记「做了什么、结果是什么」。不整段背，不硬贴。</p>
+  </div>
+  <h3>名言与谚语</h3>
+  <div class="review-cols-2">
+    {% for q in quotes %}
+    <div class="review-quote">
+      <p class="review-quote-en">{{ q.en }}</p>
+      <p class="review-quote-cn">{{ q.cn }}</p>
+      <div class="review-quote-meta">{{ q.source }} <em>· {{ q.use }}</em></div>
+    </div>
+    {% endfor %}
+  </div>
+  <h3 style="margin-top:5mm">人物与事例</h3>
+  <div class="review-cols-2">
+    {% for f in review_figures %}
+    <div class="review-figure">
+      <div class="review-figure-head"><b>{{ f.name }}</b><span>{{ f.en }}</span><em>{{ f.field }}</em></div>
+      <p>{{ f.fact }}</p>
+      <p class="review-figure-use">适用：{{ f.use }}</p>
+    </div>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="chapter review-page">
+  <div class="chapter-head">
+    <div class="chapter-kicker">04 · PATTERNS</div>
+    <h2>高分句式 <span class="thin">{{ pattern_n }} 个</span></h2>
+    <p class="lead">按「观点、让步、条件、解释」复习。先看结构，再遮住中文复述；一段最多用两个，用多了像模板拼贴。</p>
+  </div>
+  <div class="review-cols-2">
+    {% for p in patterns %}
+    <div class="review-pattern">
+      <div class="review-pattern-head"><span>{{ p.func }}</span><code>{{ p.en }}</code></div>
+      <p>{{ p.cn }}</p>
+    </div>
+    {% endfor %}
+  </div>
+  <div class="review-combo">
+    <h3>三个组合示范</h3>
+    <div class="review-combo-grid">
+      {% for c in combo %}
+      <div class="review-combo-card"><b>{{ c.title }}</b><p>{{ c.text }}</p><span>{{ c.cn }}</span></div>
+      {% endfor %}
+    </div>
+  </div>
+  <div class="review-redlines"><b>使用红线：</b>{% for r in pattern_redlines %}{{ r }}{% if not loop.last %}　{% endif %}{% endfor %}</div>
+  <div class="review-use">
+    <h3>句式放在哪</h3>
+    <div class="review-use-grid">
+      <div class="review-use-card"><b>开头 · 引出争议</b><span>What matters is not whether...; Of equal importance to...; Driven by...</span><em>开头 1 句即可，后面立刻给立场。</em></div>
+      <div class="review-use-card"><b>主体 · 让步与机制</b><span>Admittedly...; Far from being...; What makes... particularly difficult...</span><em>先承认对方，再写自己的判断。</em></div>
+      <div class="review-use-card"><b>结尾 · 回题与收束</b><span>Only by doing so...; Only when...; There is little point in...</span><em>不再引入新观点，只收束前文。</em></div>
+    </div>
+  </div>
+</section>
+
+<section class="chapter review-page">
+  <div class="chapter-head">
+    <div class="chapter-kicker">05 · WRITING</div>
+    <h2>作文：{{ essay_apps|length }} 个主题，句子升级</h2>
+    <p class="lead">遮住升级句，先把普通句自己改一遍，再对照。改完回读：句子是否更清楚，而不是更长、更绕。</p>
+  </div>
+  <div class="review-cols-2">
+    {% for app in essay_apps %}
+    <div class="review-app">
+      <h3>{{ app.title }} <span>{{ app.en }}</span></h3>
+      {% for p in app.pairs %}
+      <div class="review-pair"><span class="plain">{{ p.plain }}</span><span class="arrow">→</span><span class="boost">{{ p.boost }}</span></div>
+      {% endfor %}
+    </div>
+    {% endfor %}
+  </div>
+  <h3 style="margin-top:5mm">主体段示范</h3>
+  <div class="review-model">
+    <p class="review-model-en">{{ models[0].text|safe }}</p>
+    <p class="review-model-cn">{{ models[0].cn }}</p>
+  </div>
+</section>
+
+<section class="chapter review-page">
+  <div class="chapter-head">
+    <div class="chapter-kicker">06 · TRANSLATION</div>
+    <h2>翻译：{{ translation_apps|length }} 类表达升级</h2>
+    <p class="lead">汉译英先定主语和动词，再考虑名词化、被动与连接。每类 4 组，左边是常见直译，右边是更稳的书面写法。</p>
+  </div>
+  <div class="review-trans-workflow">
+    <b>翻译五步：</b>
+    <span>① 通读全段，断句，标出主谓。</span>
+    <span>② 先定主干，再挂修饰；中文无主语句补主语。</span>
+    <span>③ 选具体动词与固定搭配，少用 do / make / get。</span>
+    <span>④ 一句一个主要逻辑，另一层用从句或分词。</span>
+    <span>⑤ 回读时态、单复数、冠词、介词、拼写。</span>
+  </div>
+  <div class="review-cols-2">
+    {% for app in translation_apps %}
+    <div class="review-app">
+      <h3>{{ app.title }}</h3>
+      {% for p in app.pairs %}
+      <div class="review-pair"><span class="plain">{{ p.plain }}</span><span class="arrow">→</span><span class="boost">{{ p.boost }}</span></div>
+      {% endfor %}
+    </div>
+    {% endfor %}
+  </div>
+  <div class="review-errors">
+    <b>高频中式表达：</b>
+    {% for e in trans_errors %}
+    <div><code>{{ e.bad }}</code> → <code>{{ e.good }}</code>　{{ e.why }}</div>
+    {% endfor %}
+  </div>
+  <h3 style="margin-top:5mm">整段示范</h3>
+  <div class="review-model">
+    <p class="review-model-en">{{ models[1].text|safe }}</p>
+    <p class="review-model-cn">{{ models[1].cn }}</p>
+  </div>
+</section>
+
+<section class="chapter review-page">
+  <div class="chapter-head">
+    <div class="chapter-kicker">07 · SELF TEST</div>
+    <h2>{{ test_n }} 题自测 <span class="thin">先合上答案</span></h2>
+    <p class="lead">限时 25 分钟。1–10 考短语，11–20 考句式，21–30 考替换；写不出就标记，不空想。答案在下一页。</p>
+  </div>
+  <div class="review-tests">
+    {% for t in tests %}
+    <div class="review-test"><span class="review-test-no">{{ loop.index }}</span><p>{{ t.q }}</p></div>
+    {% endfor %}
+  </div>
+  <div class="review-writing-space">
+    <h3>答题区</h3>
+    <p class="small">只写关键词或短语；完整的句子留到回炉时重写。</p>
+    <div class="review-lines">{% for i in range(1, 11) %}<div></div>{% endfor %}</div>
+  </div>
+</section>
+
+<section class="chapter review-page">
+  <div class="chapter-head">
+    <div class="chapter-kicker">08 · ANSWERS &amp; REWORK</div>
+    <h2>答案与回炉</h2>
+    <p class="lead">答案只用于核对。拼写、介词或可数性错，按「短语」回炉；选错替换词，按「语境与语气」回炉；句式写不顺，回第四章照例句重写。</p>
+  </div>
+  <div class="review-answers">
+    {% for t in tests %}
+    <div class="review-answer"><span>{{ loop.index }}.</span><b>{{ t.a }}</b></div>
+    {% endfor %}
+  </div>
+
+  <h3 style="margin-top:5mm">错题回炉</h3>
+  <table class="review-rework">
+    <thead><tr><th>题号</th><th>错因（搭配 / 语气 / 结构 / 拼写）</th><th>重写要点</th><th>复查日期</th></tr></thead>
+    <tbody>
+      {% for i in range(1, 7) %}
+      <tr><td></td><td></td><td></td><td></td></tr>
+      {% endfor %}
+    </tbody>
+  </table>
+
+  <h3 style="margin-top:5mm">最后三条</h3>
+  <div class="review-checks">
+    <div class="review-check"><span>写作每段只放 1–2 个升级点，其余句子保持准确、清楚。</span></div>
+    <div class="review-check"><span>翻译先定主谓，再考虑名词化和被动；不逐字直译。</span></div>
+    <div class="review-check"><span>不确定的短语和替换词宁可不用；语法错误比「不高级」更伤分。</span></div>
+  </div>
+  <h3 style="margin-top:5mm">7 天打卡</h3>
+  <div class="review-days">
+    {% for p in plan %}
+    <div class="review-day"><b>{{ p.day }}</b><span>□</span><em>{{ p.title }}</em></div>
+    {% endfor %}
+  </div>
+  <p class="review-note">本册为《CET6-作文翻译专项》的 10 页复习版：删去逐条讲解与大部分例句，只保留回忆线索、两段示范与自测。需要完整例句和更多范文时，回查 24 页正册。英文搭配按 Cambridge、Oxford Learner's、Collins 等学习型词典核验；名言与人物事实来自站内整理。</p>
+</section>

@@ -1,0 +1,1081 @@
+[
+ {
+  "index": 40,
+  "word": "essence",
+  "original": "Essence",
+  "pos": "n",
+  "band": "mid",
+  "tier": "seen",
+  "tierLabel": "偶考",
+  "count": 1,
+  "sets": 1,
+  "level": "c6",
+  "ipa": {
+   "uk": "/ˈɛsəns/",
+   "us": "/ˈɛsəns/"
+  },
+  "glossRaw": "本质；本体；实质；要素；精髓；精华",
+  "overlay": null,
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": {
+   "syn": [
+    "substance",
+    "kernel"
+   ],
+   "near": [
+    "burden",
+    "perfume"
+   ],
+   "drv": [
+    "essential"
+   ]
+  },
+  "inWordList": true
+ },
+ {
+  "index": 41,
+  "word": "surge",
+  "original": "Surge",
+  "pos": "vi / n",
+  "band": "mid",
+  "tier": null,
+  "tierLabel": "",
+  "count": 0,
+  "sets": 0,
+  "level": "c4",
+  "ipa": {
+   "uk": "/sˈɜːdʒ/",
+   "us": "/ˈsɝdʒ/"
+  },
+  "glossRaw": "蜂拥而出；洋溢；奔放；汹涌；奔腾；急剧上升；猛增；浪涛般汹涌奔腾",
+  "overlay": null,
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": {
+   "syn": [
+    "heave"
+   ],
+   "near": [
+    "soar"
+   ]
+  },
+  "inWordList": true
+ },
+ {
+  "index": 42,
+  "word": "cling",
+  "original": "Cling",
+  "pos": "v / vi",
+  "band": "mid",
+  "tier": "seen",
+  "tierLabel": "偶考",
+  "count": 2,
+  "sets": 2,
+  "level": "c6",
+  "ipa": {
+   "uk": "/klˈɪŋ/",
+   "us": "/ˈkɫɪŋ/"
+  },
+  "glossRaw": "粘住；依附；坚持；紧紧抓住；黏着；挨近；依恋；墨守；忠实于",
+  "overlay": null,
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": {
+   "syn": [
+    "adhere"
+   ]
+  },
+  "inWordList": true
+ },
+ {
+  "index": 43,
+  "word": "verbal",
+  "original": "Verbal",
+  "pos": "adj",
+  "band": "mid",
+  "tier": "seen",
+  "tierLabel": "偶考",
+  "count": 1,
+  "sets": 1,
+  "level": "c6",
+  "ipa": {
+   "uk": "/vˈɜːbəl/",
+   "us": "/ˈvɝbəɫ/"
+  },
+  "glossRaw": "口头的；用言辞的；用文字的；动词的",
+  "overlay": null,
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": {
+   "ant": [
+    "numerical"
+   ]
+  },
+  "inWordList": true
+ },
+ {
+  "index": 44,
+  "word": "linger",
+  "original": "Linger",
+  "pos": "v / vi",
+  "band": "low",
+  "tier": "seen",
+  "tierLabel": "偶考",
+  "count": 2,
+  "sets": 2,
+  "level": "c6",
+  "ipa": {
+   "uk": "/lˈɪŋɡɐ/",
+   "us": "/ˈɫɪŋɝ/, /ˈɫɪŋɡɝ/"
+  },
+  "glossRaw": "逗留；徘徊；拖延；继续逗留；留恋徘徊；继续存留；缓慢消失",
+  "overlay": null,
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": {
+   "near": [
+    "hover"
+   ]
+  },
+  "inWordList": true
+ },
+ {
+  "index": 45,
+  "word": "medieval",
+  "original": "Medieval",
+  "pos": "adj",
+  "band": "mid",
+  "tier": null,
+  "tierLabel": "",
+  "count": 0,
+  "sets": 0,
+  "level": "c6",
+  "ipa": {
+   "uk": "/mˈɛdɪˌiːvəl/",
+   "us": "/miˈdivəɫ/, /mɪˈdivəɫ/, /mɪdˈjivəɫ/"
+  },
+  "glossRaw": "中世纪的；中古的",
+  "overlay": null,
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": null,
+  "inWordList": true
+ },
+ {
+  "index": 46,
+  "word": "resort",
+  "original": "Resort",
+  "pos": "n / vi",
+  "band": "mid",
+  "tier": "seen",
+  "tierLabel": "偶考",
+  "count": 3,
+  "sets": 3,
+  "level": "c4",
+  "ipa": {
+   "uk": "",
+   "us": "/ɹiˈsɔɹt/, /ɹiˈzɔɹt/, /ɹɪˈzɔɹt/"
+  },
+  "glossRaw": "度假胜地；求助；凭借；诉诸；求助的对象；采用的手段；常去之地；胜地",
+  "overlay": null,
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": {
+   "near": [
+    "haunt",
+    "refuge"
+   ]
+  },
+  "inWordList": true
+ },
+ {
+  "index": 47,
+  "word": "inherit",
+  "original": "Inherit",
+  "pos": "v / vt",
+  "band": "mid",
+  "tier": "seen",
+  "tierLabel": "偶考",
+  "count": 4,
+  "sets": 3,
+  "level": "c4",
+  "ipa": {
+   "uk": "/ɪnhˈɛɹɪt/",
+   "us": "/ˌɪnˈhɛɹət/"
+  },
+  "glossRaw": "继承",
+  "overlay": {
+   "gloss": "v. 继承；经遗传得到",
+   "ex": "The son inherited the small shop.",
+   "excn": "儿子继承了那家小店。"
+  },
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": {
+   "drv": [
+    "inheritance"
+   ]
+  },
+  "inWordList": true
+ },
+ {
+  "index": 48,
+  "word": "shed",
+  "original": "Shed",
+  "pos": "v / vt / n",
+  "band": "high",
+  "tier": "seen",
+  "tierLabel": "偶考",
+  "count": 1,
+  "sets": 1,
+  "level": "c4",
+  "ipa": {
+   "uk": "/ʃˈɛd/",
+   "us": "/ˈʃɛd/"
+  },
+  "glossRaw": "流出；脱落；脱去；流下；发出；散发；小屋；货棚",
+  "overlay": {
+   "gloss": "v. 流出；脱落；散发；n. 棚",
+   "ex": "The trees shed their leaves in October.",
+   "excn": "十月里树叶纷纷落下。"
+  },
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": {
+   "syn": [
+    "cast"
+   ],
+   "near": [
+    "spill"
+   ]
+  },
+  "inWordList": true
+ },
+ {
+  "index": 49,
+  "word": "intrinsic",
+  "original": "Intrinsic",
+  "pos": "adj",
+  "band": "low",
+  "tier": "seen",
+  "tierLabel": "偶考",
+  "count": 4,
+  "sets": 2,
+  "level": "c6",
+  "ipa": {
+   "uk": "/ɪntɹˈɪnzɪk/",
+   "us": "/ˌɪnˈtɹɪnsɪk/"
+  },
+  "glossRaw": "本质的；固有的；内在的",
+  "overlay": null,
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": null,
+  "inWordList": true
+ },
+ {
+  "index": 50,
+  "word": "jeopardize",
+  "original": "Jeopardize",
+  "pos": "v / vt",
+  "band": "mid",
+  "tier": "seen",
+  "tierLabel": "偶考",
+  "count": 2,
+  "sets": 2,
+  "level": "c6",
+  "ipa": {
+   "uk": "",
+   "us": "/ˈdʒɛpɝˌdaɪz/"
+  },
+  "glossRaw": "危害；危及",
+  "overlay": null,
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": {
+   "syn": [
+    "threaten",
+    "menace",
+    "peril",
+    "endanger"
+   ],
+   "near": [
+    "adventure",
+    "hazard",
+    "venture"
+   ]
+  },
+  "inWordList": true
+ },
+ {
+  "index": 51,
+  "word": "indispensable",
+  "original": "Indispensable",
+  "pos": "adj",
+  "band": "low",
+  "tier": "seen",
+  "tierLabel": "偶考",
+  "count": 2,
+  "sets": 2,
+  "level": "c4",
+  "ipa": {
+   "uk": "/ˌɪndɪspˈɛnsəbəl/",
+   "us": "/ˌɪndɪˈspɛnsəbəɫ/"
+  },
+  "glossRaw": "必不可少的；必需的",
+  "overlay": {
+   "gloss": "adj. 必不可少的",
+   "ex": "One index is indispensable here.",
+   "excn": "有一个索引在这里必不可少。"
+  },
+  "adv": {
+   "note": "接 to / for；比 important 更有“缺了不行”的意味。",
+   "example": "Digital literacy has become indispensable to informed citizenship.",
+   "exampleCn": "数字素养已成为合格公民不可或缺的能力。"
+  },
+  "customMeta": null,
+  "siteRelations": {
+   "ant": [
+    "dispensable"
+   ]
+  },
+  "inWordList": true
+ },
+ {
+  "index": 52,
+  "word": "susceptible",
+  "original": "Susceptible",
+  "pos": "adj",
+  "band": "low",
+  "tier": null,
+  "tierLabel": "",
+  "count": 0,
+  "sets": 0,
+  "level": "c6",
+  "ipa": {
+   "uk": "/səsˈɛptəbəl/",
+   "us": "/səˈsɛptəbəɫ/"
+  },
+  "glossRaw": "易受影响的；过敏的；能经受的；容许的",
+  "overlay": null,
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": null,
+  "inWordList": true
+ },
+ {
+  "index": 53,
+  "word": "fabric",
+  "original": "Fabric",
+  "pos": "n",
+  "band": "mid",
+  "tier": "seen",
+  "tierLabel": "偶考",
+  "count": 1,
+  "sets": 1,
+  "level": "c4",
+  "ipa": {
+   "uk": "/fˈæbɹɪk/",
+   "us": "/ˈfæbɹɪk/"
+  },
+  "glossRaw": "布料；织物；纺织品；结构",
+  "overlay": null,
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": {
+   "syn": [
+    "material"
+   ],
+   "near": [
+    "framework"
+   ]
+  },
+  "inWordList": true
+ },
+ {
+  "index": 54,
+  "word": "exert",
+  "original": "Exert",
+  "pos": "v / vt",
+  "band": "low",
+  "tier": "often",
+  "tierLabel": "常考",
+  "count": 11,
+  "sets": 10,
+  "level": "c4",
+  "ipa": {
+   "uk": "/ɛɡzˈɜːt/",
+   "us": "/ɪɡˈzɝt/"
+  },
+  "glossRaw": "施加；发挥（威力）；运用；行使",
+  "overlay": {
+   "gloss": "v. 施加；发挥",
+   "ex": "Ads exert quiet pressure on children.",
+   "excn": "广告对孩子施加着无形的压力。"
+  },
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": {
+   "near": [
+    "maintain",
+    "wield"
+   ],
+   "drv": [
+    "exertion"
+   ]
+  },
+  "inWordList": true
+ },
+ {
+  "index": 55,
+  "word": "tedious",
+  "original": "Tedious",
+  "pos": "adj",
+  "band": "mid",
+  "tier": "seen",
+  "tierLabel": "偶考",
+  "count": 1,
+  "sets": 1,
+  "level": "c4",
+  "ipa": {
+   "uk": "/tˈiːdɪəs/",
+   "us": "/ˈtidiəs/"
+  },
+  "glossRaw": "冗长的；冗长乏味的；沉闷的",
+  "overlay": null,
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": null,
+  "inWordList": true
+ },
+ {
+  "index": 56,
+  "word": "oppress",
+  "original": "Oppress",
+  "pos": "vt",
+  "band": "low",
+  "tier": "seen",
+  "tierLabel": "偶考",
+  "count": 1,
+  "sets": 1,
+  "level": "c4",
+  "ipa": {
+   "uk": "/əpɹˈɛs/",
+   "us": "/əˈpɹɛs/"
+  },
+  "glossRaw": "压迫；压制；使沉重；使烦恼",
+  "overlay": null,
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": {
+   "syn": [
+    "crush",
+    "suppress"
+   ],
+   "near": [
+    "persecute"
+   ]
+  },
+  "inWordList": true
+ },
+ {
+  "index": 57,
+  "word": "liability",
+  "original": "Liability",
+  "pos": "n",
+  "band": "mid",
+  "tier": "seen",
+  "tierLabel": "偶考",
+  "count": 7,
+  "sets": 2,
+  "level": "c4",
+  "ipa": {
+   "uk": "/lˌaɪəbˈɪlɪti/",
+   "us": "/ˌɫaɪəˈbɪɫɪti/"
+  },
+  "glossRaw": "责任；债务；负债；不利条件；起妨碍作用的人",
+  "overlay": null,
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": {
+   "ant": [
+    "asset"
+   ]
+  },
+  "inWordList": true
+ },
+ {
+  "index": 58,
+  "word": "patrol",
+  "original": "Patrol",
+  "pos": "n / v",
+  "band": "high",
+  "tier": "seen",
+  "tierLabel": "偶考",
+  "count": 2,
+  "sets": 1,
+  "level": "c6",
+  "ipa": {
+   "uk": "/pɐtɹˈəʊl/",
+   "us": "/pəˈtɹoʊɫ/"
+  },
+  "glossRaw": "巡逻；巡查；巡逻兵；巡逻队",
+  "overlay": {
+   "gloss": "n./v. 巡逻，巡查；巡逻队",
+   "ex": "Two guards patrol the gate at night.",
+   "excn": "两名警卫夜间在大门巡逻。"
+  },
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": null,
+  "inWordList": true
+ },
+ {
+  "index": 59,
+  "word": "robust",
+  "original": "Robust",
+  "pos": "adj",
+  "band": "low",
+  "tier": "seen",
+  "tierLabel": "偶考",
+  "count": 3,
+  "sets": 3,
+  "level": "c6",
+  "ipa": {
+   "uk": "/ɹəʊbˈʌst/",
+   "us": "/ɹoʊˈbəst/"
+  },
+  "glossRaw": "强健的；强壮的；健康的",
+  "overlay": null,
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": {
+   "ant": [
+    "frail"
+   ]
+  },
+  "inWordList": true
+ },
+ {
+  "index": 60,
+  "word": "dazzle",
+  "original": "Dazzle",
+  "pos": "v / vt / n",
+  "band": "low",
+  "tier": null,
+  "tierLabel": "",
+  "count": 0,
+  "sets": 0,
+  "level": "c6",
+  "ipa": {
+   "uk": "/dˈæzəl/",
+   "us": "/ˈdæzəɫ/"
+  },
+  "glossRaw": "使目眩；使倾倒；使眩目；使赞叹不已；耀眼的光；令人赞叹的东西",
+  "overlay": null,
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": null,
+  "inWordList": true
+ },
+ {
+  "index": 61,
+  "word": "grave",
+  "original": "Grave",
+  "pos": "adj / n",
+  "band": "high",
+  "tier": "seen",
+  "tierLabel": "偶考",
+  "count": 1,
+  "sets": 1,
+  "level": "c4",
+  "ipa": {
+   "uk": "",
+   "us": "/ˈɡɹeɪv/"
+  },
+  "glossRaw": "严重的；严肃的；坟墓",
+  "overlay": {
+   "gloss": "adj. 严重的；严肃的；n. 坟墓",
+   "ex": "The report warns of a grave mistake.",
+   "excn": "报告警告说这里有一个严重的错误。"
+  },
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": null,
+  "inWordList": true
+ },
+ {
+  "index": 62,
+  "word": "provoke",
+  "original": "Provoke",
+  "pos": "v / vt",
+  "band": "mid",
+  "tier": null,
+  "tierLabel": "",
+  "count": 0,
+  "sets": 0,
+  "level": "c4",
+  "ipa": {
+   "uk": "/pɹəvˈəʊk/",
+   "us": "/pɹəˈvoʊk/"
+  },
+  "glossRaw": "激怒；对…挑衅；激发；激起；引起",
+  "overlay": null,
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": {
+   "syn": [
+    "raise",
+    "arouse",
+    "elicit",
+    "evoke"
+   ],
+   "near": [
+    "stimulate"
+   ],
+   "drv": [
+    "provocative"
+   ]
+  },
+  "inWordList": true
+ },
+ {
+  "index": 63,
+  "word": "panic",
+  "original": "Panic",
+  "pos": "adj / n / v",
+  "band": "high",
+  "tier": "often",
+  "tierLabel": "常考",
+  "count": 8,
+  "sets": 6,
+  "level": "c4",
+  "ipa": {
+   "uk": "/pˈænɪk/",
+   "us": "/ˈpænɪk/"
+  },
+  "glossRaw": "恐慌的；恐慌；惊慌；惊慌失措；慌乱",
+  "overlay": {
+   "gloss": "n./v. 恐慌，惊慌；adj. 恐慌的",
+   "ex": "The exit note prevented any panic.",
+   "excn": "出口提示避免了任何慌乱。"
+  },
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": null,
+  "inWordList": true
+ },
+ {
+  "index": 64,
+  "word": "subsistence",
+  "original": "Subsistence",
+  "pos": "",
+  "band": "",
+  "tier": null,
+  "tierLabel": "",
+  "count": 0,
+  "sets": 0,
+  "level": "",
+  "ipa": {
+   "uk": "/sʌbsˈɪstəns/",
+   "us": "/səbˈsɪstəns/"
+  },
+  "glossRaw": "",
+  "overlay": null,
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": null,
+  "inWordList": false
+ },
+ {
+  "index": 65,
+  "word": "enthusiastic",
+  "original": "Enthusiastic",
+  "pos": "adj",
+  "band": "mid",
+  "tier": "seen",
+  "tierLabel": "偶考",
+  "count": 1,
+  "sets": 1,
+  "level": "c4",
+  "ipa": {
+   "uk": "/ɛnθjˌuːzɪˈæstɪk/",
+   "us": "/ɪnˌθuziˈæstɪk/"
+  },
+  "glossRaw": "热情的；满腔热情的；热心的；极感兴趣的",
+  "overlay": null,
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": {
+   "drv": [
+    "enthusiasm"
+   ]
+  },
+  "inWordList": true
+ },
+ {
+  "index": 66,
+  "word": "saturate",
+  "original": "Saturate",
+  "pos": "vt",
+  "band": "zero",
+  "tier": null,
+  "tierLabel": "",
+  "count": 0,
+  "sets": 0,
+  "level": "c6",
+  "ipa": {
+   "uk": "/sˈætʃəɹˌeɪt/",
+   "us": "/ˈsætʃɝˌeɪt/"
+  },
+  "glossRaw": "使湿透；浸透；使充满；使饱和",
+  "overlay": null,
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": {
+   "drv": [
+    "saturation"
+   ]
+  },
+  "inWordList": true
+ },
+ {
+  "index": 67,
+  "word": "dim",
+  "original": "Dim",
+  "pos": "adj / v",
+  "band": "mid",
+  "tier": "seen",
+  "tierLabel": "偶考",
+  "count": 3,
+  "sets": 3,
+  "level": "c4",
+  "ipa": {
+   "uk": "/dˈɪm/",
+   "us": "/ˈdɪm/"
+  },
+  "glossRaw": "暗淡的；愚蠢的；昏暗的；朦胧的；模糊不清的；变暗淡",
+  "overlay": null,
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": null,
+  "inWordList": true
+ },
+ {
+  "index": 68,
+  "word": "expedition",
+  "original": "Expedition",
+  "pos": "n",
+  "band": "mid",
+  "tier": "seen",
+  "tierLabel": "偶考",
+  "count": 2,
+  "sets": 2,
+  "level": "c6",
+  "ipa": {
+   "uk": "/ˌɛkspədˈɪʃən/",
+   "us": "/ˌɛkspəˈdɪʃən/"
+  },
+  "glossRaw": "探险；远征；探险队；旅行；远征队；考察队；迅速；动作敏捷",
+  "overlay": null,
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": {
+   "near": [
+    "dispatch",
+    "excursion"
+   ]
+  },
+  "inWordList": true
+ },
+ {
+  "index": 69,
+  "word": "abundance",
+  "original": "Abundance",
+  "pos": "n",
+  "band": "low",
+  "tier": "seen",
+  "tierLabel": "偶考",
+  "count": 2,
+  "sets": 2,
+  "level": "c6",
+  "ipa": {
+   "uk": "/ɐbˈʌndəns/",
+   "us": "/əˈbəndəns/"
+  },
+  "glossRaw": "丰富；充裕；大量；充足",
+  "overlay": {
+   "gloss": "n. 丰富，充裕；大量",
+   "ex": "The valley has an abundance of water.",
+   "excn": "这条山谷水源充足。"
+  },
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": {
+   "drv": [
+    "abundant"
+   ],
+   "ant": [
+    "scarcity"
+   ]
+  },
+  "inWordList": true
+ },
+ {
+  "index": 70,
+  "word": "jury",
+  "original": "Jury",
+  "pos": "n",
+  "band": "high",
+  "tier": null,
+  "tierLabel": "",
+  "count": 0,
+  "sets": 0,
+  "level": "c4",
+  "ipa": {
+   "uk": "/dʒˈɔːɹi/",
+   "us": "/ˈdʒʊɹi/"
+  },
+  "glossRaw": "陪审团；评奖团",
+  "overlay": {
+   "gloss": "n. 陪审团；评奖团",
+   "ex": "The jury picked three essays, not one.",
+   "excn": "评奖团选了三篇，而不是一篇。"
+  },
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": {
+   "near": [
+    "panel"
+   ]
+  },
+  "inWordList": true
+ },
+ {
+  "index": 71,
+  "word": "hover",
+  "original": "Hover",
+  "pos": "v / vi",
+  "band": "low",
+  "tier": null,
+  "tierLabel": "",
+  "count": 0,
+  "sets": 0,
+  "level": "c6",
+  "ipa": {
+   "uk": "/hˈɒvɐ/",
+   "us": "/ˈhəvɝ/"
+  },
+  "glossRaw": "徘徊；傍徨；翱翔；盘旋；逗留在近旁；彷徨；犹豫",
+  "overlay": null,
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": {
+   "near": [
+    "brood",
+    "linger",
+    "loom"
+   ]
+  },
+  "inWordList": true
+ },
+ {
+  "index": 72,
+  "word": "cholesterol",
+  "original": "Cholesterol",
+  "pos": "n",
+  "band": "mid",
+  "tier": "seen",
+  "tierLabel": "偶考",
+  "count": 2,
+  "sets": 1,
+  "level": "c6",
+  "ipa": {
+   "uk": "/kəlˈɛstəɹˌɒl/",
+   "us": "/kəˈɫɛstɝˌɔɫ/, /kəˈɫɛstɝəɫ/"
+  },
+  "glossRaw": "胆固醇",
+  "overlay": null,
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": null,
+  "inWordList": true
+ },
+ {
+  "index": 73,
+  "word": "faith",
+  "original": "Faith",
+  "pos": "n",
+  "band": "high",
+  "tier": "seen",
+  "tierLabel": "偶考",
+  "count": 1,
+  "sets": 1,
+  "level": "c4",
+  "ipa": {
+   "uk": "/fˈeɪθ/",
+   "us": "/ˈfeɪθ/"
+  },
+  "glossRaw": "信任；信心；信仰；信条",
+  "overlay": {
+   "gloss": "n. 信任，信心；信仰，信条",
+   "ex": "The data do not support that faith.",
+   "excn": "这些数据并不支持那种信念。"
+  },
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": {
+   "syn": [
+    "religion"
+   ]
+  },
+  "inWordList": true
+ },
+ {
+  "index": 74,
+  "word": "satire",
+  "original": "Satire",
+  "pos": "",
+  "band": "",
+  "tier": null,
+  "tierLabel": "",
+  "count": 0,
+  "sets": 0,
+  "level": "",
+  "ipa": {
+   "uk": "/sˈætaɪə/",
+   "us": "/ˈsæˌtaɪɝ/"
+  },
+  "glossRaw": "",
+  "overlay": null,
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": null,
+  "inWordList": false
+ },
+ {
+  "index": 75,
+  "word": "strand",
+  "original": "Strand",
+  "pos": "n / vt",
+  "band": "mid",
+  "tier": "seen",
+  "tierLabel": "偶考",
+  "count": 1,
+  "sets": 1,
+  "level": "c6",
+  "ipa": {
+   "uk": "/stɹˈænd/",
+   "us": "/ˈstɹænd/"
+  },
+  "glossRaw": "一个组成部分；使搁浅",
+  "overlay": null,
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": {
+   "near": [
+    "chain",
+    "string",
+    "filament"
+   ]
+  },
+  "inWordList": true
+ },
+ {
+  "index": 76,
+  "word": "consent",
+  "original": "Consent",
+  "pos": "n / n&vi",
+  "band": "mid",
+  "tier": "seen",
+  "tierLabel": "偶考",
+  "count": 2,
+  "sets": 2,
+  "level": "c4",
+  "ipa": {
+   "uk": "/kənsˈɛnt/",
+   "us": "/kənˈsɛnt/"
+  },
+  "glossRaw": "同意；赞成",
+  "overlay": null,
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": null,
+  "inWordList": true
+ },
+ {
+  "index": 77,
+  "word": "beforehand",
+  "original": "Beforehand",
+  "pos": "adv",
+  "band": "mid",
+  "tier": null,
+  "tierLabel": "",
+  "count": 0,
+  "sets": 0,
+  "level": "c6",
+  "ipa": {
+   "uk": "/bɪfˈɔːhænd/",
+   "us": "/bɪˈfɔɹˌhænd/"
+  },
+  "glossRaw": "预先；提前地；事先",
+  "overlay": null,
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": null,
+  "inWordList": true
+ },
+ {
+  "index": 78,
+  "word": "combat",
+  "original": "Combat",
+  "pos": "v / n / vt",
+  "band": "high",
+  "tier": "seen",
+  "tierLabel": "偶考",
+  "count": 2,
+  "sets": 2,
+  "level": "c4",
+  "ipa": {
+   "uk": "",
+   "us": "/ˈkɑmbæt/, /kəmˈbæt/"
+  },
+  "glossRaw": "跟…战斗；格斗；战争；斗争；与…斗争；与…战斗",
+  "overlay": {
+   "gloss": "v. 与…战斗，防止；n. 格斗",
+   "ex": "The city works to combat rising heat.",
+   "excn": "这座城市努力应对不断升高的气温。"
+  },
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": {
+   "syn": [
+    "battle"
+   ]
+  },
+  "inWordList": true
+ },
+ {
+  "index": 79,
+  "word": "bolster",
+  "original": "Bolster",
+  "pos": "",
+  "band": "",
+  "tier": null,
+  "tierLabel": "",
+  "count": 0,
+  "sets": 0,
+  "level": "",
+  "ipa": {
+   "uk": "/bˈəʊlstɐ/",
+   "us": "/ˈboʊɫstɝ/"
+  },
+  "glossRaw": "",
+  "overlay": null,
+  "adv": null,
+  "customMeta": null,
+  "siteRelations": null,
+  "inWordList": false
+ }
+]

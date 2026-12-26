@@ -1,0 +1,854 @@
+[
+ {
+  "word": "compatible",
+  "senses": [
+   {"pos": "adj.", "cn": "兼容的；相容的"},
+   {"pos": "adj.", "cn": "（人与人之间）合得来的；融洽的"}
+  ],
+  "glossEn": "able to work or exist together with another thing without problems",
+  "examples": [
+   {"en": "The new app is compatible with both older phones and tablets.", "cn": "这款新应用与旧款手机和平板电脑都兼容。"},
+   {"en": "Their working styles turned out to be compatible, so they soon became close friends.", "cn": "他们的工作风格恰好合拍，很快就成了好朋友。"}
+  ],
+  "collocations": [
+   {"en": "compatible with sth.", "cn": "与……兼容；与……相容"},
+   {"en": "be compatible with sb.", "cn": "与某人合得来"},
+   {"en": "mutually compatible", "cn": "彼此相容"}
+  ],
+  "note": "固定搭配只有 compatible with，不说 compatible to。指人时表示「合得来」，比 like 更正式；六级作文里可用于描述设备、数据格式，也可形容两人的性格或作息。",
+  "confusables": [
+   {"word": "incompatible", "cn": "不兼容的；不合得来的", "note": "在同一搭配里直接换成它即为反义"}
+  ]
+ },
+ {
+  "word": "solitary",
+  "senses": [
+   {"pos": "adj.", "cn": "单独的；唯一的；独自的"},
+   {"pos": "adj.", "cn": "孤独的；隐居的"}
+  ],
+  "glossEn": "alone, with no other people or things nearby",
+  "examples": [
+   {"en": "He spent a solitary afternoon walking along the empty riverbank.", "cn": "他独自沿着空荡荡的河岸走了一下午。"},
+   {"en": "The old lighthouse stands solitary on the cliff.", "cn": "那座老灯塔孤零零地立在悬崖上。"}
+  ],
+  "collocations": [
+   {"en": "a solitary figure", "cn": "孤零零的身影"},
+   {"en": "a solitary walk", "cn": "独自的散步"},
+   {"en": "live a solitary life", "cn": "过独居生活"}
+  ],
+  "note": "solitary 强调「只有一个、没有同伴」这一事实，lonely 强调「寂寞、想有人陪」这一感受。名词 solitary 指隐居者，形容词多放在名词前作定语。",
+  "confusables": [
+   {"word": "lonely", "cn": "孤独的；寂寞的", "note": "lonely 说的是主观感受，solitary 说的是客观状态"}
+  ]
+ },
+ {
+  "word": "graze",
+  "senses": [
+   {"pos": "vi.", "cn": "（牛、羊等）吃草；放牧"},
+   {"pos": "vt.", "cn": "擦伤；擦破；轻触"},
+   {"pos": "n.", "cn": "擦伤；抓伤"}
+  ],
+  "glossEn": "to feed on grass, or to scrape and touch something lightly",
+  "examples": [
+   {"en": "Cattle grazed quietly on the hillside while the storm gathered.", "cn": "暴风雨将至时，牛群在小山坡上安静地吃草。"},
+   {"en": "The bicycle grazed against the parked car as she squeezed past.", "cn": "她挤过去时，自行车蹭到了停着的汽车。"}
+  ],
+  "collocations": [
+   {"en": "graze on sth.", "cn": "在……上吃草"},
+   {"en": "graze cattle", "cn": "放牛"},
+   {"en": "a graze on the arm", "cn": "手臂上的一道擦伤"}
+  ],
+  "note": "一词两义要靠语境分开：牲畜「吃草」与「擦破、蹭到」。比喻义为「擦边而过、几乎触及」，如 graze past the truth。名词 graze 指那道擦伤。",
+  "confusables": []
+ },
+ {
+  "word": "weird",
+  "senses": [
+   {"pos": "adj.", "cn": "奇怪的；古怪的"},
+   {"pos": "adj.", "cn": "怪诞的；令人费解的"}
+  ],
+  "glossEn": "strange and unusual, in a way that seems hard to explain",
+  "examples": [
+   {"en": "The machine made a weird noise every time the door was shut.", "cn": "每次关门时，那台机器都会发出一种古怪的声响。"},
+   {"en": "He wore a weird hat that made the whole class laugh.", "cn": "他戴着一顶古怪的帽子，逗得全班都笑了。"}
+  ],
+  "collocations": [
+   {"en": "weird behavior", "cn": "古怪的行为"},
+   {"en": "a weird coincidence", "cn": "奇怪的巧合"},
+   {"en": "feel weird about sth.", "cn": "对某事感到别扭"}
+  ],
+  "note": "偏口语色彩，正式书面里用 strange、unusual 或 odd 更稳妥。名词 weirdness 表示「奇怪；怪异」，在科技类阅读中常见。",
+  "confusables": [
+   {"word": "strange", "cn": "奇怪的；陌生的", "note": "语气中性得多，weird 更口语、更主观"}
+  ]
+ },
+ {
+  "word": "endure",
+  "senses": [
+   {"pos": "vt.", "cn": "忍受；容忍（痛苦、困难）"},
+   {"pos": "vi.", "cn": "持续；持久；（名声）流传"}
+  ],
+  "glossEn": "to suffer something painful patiently, or to continue to exist",
+  "examples": [
+   {"en": "The villagers endured three months without electricity.", "cn": "村民们熬过了三个月没有电的日子。"},
+   {"en": "Her reputation for honesty has endured for decades.", "cn": "她诚实的名声几十年来经久不衰。"}
+  ],
+  "collocations": [
+   {"en": "endure hardship", "cn": "忍受困苦"},
+   {"en": "endure the pain", "cn": "忍受疼痛"},
+   {"en": "endure for centuries", "cn": "延续数百年"}
+  ],
+  "note": "同一个词既能作及物动词「忍受」，也能作不及物动词「持续」，看后面是否带宾语。强调的是「长时间坚持忍受」，比 suffer 多一层韧性意味；名词 endurance 指耐力、忍耐力。",
+  "confusables": [
+   {"word": "survive", "cn": "幸存；挺过", "note": "survive 强调活下来、躲过灾难，endure 强调长期承受"}
+  ]
+ },
+ {
+  "word": "penalty",
+  "senses": [
+   {"pos": "n.", "cn": "处罚；惩罚"},
+   {"pos": "n.", "cn": "罚款；罚金"},
+   {"pos": "n.", "cn": "（体育）罚球；点球"}
+  ],
+  "glossEn": "a punishment for breaking a rule, or an extra sum paid to the authorities",
+  "examples": [
+   {"en": "Drivers who ignore the new rule face a heavy penalty.", "cn": "无视新规定的司机将面临重罚。"},
+   {"en": "Missing the deadline carries a penalty of two thousand euros.", "cn": "错过截止期限将被处以两千欧元的罚款。"}
+  ],
+  "collocations": [
+   {"en": "impose a penalty on sb.", "cn": "对某人施加处罚"},
+   {"en": "pay a penalty", "cn": "缴纳罚款"},
+   {"en": "a heavy penalty", "cn": "严厉的处罚"}
+  ],
+  "note": "penalty 指「处罚这件事」或「罚款的数额」，动词搭配用 impose / levy a penalty on sb.；表示体育点球时说 take a penalty。反义的说法是 reward、bonus。",
+  "confusables": [
+   {"word": "fine", "cn": "罚款；罚金", "note": "fine 专指钱款，penalty 范围更广，也可指刑罚或体育点球"}
+  ]
+ },
+ {
+  "word": "extinct",
+  "senses": [
+   {"pos": "adj.", "cn": "灭绝的；绝种的"},
+   {"pos": "adj.", "cn": "（火山）熄灭的；（习俗、语言）绝迹的"}
+  ],
+  "glossEn": "no longer existing in nature, having died out completely",
+  "examples": [
+   {"en": "The species became extinct before scientists reached the island.", "cn": "在科学家登上那座岛之前，这个物种就已经灭绝了。"},
+   {"en": "The old volcano has been extinct for thousands of years.", "cn": "这座老火山已经熄灭了成千上万年。"}
+  ],
+  "collocations": [
+   {"en": "become extinct", "cn": "灭绝"},
+   {"en": "an extinct species", "cn": "灭绝的物种"},
+   {"en": "an extinct language", "cn": "已经消亡的语言"}
+  ],
+  "note": "强调「彻底消失、无法再恢复」，比 dead 强得多；不可数用法 extinction 指「灭绝」这一状态或过程。只能作定语或表语，不能直接作动词用。",
+  "confusables": [
+   {"word": "obsolete", "cn": "过时的；废弃的", "note": "obsolete 只说东西不再被使用，extinct 说某物已不复存在"}
+  ]
+ },
+ {
+  "word": "conference",
+  "senses": [
+   {"pos": "n.", "cn": "会议；大会；研讨会"},
+   {"pos": "n.", "cn": "讨论；商谈"}
+  ],
+  "glossEn": "a meeting where people talk about a subject, often to decide something",
+  "examples": [
+   {"en": "She presented her findings at an international conference in Paris.", "cn": "她在巴黎的一次国际会议上介绍了自己的研究结果。"},
+   {"en": "The two sides agreed to hold a conference on trade next month.", "cn": "双方同意就贸易问题在下个月举行一次会谈。"}
+  ],
+  "collocations": [
+   {"en": "attend a conference", "cn": "参加会议"},
+   {"en": "hold / host a conference", "cn": "举办会议"},
+   {"en": "a conference on sth.", "cn": "关于某主题的会议"}
+  ],
+  "note": "conference 强调有议程、多方参加的正式会议，meeting 更泛指碰头、约会。作「商谈」讲时常用动词 conference with sb.，这时会议只涉及双方。",
+  "confusables": [
+   {"word": "convention", "cn": "大会；公约；惯例", "note": "convention 常指行业年会或某种惯例，conference 更侧重讨论议题"}
+  ]
+ },
+ {
+  "word": "confront",
+  "senses": [
+   {"pos": "vt.", "cn": "面对；正视（问题、困难）"},
+   {"pos": "vt.", "cn": "使对质；使当面对证"}
+  ],
+  "glossEn": "to face a difficult problem, or to bring someone face to face with it",
+  "examples": [
+   {"en": "The city must confront the problem of rising rents.", "cn": "这座城市必须正视房租不断上涨的问题。"},
+   {"en": "She was confronted with a difficult choice at the crossroads.", "cn": "站在十字路口，她不得不面对一个艰难的选择。"}
+  ],
+  "collocations": [
+   {"en": "confront a problem", "cn": "面对问题"},
+   {"en": "be confronted with sth.", "cn": "面临；遭遇"},
+   {"en": "confront sb. with sth.", "cn": "让某人就某事对质"}
+  ],
+  "note": "最常用的是被动式 be confronted with（面临）；confront 强调「不回避、直面」，比 face 更正式。名词 confrontation 常见搭配是 in confrontation with。",
+  "confusables": [
+   {"word": "face", "cn": "面对", "note": "face 语气轻而常用，confront 更正式，带「必须解决」的意味"}
+  ]
+ },
+ {
+  "word": "initiative",
+  "senses": [
+   {"pos": "n.", "cn": "主动性；积极行动"},
+   {"pos": "n.", "cn": "倡议；新方案"},
+   {"pos": "n.", "cn": "主动权；决断力"}
+  ],
+  "glossEn": "the power to start something yourself, or a new plan for action",
+  "examples": [
+   {"en": "The university launched a new initiative to reduce food waste in its canteens.", "cn": "该大学发起了一项新行动，减少食堂的食品浪费。"},
+   {"en": "She showed great initiative by volunteering to organize the event.", "cn": "她主动请缨筹办这次活动，表现出了很强的主动性。"}
+  ],
+  "collocations": [
+   {"en": "take the initiative to do sth.", "cn": "主动做某事"},
+   {"en": "launch an initiative", "cn": "发起一项倡议"},
+   {"en": "on one's own initiative", "cn": "凭自己的主动性"}
+  ],
+  "note": "take the initiative 之后必须接 to do sth.，不能说 take the initiative doing。名词重在「主动权或新方案」，形容词 initiative 则表示「有魄力的、主动的」。",
+  "confusables": [
+   {"word": "initial", "cn": "最初的；起始的", "note": "initial 是「最初的」，initiative 是「主动性」，只差一个字母"}
+  ]
+ },
+ {
+  "word": "hazy",
+  "senses": [
+   {"pos": "adj.", "cn": "模糊的；朦胧的"},
+   {"pos": "adj.", "cn": "（记忆、界限）不明确的；含糊的"}
+  ],
+  "glossEn": "not clearly defined or seen, like a blurred picture or uncertain memory",
+  "examples": [
+   {"en": "The mountains looked hazy in the morning light.", "cn": "晨光中群山看上去影影绰绰。"},
+   {"en": "My memory of that conversation is rather hazy.", "cn": "我对那次谈话的记忆相当模糊。"}
+  ],
+  "collocations": [
+   {"en": "hazy about sth.", "cn": "对某事说不清楚"},
+   {"en": "a hazy memory", "cn": "模糊的记忆"},
+   {"en": "a hazy outline", "cn": "模糊的轮廓"}
+  ],
+  "note": "常与 about 连用表示「（对某事）摸不着头脑」：I'm hazy about the details. 词根是名词 haze（薄雾、霾），hazy 多形容看不清、说不清的状态。",
+  "confusables": [
+   {"word": "vague", "cn": "含糊的；笼统的", "note": "vague 多形容说话含糊，hazy 多形容视觉或记忆模糊"}
+  ]
+ },
+ {
+  "word": "dwarf",
+  "senses": [
+   {"pos": "n.", "cn": "矮人；侏儒"},
+   {"pos": "vt.", "cn": "使显得矮小；使相形见绌"},
+   {"pos": "adj.", "cn": "矮小的；矮种的"}
+  ],
+  "glossEn": "a person or thing much smaller than others, making them seem small",
+  "examples": [
+   {"en": "The new tower dwarfs every other building in the city.", "cn": "这座新塔让城里其他所有建筑都相形见绌。"},
+   {"en": "A dwarf star can shine with the light of thousands of suns.", "cn": "一颗白矮星能发出相当于数千个太阳的光亮。"}
+  ],
+  "collocations": [
+   {"en": "be dwarfed by sth.", "cn": "被……比下去"},
+   {"en": "a dwarf star", "cn": "矮星"},
+   {"en": "dwarf a rival", "cn": "使对手相形见绌"}
+  ],
+  "note": "作动词时最常见的是被动式 be dwarfed by，表示在体量、气势或成绩上被压倒。现代语境中「侏儒」这一名词义较少使用，涉及他人时宜避免。",
+  "confusables": []
+ },
+ {
+  "word": "bunch",
+  "senses": [
+   {"pos": "n.", "cn": "一串；一束；一簇"},
+   {"pos": "n.", "cn": "一群；一伙（非正式）"}
+  ],
+  "glossEn": "a group of things tied or gathered together, often of the same kind",
+  "examples": [
+   {"en": "She bought a bunch of flowers for her mother's birthday.", "cn": "她为母亲的生日买了一束花。"},
+   {"en": "A bunch of students waited outside the lecture hall.", "cn": "一群学生等在阶梯教室外面。"}
+  ],
+  "collocations": [
+   {"en": "a bunch of keys", "cn": "一串钥匙"},
+   {"en": "a bunch of grapes", "cn": "一串葡萄"},
+   {"en": "a bunch of people", "cn": "一群人"}
+  ],
+  "note": "a bunch of + 复数名词，既可指具体成串之物（keys、grapes），也可在口语中泛指一群人。后者在六级作文里略显随意，正式场合用 a group of 更稳。",
+  "confusables": [
+   {"word": "group", "cn": "群；组", "note": "group 更正式、更强调群体本身的分类或归属"}
+  ]
+ },
+ {
+  "word": "bizarre",
+  "senses": [
+   {"pos": "adj.", "cn": "奇异的；怪诞的"},
+   {"pos": "adj.", "cn": "极其反常的；令人难以置信的"}
+  ],
+  "glossEn": "extremely strange and unusual, to the point of being shocking",
+  "examples": [
+   {"en": "The police are still investigating the bizarre incident at the museum.", "cn": "警方仍在调查博物馆那起离奇事件。"},
+   {"en": "He wore a bizarre costume that looked borrowed from another century.", "cn": "他穿着一套怪异的行头，看上去像是从另一个世纪借来的。"}
+  ],
+  "collocations": [
+   {"en": "a bizarre incident", "cn": "离奇事件"},
+   {"en": "bizarre behavior", "cn": "古怪的行为"},
+   {"en": "a bizarre coincidence", "cn": "离奇的巧合"}
+  ],
+  "note": "语气比 strange 重得多，带有「荒诞到令人震惊」的意味，因此不能用它来形容小事或日常差异。形容外表离奇常说 a bizarre appearance。",
+  "confusables": [
+   {"word": "strange", "cn": "奇怪的", "note": "strange 语气中性，bizarre 强调极端与反常"}
+  ]
+ },
+ {
+  "word": "haze",
+  "senses": [
+   {"pos": "n.", "cn": "薄雾；烟雾；霾"},
+   {"pos": "n.", "cn": "（视线、记忆）朦胧模糊的状态"}
+  ],
+  "glossEn": "a thin mist or smoke that makes the air and distant things unclear",
+  "examples": [
+   {"en": "A pale haze hung over the valley all summer.", "cn": "整个夏天，山谷上空都笼罩着一层淡薄的雾霭。"},
+   {"en": "He stared into the haze, trying to pick out a shape.", "cn": "他凝视着那片朦胧，试图分辨出一个轮廓。"}
+  ],
+  "collocations": [
+   {"en": "a haze of smoke", "cn": "一层烟雾"},
+   {"en": "a haze of smog", "cn": "一片雾霾"},
+   {"en": "in a haze", "cn": "恍惚地；迷迷糊糊地"}
+  ],
+  "note": "名词 haze 是「霾、薄雾」这类使视野模糊的东西，形容词是 hazy（朦胧的）。短语 in a haze 指「神志不清、恍惚」，如 in a haze of pain；也可引申为 a haze of nostalgia。",
+  "confusables": [
+   {"word": "fog", "cn": "雾；浓雾", "note": "fog 更贴近地面、能见度低，haze 更稀薄，多与烟尘、光线有关"}
+  ]
+ },
+ {
+  "word": "gaze",
+  "senses": [
+   {"pos": "vi.", "cn": "凝视；注视"},
+   {"pos": "n.", "cn": "凝视；目光"}
+  ],
+  "glossEn": "to look at someone or something steadily for a long time",
+  "examples": [
+   {"en": "The child gazed at the snow falling silently.", "cn": "那孩子一动不动地看着雪静静落下。"},
+   {"en": "Her steady gaze held the attention of the whole room.", "cn": "她沉稳的目光吸引了满屋人的注意。"}
+  ],
+  "collocations": [
+   {"en": "gaze at sth.", "cn": "凝视某物"},
+   {"en": "a steady gaze", "cn": "凝定的目光"},
+   {"en": "gaze into the distance", "cn": "眺望远方"}
+  ],
+  "note": "比 look 慢、比 stare 更平和，多用于文学描写。固定搭配是 gaze at sth. 或 gaze into sth.，不能把 at 省略后直接接宾语。名词常用于 a gaze of admiration、a questioning gaze。",
+  "confusables": [
+   {"word": "stare", "cn": "盯着看", "note": "stare 目光更直白甚至鲁莽，gaze 更平静、更有审美意味"}
+  ]
+ },
+ {
+  "word": "emit",
+  "senses": [
+   {"pos": "vt.", "cn": "发出；排放（光、声音、气体）"},
+   {"pos": "vt.", "cn": "散发；散出（气味、热量）"}
+  ],
+  "glossEn": "to send out light, heat, sound, smell or gas",
+  "examples": [
+   {"en": "The device emits a soft light when someone approaches.", "cn": "有人靠近时，这个装置会亮起柔和的灯。"},
+   {"en": "Cars emit less carbon dioxide since the new fuel rules took effect.", "cn": "新燃油法规生效后，汽车排放的二氧化碳更少了。"}
+  ],
+  "collocations": [
+   {"en": "emit light", "cn": "发光"},
+   {"en": "emit a sound", "cn": "发出声音"},
+   {"en": "emit carbon dioxide", "cn": "排放二氧化碳"}
+  ],
+  "note": "及物动词，后面直接跟宾语，不加介词（emit from 是错的）。过去式和过去分词都是 emitted，只加一个 d，不要重复 t。常与 light、sound、heat、gas、radiation 搭配。",
+  "confusables": [
+   {"word": "omit", "cn": "省略；漏掉", "note": "拼写相近但意思相反，注意区分"}
+  ]
+ },
+ {
+  "word": "discourse",
+  "senses": [
+   {"pos": "n.", "cn": "论述；演说；讲话"},
+   {"pos": "n.", "cn": "（语言学）话语；语篇"}
+  ],
+  "glossEn": "written or spoken language on a subject, especially in a formal way",
+  "examples": [
+   {"en": "The speech was a wide-ranging discourse on social inequality.", "cn": "那场演讲是一篇内容广泛、涉及社会不平等的论述。"},
+   {"en": "In modern discourse, the phrase has become a loaded term.", "cn": "在当代话语体系中，这个说法已带上了强烈的色彩。"}
+  ],
+  "collocations": [
+   {"en": "public discourse", "cn": "公共话语；公共讨论"},
+   {"en": "academic discourse", "cn": "学术话语"},
+   {"en": "discourse analysis", "cn": "话语分析"}
+  ],
+  "note": "多作不可数名词用（public discourse、political discourse），不讲「几篇 discourse」。它也指语言学里的「话语、语篇」；作动词时指谈论、论说，常见搭配 discourse on sth.",
+  "confusables": [
+   {"word": "sermon", "cn": "讲道；说教", "note": "sermon 特指宗教布道，说教语气更重；discourse 更偏书面论述"}
+  ]
+ },
+ {
+  "word": "ample",
+  "senses": [
+   {"pos": "adj.", "cn": "足够的；充足的"},
+   {"pos": "adj.", "cn": "宽敞的；宽裕的"}
+  ],
+  "glossEn": "plenty of something, more than enough for a purpose",
+  "examples": [
+   {"en": "There was ample time to review the notes before the exam.", "cn": "考前有充足的时间复习笔记。"},
+   {"en": "The room offers ample space for another twenty students.", "cn": "这间教室还有宽敞的空间再容纳二十名学生。"}
+  ],
+  "collocations": [
+   {"en": "ample time", "cn": "充足的时间"},
+   {"en": "ample room / space", "cn": "宽敞的空间"},
+   {"en": "ample evidence of sth.", "cn": "关于某事的充分证据"}
+  ],
+  "note": "本身已含「足够」，后面不要再说 much enough 或 very much。形容空间时用 spacious、roomy 更直接。名词 amplitude 指「幅度」，多见于物理与统计。",
+  "confusables": [
+   {"word": "enough", "cn": "足够的", "note": "enough 更口语，ample 更书面、更有「绰绰有余」的意味"}
+  ]
+ },
+ {
+  "word": "grey",
+  "senses": [
+   {"pos": "adj.", "cn": "灰色的；灰白的"},
+   {"pos": "adj.", "cn": "（天空、天气）灰暗的；阴沉的"},
+   {"pos": "n.", "cn": "灰色"}
+  ],
+  "glossEn": "of the colour between black and white, or dull and gloomy",
+  "examples": [
+   {"en": "Her hair has turned grey since she started teaching.", "cn": "自从开始教书，她的头发就变白了。"},
+   {"en": "A grey sky hung over the coast all weekend.", "cn": "整个周末，阴沉的天空笼罩着海岸。"}
+  ],
+  "collocations": [
+   {"en": "grey hair", "cn": "灰白的头发"},
+   {"en": "grey skies", "cn": "阴沉的天空"},
+   {"en": "a grey area", "cn": "灰色地带"}
+  ],
+  "note": "英式拼写 grey、美式拼写 gray，是同一个词。写「头发变白」用 grey hair 或 go grey，不说 grey hairs。比喻义「界限不清」见 a grey area。",
+  "confusables": [
+   {"word": "gray", "cn": "灰色的", "note": "美式拼写，与 grey 含义完全相同"}
+  ]
+ },
+ {
+  "word": "equivalent",
+  "senses": [
+   {"pos": "adj.", "cn": "相等的；等价的；等量的"},
+   {"pos": "n.", "cn": "等价物；相当的人或物"}
+  ],
+  "glossEn": "equal in value, amount or effect, or something that has the same role",
+  "examples": [
+   {"en": "One US dollar is roughly equivalent to seven yuan.", "cn": "一美元大约相当于七元人民币。"},
+   {"en": "The manager is the equivalent of a senior editor at a newspaper.", "cn": "这位经理相当于报社的高级编辑。"}
+  ],
+  "collocations": [
+   {"en": "equivalent to sth.", "cn": "与……相等；相当于"},
+   {"en": "the equivalent of sth.", "cn": "……的等价物"},
+   {"en": "be equivalent in value to", "cn": "在价值上等同于"}
+  ],
+  "note": "作形容词时后面几乎总要接 to（be equivalent to），不能说 equal with。名词 the equivalent of 指与某人或某物对应的人或物，相当于中文的「相当于……的人/物」。",
+  "confusables": [
+   {"word": "identical", "cn": "完全相同的", "note": "identical 强调毫无差别，equivalent 只保证价值、作用或数量相等"}
+  ]
+ },
+ {
+  "word": "impetus",
+  "senses": [
+   {"pos": "n.", "cn": "推动力；促进；刺激"},
+   {"pos": "n.", "cn": "动机；促成因素"}
+  ],
+  "glossEn": "a force or encouragement that makes action or change happen",
+  "examples": [
+   {"en": "The shortage of housing gave fresh impetus to the reform.", "cn": "住房短缺为改革注入了新的动力。"},
+   {"en": "New evidence provided the impetus for a fresh investigation.", "cn": "新的证据为重新调查提供了推动力。"}
+  ],
+  "collocations": [
+   {"en": "give / provide an impetus to sth.", "cn": "给某事以推动力"},
+   {"en": "an impetus for reform", "cn": "改革的推动力"},
+   {"en": "gain impetus", "cn": "获得动力；势头渐强"}
+  ],
+  "note": "不可数名词，不加 s 也不加 a。动词固定搭配是 give an impetus to sth. 或 provide an impetus for sth.，介词 to 与 for 都有用例，记忆时按「给……推动力用 to，支持……用 for」区分。",
+  "confusables": [
+   {"word": "impulse", "cn": "冲动；一时的念头", "note": "impulse 偏「一时冲动」，impetus 偏「持续、来自外部的推动力」"}
+  ]
+ },
+ {
+  "word": "exert",
+  "senses": [
+   {"pos": "vt.", "cn": "施加（压力、影响、力量）"},
+   {"pos": "vt.", "cn": "努力；尽力"}
+  ],
+  "glossEn": "to apply force, pressure or influence; to make an effort",
+  "examples": [
+   {"en": "Social media exerts a surprising influence on how people form opinions.", "cn": "社交媒体对人们形成观点的方式有着惊人的影响。"},
+   {"en": "He exerted every effort to finish the report before the deadline.", "cn": "他尽了最大努力，想在截止日期前完成报告。"}
+  ],
+  "collocations": [
+   {"en": "exert influence on sb.", "cn": "对某人施加影响"},
+   {"en": "exert pressure on sb.", "cn": "对某人施加压力"},
+   {"en": "exert oneself to do sth.", "cn": "努力做某事"}
+  ],
+  "note": "「施加」类用法后面直接跟 influence、pressure、effort，不加 to；「努力做某事」必须说 exert oneself to do sth.。常见错误是 exert to do sth.",
+  "confusables": []
+ },
+ {
+  "word": "premium",
+  "senses": [
+   {"pos": "n.", "cn": "保险费；额外费用；加价"},
+   {"pos": "n.", "cn": "奖金；津贴；奖品"},
+   {"pos": "adj.", "cn": "优质的；高档的；售价昂贵的"}
+  ],
+  "glossEn": "an extra amount paid for something, or a very high standard of quality",
+  "examples": [
+   {"en": "Customers who book early avoid a premium on last-minute tickets.", "cn": "提前预订的顾客可以免去为临近出发日机票支付的溢价。"},
+   {"en": "The label offers a premium line of kitchen knives.", "cn": "这个品牌推出了一条高端厨刀产品线。"}
+  ],
+  "collocations": [
+   {"en": "pay a premium for sth.", "cn": "为某物支付溢价"},
+   {"en": "at a premium", "cn": "以高于市场的价格；供不应求"},
+   {"en": "premium quality", "cn": "上乘的品质"}
+  ],
+  "note": "at a premium 是固定短语，表示因供不应求而价格偏高，如 Housing is at a premium here. 名词作「保险费」讲时搭配 pay the premium。",
+  "confusables": []
+ },
+ {
+  "word": "prime",
+  "senses": [
+   {"pos": "adj.", "cn": "首要的；最重要的"},
+   {"pos": "adj.", "cn": "最好的；第一流的"},
+   {"pos": "n.", "cn": "全盛时期；壮年"},
+   {"pos": "vt.", "cn": "使准备好（机器等）"}
+  ],
+  "glossEn": "of first importance, or of the best quality and condition",
+  "examples": [
+   {"en": "Preventing waste is a prime concern for the new administration.", "cn": "防止浪费是新一届管理层最关注的问题。"},
+   {"en": "He wrote his finest novels in the prime of his career.", "cn": "他在事业的鼎盛期写出了最好的小说。"}
+  ],
+  "collocations": [
+   {"en": "a prime example", "cn": "典型的例子"},
+   {"en": "of prime importance", "cn": "至关重要的"},
+   {"en": "in the prime of life", "cn": "在壮年时期"},
+   {"en": "prime the pump", "cn": "启动；推一把"}
+  ],
+  "note": "prime 侧重「优质的、首要的」，primary 侧重「顺序上第一的」，六级里常被换用但含义有别。作动词时指使机器进入可运转状态，如 prime the engine。",
+  "confusables": [
+   {"word": "primary", "cn": "主要的；首要的；初级的", "note": "primary 更强调顺序或层级，prime 更强调质量与重要性"}
+  ]
+ },
+ {
+  "word": "emerge",
+  "senses": [
+   {"pos": "vi.", "cn": "出现；显现；浮现"},
+   {"pos": "vi.", "cn": "（问题、真相）暴露；揭晓"},
+   {"pos": "vi.", "cn": "崭露头角；变得明显"}
+  ],
+  "glossEn": "to appear, come out, or become known after being hidden",
+  "examples": [
+   {"en": "New details about the fire emerged during the inquiry.", "cn": "调查期间，关于这场火灾的新细节浮出了水面。"},
+   {"en": "The country emerged from the crisis with its economy growing again.", "cn": "这个国家摆脱了危机，经济重新开始增长。"}
+  ],
+  "collocations": [
+   {"en": "emerge from sth.", "cn": "从……中显现；摆脱……"},
+   {"en": "emerge as sth.", "cn": "崭露头角成为……"},
+   {"en": "a pattern emerges", "cn": "呈现出某种模式"}
+  ],
+  "note": "不及物动词，不能带宾语。emerge from 既可指「从某物中显现」，也可指「从困境中摆脱」。常见句型 It emerged that...，主语是事情本身。",
+  "confusables": [
+   {"word": "immerse", "cn": "使沉浸；浸入", "note": "拼写只差一个字母，意思完全相反，注意区分"}
+  ]
+ },
+ {
+  "word": "profile",
+  "senses": [
+   {"pos": "n.", "cn": "侧面像；侧影"},
+   {"pos": "n.", "cn": "人物简介；履历；档案"},
+   {"pos": "vt.", "cn": "写人物简介；刻画（形象）"}
+  ],
+  "glossEn": "a side view of a face, or a short account of someone's background",
+  "examples": [
+   {"en": "The police drew up a profile of the man they were looking for.", "cn": "警方为要找的那名男子勾勒了一份画像。"},
+   {"en": "Her article profiles three entrepreneurs who started from nothing.", "cn": "她的文章介绍了三位白手起家的创业者。"}
+  ],
+  "collocations": [
+   {"en": "a profile of sb.", "cn": "某人的简介；某人的画像"},
+   {"en": "raise one's profile", "cn": "提升自己的知名度"},
+   {"en": "a job profile", "cn": "职位说明"}
+  ],
+  "note": "作「简介、档案」时是可数名词，可指人也可指机构；作「侧面」时用 a profile of the head。动词 profile sb. 指写传略、刻画人物形象，是报刊文化板块的常见用法。",
+  "confusables": [
+   {"word": "portrait", "cn": "肖像；画像", "note": "portrait 多指用画面呈现的形象，profile 多指侧面轮廓或文字介绍"}
+  ]
+ },
+ {
+  "word": "initial",
+  "senses": [
+   {"pos": "adj.", "cn": "最初的；开始的；第一阶段的"},
+   {"pos": "adj.", "cn": "初级的；初步的"},
+   {"pos": "n.", "cn": "（姓名或单词的）首字母"}
+  ],
+  "glossEn": "coming at the beginning of a process, or the first letter of a name",
+  "examples": [
+   {"en": "Our initial reaction to the proposal was one of surprise.", "cn": "我们对这份提案的第一反应是惊讶。"},
+   {"en": "Please write your initials in the top right corner.", "cn": "请在右上角写上你的姓名首字母缩写。"}
+  ],
+  "collocations": [
+   {"en": "an initial impression", "cn": "第一印象"},
+   {"en": "in the initial stages", "cn": "在最初阶段"},
+   {"en": "initials", "cn": "（姓名的）首字母缩写"}
+  ],
+  "note": "作名词时几乎总是用复数 initials，表示姓名的首字母缩写。initial 是「最初的」，initiate 是动词「发起、开始」，两者不要混用。",
+  "confusables": [
+   {"word": "initiate", "cn": "发起；开始；使了解", "note": "initiate 是动词，initial 多作形容词或名词"}
+  ]
+ },
+ {
+  "word": "bound",
+  "senses": [
+   {"pos": "adj.", "cn": "必定的；必然的"},
+   {"pos": "adj.", "cn": "有义务的；受……约束的"},
+   {"pos": "vi.", "cn": "跳跃；弹起"},
+   {"pos": "n.", "cn": "界限；范围"}
+  ],
+  "glossEn": "certain or very likely to happen, or limited by rules or conditions",
+  "examples": [
+   {"en": "Prices are bound to rise if the supply stays tight.", "cn": "如果供应持续紧张，价格必然上涨。"},
+   {"en": "The library is bound by strict rules on noise level.", "cn": "图书馆对噪音有严格的规定约束。"}
+  ],
+  "collocations": [
+   {"en": "be bound to do sth.", "cn": "一定会做某事"},
+   {"en": "be bound by sth.", "cn": "受……约束"},
+   {"en": "within the bounds of sth.", "cn": "在……范围之内"}
+  ],
+  "note": "be bound to 有两层意思：「必然会」（推测）和「有义务」（规章），看语境判断。作「跳跃」讲时是不及物动词；名词 bounds 常用复数，表示范围、界限。",
+  "confusables": [
+   {"word": "tie", "cn": "系；捆；束缚", "note": "tie 是具体的捆扎动作，bound 多指抽象的「受约束、受义务」"}
+  ]
+ },
+ {
+  "word": "considerable",
+  "senses": [
+   {"pos": "adj.", "cn": "相当大的；相当多的"},
+   {"pos": "adj.", "cn": "重要的；重大的"}
+  ],
+  "glossEn": "large in amount, degree or importance, more than usual",
+  "examples": [
+   {"en": "The museum has collected a considerable amount of rare material.", "cn": "博物馆收藏了相当数量的珍贵资料。"},
+   {"en": "The delay caused a considerable loss to local businesses.", "cn": "延误给当地商家造成了相当大的损失。"}
+  ],
+  "collocations": [
+   {"en": "a considerable amount of", "cn": "相当多的（接不可数名词）"},
+   {"en": "a considerable number of", "cn": "相当多的（接复数名词）"},
+   {"en": "considerable attention", "cn": "相当多的关注"}
+  ],
+  "note": "语气比 many、much 弱，含有「明显超过平常」的意味，因此不能直接用 much 来修饰它。a considerable number of 后面一定用复数名词。",
+  "confusables": [
+   {"word": "considerate", "cn": "体贴的；考虑周到的", "note": "只差一个字母，意思完全不同，是六级经典易混点"}
+  ]
+ },
+ {
+  "word": "identical",
+  "senses": [
+   {"pos": "adj.", "cn": "完全相同的；一模一样的"},
+   {"pos": "adj.", "cn": "恒等的；完全相等的"}
+  ],
+  "glossEn": "exactly the same in every way, without any difference",
+  "examples": [
+   {"en": "The two recordings are identical apart from a faint hiss.", "cn": "这两段录音除了轻微的嘶声之外完全相同。"},
+   {"en": "Identical copies of the contract were sent to both sides.", "cn": "合同的相同副本分别寄给了双方。"}
+  ],
+  "collocations": [
+   {"en": "identical to sth.", "cn": "与……完全相同"},
+   {"en": "identical with sth.", "cn": "与……完全一致"},
+   {"en": "identical twins", "cn": "同卵双胞胎"}
+  ],
+  "note": "be identical to 是固定搭配。identical 强调「毫无差别」，比 similar 强得多；equivalent 只保证价值、作用或数量相等。",
+  "confusables": [
+   {"word": "identify", "cn": "识别；认出", "note": "identify 是动词「识别」，identical 是形容词「完全相同」"}
+  ]
+ },
+ {
+  "word": "hazard",
+  "senses": [
+   {"pos": "n.", "cn": "危险；隐患；公害"},
+   {"pos": "vt.", "cn": "使面临危险；冒险提出（问题）"}
+  ],
+  "glossEn": "a source of possible danger, harm or trouble",
+  "examples": [
+   {"en": "Loose wiring is a serious fire hazard in old buildings.", "cn": "线路松动在老旧建筑里是严重的火灾隐患。"},
+   {"en": "The scientist hazarded the guess that the two species were related.", "cn": "这位科学家冒险猜测这两个物种有亲缘关系。"}
+  ],
+  "collocations": [
+   {"en": "a health hazard", "cn": "健康危害"},
+   {"en": "a hazard to sth.", "cn": "对某事物的危害"},
+   {"en": "at the hazard of sth.", "cn": "冒着……的风险"}
+  ],
+  "note": "hazard 强调「潜在的、可能发生的危险」，比 danger 更书面；常出现在 warning、health hazard、hazard warning 等固定说法中。动词义较罕见，多见于正式书面语。",
+  "confusables": [
+   {"word": "peril", "cn": "危险；危难", "note": "peril 语气更重，多指大灾祸；hazard 偏日常的隐患"}
+  ]
+ },
+ {
+  "word": "brief",
+  "senses": [
+   {"pos": "adj.", "cn": "简短的；简要的"},
+   {"pos": "adj.", "cn": "短暂的；短促的"},
+   {"pos": "vt.", "cn": "向……简要介绍；简述"},
+   {"pos": "n.", "cn": "摘要；简报"}
+  ],
+  "glossEn": "short in time or length, or a short summary of key points",
+  "examples": [
+   {"en": "Please keep your report brief and focus on the results.", "cn": "请把报告写得简洁些，着重写结果。"},
+   {"en": "The minister was briefed on the situation before the press conference.", "cn": "部长在记者会前简要听取了情况汇报。"}
+  ],
+  "collocations": [
+   {"en": "a brief summary", "cn": "简要的概述"},
+   {"en": "in brief", "cn": "简言之"},
+   {"en": "brief sb. on sth.", "cn": "向某人简要介绍某事"}
+  ],
+  "note": "作动词的固定搭配是 brief sb. on sth. 或 brief oneself on sth.。名词 in brief 意为「简要地说」，等于 in short。形容词 brief 也可表示「短暂的」，如 a brief visit。",
+  "confusables": []
+ },
+ {
+  "word": "chip",
+  "senses": [
+   {"pos": "n.", "cn": "薄片；碎片；小片"},
+   {"pos": "n.", "cn": "（器物上的）缺口；裂痕"},
+   {"pos": "n.", "cn": "薯条"},
+   {"pos": "n.", "cn": "集成电路片；芯片"}
+  ],
+  "glossEn": "a small thin piece broken off something, or a small mark on an object",
+  "examples": [
+   {"en": "A chip fell off the edge of my cup this morning.", "cn": "今天早上我杯子的边缘掉了一小块。"},
+   {"en": "The new processor carries far more transistors per chip.", "cn": "新型处理器每块芯片上集成的晶体管数量要多得多。"}
+  ],
+  "collocations": [
+   {"en": "potato chips", "cn": "薯条；薯片"},
+   {"en": "a chip off the old block", "cn": "酷似父亲的人"},
+   {"en": "a silicon chip", "cn": "硅片；芯片"}
+  ],
+  "note": "一词多义要靠语境分辨：碎片、缺口、薯条、芯片。动词 chip the cup 指使杯口出现缺口；chip in 在英式口语里指插嘴、凑钱。",
+  "confusables": []
+ },
+ {
+  "word": "breed",
+  "senses": [
+   {"pos": "vt.", "cn": "繁殖；饲养（动物）"},
+   {"pos": "vt.", "cn": "产生；导致（某种习惯或局面）"},
+   {"pos": "n.", "cn": "品种；种类"}
+  ],
+  "glossEn": "to produce offspring, or to develop a kind of behaviour or condition",
+  "examples": [
+   {"en": "The farm breeds cattle and sheep on the open hillside.", "cn": "这座农场在开阔的山坡上饲养牛羊。"},
+   {"en": "Long hours on the road breed a deep resentment among drivers.", "cn": "长时间在路上奔波会在司机心中滋生深深的怨气。"}
+  ],
+  "collocations": [
+   {"en": "breed cattle", "cn": "饲养牛群"},
+   {"en": "breed a habit", "cn": "养成习惯"},
+   {"en": "a breed of dog", "cn": "某种犬"},
+   {"en": "a breed of optimists", "cn": "一类乐观主义者"}
+  ],
+  "note": "过去式和过去分词是 bred，不规则变化。名词 a breed of 表示「一种（人或事物）」，可引申为「某一类人」。动词引申义「滋生（坏习惯、怨气）」在六级阅读中常考。",
+  "confusables": [
+   {"word": "bread", "cn": "面包", "note": "拼写只差一个 e，意义无关，靠读音区分"}
+  ]
+ },
+ {
+  "word": "principal",
+  "senses": [
+   {"pos": "adj.", "cn": "主要的；最重要的"},
+   {"pos": "n.", "cn": "校长"},
+   {"pos": "n.", "cn": "本金"}
+  ],
+  "glossEn": "chief in importance, or the head of a school; the original sum of a debt",
+  "examples": [
+   {"en": "Housing, not transport, was the principal cause of the traffic jam.", "cn": "造成交通拥堵的是住房而非交通本身。"},
+   {"en": "She repaid the loan without touching the principal.", "cn": "她偿还了贷款，没有动用本金。"}
+  ],
+  "collocations": [
+   {"en": "the principal reason", "cn": "主要原因"},
+   {"en": "a school principal", "cn": "（美式）校长"},
+   {"en": "principal and interest", "cn": "本金与利息"}
+  ],
+  "note": "与 principle（原则）只差一个字母，是六级经典易混点：principal 是主要的/校长/本金，principle 是原则。本金搭配 repay the principal，利息搭配 pay interest。",
+  "confusables": [
+   {"word": "principle", "cn": "原则；原理", "note": "principle 是「原则」，principal 是「主要的／校长／本金」"}
+  ]
+ },
+ {
+  "word": "readily",
+  "senses": [
+   {"pos": "adv.", "cn": "容易地；轻易地"},
+   {"pos": "adv.", "cn": "乐意地；爽快地"},
+   {"pos": "adv.", "cn": "迅速地；立即"}
+  ],
+  "glossEn": "quickly, easily, or without hesitation",
+  "examples": [
+   {"en": "The facts are readily available on the college website.", "cn": "这些事实在学院网站上随时可以查到。"},
+   {"en": "She readily agreed to help with the registration.", "cn": "她爽快地答应帮忙办理登记。"}
+  ],
+  "collocations": [
+   {"en": "readily available", "cn": "随时可得；容易获得"},
+   {"en": "readily accepted", "cn": "容易被接受的"},
+   {"en": "readily admit sth.", "cn": "坦然承认某事"}
+  ],
+  "note": "常放在形容词或分词前，构成 readily available、readily understandable、readily accepted 这类固定说法。语气比 easily 多一层「毫不费力、立刻」的意味。",
+  "confusables": [
+   {"word": "easily", "cn": "容易地", "note": "easily 只表「容易」，readily 还带「迅速、乐意」的意味"}
+  ]
+ },
+ {
+  "word": "violent",
+  "senses": [
+   {"pos": "adj.", "cn": "暴力的；使用暴力的"},
+   {"pos": "adj.", "cn": "猛烈的；剧烈的"},
+   {"pos": "adj.", "cn": "（情绪、颜色）强烈的；急剧的"}
+  ],
+  "glossEn": "using physical force to hurt or kill, or extremely intense and sudden",
+  "examples": [
+   {"en": "The region has seen a rise in violent crime in recent years.", "cn": "近年来该地区的暴力犯罪有所上升。"},
+   {"en": "Violent storms tore the roof off the old factory.", "cn": "猛烈的暴风雨掀掉了那座旧工厂的屋顶。"}
+  ],
+  "collocations": [
+   {"en": "violent crime", "cn": "暴力犯罪"},
+   {"en": "a violent reaction", "cn": "激烈的反应"},
+   {"en": "come of violence", "cn": "诉诸暴力"}
+  ],
+  "note": "除「暴力的」外，还常引申为「猛烈的、剧烈的」，如 a violent storm、violent colours；名词 violence 指「暴力」这一现象，动词形式则是 violate（违反）。",
+  "confusables": [
+   {"word": "violate", "cn": "违反；侵犯", "note": "violate 是动词「违反规则」，violent 是形容词「暴力的」"}
+  ]
+ },
+ {
+  "word": "metropolitan",
+  "senses": [
+   {"pos": "adj.", "cn": "大都市的；大都会的"},
+   {"pos": "n.", "cn": "（东正教、天主教的）大主教"}
+  ],
+  "glossEn": "relating to a large city or the people living in it",
+  "examples": [
+   {"en": "The metropolitan area now holds a third of the country's population.", "cn": "这个大都会区如今容纳了该国三分之一的人口。"},
+   {"en": "Metropolitan schools often report smaller classes than rural ones.", "cn": "都市学校的班级规模往往比乡村学校小。"}
+  ],
+  "collocations": [
+   {"en": "a metropolitan area", "cn": "大都会区"},
+   {"en": "a metropolitan city", "cn": "大都市"},
+   {"en": "the metropolitan police", "cn": "都市警察"}
+  ],
+  "note": "metropolitan 是形容词，名词是 metropolis（大都市）。常与 area、region、city 搭配，泛指大城市及其周边地区，比 urban 更强调城市规模与中心地位。",
+  "confusables": [
+   {"word": "municipal", "cn": "市政的；市镇的", "note": "municipal 强调隶属市镇或市政府，metropolitan 强调大城市本身的属性"}
+  ]
+ },
+ {
+  "word": "flip",
+  "senses": [
+   {"pos": "vt.", "cn": "快速翻动；翻（页）"},
+   {"pos": "vt.", "cn": "轻抛；轻弹；轻拍"},
+   {"pos": "vi.", "cn": "（口语）突然改变（看法、态度）"},
+   {"pos": "adj.", "cn": "轻率的；轻浮的"}
+  ],
+  "glossEn": "to turn over quickly with a sharp movement, or to change attitude suddenly",
+  "examples": [
+   {"en": "She flipped through the last two pages of the magazine.", "cn": "她快速翻完了杂志的最后两页。"},
+   {"en": "He flipped from opposition to support after the speech.", "cn": "那番讲话之后，他突然从反对转为支持。"}
+  ],
+  "collocations": [
+   {"en": "flip through sth.", "cn": "快速翻阅某物"},
+   {"en": "flip a switch", "cn": "拨动开关"},
+   {"en": "flip over", "cn": "翻过来；转变看法"},
+   {"en": "flip-flops", "cn": "人字拖；反复无常"}
+  ],
+  "note": "flip through 表示「快速翻阅」，也可说 flip over。「突然改变立场」是口语用法，正式写作中用 switch、change one's mind 更稳；形容词义（轻率的）也偏口语。",
+  "confusables": []
+ }
+]

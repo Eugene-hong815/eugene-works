@@ -1,0 +1,51 @@
+%% 范围版：黑白卷面，单栏，11pt/1.35，19mm 页边距
+%% 约束：只留题目、题目正文与“答：”；去掉彩色框与米白底；只用黑/#333/白
+%% 用法：复制本文件与 review-common.sty 到 source/，把正文写入 content.tex
+\documentclass[UTF8,a4paper,11pt,fontset=none]{ctexart}
+\usepackage{review-common}
+
+\geometry{top=18mm,bottom=18mm,left=19mm,right=19mm,headsep=5mm,footskip=11mm}
+\linespread{1.35}
+\setlength{\parskip}{3pt}
+
+% 黑白打印：覆盖 review-common 的语义色，不改共享 sty
+\colorlet{rvpaper}{white}
+\colorlet{rvink}{black}
+\colorlet{rvnavy}{black}
+\colorlet{rvpurple}{black}
+\colorlet{rvgreen}{black}
+\colorlet{rvred}{black}
+\colorlet{rvorange}{rvgray}
+\colorlet{rvorangebg}{white}
+\colorlet{rvbluebg}{white}
+\colorlet{rvpurplebg}{white}
+\colorlet{rvheaderbg}{white}
+\colorlet{rvrule}{black}
+
+\setcourse{课程名}{范围版}
+\fancyfoot[L]{}
+\fancyfoot[R]{}
+
+% 标签、分节标题、题目与答案
+\newcommand{\btag}[1]{{\setlength{\fboxsep}{1.5pt}\colorbox{black}{\textcolor{white}{\sffamily\bfseries\small #1}}}}
+\newcommand{\sechead}[2]{%
+  \par\needspace{5\baselineskip}\vspace{5pt}%
+  {\sffamily\bfseries\large\color{black}#1\quad #2}\par\vspace{2pt}%
+  {\color{black}\rule{\linewidth}{0.8pt}}\par\vspace{3pt}%
+}
+\newcommand{\qa}[3]{%
+  \par\needspace{6\baselineskip}\noindent{\sffamily\bfseries\color{black}#1\quad #2}\par
+  \vspace{-1pt}{\sffamily\bfseries\color{black}答：}#3\par\vspace{4pt}%
+}
+\newcommand{\fq}[2]{%
+  \par\noindent\fbox{\parbox{0.48\linewidth}{\strut\small #1}}\hfill
+  \fbox{\parbox{0.48\linewidth}{\strut\small #2}}\par\vspace{4pt}%
+}
+\newcommand{\entrybox}[2]{%
+  \par\noindent{\sffamily\bfseries\color{black}#1}\par
+  \vspace{1pt}\noindent\fbox{\parbox{0.96\linewidth}{\small #2}}\par\vspace{4pt}%
+}
+
+\begin{document}
+\input{content}
+\end{document}

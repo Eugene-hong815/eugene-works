@@ -1,0 +1,242 @@
+[
+ {
+  "word": "decent",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 像样的；体面的；得体的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "defeat",
+  "band": "high",
+  "pos": "n&vt",
+  "cn": "v. 战胜，挫败；n. 失败",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "defendant",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 被告",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "definitely",
+  "band": "high",
+  "pos": "adv",
+  "cn": "adv. 一定地；明确地",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "delicate",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 精细的；易碎的；微妙的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "deliver",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 递送；发表；履行",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "demand",
+  "band": "high",
+  "pos": "vt / n",
+  "cn": "v. 要求；需要；n. 需求",
+  "lvl": "c4",
+  "tier": "hot"
+ },
+ {
+  "word": "deny",
+  "band": "high",
+  "pos": "v / vt",
+  "cn": "v. 否认；拒绝给予",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "deposit",
+  "band": "high",
+  "pos": "v / n",
+  "cn": "n. 押金；存款；v. 存放",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "deputy",
+  "band": "high",
+  "pos": "n / adj",
+  "cn": "n. 代理人，副手；adj. 副的",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "describe",
+  "band": "high",
+  "pos": "vt",
+  "cn": "v. 描述，形容；画出",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "desert",
+  "band": "high",
+  "pos": "v",
+  "cn": "n. 沙漠；v. 遗弃，擅离",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "deserve",
+  "band": "high",
+  "pos": "v / vt",
+  "cn": "v. 值得；应得",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "design",
+  "band": "high",
+  "pos": "vt / n",
+  "cn": "v. 设计；n. 设计，图样",
+  "lvl": "c4",
+  "tier": "hot"
+ },
+ {
+  "word": "desire",
+  "band": "high",
+  "pos": "vt / n",
+  "cn": "n. 渴望；愿望；v. 想要",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "desperate",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 绝望的；不顾一切的；极需要的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "despite",
+  "band": "high",
+  "pos": "prep",
+  "cn": "prep. 不管，不顾",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "dessert",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 甜点心",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "destiny",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 命运，天数",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "destruction",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 破坏，毁灭；消灭",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "detail",
+  "band": "high",
+  "pos": "n / vt",
+  "cn": "n. 细节；琐事；v. 详述",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "detective",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 侦探；警探；私人侦探",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "determine",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 决定；查明；确定",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "develop",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 发展；开发；患（病）；冲洗（底片）",
+  "lvl": "c4",
+  "tier": "hot"
+ },
+ {
+  "word": "device",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 装置，设备；手段",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "diet",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 日常饮食；节食",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "difficult",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 困难的；难相处的",
+  "lvl": "c4",
+  "tier": "hot"
+ },
+ {
+  "word": "dignity",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 尊严；庄重；体面",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "disappear",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 消失；不见",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "disaster",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 灾难，天灾；彻底的失败",
+  "lvl": "c4",
+  "tier": "seen"
+ }
+]

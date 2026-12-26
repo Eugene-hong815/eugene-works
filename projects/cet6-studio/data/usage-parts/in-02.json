@@ -1,0 +1,242 @@
+[
+ {
+  "word": "ancient",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 古代的；古老的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "anniversary",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 周年纪念日",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "announce",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 宣布，通告；说明",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "anonymous",
+  "band": "high",
+  "pos": "adj",
+  "cn": "adj. 匿名的；无名的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "answer",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 回答，答复；n. 答案；符合",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "anybody",
+  "band": "high",
+  "pos": "n",
+  "cn": "pron. 任何人；n. 重要人物（多用于否定）",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "apartment",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 公寓房间；一套公寓",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "apologize",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 道歉；认错",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "apology",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 道歉；认错",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "appeal",
+  "band": "high",
+  "pos": "n / vi / vt",
+  "cn": "v. 呼吁；有吸引力；上诉；n. 吸引力",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "appearance",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 出现；外貌；外观",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "applause",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 掌声；喝彩",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "application",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 申请；申请书；应用；应用程序",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "apply",
+  "band": "high",
+  "pos": "vi / vt",
+  "cn": "v. 申请；应用；涂，敷",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "approach",
+  "band": "high",
+  "pos": "n / vt",
+  "cn": "n. 方法，途径；v. 接近",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "appropriate",
+  "band": "high",
+  "pos": "adj / vt",
+  "cn": "adj. 适当的；v. 拨出（款项）",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "approve",
+  "band": "high",
+  "pos": "v / vi / vt",
+  "cn": "v. 赞成；批准",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "argue",
+  "band": "high",
+  "pos": "vi / vt",
+  "cn": "v. 争论，争辩；主张；论证",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "arm",
+  "band": "high",
+  "pos": "v",
+  "cn": "n. 手臂；v. 武装；使有准备",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "arrange",
+  "band": "high",
+  "pos": "v",
+  "cn": "v. 安排；整理；排列",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "arrest",
+  "band": "high",
+  "pos": "vt / n",
+  "cn": "vt. 逮捕；吸引（注意）；n. 逮捕",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "ass",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 驴；（俚）傻瓜",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "assault",
+  "band": "high",
+  "pos": "n / v",
+  "cn": "n. 袭击，攻击；v. 攻击",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "assignment",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 作业；任务；分配",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "assistance",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 协助，帮助",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "association",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 协会；联系；联合",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "assume",
+  "band": "high",
+  "pos": "v / vt",
+  "cn": "v. 假定，认为；承担",
+  "lvl": "c4",
+  "tier": "often"
+ },
+ {
+  "word": "assure",
+  "band": "high",
+  "pos": "vt",
+  "cn": "v. 向……保证；使确信",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "atmosphere",
+  "band": "high",
+  "pos": "n",
+  "cn": "n. 大气；气氛，环境",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "attack",
+  "band": "high",
+  "pos": "n&vt",
+  "cn": "n. 攻击；（疾病）发作；vt. 攻击",
+  "lvl": "c4",
+  "tier": "often"
+ }
+]

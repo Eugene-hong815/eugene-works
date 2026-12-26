@@ -1,0 +1,242 @@
+[
+ {
+  "word": "formal",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "正规的；庄重的；正式的； 礼仪上的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "formerly",
+  "band": "mid",
+  "pos": "adv",
+  "cn": "以前，从前",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "formidable",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "可怕的；令人敬畏的，令人惊叹的；可怕的；难对付的；可怕的， 令人敬畏的； 难以克服的， 难对付的",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "formula",
+  "band": "mid",
+  "pos": "n",
+  "cn": "公式；公式， 式； 原则， 方案； 配方",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "fortress",
+  "band": "mid",
+  "pos": "n",
+  "cn": "堡垒，要塞",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "forum",
+  "band": "mid",
+  "pos": "n",
+  "cn": "论坛，讨论会；论坛， 讨论会； 专题讨论节目",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "fossil",
+  "band": "mid",
+  "pos": "n",
+  "cn": "化石；化石； 食古不化的人， 老顽固",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "fraction",
+  "band": "mid",
+  "pos": "n",
+  "cn": "分数；小部分， 片断； 【数】 分数",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "fracture",
+  "band": "mid",
+  "pos": "n / v",
+  "cn": "破裂；裂痕；破裂；断裂，折断；裂缝， 裂痕； 折断",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "fragile",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "脆弱的；体质弱的；易碎的， 脆的， 易损坏的； 虚弱的， 脆弱的",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "fragrance",
+  "band": "mid",
+  "pos": "n",
+  "cn": "芳香， 香味； 香水",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "freight",
+  "band": "mid",
+  "pos": "n",
+  "cn": "货运；运费",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "frequency",
+  "band": "mid",
+  "pos": "n",
+  "cn": "频繁，屡次；频率；屡次， 次数， 频率； 经常发生",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "frequent",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "adj. 常见的，频繁的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "freshen",
+  "band": "mid",
+  "pos": "v",
+  "cn": "使显得新鲜",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "fret",
+  "band": "mid",
+  "pos": "v",
+  "cn": "（使）烦恼",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "friction",
+  "band": "mid",
+  "pos": "n",
+  "cn": "摩擦；不和， 抵触； 摩擦",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "fright",
+  "band": "mid",
+  "pos": "n",
+  "cn": "惊吓，恐怖",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "frighten",
+  "band": "mid",
+  "pos": "v",
+  "cn": "使害怕",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "fringe",
+  "band": "mid",
+  "pos": "n / adj / vt",
+  "cn": "穗，毛边；边缘；附加的；刘海；饰以流苏的边；边缘，外围；成为…的边缘",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "frontier",
+  "band": "mid",
+  "pos": "n",
+  "cn": "边境",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "frustration",
+  "band": "mid",
+  "pos": "n",
+  "cn": "挫败， 挫折， 受挫",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "fulfill",
+  "band": "mid",
+  "pos": "v / vt",
+  "cn": "实现；履行， 实现， 完成； 满足， 使满意",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "fundamental",
+  "band": "mid",
+  "pos": "adj / n",
+  "cn": "基础的，基本的；基本原则",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "furious",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "生气的；激烈的；狂暴的；强烈的；狂怒的， 暴怒的； 强烈的， 激烈的",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "furthermore",
+  "band": "mid",
+  "pos": "adv",
+  "cn": "而且， 此外",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "fury",
+  "band": "mid",
+  "pos": "n",
+  "cn": "狂怒，暴怒；猛烈；狂怒， 暴怒； 狂暴， 狂烈",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "fuse",
+  "band": "mid",
+  "pos": "n / v",
+  "cn": "保险丝；导火线；熔合， 合并； 因保险丝熔断而中断工作；保险丝，熔丝；导火线",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "fusion",
+  "band": "mid",
+  "pos": "n",
+  "cn": "联合， 合并； 核聚变",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "gamble",
+  "band": "mid",
+  "pos": "n / v / vi / vt",
+  "cn": "赌博；冒…的险；赌博，打赌；投机，冒险；赌，以…为赌注；赌博； 投机， 冒险",
+  "lvl": "c6",
+  "tier": "seen"
+ }
+]

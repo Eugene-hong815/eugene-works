@@ -1,0 +1,242 @@
+[
+ {
+  "word": "cereal",
+  "band": "mid",
+  "pos": "n",
+  "cn": "谷类，五谷，禾谷；加工而成的谷类食物； 谷类植物， 谷物",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "certainty",
+  "band": "mid",
+  "pos": "n",
+  "cn": "确实性，确信，确实；必然的事， 确定的事实； 确信， 确实",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "chant",
+  "band": "mid",
+  "pos": "vt / n",
+  "cn": "反复有节奏地喊叫；吟诵，咏唱；反复有节奏的喊叫； 赞美诗， 圣歌",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "chapel",
+  "band": "mid",
+  "pos": "n",
+  "cn": "小教堂， 祈祷室",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "charcoal",
+  "band": "mid",
+  "pos": "n",
+  "cn": "炭，木炭；生物炭",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "charter",
+  "band": "mid",
+  "pos": "v",
+  "cn": "包租（飞机、船等）",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "cherish",
+  "band": "mid",
+  "pos": "v / vt",
+  "cn": "珍爱；怀有（感情）；珍爱， 珍视； 爱护， 抚育； 抱有， 怀有",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "chew",
+  "band": "mid",
+  "pos": "v",
+  "cn": "咀嚼；深思",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "cholesterol",
+  "band": "mid",
+  "pos": "n",
+  "cn": "胆固醇",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "chord",
+  "band": "mid",
+  "pos": "n",
+  "cn": "和弦；和弦， 和音； 弦， 心弦",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "chorus",
+  "band": "mid",
+  "pos": "v / n / vt",
+  "cn": "合唱，齐声说；合唱队；合唱，合唱曲；副歌，叠句；齐声，齐声说的话；齐声说， 随声附和",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "chronic",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "长期的；慢性的；慢性的， 久病的； 长久的， 不断的； 积习难改的",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "chunk",
+  "band": "mid",
+  "pos": "n",
+  "cn": "厚片， 大块； 相当大的部分",
+  "lvl": "c6",
+  "tier": "seen"
+ },
+ {
+  "word": "cigar",
+  "band": "mid",
+  "pos": "n",
+  "cn": "雪茄烟，叶卷烟",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "circular",
+  "band": "mid",
+  "pos": "n",
+  "cn": "传单，通报，通函",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "circulation",
+  "band": "mid",
+  "pos": "n",
+  "cn": "发行量；血液循环；（资料、货币等）流通；循环， 流通； 流传， 传播， 发行； 发行量； 流通",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "circumstance",
+  "band": "mid",
+  "pos": "n",
+  "cn": "情况，环境；情况，条件，境遇；",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "civilian",
+  "band": "mid",
+  "pos": "n / adj",
+  "cn": "n. 平民；adj. 平民的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "clamp",
+  "band": "mid",
+  "pos": "v / n / vt",
+  "cn": "夹住，夹紧；夹子；夹紧，夹住，固定；夹头， 夹具， 夹钳",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "clap",
+  "band": "mid",
+  "pos": "n",
+  "cn": "拍手喝采声；霹雳声",
+  "lvl": "c4",
+  "tier": ""
+ },
+ {
+  "word": "clarify",
+  "band": "mid",
+  "pos": "v",
+  "cn": "v. 澄清，明确",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "clarity",
+  "band": "mid",
+  "pos": "n",
+  "cn": "清晰，清楚；清楚， 明晰",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "clash",
+  "band": "mid",
+  "pos": "n / vi",
+  "cn": "冲突，抵触；碰撞声；发生冲突；不协调；砰地相撞，发出刺耳的撞击声；冲突； 不协调； 刺耳的撞击声",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "classical",
+  "band": "mid",
+  "pos": "adj",
+  "cn": "古典的， 经典的",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "clatter",
+  "band": "mid",
+  "pos": "n",
+  "cn": "得得声，卡嗒声",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "clause",
+  "band": "mid",
+  "pos": "n",
+  "cn": "条款",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "clearance",
+  "band": "mid",
+  "pos": "n",
+  "cn": "净空， 余隙； 许可， 批准； 票据交换， 清算； 清除， 清理， 出空",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "clearing",
+  "band": "mid",
+  "pos": "n",
+  "cn": "（森林中的）空旷地",
+  "lvl": "c6",
+  "tier": ""
+ },
+ {
+  "word": "clerk",
+  "band": "mid",
+  "pos": "n",
+  "cn": "店员； 办事员， 职员",
+  "lvl": "c4",
+  "tier": "seen"
+ },
+ {
+  "word": "climate",
+  "band": "mid",
+  "pos": "n",
+  "cn": "n. 气候；风气",
+  "lvl": "c4",
+  "tier": "often"
+ }
+]

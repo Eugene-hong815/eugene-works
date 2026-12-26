@@ -1,0 +1,95 @@
+/* ============================================================
+   Beautify Web & PDF — 打印/PDF 层
+   设计 token 来自 DESIGN.md / themes.css，此文件只做打印特化覆盖
+   引入方式：<link rel="stylesheet" href="print.css" media="print">
+   或 @import url('print.css') print;
+   ============================================================ */
+
+/* 页尺寸与页边距：按需要选一个取消注释 */
+@page {
+  size: A4;
+  margin: 18mm 16mm 20mm 16mm;
+
+  /* 页眉页脚（支持 CSS Paged Media 的引擎：WeasyPrint / Paged.js / Chromium 有限支持） */
+  @top-left {
+    content: "REPORT TITLE";
+    font-family: var(--font-body);
+    font-size: 8pt;
+    color: #888;
+  }
+  @top-right {
+    content: "2026";
+    font-family: var(--font-body);
+    font-size: 8pt;
+    color: #888;
+  }
+  @bottom-center {
+    content: counter(page) " / " counter(pages);
+    font-family: var(--font-body);
+    font-size: 8pt;
+    color: #888;
+  }
+}
+
+/* 可选：横向 A4
+@page { size: A4 landscape; margin: 14mm; }
+*/
+
+/* 可选：首页无页眉（封面）
+@page :first { @top-left { content: none; } @top-right { content: none; } }
+*/
+
+@media print {
+  :root {
+    --bg: var(--print-bg, #FFFFFF);   /* 白底省墨，暗色主题也转白 */
+    --text: #111111;
+    --text-muted: #555555;
+    --border: #CCCCCC;
+  }
+
+  html, body {
+    background: #FFFFFF !important;
+    color: #111111 !important;
+    font-size: 11pt;
+    line-height: 1.6;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  /* 版心转物理单位 */
+  .container, [class*="container"] {
+    max-width: 100% !important;
+    margin: 0 auto !important;
+    padding: 0 !important;
+  }
+
+  /* 分页控制 */
+  h1, h2, h3 { break-after: avoid-page; page-break-after: avoid; }
+  p, li, blockquote { orphans: 3; widows: 3; }
+  img, figure, table, pre { break-inside: avoid; page-break-inside: avoid; }
+  section, .chapter { break-before: page; page-break-before: always; }
+  section:first-of-type, .chapter:first-of-type { break-before: auto; page-break-before: auto; }
+
+  /* 链接显示 URL（可选，学术/参考资料用） */
+  a[href^="http"]::after {
+    content: " (" attr(href) ")";
+    font-size: 8pt;
+    color: #666;
+  }
+  a[href^="#"]::after, a[href^="mailto"]::after { content: none; }
+
+  /* 去除屏幕交互元素 */
+  nav, button, .btn, .no-print, header .menu, footer .social { display: none !important; }
+
+  /* 表格跨页重复表头 */
+  thead { display: table-header-group; }
+  tr, td, th { break-inside: avoid; page-break-inside: avoid; }
+
+  /* 代码块 */
+  pre, code {
+    white-space: pre-wrap;
+    word-break: break-word;
+    background: #F6F6F6 !important;
+    border: 1px solid #E0E0E0;
+  }
+}
