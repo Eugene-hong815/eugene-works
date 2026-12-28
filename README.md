@@ -189,6 +189,8 @@ python scripts/examctl.py audit --dir "./workspace/demo-review"
 
 **没有上传**的东西：GitHub token / 任何密钥、本机课程原件、个人成绩与申请材料、聊天记录、CET6 的 `research/corpus` 个人作文与笔记、论文未发表数据与稿件、完整 `Desktop/skill` 原始目录。
 
+主页与 `gh-pages` 工作树只含公开内容；页脚访问计数由 [hits.sh](https://hits.sh/) 提供（仅加载一张计数图片，不运行第三方脚本、不设 Cookie），不收集个人身份信息。
+
 ---
 
 ## 许可证与第三方来源
@@ -212,3 +214,4 @@ python scripts/examctl.py audit --dir "./workspace/demo-review"
 | 2026-12-26 | 个人主页仓库自检与隐私收口：主页与 gh-pages 静态镜像同步 v1.2.0 作品卡与说明；六级冲刺台移除 `source-ledger.js`、构建产物与校园墙文案中的个人邮箱，反馈入口改为 GitHub Issues，缓存版本升至 v116；清理公开文档本机路径；重写历史以清除旧提交中的个人邮箱；全仓与 ZIP 复扫无姓名 / 学号 / 个人邮箱 / 本机用户路径 |
 | 2026-12-26 | `exam-review-booklet` 升级至 v1.3.0：新增 `crossmap.py` / `crossmap_core.py`（资料→章节→节→块→原子五层、同科多资料登记与章节映射、11 维/7 层、横向与纵向对比块、逐项对比与覆盖矩阵）；`pipeline.py` 默认加 crossmap 阶段、`examctl` 加 `crossmap` 子命令；新增示例表与 `references/28`；公开副本脱敏后 87 条校验和、30/30 自检通过；替换 v1.3.0 ZIP 与主页作品卡 |
 | 2026-12-26 | `exam-review-booklet` 升级至 v1.3.1（最后一版全面自检）：修复自动 `AUTO-xx` 覆盖手工登记、多源文件页码交错、手工切章串节、`\v`/`\f` 软换行混入章节名、`norm_label` 误剥数字与空键归并、输出目录过度限制等问题；`materials_map` 口径对齐并加 `content_blocks`；新增 `test_crossmap_edges` 与 `test_doc_contract` 永久闸（32/32 自检）；重算 87 条 LF 校验和与 v1.3.1 ZIP，同步作品卡与主页 |
+| 2026-12-28 | 个人主页与仓库设置优化：修正 banner「22/22 自检」为 32/32；主页补齐 canonical、OG/Twitter 1200×630 分享图、JSON-LD、站点图标、manifest、sitemap、robots、404 页、跳转主内容、图片尺寸与懒加载；页脚接入 hits.sh 访问计数（无第三方脚本、无 Cookie）；新建个人 Profile README、补充资料与仓库 topics |
