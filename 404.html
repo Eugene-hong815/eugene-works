@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1B1F1A">
+<title>页面走丢了 · Eugene Works</title>
+<link rel="icon" href="/eugene-works/favicon.ico" sizes="any">
+<style>
+  :root{--paper:#F4EEE2;--ink:#1E1B16;--muted:#5F574A;--line:rgba(30,27,22,.18);--terra:#B34F31;--dark:#1B1F1A;--cream:#F2E9D8}
+  *{box-sizing:border-box}
+  body{margin:0;min-height:100vh;background:var(--paper);color:var(--ink);font-family:"Microsoft YaHei","PingFang SC","Noto Sans SC",sans-serif;line-height:1.65;display:flex;align-items:center;justify-content:center;padding:32px 24px}
+  .shell{position:relative;overflow:hidden;width:100%;max-width:760px;background:var(--dark);color:var(--cream);border-radius:22px;padding:56px 44px;box-shadow:0 24px 60px rgba(30,27,22,.18)}
+  .shell::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 86% 8%,rgba(216,117,74,.25),transparent 32%),radial-gradient(circle at 8% 100%,rgba(113,139,92,.2),transparent 32%);pointer-events:none}
+  .shell::after{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(242,233,216,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(242,233,216,.055) 1px,transparent 1px);background-size:64px 64px;pointer-events:none}
+  .inner{position:relative;z-index:1}
+  .kicker{font-size:13px;letter-spacing:.26em;color:#D8754A;font-weight:700}
+  h1{font-family:SimSun,"Songti SC",serif;font-size:clamp(34px,6vw,56px);line-height:1.15;margin:16px 0 14px;font-weight:900}
+  p{margin:0 0 26px;color:#CFC4AE;font-size:17px;max-width:540px}
+  .btns{display:flex;gap:12px;flex-wrap:wrap}
+  .btn{display:inline-flex;align-items:center;text-decoration:none;border-radius:999px;padding:12px 20px;font-weight:700;font-size:15px}
+  .btn.primary{background:#D8754A;color:#1B1F1A}
+  .btn.ghost{border:1px solid rgba(242,233,216,.35);color:var(--cream)}
+</style>
+</head>
+<body>
+<main class="shell">
+  <div class="inner">
+    <div class="kicker">404 · NOT FOUND</div>
+    <h1>这一页不在架上。</h1>
+    <p>地址可能写错，或者内容已经搬走。可以回作品集主页，也可以直接去六级冲刺台。</p>
+    <div class="btns">
+      <a class="btn primary" href="/eugene-works/">回作品集主页</a>
+      <a class="btn ghost" href="/eugene-works/cet6-studio/">打开六级冲刺台</a>
+    </div>
+  </div>
+</main>
+</body>
+</html>

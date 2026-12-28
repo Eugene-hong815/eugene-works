@@ -4,14 +4,31 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Eugene Works · 把学习，做成趁手的工具</title>
-<meta name="description" content="六级冲刺台、期末复习资料整理 Skill、课本里的回响、唯一·一首歌、beautify-web-pdf 与论文提示词库。">
+<meta name="description" content="Eugene 的作品集主页：六级冲刺台、期末复习资料整理 Skill、课本里的回响、唯一·一首歌、beautify-web-pdf 与论文提示词库。免费、可安装、可读源码。">
+<meta name="author" content="Eugene">
+<meta name="robots" content="index,follow">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#1B1F1A">
+<link rel="canonical" href="https://eugene-hong815.github.io/eugene-works/">
+<meta property="og:site_name" content="Eugene Works">
+<meta property="og:locale" content="zh_CN">
 <meta property="og:title" content="Eugene Works · 把学习，做成趁手的工具">
 <meta property="og:description" content="六级冲刺台、期末复习资料整理 Skill、课本里的回响、唯一·一首歌、beautify-web-pdf 与论文提示词库。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://eugene-hong815.github.io/eugene-works/">
-<meta property="og:image" content="https://eugene-hong815.github.io/eugene-works/assets/banner.png">
+<meta property="og:image" content="https://eugene-hong815.github.io/eugene-works/assets/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Eugene Works：把学习，做成趁手的工具">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#1B1F1A">
+<meta name="twitter:title" content="Eugene Works · 把学习，做成趁手的工具">
+<meta name="twitter:description" content="六级冲刺台、期末复习资料整理 Skill、提示词库与智能体技能作品集。">
+<meta name="twitter:image" content="https://eugene-hong815.github.io/eugene-works/assets/og-cover.png">
+<meta name="twitter:image:alt" content="Eugene Works：把学习，做成趁手的工具">
+<link rel="icon" href="./favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png">
+<link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+<link rel="manifest" href="./site.webmanifest">
 
 <style>
   :root{--paper:#F4EEE2;--ink:#1E1B16;--muted:#5F574A;--line:rgba(30,27,22,.18);--terra:#B34F31;--olive:#3F5D44;--dark:#1B1F1A;--cream:#F2E9D8}
@@ -19,6 +36,8 @@
   html{scroll-behavior:smooth}
   body{margin:0;background:var(--paper);color:var(--ink);font-family:"Microsoft YaHei","PingFang SC","Noto Sans SC",sans-serif;line-height:1.65}
   a{color:inherit}
+  .skip-link{position:absolute;left:-9999px;top:0;z-index:10;background:var(--dark);color:var(--cream);padding:10px 14px;border-radius:0 0 8px 0;text-decoration:none;font-size:14px}
+  .skip-link:focus{left:0}
   .hero{position:relative;overflow:hidden;background:var(--dark);color:var(--cream);padding:74px 24px 64px}
   .hero::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 86% 8%,rgba(216,117,74,.25),transparent 32%),radial-gradient(circle at 8% 100%,rgba(113,139,92,.2),transparent 32%);pointer-events:none}
   .hero::after{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(242,233,216,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(242,233,216,.055) 1px,transparent 1px);background-size:64px 64px;pointer-events:none}
@@ -34,27 +53,50 @@
   .btn.primary{background:#D8754A;color:#1B1F1A}
   .btn.ghost{border:1px solid rgba(242,233,216,.35);color:var(--cream)}
   main{padding:54px 24px 30px}
+  main:focus{outline:none}
   .intro{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:28px}
   h2{font-family:SimSun,"Songti SC",serif;font-size:38px;line-height:1.2;margin:0;font-weight:900}
   .intro p{max-width:650px;color:var(--muted);margin:0;text-wrap:balance}
   .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
   .card{display:block;text-decoration:none;background:#FBF7EC;border:1px solid var(--line);border-radius:18px;overflow:hidden;transition:transform .18s ease,box-shadow .18s ease}
   .card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(30,27,22,.13)}
-  .card img{display:block;width:100%;aspect-ratio:1200/630;object-fit:cover;border-bottom:1px solid var(--line)}
+  .card img{display:block;width:100%;height:auto;aspect-ratio:1200/630;object-fit:cover;border-bottom:1px solid var(--line)}
   .card .body{padding:20px 22px 22px}
   .card .meta{font-size:12px;letter-spacing:.16em;font-weight:700;color:var(--terra);margin-bottom:8px}
   .card h3{font-family:SimSun,"Songti SC",serif;font-size:26px;margin:0 0 8px;line-height:1.25;font-weight:900}
   .card p{margin:0;color:var(--muted);font-size:15px}
   .links{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;font-size:13px;color:var(--muted)}
   .links span{border-bottom:1px dashed var(--line)}
-  .foot{border-top:1px solid var(--line);margin-top:56px;padding:26px 24px 40px;color:var(--muted);font-size:14px}
+  .foot{border-top:1px solid var(--line);margin-top:56px;padding:26px 24px 34px;color:var(--muted);font-size:14px}
   .foot .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-  @media (max-width:820px){.grid{grid-template-columns:1fr}.hero{padding-top:50px}}
+  .foot .fine{margin-top:12px;padding-top:12px;border-top:1px dashed var(--line);font-size:13px}
+  .foot .stats img{display:inline-block;height:20px;width:auto;vertical-align:middle}
+  @media (max-width:820px){.grid{grid-template-columns:minmax(0,1fr)}.hero{padding-top:50px}}
   @media (max-width:480px){h1{font-size:clamp(26px,10.4vw,46px)}}
 </style>
-<link rel="icon" href="./cet6-studio/favicon.ico">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Eugene Works",
+  "alternateName": "把学习，做成趁手的工具",
+  "url": "https://eugene-hong815.github.io/eugene-works/",
+  "description": "Eugene 的作品集主页：六级冲刺台、期末复习资料整理 Skill、课本里的回响、唯一·一首歌、beautify-web-pdf 与论文提示词库。",
+  "inLanguage": "zh-CN",
+  "author": {"@type": "Person", "name": "Eugene", "url": "https://github.com/Eugene-hong815"},
+  "hasPart": [
+    {"@type": "WebPage", "name": "六级冲刺台 CET-6 Studio", "url": "https://eugene-hong815.github.io/eugene-works/cet6-studio/"},
+    {"@type": "CreativeWork", "name": "期末复习资料整理 Skill v1.3.1", "url": "https://github.com/Eugene-hong815/eugene-works/tree/main/skills/exam-review-booklet"},
+    {"@type": "CreativeWork", "name": "课本里的回响 v4.0", "url": "https://github.com/Eugene-hong815/eugene-works/tree/main/skills/ke-ben-li-de-hui-xiang"},
+    {"@type": "WebPage", "name": "唯一·一首歌 校园墙宣传", "url": "https://eugene-hong815.github.io/eugene-works/song-wall/"},
+    {"@type": "WebPage", "name": "beautify-web-pdf Dashboard 样例", "url": "https://eugene-hong815.github.io/eugene-works/beautify-dashboard/demo/index.html"},
+    {"@type": "CreativeWork", "name": "论文提示词库 公开精选版", "url": "https://github.com/Eugene-hong815/eugene-works/tree/main/skills/skill-library"}
+  ]
+}
+</script>
 </head>
 <body>
+<a class="skip-link" href="#main">跳到主要内容</a>
 <header class="hero">
   <div class="wrap">
     <div class="kicker">EUGENE · LEARNING TOOLS &amp; AGENT SKILLS · 2026</div>
@@ -63,11 +105,11 @@
     <div class="tags"><span class="tag">CET-6 Studio</span><span class="tag">exam-review-booklet</span><span class="tag">课本里的回响</span><span class="tag">唯一·一首歌</span><span class="tag">beautify-web-pdf</span><span class="tag">论文提示词库</span></div>
     <div class="hero-cta">
       <a class="btn primary" href="./cet6-studio/">打开六级冲刺台</a>
-      <a class="btn ghost" href="https://github.com/Eugene-hong815/eugene-works">查看 GitHub 仓库</a>
+      <a class="btn ghost" href="https://github.com/Eugene-hong815/eugene-works" target="_blank" rel="noopener">查看 GitHub 仓库</a>
     </div>
   </div>
 </header>
-<main>
+<main id="main" tabindex="-1">
   <div class="wrap">
     <div class="intro">
       <h2>六件作品</h2>
@@ -75,34 +117,35 @@
     </div>
     <div class="grid">
       <a class="card" href="./cet6-studio/">
-        <img src="./assets/cards/card-01-cet6.png" alt="六级冲刺台">
+        <img src="./assets/cards/card-01-cet6.png" alt="六级冲刺台" width="1200" height="630" fetchpriority="high" decoding="async">
         <div class="body"><div class="meta">01 · 学习站点</div><h3>六级冲刺台 CET-6 Studio</h3><p>3991 全词分档、39 套真题、作文与翻译、原创仿写语料与 8 本打印册。免费、无广告、不用登录。</p><div class="links"><span>在线打开</span><span>源码在 GitHub</span></div></div>
       </a>
-      <a class="card" href="https://github.com/Eugene-hong815/eugene-works/tree/main/skills/exam-review-booklet">
-        <img src="./assets/cards/card-02-exam.png" alt="期末复习资料整理 Skill">
+      <a class="card" href="https://github.com/Eugene-hong815/eugene-works/tree/main/skills/exam-review-booklet" target="_blank" rel="noopener">
+        <img src="./assets/cards/card-02-exam.png" alt="期末复习资料整理 Skill" width="1200" height="630" loading="lazy" decoding="async">
         <div class="body"><div class="meta">02 · Agent Skill</div><h3>期末复习资料整理 v1.3.1</h3><p>从课件、范围、真题到打印册：15 套模板 / 14 种形态，新增资料原子化与横纵对比，学习蓝图、答案机检与整项目审计。</p><div class="links"><span>源码</span><span>ZIP 下载</span><span>32/32 自检</span></div></div>
       </a>
-      <a class="card" href="https://github.com/Eugene-hong815/eugene-works/tree/main/skills/ke-ben-li-de-hui-xiang">
-        <img src="./assets/cards/card-03-keben.png" alt="课本里的回响">
+      <a class="card" href="https://github.com/Eugene-hong815/eugene-works/tree/main/skills/ke-ben-li-de-hui-xiang" target="_blank" rel="noopener">
+        <img src="./assets/cards/card-03-keben.png" alt="课本里的回响" width="1200" height="630" loading="lazy" decoding="async">
         <div class="body"><div class="meta">03 · 智能体提示词包</div><h3>课本里的回响 v4.0</h3><p>用户难受时，从课本、典故、诸子与故事里取一条合适的材料，说清此刻为何成立。</p><div class="links"><span>185 条世界书</span><span>24 张处境卡</span><span>安全分级</span></div></div>
       </a>
       <a class="card" href="./song-wall/">
-        <img src="./assets/cards/card-04-songwall.png" alt="唯一·一首歌">
+        <img src="./assets/cards/card-04-songwall.png" alt="唯一·一首歌" width="1200" height="630" loading="lazy" decoding="async">
         <div class="body"><div class="meta">04 · 校园小站宣传</div><h3>唯一 · 一首歌</h3><p>把今天最想递出去的那首歌留在校园墙上；同曲或同声的人，可以换一首歌，聊半小时。</p><div class="links"><span>9 张配图</span><span>长短文案</span><span>宣传画廊</span></div></div>
       </a>
       <a class="card" href="./beautify-dashboard/demo/index.html">
-        <img src="./assets/cards/card-05-beautify.png" alt="beautify-web-pdf">
+        <img src="./assets/cards/card-05-beautify.png" alt="beautify-web-pdf" width="1200" height="630" loading="lazy" decoding="async">
         <div class="body"><div class="meta">05 · 设计 / 排版 Skill</div><h3>beautify-web-pdf v1.2</h3><p>给 AI 生成的网页、PDF 与 Dashboard 去 AI 味：主题 token、反模式门禁与四套看板风格。</p><div class="links"><span>在线看板 demo</span><span>学术 PPT 验收</span><span>打印模板</span></div></div>
       </a>
-      <a class="card" href="https://github.com/Eugene-hong815/eugene-works/tree/main/skills/skill-library">
-        <img src="./assets/cards/card-06-skills.png" alt="论文提示词库">
+      <a class="card" href="https://github.com/Eugene-hong815/eugene-works/tree/main/skills/skill-library" target="_blank" rel="noopener">
+        <img src="./assets/cards/card-06-skills.png" alt="论文提示词库" width="1200" height="630" loading="lazy" decoding="async">
         <div class="body"><div class="meta">06 · 提示词库</div><h3>论文提示词库 · 公开精选版</h3><p>选题、设计、写作、打磨、投稿、汇报五阶段的 42 份提示词与方法文件，已去除个人信息与本机路径。</p><div class="links"><span>42 份＋4 索引</span><span>5 个阶段</span><span>Markdown 可复用</span></div></div>
       </a>
     </div>
   </div>
 </main>
 <footer class="foot">
-  <div class="wrap"><span>Eugene · 2026 · 学习工具与智能体技能作品集</span><span><a href="https://github.com/Eugene-hong815/eugene-works">github.com/Eugene-hong815/eugene-works</a></span></div>
+  <div class="wrap"><span>Eugene · 2026 · 学习工具与智能体技能作品集</span><span><a href="https://github.com/Eugene-hong815/eugene-works" target="_blank" rel="noopener">github.com/Eugene-hong815/eugene-works</a></span></div>
+  <div class="wrap fine"><span>本站为静态页面，不登录、不设 Cookie；访问计数由 hits.sh 提供（仅记录总浏览次数）。</span><span class="stats"><img src="https://hits.sh/eugene-hong815.github.io/eugene-works.svg?label=%E8%AE%BF%E9%97%AE&amp;color=B34F31&amp;style=flat-square" alt="本站访问计数" height="20" loading="lazy" referrerpolicy="no-referrer"></span></div>
 </footer>
 </body>
 </html>

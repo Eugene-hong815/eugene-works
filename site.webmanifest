@@ -1,0 +1,16 @@
+{
+  "name": "Eugene Works · 把学习，做成趁手的工具",
+  "short_name": "Eugene Works",
+  "description": "六级冲刺台、期末复习资料整理 Skill、课本里的回响、唯一·一首歌、beautify-web-pdf 与论文提示词库。",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F4EEE2",
+  "theme_color": "#1B1F1A",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
