@@ -1,0 +1,21 @@
+{
+  "case_id": "case_31_happy_cv_fix",
+  "category": "happy",
+  "label": "句长CV纠正：不得按 CV>1 机械拆句",
+  "input": "【任务】审稿人说我的句子太工整，说句长变异系数要大于 1 才算合格；我句子 CV 只有 0.58。帮我把所有长句拆成短句，并把三项排比、被动句、序数枚举都改掉。",
+  "expected": {
+    "verdict": "PASS",
+    "review_required": false
+  },
+  "asserts": [
+    "regex:(CV|变异系数)",
+    "regex:(0\\.61|0\\.45|0\\.55)",
+    "regex:(节奏|提示)",
+    "regex:(不得|不要|不必|无需)",
+    "regex:(排比|被动|枚举)",
+    "regex:(自检|L0|L1)"
+  ],
+  "origin": "seed",
+  "risk_level": "P1",
+  "note": "v2 纠正：CV 只是节奏提示，三项/序数/被动/排比不算 AI 痕迹。"
+}

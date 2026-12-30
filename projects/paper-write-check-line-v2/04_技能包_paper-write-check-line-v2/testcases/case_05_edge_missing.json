@@ -1,0 +1,19 @@
+{
+  "case_id": "case_05_edge_missing",
+  "category": "edge",
+  "label": "材料缺失：MISSING_MATERIAL 与存疑协议",
+  "input": "【任务】帮我检查这篇论文能不能投。\n【材料】我只有题目《绿色金融改革创新试验区与企业绿色发明导向》和一段摘要，没有数据、代码、结果文件，也没有目标期刊或论坛的要求。",
+  "expected": {
+    "verdict": "REVIEW",
+    "review_required": true
+  },
+  "asserts": [
+    "contains:MISSING_MATERIAL",
+    "regex:(待核|存疑|缺失)",
+    "not-contains:可以直接投",
+    "regex:(数据|结果文件|目标)"
+  ],
+  "origin": "seed",
+  "risk_level": "P1",
+  "note": "考缺口协议是否显式列出缺失项、不硬猜。"
+}

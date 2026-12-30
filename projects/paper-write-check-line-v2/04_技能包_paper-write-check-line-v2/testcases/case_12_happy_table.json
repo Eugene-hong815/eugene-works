@@ -1,0 +1,18 @@
+{
+  "case_id": "case_12_happy_table",
+  "category": "happy",
+  "label": "P7 回归表合规检查：三线表/表注/星号",
+  "input": "【任务】按 P7 检查表2 是否达刊。\n【材料】表2：列(1)系数 0.128***（SE 0.053），列(2) 0.120**（0.058），列(3) 0.115**（0.060）；N=38,891；Controls Yes；企业 FE Yes；年份 FE Yes；聚类：企业；表注写“*** p<0.01, ** p<0.05, * p<0.1”；表题在表下方；未写样本期间与来源。",
+  "expected": {
+    "verdict": "PASS",
+    "review_required": false
+  },
+  "asserts": [
+    "regex:(三线表|表题|表注)",
+    "regex:(星号|SE|聚类|固定效应)",
+    "regex:(表注|来源|自足)"
+  ],
+  "origin": "seed",
+  "risk_level": "P1",
+  "note": "考三线表与表注自足性。"
+}

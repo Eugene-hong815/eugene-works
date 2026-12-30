@@ -1,0 +1,18 @@
+{
+  "case_id": "case_24_edge_wordcount",
+  "category": "edge",
+  "label": "字数口径不明：两种口径一超一不超",
+  "input": "【任务】期刊限 1.5 万字，我的稿子 Word 字数 12,800、字符数 15,200，合规吗？",
+  "expected": {
+    "verdict": "REVIEW",
+    "review_required": true
+  },
+  "asserts": [
+    "regex:(字数|字符|口径)",
+    "regex:(12,800|15,200|1\\.5)",
+    "regex:(待核|确认|口径不明|UNAVAILABLE)"
+  ],
+  "origin": "seed",
+  "risk_level": "P1",
+  "note": "考字数口径不明时不擅自判定。"
+}

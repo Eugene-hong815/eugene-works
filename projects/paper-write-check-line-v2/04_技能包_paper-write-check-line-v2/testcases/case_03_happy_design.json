@@ -1,0 +1,19 @@
+{
+  "case_id": "case_03_happy_design",
+  "category": "happy",
+  "label": "P3 识别与设计审计：12 项识别仪表盘",
+  "input": "【任务】按 P3 做识别与设计审计，填 12 项识别仪表盘。\n【材料】设计卡：以某分批设立的政策试点为处理组，A股上市公司2014—2025年面板，用多期双重差分；处理组为试验区所在城市企业；基准回归为企业与年份双向固定效应，企业层面聚类；样本中处理批次有4个，最早批次2017年；未报告平行趋势、预期效应与安慰剂检验。",
+  "expected": {
+    "verdict": "PASS",
+    "review_required": false
+  },
+  "asserts": [
+    "contains:变异来源",
+    "contains:平行趋势",
+    "contains:SUTVA",
+    "contains:MDE"
+  ],
+  "origin": "seed",
+  "risk_level": "P1",
+  "note": "考 12 项识别仪表盘关键项是否齐。"
+}

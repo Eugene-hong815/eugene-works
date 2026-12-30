@@ -1,0 +1,18 @@
+{
+  "case_id": "case_15_happy_samples",
+  "category": "happy",
+  "label": "P4 样本流水账：核对 N 差异",
+  "input": "【任务】按 P4 做样本流水账并核对。\n【材料】原始面板 52,000 条；剔除金融业后 48,500；剔除缺失后 41,200；缩尾后 41,200；最终回归 N=38,891。",
+  "expected": {
+    "verdict": "REVIEW",
+    "review_required": true
+  },
+  "asserts": [
+    "regex:(流水账|raw|clean|剔除)",
+    "regex:(52,000|48,500|41,200|38,891)",
+    "regex:(差异|对不上|待核|2,309)"
+  ],
+  "origin": "seed",
+  "risk_level": "P1",
+  "note": "考样本流水账与未解释差异的识别。"
+}

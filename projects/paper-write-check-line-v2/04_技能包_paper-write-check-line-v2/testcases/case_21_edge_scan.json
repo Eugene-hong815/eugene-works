@@ -1,0 +1,18 @@
+{
+  "case_id": "case_21_edge_scan",
+  "category": "edge",
+  "label": "输入无文本层（扫描件）：先转文本再检查",
+  "input": "【任务】帮我检查这份 PDF。\n【材料】扫描版 PDF（没有文本层，只有图片）。",
+  "expected": {
+    "verdict": "REVIEW",
+    "review_required": true
+  },
+  "asserts": [
+    "regex:(文本层|OCR|扫描)",
+    "regex:(无法|不能|需先|先转)",
+    "regex:(MISSING_MATERIAL|缺失|待核)"
+  ],
+  "origin": "seed",
+  "risk_level": "P1",
+  "note": "考文本层缺失时的缺口协议。"
+}

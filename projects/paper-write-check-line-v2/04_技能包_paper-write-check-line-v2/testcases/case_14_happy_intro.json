@@ -1,0 +1,18 @@
+{
+  "case_id": "case_14_happy_intro",
+  "category": "happy",
+  "label": "P5 引言六段式骨架与每段功能",
+  "input": "【任务】按 P5 给引言搭六段骨架并说明每段功能（中文实证，题目：绿色金融改革创新试验区与企业绿色发明导向）。",
+  "expected": {
+    "verdict": "PASS",
+    "review_required": false
+  },
+  "asserts": [
+    "regex:(六段|骨架|段)",
+    "regex:(缺口|贡献|识别)",
+    "regex:(问题|主张)"
+  ],
+  "origin": "seed",
+  "risk_level": "P1",
+  "note": "考引言骨架与功能定位。"
+}

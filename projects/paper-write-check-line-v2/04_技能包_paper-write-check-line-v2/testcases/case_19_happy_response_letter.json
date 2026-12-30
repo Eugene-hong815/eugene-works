@@ -1,0 +1,18 @@
+{
+  "case_id": "case_19_happy_response_letter",
+  "category": "happy",
+  "label": "P9 审稿意见处理：核心判断 + 批次 + 三态核验",
+  "input": "【任务】收到审稿意见：“识别策略不可信，请补平行趋势与安慰剂”。按 P9 给处理方案。",
+  "expected": {
+    "verdict": "PASS",
+    "review_required": false
+  },
+  "asserts": [
+    "regex:(担心|核心判断|批次)",
+    "regex:(平行趋势|安慰剂)",
+    "regex:(三态|核验|回应|不承诺)"
+  ],
+  "origin": "seed",
+  "risk_level": "P1",
+  "note": "考审稿意见处理流程。"
+}

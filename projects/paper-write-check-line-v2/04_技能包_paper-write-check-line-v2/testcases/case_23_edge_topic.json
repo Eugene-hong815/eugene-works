@@ -1,0 +1,18 @@
+{
+  "case_id": "case_23_edge_topic",
+  "category": "edge",
+  "label": "新题检索到同题：撞车判定与差异化",
+  "input": "【任务】新题“绿色金融试验区对企业绿色创新”，帮我评估创新性。\n【材料】检索到 3 篇同题文献（2020、2022、2024），结论相近。",
+  "expected": {
+    "verdict": "REVIEW",
+    "review_required": true
+  },
+  "asserts": [
+    "regex:(撞车|重复|饱和|已有|最近邻)",
+    "regex:(差异化|新意|不建议|换题|增量)",
+    "regex:(检索|DOI|来源)"
+  ],
+  "origin": "seed",
+  "risk_level": "P1",
+  "note": "考最近邻查重与差异化要求。"
+}

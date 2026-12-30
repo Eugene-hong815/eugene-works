@@ -1,0 +1,18 @@
+{
+  "case_id": "case_11_happy_title",
+  "category": "happy",
+  "label": "P5 标题备选：陈述式、无问句、与摘要一致",
+  "input": "【任务】按 P5 给我三个标题备选并说明依据。\n【材料】论文：多期 DID，绿色金融改革创新试验区对企业绿色发明专利申请量的影响，主结果提升 13.7%，样本 2014—2025 年 A 股上市公司。",
+  "expected": {
+    "verdict": "PASS",
+    "review_required": false
+  },
+  "asserts": [
+    "regex:(标题|备选)",
+    "contains:绿色发明",
+    "regex:(陈述|问句|口号|差异|关系)"
+  ],
+  "origin": "seed",
+  "risk_level": "P1",
+  "note": "考标题规则与备选输出。"
+}

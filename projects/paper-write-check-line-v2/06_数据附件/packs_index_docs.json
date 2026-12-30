@@ -1,0 +1,57 @@
+{
+  "packs": [
+    {
+      "pack": "D_01.txt",
+      "items": 57,
+      "chars": 118942
+    },
+    {
+      "pack": "D_02.txt",
+      "items": 31,
+      "chars": 112854
+    },
+    {
+      "pack": "D_03.txt",
+      "items": 8,
+      "chars": 126204
+    },
+    {
+      "pack": "D_04.txt",
+      "items": 15,
+      "chars": 91786
+    },
+    {
+      "pack": "D_05.txt",
+      "items": 8,
+      "chars": 120949
+    },
+    {
+      "pack": "D_06.txt",
+      "items": 9,
+      "chars": 84571
+    },
+    {
+      "pack": "D_07.txt",
+      "items": 10,
+      "chars": 122622
+    },
+    {
+      "pack": "D_08.txt",
+      "items": 10,
+      "chars": 116870
+    },
+    {
+      "pack": "D_09.txt",
+      "items": 7,
+      "chars": 122934
+    },
+    {
+      "pack": "D_10.txt",
+      "items": 5,
+      "chars": 33579
+    }
+  ],
+  "total_packs": 10,
+  "total_chars": 1051311,
+  "doc_items": 160
+}

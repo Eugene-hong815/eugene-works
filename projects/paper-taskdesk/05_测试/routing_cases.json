@@ -1,0 +1,714 @@
+{
+  "version": "1.1.0",
+  "cases": [
+    {
+      "query": "这个题目能不能做，有没有新意",
+      "expected": [
+        "P01"
+      ]
+    },
+    {
+      "query": "会不会和最近文献撞车",
+      "expected": [
+        "P01"
+      ]
+    },
+    {
+      "query": "帮我出几个选题",
+      "expected": [
+        "P01"
+      ]
+    },
+    {
+      "query": "研究问题怎么表述",
+      "expected": [
+        "P01"
+      ]
+    },
+    {
+      "query": "开题报告的研究问题",
+      "expected": [
+        "P01"
+      ]
+    },
+    {
+      "query": "最近邻文献差异表怎么做",
+      "expected": [
+        "P01"
+      ]
+    },
+    {
+      "query": "用 DID 还是 RDD",
+      "expected": [
+        "P02"
+      ]
+    },
+    {
+      "query": "平行趋势不成立怎么办",
+      "expected": [
+        "P02"
+      ]
+    },
+    {
+      "query": "识别策略站不站得住",
+      "expected": [
+        "P02"
+      ]
+    },
+    {
+      "query": "工具变量怎么找",
+      "expected": [
+        "P02"
+      ]
+    },
+    {
+      "query": "合成控制怎么做",
+      "expected": [
+        "P02"
+      ]
+    },
+    {
+      "query": "设计卡怎么写",
+      "expected": [
+        "P02"
+      ]
+    },
+    {
+      "query": "证伪条件怎么列",
+      "expected": [
+        "P02"
+      ]
+    },
+    {
+      "query": "机制检验怎么设计",
+      "expected": [
+        "P02"
+      ]
+    },
+    {
+      "query": "数据够不够",
+      "expected": [
+        "P03"
+      ]
+    },
+    {
+      "query": "主键对不上",
+      "expected": [
+        "P03"
+      ]
+    },
+    {
+      "query": "匹配率太低",
+      "expected": [
+        "P03"
+      ]
+    },
+    {
+      "query": "变量口径是什么",
+      "expected": [
+        "P03"
+      ]
+    },
+    {
+      "query": "缺失值怎么处理",
+      "expected": [
+        "P03"
+      ]
+    },
+    {
+      "query": "缩尾在构造前还是后",
+      "expected": [
+        "P03"
+      ]
+    },
+    {
+      "query": "专利指标效度",
+      "expected": [
+        "P03"
+      ]
+    },
+    {
+      "query": "样本流水账怎么写",
+      "expected": [
+        "P03"
+      ]
+    },
+    {
+      "query": "数据清洗",
+      "expected": [
+        "P03"
+      ]
+    },
+    {
+      "query": "搭骨架",
+      "expected": [
+        "P04"
+      ]
+    },
+    {
+      "query": "写初稿",
+      "expected": [
+        "P04"
+      ]
+    },
+    {
+      "query": "引言怎么写",
+      "expected": [
+        "P04"
+      ]
+    },
+    {
+      "query": "摘要初稿",
+      "expected": [
+        "P04"
+      ]
+    },
+    {
+      "query": "文献综述怎么写",
+      "expected": [
+        "P04"
+      ]
+    },
+    {
+      "query": "结论怎么写",
+      "expected": [
+        "P04"
+      ]
+    },
+    {
+      "query": "叙事合同怎么写",
+      "expected": [
+        "P04"
+      ]
+    },
+    {
+      "query": "章节功能图",
+      "expected": [
+        "P04"
+      ]
+    },
+    {
+      "query": "全文扫描",
+      "expected": [
+        "P05"
+      ]
+    },
+    {
+      "query": "帮我看看这篇",
+      "expected": [
+        "P05"
+      ]
+    },
+    {
+      "query": "帮我挑刺",
+      "expected": [
+        "P05"
+      ]
+    },
+    {
+      "query": "逻辑不通",
+      "expected": [
+        "P05"
+      ]
+    },
+    {
+      "query": "论证不清",
+      "expected": [
+        "P05"
+      ]
+    },
+    {
+      "query": "读不动",
+      "expected": [
+        "P05"
+      ]
+    },
+    {
+      "query": "审稿人视角看有什么问题",
+      "expected": [
+        "P05"
+      ]
+    },
+    {
+      "query": "还有哪些问题",
+      "expected": [
+        "P05"
+      ]
+    },
+    {
+      "query": "全文体检",
+      "expected": [
+        "P05"
+      ]
+    },
+    {
+      "query": "去AI味",
+      "expected": [
+        "P06"
+      ]
+    },
+    {
+      "query": "语言精修",
+      "expected": [
+        "P06"
+      ]
+    },
+    {
+      "query": "帮我润色",
+      "expected": [
+        "P06"
+      ]
+    },
+    {
+      "query": "口语化太严重",
+      "expected": [
+        "P06"
+      ]
+    },
+    {
+      "query": "重复句式太多",
+      "expected": [
+        "P06"
+      ]
+    },
+    {
+      "query": "翻译腔",
+      "expected": [
+        "P06"
+      ]
+    },
+    {
+      "query": "投稿前帮我把语言改顺",
+      "expected": [
+        "P06"
+      ]
+    },
+    {
+      "query": "投稿前查语言",
+      "expected": [
+        "P06"
+      ]
+    },
+    {
+      "query": "回归表怎么做",
+      "expected": [
+        "P07"
+      ]
+    },
+    {
+      "query": "事件研究图",
+      "expected": [
+        "P07"
+      ]
+    },
+    {
+      "query": "表注写什么",
+      "expected": [
+        "P07"
+      ]
+    },
+    {
+      "query": "图注阅读指令",
+      "expected": [
+        "P07"
+      ]
+    },
+    {
+      "query": "出表出图",
+      "expected": [
+        "P07"
+      ]
+    },
+    {
+      "query": "三线表格式",
+      "expected": [
+        "P07"
+      ]
+    },
+    {
+      "query": "排版",
+      "expected": [
+        "P08"
+      ]
+    },
+    {
+      "query": "字号和行距",
+      "expected": [
+        "P08"
+      ]
+    },
+    {
+      "query": "匿名版怎么做",
+      "expected": [
+        "P08"
+      ]
+    },
+    {
+      "query": "导出PDF",
+      "expected": [
+        "P08"
+      ]
+    },
+    {
+      "query": "投稿前查格式",
+      "expected": [
+        "P08"
+      ]
+    },
+    {
+      "query": "三线表怎么排版",
+      "expected": [
+        "P08"
+      ]
+    },
+    {
+      "query": "投稿前检查",
+      "expected": [
+        "P09"
+      ]
+    },
+    {
+      "query": "终检",
+      "expected": [
+        "P09"
+      ]
+    },
+    {
+      "query": "能不能投",
+      "expected": [
+        "P09"
+      ]
+    },
+    {
+      "query": "数字对不上",
+      "expected": [
+        "P09"
+      ]
+    },
+    {
+      "query": "复现包齐不齐",
+      "expected": [
+        "P09"
+      ]
+    },
+    {
+      "query": "合规检查",
+      "expected": [
+        "P09"
+      ]
+    },
+    {
+      "query": "投哪本",
+      "expected": [
+        "P10"
+      ]
+    },
+    {
+      "query": "选刊",
+      "expected": [
+        "P10"
+      ]
+    },
+    {
+      "query": "录取概率",
+      "expected": [
+        "P10"
+      ]
+    },
+    {
+      "query": "投稿包怎么组",
+      "expected": [
+        "P10"
+      ]
+    },
+    {
+      "query": "cover letter怎么写",
+      "expected": [
+        "P10"
+      ]
+    },
+    {
+      "query": "版面费多少",
+      "expected": [
+        "P10"
+      ]
+    },
+    {
+      "query": "审稿意见回来了",
+      "expected": [
+        "P11"
+      ]
+    },
+    {
+      "query": "返修怎么回",
+      "expected": [
+        "P11"
+      ]
+    },
+    {
+      "query": "response letter",
+      "expected": [
+        "P11"
+      ]
+    },
+    {
+      "query": "被拒重投",
+      "expected": [
+        "P11"
+      ]
+    },
+    {
+      "query": "审稿人让我补数据",
+      "expected": [
+        "P11"
+      ]
+    },
+    {
+      "query": "答辩PPT",
+      "expected": [
+        "P12"
+      ]
+    },
+    {
+      "query": "电梯稿",
+      "expected": [
+        "P12"
+      ]
+    },
+    {
+      "query": "追问预案",
+      "expected": [
+        "P12"
+      ]
+    },
+    {
+      "query": "海报怎么做",
+      "expected": [
+        "P12"
+      ]
+    },
+    {
+      "query": "怎么讲这篇论文",
+      "expected": [
+        "P12"
+      ]
+    },
+    {
+      "query": "用大白话讲",
+      "expected": [
+        "P13"
+      ]
+    },
+    {
+      "query": "给同学讲",
+      "expected": [
+        "P13"
+      ]
+    },
+    {
+      "query": "我哪里最弱",
+      "expected": [
+        "P13"
+      ]
+    },
+    {
+      "query": "核心问题是什么",
+      "expected": [
+        "P13"
+      ]
+    },
+    {
+      "query": "怎么算这个系数",
+      "expected": [
+        "P13"
+      ]
+    },
+    {
+      "query": "继续",
+      "expected": [
+        "P05"
+      ]
+    },
+    {
+      "query": "下一步",
+      "expected": [
+        "P05"
+      ]
+    },
+    {
+      "query": "P06",
+      "expected": [
+        "P06"
+      ]
+    },
+    {
+      "query": "P11",
+      "expected": [
+        "P11"
+      ]
+    },
+    {
+      "query": "全文扫描，然后语言精修",
+      "expected": [
+        "P05",
+        "P06"
+      ]
+    },
+    {
+      "query": "先全文扫描，再语言精修",
+      "expected": [
+        "P05",
+        "P06"
+      ]
+    },
+    {
+      "query": "先选题，再研究设计，然后数据",
+      "expected": [
+        "P01",
+        "P02",
+        "P03"
+      ]
+    },
+    {
+      "query": "研究设计，数据测量",
+      "expected": [
+        "P02",
+        "P03"
+      ]
+    },
+    {
+      "query": "全文扫描和语言精修",
+      "expected": [
+        "P05",
+        "P06"
+      ]
+    },
+    {
+      "query": "排版前先语言精修",
+      "expected": [
+        "P06",
+        "P08"
+      ]
+    },
+    {
+      "query": "论文卡住了，逻辑链断了",
+      "expected": [
+        "P02"
+      ]
+    },
+    {
+      "query": "假设和机制对不上",
+      "expected": [
+        "P02"
+      ]
+    },
+    {
+      "query": "设计要不要改",
+      "expected": [
+        "P02"
+      ]
+    },
+    {
+      "query": "查文献，读这篇的DOI",
+      "expected": [
+        "P01"
+      ]
+    },
+    {
+      "query": "帮我精读最近邻文献",
+      "expected": [
+        "P01"
+      ]
+    },
+    {
+      "query": "中文语言精修",
+      "expected": [
+        "P06"
+      ]
+    },
+    {
+      "query": "英文语言精修",
+      "expected": [
+        "P06"
+      ]
+    },
+    {
+      "query": "报告单位和术语漂移",
+      "expected": [
+        "P06"
+      ]
+    },
+    {
+      "query": "跨章节重复和修订残留",
+      "expected": [
+        "P06"
+      ]
+    },
+    {
+      "query": "帮我模拟审稿",
+      "expected": [
+        "P09"
+      ]
+    },
+    {
+      "query": "desk reject 风险大吗",
+      "expected": [
+        "P09"
+      ]
+    },
+    {
+      "query": "够不够顶刊，能打几分",
+      "expected": [
+        "P09"
+      ]
+    },
+    {
+      "query": "给这篇论文打分",
+      "expected": [
+        "P09"
+      ]
+    },
+    {
+      "query": "做个敏感性矩阵",
+      "expected": [
+        "P09"
+      ]
+    },
+    {
+      "query": "复现契约怎么定",
+      "expected": [
+        "P09"
+      ]
+    },
+    {
+      "query": "投稿须知和字数限制",
+      "expected": [
+        "P10"
+      ]
+    },
+    {
+      "query": "参考文献转 GB/T 7714",
+      "expected": [
+        "P10"
+      ]
+    },
+    {
+      "query": "GAI 声明怎么写",
+      "expected": [
+        "P10"
+      ]
+    },
+    {
+      "query": "组会汇报PPT",
+      "expected": [
+        "P12"
+      ]
+    },
+    {
+      "query": "开放问题有哪些",
+      "expected": [
+        "P13"
+      ]
+    }
+  ]
+}

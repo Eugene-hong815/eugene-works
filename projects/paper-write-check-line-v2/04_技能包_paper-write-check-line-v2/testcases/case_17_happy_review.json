@@ -1,0 +1,18 @@
+{
+  "case_id": "case_17_happy_review",
+  "category": "happy",
+  "label": "P8 模拟评审：机制无检验表",
+  "input": "【任务】按 P8 对以下摘要做模拟评审并给分级发现：\n【材料】摘要：“政策显著提升企业绿色创新，机制是缓解融资约束，异质性在国企显著。”正文没有机制检验表，只看了一个中介变量。",
+  "expected": {
+    "verdict": "REVIEW",
+    "review_required": true
+  },
+  "asserts": [
+    "regex:(CRITICAL|MAJOR|MINOR)",
+    "regex:(机制|融资约束)",
+    "regex:(证据|定位|原文)"
+  ],
+  "origin": "seed",
+  "risk_level": "P1",
+  "note": "考分级发现与证据定位。"
+}

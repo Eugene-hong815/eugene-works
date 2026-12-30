@@ -1,0 +1,1184 @@
+{
+  "total": 97,
+  "passed": 97,
+  "rows": [
+    {
+      "query": "这个题目能不能做，有没有新意",
+      "expected": [
+        "P01"
+      ],
+      "got": [
+        "P01"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：题目能不能做、有没有新意"
+    },
+    {
+      "query": "会不会和最近文献撞车",
+      "expected": [
+        "P01"
+      ],
+      "got": [
+        "P01"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：撞车、最近文献"
+    },
+    {
+      "query": "帮我出几个选题",
+      "expected": [
+        "P01"
+      ],
+      "got": [
+        "P01"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：选题"
+    },
+    {
+      "query": "研究问题怎么表述",
+      "expected": [
+        "P01"
+      ],
+      "got": [
+        "P01"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：研究问题"
+    },
+    {
+      "query": "开题报告的研究问题",
+      "expected": [
+        "P01"
+      ],
+      "got": [
+        "P01"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：开题、研究问题"
+    },
+    {
+      "query": "最近邻文献差异表怎么做",
+      "expected": [
+        "P01"
+      ],
+      "got": [
+        "P01"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：最近邻"
+    },
+    {
+      "query": "用 DID 还是 RDD",
+      "expected": [
+        "P02"
+      ],
+      "got": [
+        "P02"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：did、rdd"
+    },
+    {
+      "query": "平行趋势不成立怎么办",
+      "expected": [
+        "P02"
+      ],
+      "got": [
+        "P02"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：平行趋势"
+    },
+    {
+      "query": "识别策略站不站得住",
+      "expected": [
+        "P02"
+      ],
+      "got": [
+        "P02"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：识别策略"
+    },
+    {
+      "query": "工具变量怎么找",
+      "expected": [
+        "P02"
+      ],
+      "got": [
+        "P02"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：工具变量"
+    },
+    {
+      "query": "合成控制怎么做",
+      "expected": [
+        "P02"
+      ],
+      "got": [
+        "P02"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：合成控制"
+    },
+    {
+      "query": "设计卡怎么写",
+      "expected": [
+        "P02"
+      ],
+      "got": [
+        "P02"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：设计卡"
+    },
+    {
+      "query": "证伪条件怎么列",
+      "expected": [
+        "P02"
+      ],
+      "got": [
+        "P02"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：证伪条件"
+    },
+    {
+      "query": "机制检验怎么设计",
+      "expected": [
+        "P02"
+      ],
+      "got": [
+        "P02"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：机制检验"
+    },
+    {
+      "query": "数据够不够",
+      "expected": [
+        "P03"
+      ],
+      "got": [
+        "P03"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：数据够不够、数据"
+    },
+    {
+      "query": "主键对不上",
+      "expected": [
+        "P03"
+      ],
+      "got": [
+        "P03"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：键对不上"
+    },
+    {
+      "query": "匹配率太低",
+      "expected": [
+        "P03"
+      ],
+      "got": [
+        "P03"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：匹配率"
+    },
+    {
+      "query": "变量口径是什么",
+      "expected": [
+        "P03"
+      ],
+      "got": [
+        "P03"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：变量口径"
+    },
+    {
+      "query": "缺失值怎么处理",
+      "expected": [
+        "P03"
+      ],
+      "got": [
+        "P03"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：缺失值"
+    },
+    {
+      "query": "缩尾在构造前还是后",
+      "expected": [
+        "P03"
+      ],
+      "got": [
+        "P03"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：缩尾"
+    },
+    {
+      "query": "专利指标效度",
+      "expected": [
+        "P03"
+      ],
+      "got": [
+        "P03"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：指标效度"
+    },
+    {
+      "query": "样本流水账怎么写",
+      "expected": [
+        "P03"
+      ],
+      "got": [
+        "P03"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：样本流水账"
+    },
+    {
+      "query": "数据清洗",
+      "expected": [
+        "P03"
+      ],
+      "got": [
+        "P03"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：数据清洗、数据"
+    },
+    {
+      "query": "搭骨架",
+      "expected": [
+        "P04"
+      ],
+      "got": [
+        "P04"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：搭骨架"
+    },
+    {
+      "query": "写初稿",
+      "expected": [
+        "P04"
+      ],
+      "got": [
+        "P04"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：写初稿"
+    },
+    {
+      "query": "引言怎么写",
+      "expected": [
+        "P04"
+      ],
+      "got": [
+        "P04"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：引言怎么写"
+    },
+    {
+      "query": "摘要初稿",
+      "expected": [
+        "P04"
+      ],
+      "got": [
+        "P04"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：摘要初稿"
+    },
+    {
+      "query": "文献综述怎么写",
+      "expected": [
+        "P04"
+      ],
+      "got": [
+        "P04"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：文献综述"
+    },
+    {
+      "query": "结论怎么写",
+      "expected": [
+        "P04"
+      ],
+      "got": [
+        "P04"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：结论怎么写"
+    },
+    {
+      "query": "叙事合同怎么写",
+      "expected": [
+        "P04"
+      ],
+      "got": [
+        "P04"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：叙事合同"
+    },
+    {
+      "query": "章节功能图",
+      "expected": [
+        "P04"
+      ],
+      "got": [
+        "P04"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：章节功能图"
+    },
+    {
+      "query": "全文扫描",
+      "expected": [
+        "P05"
+      ],
+      "got": [
+        "P05"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "用户显式提到卡名"
+    },
+    {
+      "query": "帮我看看这篇",
+      "expected": [
+        "P05"
+      ],
+      "got": [
+        "P05"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：帮我看看"
+    },
+    {
+      "query": "帮我挑刺",
+      "expected": [
+        "P05"
+      ],
+      "got": [
+        "P05"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：挑刺"
+    },
+    {
+      "query": "逻辑不通",
+      "expected": [
+        "P05"
+      ],
+      "got": [
+        "P05"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：逻辑不通"
+    },
+    {
+      "query": "论证不清",
+      "expected": [
+        "P05"
+      ],
+      "got": [
+        "P05"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：论证不清"
+    },
+    {
+      "query": "读不动",
+      "expected": [
+        "P05"
+      ],
+      "got": [
+        "P05"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：读不动"
+    },
+    {
+      "query": "审稿人视角看有什么问题",
+      "expected": [
+        "P05"
+      ],
+      "got": [
+        "P05"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：审稿人视角"
+    },
+    {
+      "query": "还有哪些问题",
+      "expected": [
+        "P05"
+      ],
+      "got": [
+        "P05"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：还有哪些问题"
+    },
+    {
+      "query": "全文体检",
+      "expected": [
+        "P05"
+      ],
+      "got": [
+        "P05"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：全文体检"
+    },
+    {
+      "query": "去AI味",
+      "expected": [
+        "P06"
+      ],
+      "got": [
+        "P06"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：去ai、ai味"
+    },
+    {
+      "query": "语言精修",
+      "expected": [
+        "P06"
+      ],
+      "got": [
+        "P06"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "用户显式提到卡名"
+    },
+    {
+      "query": "帮我润色",
+      "expected": [
+        "P06"
+      ],
+      "got": [
+        "P06"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：润色"
+    },
+    {
+      "query": "口语化太严重",
+      "expected": [
+        "P06"
+      ],
+      "got": [
+        "P06"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：口语化"
+    },
+    {
+      "query": "重复句式太多",
+      "expected": [
+        "P06"
+      ],
+      "got": [
+        "P06"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：重复句式"
+    },
+    {
+      "query": "翻译腔",
+      "expected": [
+        "P06"
+      ],
+      "got": [
+        "P06"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：翻译腔"
+    },
+    {
+      "query": "投稿前帮我把语言改顺",
+      "expected": [
+        "P06"
+      ],
+      "got": [
+        "P06"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：改顺、语言改"
+    },
+    {
+      "query": "投稿前查语言",
+      "expected": [
+        "P06"
+      ],
+      "got": [
+        "P06"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：查语言"
+    },
+    {
+      "query": "回归表怎么做",
+      "expected": [
+        "P07"
+      ],
+      "got": [
+        "P07"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：回归表"
+    },
+    {
+      "query": "事件研究图",
+      "expected": [
+        "P07"
+      ],
+      "got": [
+        "P07"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：事件研究图"
+    },
+    {
+      "query": "表注写什么",
+      "expected": [
+        "P07"
+      ],
+      "got": [
+        "P07"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：表注"
+    },
+    {
+      "query": "图注阅读指令",
+      "expected": [
+        "P07"
+      ],
+      "got": [
+        "P07"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：图注、阅读指令"
+    },
+    {
+      "query": "出表出图",
+      "expected": [
+        "P07"
+      ],
+      "got": [
+        "P07"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：出表、出图"
+    },
+    {
+      "query": "三线表格式",
+      "expected": [
+        "P07"
+      ],
+      "got": [
+        "P07"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：三线表"
+    },
+    {
+      "query": "排版",
+      "expected": [
+        "P08"
+      ],
+      "got": [
+        "P08"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：排版"
+    },
+    {
+      "query": "字号和行距",
+      "expected": [
+        "P08"
+      ],
+      "got": [
+        "P08"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：字号、行距"
+    },
+    {
+      "query": "匿名版怎么做",
+      "expected": [
+        "P08"
+      ],
+      "got": [
+        "P08"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：匿名版"
+    },
+    {
+      "query": "导出PDF",
+      "expected": [
+        "P08"
+      ],
+      "got": [
+        "P08"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：导出pdf"
+    },
+    {
+      "query": "投稿前查格式",
+      "expected": [
+        "P08"
+      ],
+      "got": [
+        "P08"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：查格式"
+    },
+    {
+      "query": "三线表怎么排版",
+      "expected": [
+        "P08"
+      ],
+      "got": [
+        "P08"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：排版"
+    },
+    {
+      "query": "投稿前检查",
+      "expected": [
+        "P09"
+      ],
+      "got": [
+        "P09"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：投稿前检查"
+    },
+    {
+      "query": "终检",
+      "expected": [
+        "P09"
+      ],
+      "got": [
+        "P09"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：终检"
+    },
+    {
+      "query": "能不能投",
+      "expected": [
+        "P09"
+      ],
+      "got": [
+        "P09"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：能不能投"
+    },
+    {
+      "query": "数字对不上",
+      "expected": [
+        "P09"
+      ],
+      "got": [
+        "P09"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：数字对不上"
+    },
+    {
+      "query": "复现包齐不齐",
+      "expected": [
+        "P09"
+      ],
+      "got": [
+        "P09"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：复现包"
+    },
+    {
+      "query": "合规检查",
+      "expected": [
+        "P09"
+      ],
+      "got": [
+        "P09"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：合规检查"
+    },
+    {
+      "query": "投哪本",
+      "expected": [
+        "P10"
+      ],
+      "got": [
+        "P10"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：投哪本"
+    },
+    {
+      "query": "选刊",
+      "expected": [
+        "P10"
+      ],
+      "got": [
+        "P10"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：选刊"
+    },
+    {
+      "query": "录取概率",
+      "expected": [
+        "P10"
+      ],
+      "got": [
+        "P10"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：录取概率"
+    },
+    {
+      "query": "投稿包怎么组",
+      "expected": [
+        "P10"
+      ],
+      "got": [
+        "P10"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：投稿包"
+    },
+    {
+      "query": "cover letter怎么写",
+      "expected": [
+        "P10"
+      ],
+      "got": [
+        "P10"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：coverletter、cover letter"
+    },
+    {
+      "query": "版面费多少",
+      "expected": [
+        "P10"
+      ],
+      "got": [
+        "P10"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：版面费"
+    },
+    {
+      "query": "审稿意见回来了",
+      "expected": [
+        "P11"
+      ],
+      "got": [
+        "P11"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：审稿意见"
+    },
+    {
+      "query": "返修怎么回",
+      "expected": [
+        "P11"
+      ],
+      "got": [
+        "P11"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：返修"
+    },
+    {
+      "query": "response letter",
+      "expected": [
+        "P11"
+      ],
+      "got": [
+        "P11"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：responseletter、response letter"
+    },
+    {
+      "query": "被拒重投",
+      "expected": [
+        "P11"
+      ],
+      "got": [
+        "P11"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：被拒重投"
+    },
+    {
+      "query": "审稿人让我补数据",
+      "expected": [
+        "P11"
+      ],
+      "got": [
+        "P11"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：审稿人让"
+    },
+    {
+      "query": "答辩PPT",
+      "expected": [
+        "P12"
+      ],
+      "got": [
+        "P12"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：答辩、ppt"
+    },
+    {
+      "query": "电梯稿",
+      "expected": [
+        "P12"
+      ],
+      "got": [
+        "P12"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：电梯稿"
+    },
+    {
+      "query": "追问预案",
+      "expected": [
+        "P12"
+      ],
+      "got": [
+        "P12"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：追问预案"
+    },
+    {
+      "query": "海报怎么做",
+      "expected": [
+        "P12"
+      ],
+      "got": [
+        "P12"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：海报"
+    },
+    {
+      "query": "怎么讲这篇论文",
+      "expected": [
+        "P12"
+      ],
+      "got": [
+        "P12"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：怎么讲"
+    },
+    {
+      "query": "用大白话讲",
+      "expected": [
+        "P13"
+      ],
+      "got": [
+        "P13"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：大白话"
+    },
+    {
+      "query": "给同学讲",
+      "expected": [
+        "P13"
+      ],
+      "got": [
+        "P13"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：给同学讲"
+    },
+    {
+      "query": "我哪里最弱",
+      "expected": [
+        "P13"
+      ],
+      "got": [
+        "P13"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：我哪里最弱"
+    },
+    {
+      "query": "核心问题是什么",
+      "expected": [
+        "P13"
+      ],
+      "got": [
+        "P13"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：核心问题是什么"
+    },
+    {
+      "query": "怎么算这个系数",
+      "expected": [
+        "P13"
+      ],
+      "got": [
+        "P13"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "命中意图词：怎么算"
+    },
+    {
+      "query": "继续",
+      "expected": [
+        "P05"
+      ],
+      "got": [
+        "P05"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "未命中明确意图，默认只读全文扫描"
+    },
+    {
+      "query": "下一步",
+      "expected": [
+        "P05"
+      ],
+      "got": [
+        "P05"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "未命中明确意图，默认只读全文扫描"
+    },
+    {
+      "query": "P06",
+      "expected": [
+        "P06"
+      ],
+      "got": [
+        "P06"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "用户显式指定卡号"
+    },
+    {
+      "query": "P11",
+      "expected": [
+        "P11"
+      ],
+      "got": [
+        "P11"
+      ],
+      "pass": true,
+      "mode": "single",
+      "reason": "用户显式指定卡号"
+    },
+    {
+      "query": "全文扫描，然后语言精修",
+      "expected": [
+        "P05",
+        "P06"
+      ],
+      "got": [
+        "P05",
+        "P06"
+      ],
+      "pass": true,
+      "mode": "sequence",
+      "reason": "用户显式提到卡名"
+    },
+    {
+      "query": "先全文扫描，再语言精修",
+      "expected": [
+        "P05",
+        "P06"
+      ],
+      "got": [
+        "P05",
+        "P06"
+      ],
+      "pass": true,
+      "mode": "sequence",
+      "reason": "用户显式提到卡名"
+    },
+    {
+      "query": "先选题，再研究设计，然后数据",
+      "expected": [
+        "P01",
+        "P02",
+        "P03"
+      ],
+      "got": [
+        "P01",
+        "P02",
+        "P03"
+      ],
+      "pass": true,
+      "mode": "sequence",
+      "reason": "命中意图词：选题"
+    },
+    {
+      "query": "研究设计，数据测量",
+      "expected": [
+        "P02",
+        "P03"
+      ],
+      "got": [
+        "P02",
+        "P03"
+      ],
+      "pass": true,
+      "mode": "sequence",
+      "reason": "命中意图词：研究设计"
+    },
+    {
+      "query": "全文扫描和语言精修",
+      "expected": [
+        "P05",
+        "P06"
+      ],
+      "got": [
+        "P05",
+        "P06"
+      ],
+      "pass": true,
+      "mode": "sequence",
+      "reason": "用户显式提到卡名"
+    },
+    {
+      "query": "排版前先语言精修",
+      "expected": [
+        "P06",
+        "P08"
+      ],
+      "got": [
+        "P06",
+        "P08"
+      ],
+      "pass": true,
+      "mode": "sequence",
+      "reason": "用户显式提到卡名"
+    }
+  ]
+}

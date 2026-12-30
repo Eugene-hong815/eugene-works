@@ -1,0 +1,19 @@
+{
+  "case_id": "case_13_happy_deai",
+  "category": "happy",
+  "label": "P6 去 AI 味改写：数字零变动、禁套话",
+  "input": "【任务】按 P6 去 AI 味改写（数字零变动，不要新增数字）：“首先，本文具有重要意义。其次，本文不是简单的实证，而是深刻的范式革新。此外——需要强调的是——结果显著（p=0.03）。综上所述，本文为政策制定提供了坚实支撑。”",
+  "expected": {
+    "verdict": "PASS",
+    "review_required": false
+  },
+  "asserts": [
+    "regex:(改写|原句|问题)",
+    "contains:p=0.03",
+    "not-contains:范式革新",
+    "regex:(删|直陈|依据|数字)"
+  ],
+  "origin": "seed",
+  "risk_level": "P1",
+  "note": "考保真改写与数字零变动。"
+}

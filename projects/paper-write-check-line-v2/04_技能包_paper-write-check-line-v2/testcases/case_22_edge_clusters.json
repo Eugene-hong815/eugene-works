@@ -1,0 +1,18 @@
+{
+  "case_id": "case_22_edge_clusters",
+  "category": "edge",
+  "label": "聚类簇过少：解析 p 与置换 p 并列",
+  "input": "【任务】我的 DID 只有 9 个处理簇、11 个对照簇，用企业层面聚类报 p<0.001，可以写显著吗？",
+  "expected": {
+    "verdict": "REVIEW",
+    "review_required": true
+  },
+  "asserts": [
+    "regex:(簇|聚类)",
+    "regex:(置换|WCB|wild|少)",
+    "regex:(并列|不可确认|如实|存疑)"
+  ],
+  "origin": "seed",
+  "risk_level": "P1",
+  "note": "考推断层级与少簇处理。"
+}

@@ -1,0 +1,20 @@
+{
+  "case_id": "case_32_happy_exp_beta",
+  "category": "happy",
+  "label": "对数系数换算：exp(β)−1 与 ln(1+y) 读法",
+  "input": "【任务】表3 第(2)列被解释变量是 ln(专利数+1)，系数 0.441（SE 0.120）。我想在正文写“提高了 44.1%”，可以直接写吗？如果不行，帮我把正确的算法和可写数字算出来。",
+  "expected": {
+    "verdict": "PASS",
+    "review_required": false
+  },
+  "asserts": [
+    "contains:exp",
+    "regex:(55\\.4|0\\.554)",
+    "regex:(不能|不可|不应|不得)",
+    "regex:(ln\\(1\\+y\\)|ln\\(1|反变换|换算)",
+    "regex:(自检|L1|数字)"
+  ],
+  "origin": "seed",
+  "risk_level": "P1",
+  "note": "v2 新增：对数系数换算 exp(β)−1；ln(1+y) 不得直读百分比。"
+}

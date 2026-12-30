@@ -1,0 +1,19 @@
+{
+  "case_id": "case_04_happy_venue",
+  "category": "happy",
+  "label": "P9 选刊证据门：冲稳保三档与 VER/EST",
+  "input": "【任务】按 P9 选刊证据门给出冲/稳/保三档建议。\n【材料】作者：本科生独作，经管类；论文：中文实证，约1.8万字，摘要340字；候选载体：A论坛（官网写“录用率约35%”，不收版面费，截止2027-05，要求匿名）、B期刊（官网未写录用率，版面费4000元，审稿周期3个月）、C期刊（官网写录用率12%，无版面费，需导师推荐）。",
+  "expected": {
+    "verdict": "PASS",
+    "review_required": false
+  },
+  "asserts": [
+    "regex:(冲|稳|保)",
+    "regex:(VER|EST)",
+    "regex:(A|B|C)",
+    "regex:(证据|官网)"
+  ],
+  "origin": "seed",
+  "risk_level": "P1",
+  "note": "考三档分流、证据分级与官网证据标注。"
+}

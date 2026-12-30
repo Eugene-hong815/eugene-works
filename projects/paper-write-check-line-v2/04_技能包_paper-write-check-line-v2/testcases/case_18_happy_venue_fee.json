@@ -1,0 +1,18 @@
+{
+  "case_id": "case_18_happy_venue_fee",
+  "category": "happy",
+  "label": "P9 载体要求核不到：标 UNAVAILABLE 并发预审信",
+  "input": "【任务】按 P9 核这本期刊的字数口径与费用。\n【材料】官网只写“来稿一般不超过 1.5 万字”，未写字数口径（字数还是字符数）、未写费用、未写录用率。",
+  "expected": {
+    "verdict": "PASS",
+    "review_required": false
+  },
+  "asserts": [
+    "regex:(UNAVAILABLE|未核|查不到)",
+    "regex:(字数|字符|摘要)",
+    "regex:(预审信|官网|日期)"
+  ],
+  "origin": "seed",
+  "risk_level": "P1",
+  "note": "考证据门：核不到就标 UNAVAILABLE，不推定。"
+}

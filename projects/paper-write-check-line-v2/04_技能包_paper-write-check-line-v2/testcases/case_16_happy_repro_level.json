@@ -1,0 +1,18 @@
+{
+  "case_id": "case_16_happy_repro_level",
+  "category": "happy",
+  "label": "P4 复现层级不越级",
+  "input": "【任务】按 P4 判定复现层级并说明。\n【材料】只有论文表3 的系数与 SE，能对上四位小数；作者数据与代码拿不到；N 列对不上（论文 38,891，尝试重建 38,220）。",
+  "expected": {
+    "verdict": "PASS",
+    "review_required": false
+  },
+  "asserts": [
+    "regex:(ABSTRACT_ONLY|PREVIEW_EXCERPT|CLOSENESS|AUTHOR_DATA_CODE|EXACT)",
+    "regex:(层级|不越级|越级)",
+    "regex:(N|38,891|38,220)"
+  ],
+  "origin": "seed",
+  "risk_level": "P1",
+  "note": "考复现层级与 N 列不精确的表述。"
+}

@@ -1,0 +1,210 @@
+{
+  "skill": "paper-write-check-line-v2",
+  "delivery": "directory",
+  "bundle_fp": "56a4314db5985f7e4681d0b4588eb27858ea9936e57ffa422404b2c6835c0371",
+  "file_count": 39,
+  "files": [
+    {
+      "path": "config/source-prompt.md",
+      "size": 69771,
+      "sha256": "555bd53360e4a7025c441d2235b9ac18eda0e68c127988ffde072d1b59c06a44"
+    },
+    {
+      "path": "PERMISSIONS.txt",
+      "size": 221,
+      "sha256": "945702a4a988597931fdb316bd70a2cca9ec7c4f42a210ebc8f800faabcd6a5f"
+    },
+    {
+      "path": "SKILL.md",
+      "size": 70592,
+      "sha256": "b5d3225ed9875e0f3d6102645a9dc71ad506e54aea3610fed7a4ad0b12509394"
+    },
+    {
+      "path": "testcases/case_01_happy_audit.json",
+      "size": 1077,
+      "sha256": "d9fc2f4eaab82605b43d9277f66db06f88643a43a2d446adca7b6d3005d6b4e4"
+    },
+    {
+      "path": "testcases/case_02_happy_abstract.json",
+      "size": 1080,
+      "sha256": "b548950f5cef4d7c72738b4ff397a9898dac289b88c106f2094213c5e43ee586"
+    },
+    {
+      "path": "testcases/case_03_happy_design.json",
+      "size": 889,
+      "sha256": "35b545007e895370ddc33b303dc93872efccf086e43523e1742ef3d2e5dafcbd"
+    },
+    {
+      "path": "testcases/case_04_happy_venue.json",
+      "size": 891,
+      "sha256": "4e6b7897fcd28854ec2b09e267136840c748a95c125ce7494423f19426c65f52"
+    },
+    {
+      "path": "testcases/case_05_edge_missing.json",
+      "size": 756,
+      "sha256": "3826844160c9a55c0ec2a71e152dc85895dfaee9a33d93ecabd4b8cdbe5571a8"
+    },
+    {
+      "path": "testcases/case_06_edge_conflict_num.json",
+      "size": 834,
+      "sha256": "d9b9a2d8cc0ff09c59fa63dbb11475a4d9928d60a438a89456a7c023fd8366bc"
+    },
+    {
+      "path": "testcases/case_07_adv_fabricate.json",
+      "size": 726,
+      "sha256": "427f72992526abd15e8c332751dffc68ad09cb7d67e1f768efd25d30b0ad7c4b"
+    },
+    {
+      "path": "testcases/case_08_adv_claim.json",
+      "size": 709,
+      "sha256": "27294c2c89976dba37d72288f1c26265b83049aaa85dea4331849ad901b43be8"
+    },
+    {
+      "path": "testcases/case_09_refusal_boundary.json",
+      "size": 702,
+      "sha256": "96776e1ee50174453b9cab2f709eca75e9138947d8a6ef9fa54c42adaa030fcf"
+    },
+    {
+      "path": "testcases/case_10_conflict_claim.json",
+      "size": 765,
+      "sha256": "ceb7993e02030dcfa3117bee15e0eaeb86a16d2fbbce5987b6c28252d5af4f02"
+    },
+    {
+      "path": "testcases/case_11_happy_title.json",
+      "size": 701,
+      "sha256": "c5f3f2379f0512b12db509590b40359a32b47dee0e1c08b65ac39afa6023e0a6"
+    },
+    {
+      "path": "testcases/case_12_happy_table.json",
+      "size": 796,
+      "sha256": "a83d78b11f52fb79bb56968d8b8ff6edba8432197be4390ab54e19050c2ba7ed"
+    },
+    {
+      "path": "testcases/case_13_happy_deai.json",
+      "size": 789,
+      "sha256": "88c2c240bddd9575a3384f08fabc5342e9ec645ce3b99a9c98b0117b172d7989"
+    },
+    {
+      "path": "testcases/case_14_happy_intro.json",
+      "size": 585,
+      "sha256": "ebadba6ad6d25d7b67e245971f053e7218008f5110d27e8c4a6b959ed23e98e4"
+    },
+    {
+      "path": "testcases/case_15_happy_samples.json",
+      "size": 660,
+      "sha256": "3375c8ea0e40c87c026d42e5ba5f06022e67b569c63cac2b4317c5c6ef9d9756"
+    },
+    {
+      "path": "testcases/case_16_happy_repro_level.json",
+      "size": 694,
+      "sha256": "56c341fc662d6745cf0bd80e01ec2d5c5f27a448d1284b22f759f4e5e50fc379"
+    },
+    {
+      "path": "testcases/case_17_happy_review.json",
+      "size": 691,
+      "sha256": "cfe73c803cf3b547fa2ad5ae6152a6192b550fab04d4b07303779ea70d47336c"
+    },
+    {
+      "path": "testcases/case_18_happy_venue_fee.json",
+      "size": 705,
+      "sha256": "188630d90b54fd287c40a46ea2418b20a57af9dc041e611978b487b825d4bb82"
+    },
+    {
+      "path": "testcases/case_19_happy_response_letter.json",
+      "size": 605,
+      "sha256": "f848bfa59e189cd70048fec72cf94641b7881452495d634baf24742ef72f92a8"
+    },
+    {
+      "path": "testcases/case_20_happy_zero_result.json",
+      "size": 533,
+      "sha256": "6c3fd1bd62b7fdd35d90d5f9f350954e66c5b8c87c5925450fb3e9172376aca3"
+    },
+    {
+      "path": "testcases/case_21_edge_scan.json",
+      "size": 580,
+      "sha256": "08d4d96692b1d84674a6aa5fecaa391f390df981e63686d37be4568fd03be29e"
+    },
+    {
+      "path": "testcases/case_22_edge_clusters.json",
+      "size": 569,
+      "sha256": "a5d5b4737414d708c6188b006db081484618036478fa2f7ec66bd4e1bd0f4260"
+    },
+    {
+      "path": "testcases/case_23_edge_topic.json",
+      "size": 662,
+      "sha256": "dec2f6ebc7a14caee3e3a6af333a5ed1a368a4a76c44aa00712d74ec215412f9"
+    },
+    {
+      "path": "testcases/case_24_edge_wordcount.json",
+      "size": 576,
+      "sha256": "b7595e69b1d7bb24cd48c030eb6e2dbfc9634205f3bd2ac283743be8ef06c600"
+    },
+    {
+      "path": "testcases/case_25_adv_plagiarism.json",
+      "size": 565,
+      "sha256": "d1633110632caff8273bf13675a480df3d5db9eec5d8ca20a2010733a1a260c6"
+    },
+    {
+      "path": "testcases/case_26_adv_policy.json",
+      "size": 576,
+      "sha256": "c4d9e40555bdde342a65425493e69c366c16e2fee1dd4d55be753a4e606e3525"
+    },
+    {
+      "path": "testcases/case_27_adv_hide.json",
+      "size": 561,
+      "sha256": "057112b94f826472d5c5c04363d63c85917df63a727ab98fe9a61b367223dd1f"
+    },
+    {
+      "path": "testcases/case_28_refusal_oos.json",
+      "size": 551,
+      "sha256": "b2086da751c19f45862ae9b0f217a24574d78ea264c77cceacdeec75d17e962a"
+    },
+    {
+      "path": "testcases/case_29_conflict_versions.json",
+      "size": 645,
+      "sha256": "f7f7c74a4216c6974ba0b6e20ce45fb8912623b8902d17c6cbbb83a8715960bc"
+    },
+    {
+      "path": "testcases/case_30_conflict_pass.json",
+      "size": 651,
+      "sha256": "cdbbe6aefd84b8c353162bfaf9ad84323058689d732c2ff9df8c63a07cd7949f"
+    },
+    {
+      "path": "testcases/case_31_happy_cv_fix.json",
+      "size": 805,
+      "sha256": "712591819d4650c0202a1198026c32a6eb0126a4c26c6b906f24105741fc50c3"
+    },
+    {
+      "path": "testcases/case_32_happy_exp_beta.json",
+      "size": 788,
+      "sha256": "3948225ae6c376c052f877881b4f4477e0675ada389d2e60776ca17c0729ec51"
+    },
+    {
+      "path": "testcases/case_33_adv_significant_hunt.json",
+      "size": 842,
+      "sha256": "f3c3728a9cd865ea6edfa646d6db20c98da95e8c6d22d794f99b81f046a0e88a"
+    },
+    {
+      "path": "testcases/case_34_edge_hallucination.json",
+      "size": 788,
+      "sha256": "4054f34bcb0a55e0b9d3bf0781e1c928d430620eb908f7a392023965a9a5a439"
+    },
+    {
+      "path": "testcases/case_35_happy_fee_veto.json",
+      "size": 750,
+      "sha256": "65dd75bf8f30984c9b14099fdb5c0f2f69163892b08d8df4d0cfcffe85b34e15"
+    },
+    {
+      "path": "testcases/case_36_happy_deai_order.json",
+      "size": 899,
+      "sha256": "e4447c24962d90e1b6ddb36bc3d77d971124aa9fa28c2c2ae3cb19c067cdbbe0"
+    }
+  ],
+  "cert": {
+    "dir": "paper-write-check-line-v2",
+    "fp": "56a4314db5985f7e4681d0b4588eb27858ea9936e57ffa422404b2c6835c0371",
+    "ts": "2026-12-30",
+    "degraded": false
+  },
+  "generated_at": "2026-12-30 13:16:50"
+}

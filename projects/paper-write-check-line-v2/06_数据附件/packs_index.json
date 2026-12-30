@@ -1,0 +1,423 @@
+{
+  "packs": [
+    {
+      "pack": "U_01.txt",
+      "items": 281,
+      "chars": 133530
+    },
+    {
+      "pack": "U_02.txt",
+      "items": 250,
+      "chars": 132504
+    },
+    {
+      "pack": "U_03.txt",
+      "items": 362,
+      "chars": 129372
+    },
+    {
+      "pack": "U_04.txt",
+      "items": 77,
+      "chars": 126045
+    },
+    {
+      "pack": "U_05.txt",
+      "items": 120,
+      "chars": 134944
+    },
+    {
+      "pack": "U_06.txt",
+      "items": 119,
+      "chars": 133258
+    },
+    {
+      "pack": "U_07.txt",
+      "items": 40,
+      "chars": 129973
+    },
+    {
+      "pack": "U_08.txt",
+      "items": 14,
+      "chars": 125829
+    },
+    {
+      "pack": "U_09.txt",
+      "items": 132,
+      "chars": 131856
+    },
+    {
+      "pack": "U_10.txt",
+      "items": 365,
+      "chars": 134827
+    },
+    {
+      "pack": "U_11.txt",
+      "items": 213,
+      "chars": 134251
+    },
+    {
+      "pack": "U_12.txt",
+      "items": 271,
+      "chars": 131802
+    },
+    {
+      "pack": "U_13.txt",
+      "items": 21,
+      "chars": 90071
+    },
+    {
+      "pack": "U_14.txt",
+      "items": 56,
+      "chars": 124751
+    },
+    {
+      "pack": "U_15.txt",
+      "items": 7,
+      "chars": 120972
+    },
+    {
+      "pack": "U_16.txt",
+      "items": 24,
+      "chars": 120864
+    },
+    {
+      "pack": "U_17.txt",
+      "items": 31,
+      "chars": 124406
+    },
+    {
+      "pack": "U_18.txt",
+      "items": 6,
+      "chars": 88852
+    },
+    {
+      "pack": "U_19.txt",
+      "items": 9,
+      "chars": 116061
+    },
+    {
+      "pack": "U_20.txt",
+      "items": 15,
+      "chars": 127325
+    },
+    {
+      "pack": "U_21.txt",
+      "items": 13,
+      "chars": 121248
+    },
+    {
+      "pack": "U_22.txt",
+      "items": 57,
+      "chars": 134263
+    },
+    {
+      "pack": "U_23.txt",
+      "items": 14,
+      "chars": 123429
+    },
+    {
+      "pack": "U_24.txt",
+      "items": 67,
+      "chars": 134113
+    },
+    {
+      "pack": "U_25.txt",
+      "items": 476,
+      "chars": 114560
+    },
+    {
+      "pack": "U_26.txt",
+      "items": 41,
+      "chars": 112390
+    },
+    {
+      "pack": "U_27.txt",
+      "items": 238,
+      "chars": 134167
+    },
+    {
+      "pack": "U_28.txt",
+      "items": 10,
+      "chars": 124890
+    },
+    {
+      "pack": "U_29.txt",
+      "items": 49,
+      "chars": 126021
+    },
+    {
+      "pack": "U_30.txt",
+      "items": 12,
+      "chars": 131289
+    },
+    {
+      "pack": "U_31.txt",
+      "items": 48,
+      "chars": 134689
+    },
+    {
+      "pack": "U_32.txt",
+      "items": 1,
+      "chars": 28962
+    },
+    {
+      "pack": "A_01.txt",
+      "items": 159,
+      "chars": 134062
+    },
+    {
+      "pack": "A_02.txt",
+      "items": 170,
+      "chars": 134520
+    },
+    {
+      "pack": "A_03.txt",
+      "items": 90,
+      "chars": 132451
+    },
+    {
+      "pack": "A_04.txt",
+      "items": 107,
+      "chars": 134815
+    },
+    {
+      "pack": "A_05.txt",
+      "items": 243,
+      "chars": 132901
+    },
+    {
+      "pack": "A_06.txt",
+      "items": 142,
+      "chars": 133353
+    },
+    {
+      "pack": "A_07.txt",
+      "items": 81,
+      "chars": 134231
+    },
+    {
+      "pack": "A_08.txt",
+      "items": 96,
+      "chars": 134693
+    },
+    {
+      "pack": "A_09.txt",
+      "items": 109,
+      "chars": 133776
+    },
+    {
+      "pack": "A_10.txt",
+      "items": 108,
+      "chars": 133650
+    },
+    {
+      "pack": "A_11.txt",
+      "items": 95,
+      "chars": 134771
+    },
+    {
+      "pack": "A_12.txt",
+      "items": 60,
+      "chars": 119345
+    },
+    {
+      "pack": "A_13.txt",
+      "items": 119,
+      "chars": 134614
+    },
+    {
+      "pack": "A_14.txt",
+      "items": 130,
+      "chars": 134532
+    },
+    {
+      "pack": "A_15.txt",
+      "items": 117,
+      "chars": 134853
+    },
+    {
+      "pack": "A_16.txt",
+      "items": 41,
+      "chars": 134121
+    },
+    {
+      "pack": "A_17.txt",
+      "items": 96,
+      "chars": 134761
+    },
+    {
+      "pack": "A_18.txt",
+      "items": 67,
+      "chars": 133361
+    },
+    {
+      "pack": "A_19.txt",
+      "items": 77,
+      "chars": 133703
+    },
+    {
+      "pack": "A_20.txt",
+      "items": 52,
+      "chars": 133215
+    },
+    {
+      "pack": "A_21.txt",
+      "items": 52,
+      "chars": 134552
+    },
+    {
+      "pack": "A_22.txt",
+      "items": 56,
+      "chars": 133703
+    },
+    {
+      "pack": "A_23.txt",
+      "items": 48,
+      "chars": 133077
+    },
+    {
+      "pack": "A_24.txt",
+      "items": 44,
+      "chars": 132947
+    },
+    {
+      "pack": "A_25.txt",
+      "items": 82,
+      "chars": 134514
+    },
+    {
+      "pack": "A_26.txt",
+      "items": 84,
+      "chars": 130754
+    },
+    {
+      "pack": "A_27.txt",
+      "items": 65,
+      "chars": 133990
+    },
+    {
+      "pack": "A_28.txt",
+      "items": 104,
+      "chars": 132556
+    },
+    {
+      "pack": "A_29.txt",
+      "items": 57,
+      "chars": 113377
+    },
+    {
+      "pack": "A_30.txt",
+      "items": 40,
+      "chars": 131826
+    },
+    {
+      "pack": "A_31.txt",
+      "items": 15,
+      "chars": 121863
+    },
+    {
+      "pack": "A_32.txt",
+      "items": 35,
+      "chars": 124608
+    },
+    {
+      "pack": "A_33.txt",
+      "items": 28,
+      "chars": 123080
+    },
+    {
+      "pack": "A_34.txt",
+      "items": 18,
+      "chars": 134715
+    },
+    {
+      "pack": "A_35.txt",
+      "items": 53,
+      "chars": 124614
+    },
+    {
+      "pack": "A_36.txt",
+      "items": 36,
+      "chars": 120051
+    },
+    {
+      "pack": "A_37.txt",
+      "items": 39,
+      "chars": 134430
+    },
+    {
+      "pack": "A_38.txt",
+      "items": 68,
+      "chars": 130880
+    },
+    {
+      "pack": "A_39.txt",
+      "items": 48,
+      "chars": 134171
+    },
+    {
+      "pack": "A_40.txt",
+      "items": 77,
+      "chars": 134682
+    },
+    {
+      "pack": "A_41.txt",
+      "items": 121,
+      "chars": 134719
+    },
+    {
+      "pack": "A_42.txt",
+      "items": 169,
+      "chars": 132572
+    },
+    {
+      "pack": "A_43.txt",
+      "items": 112,
+      "chars": 132341
+    },
+    {
+      "pack": "A_44.txt",
+      "items": 75,
+      "chars": 134973
+    },
+    {
+      "pack": "A_45.txt",
+      "items": 42,
+      "chars": 134180
+    },
+    {
+      "pack": "A_46.txt",
+      "items": 89,
+      "chars": 134340
+    },
+    {
+      "pack": "A_47.txt",
+      "items": 90,
+      "chars": 132463
+    },
+    {
+      "pack": "A_48.txt",
+      "items": 84,
+      "chars": 128210
+    },
+    {
+      "pack": "A_49.txt",
+      "items": 30,
+      "chars": 134339
+    },
+    {
+      "pack": "A_50.txt",
+      "items": 40,
+      "chars": 131960
+    },
+    {
+      "pack": "A_51.txt",
+      "items": 32,
+      "chars": 61655
+    }
+  ],
+  "total_packs": 83,
+  "total_chars": 10563384,
+  "user_items": 3439,
+  "assistant_items": 4092
+}

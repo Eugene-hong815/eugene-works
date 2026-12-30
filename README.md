@@ -2,7 +2,7 @@
 
 ![Eugene 的作品集：学习工具与智能体技能](assets/banner.png)
 
-这里收着六件我今年做的小东西：一个六级学习站、一套覆盖 14 种形态的期末复习资料整理 Skill、一套安慰场景的智能体提示词包、一册校园歌墙宣传、一套网页 / PDF 美化 Skill，以及一份从 923MB 本地技能目录里筛出来的公开提示词库。
+这里收着八件我今年做的小东西：一个六级学习站、一套覆盖 14 种形态的期末复习资料整理 Skill、一套论文写作检查优化产线、一套论文任务台、一套安慰场景的智能体提示词包、一册校园歌墙宣传、一套网页 / PDF 美化 Skill，以及一份从 923MB 本地技能目录里筛出来的公开提示词库。
 
 它们大多从一个很具体的使用场景开始：要考试了、要投一篇稿、要给一个网页收掉 AI 味、想把一首歌留在校园墙上。能直接用、能安装、能读源码，尽量不写空话。
 
@@ -20,6 +20,8 @@
 | 04 | [唯一·一首歌](#04-唯一一首歌-校园墙宣传) | 校园小站宣传 | 把今天最想递出去的那首歌留在校园墙上，9 张配图与长短两版文案 | [素材](projects/song-wall-campus-promo) · [ZIP](releases/song-wall-campus-promo-20261225.zip) |
 | 05 | [beautify-web-pdf](#05-beautify-web-pdf-v12) | 设计 / 排版 Skill | 给 AI 生成的网页、PDF 与 Dashboard 去 AI 味，四套看板风格与学术 PPT 验收 | [源码](skills/beautify-web-pdf) · [ZIP](releases/beautify-web-pdf-v1.2.zip) |
 | 06 | [论文提示词库](#06-论文提示词库公开精选版) | 提示词库 | 选题、设计、写作、打磨、投稿、汇报五阶段的 42 份提示词与方法文件 | [目录](skills/skill-library) · [ZIP](releases/skill-library-public-20261225.zip) |
+| 07 | [论文写作检查优化产线 v2.0](#07-论文写作检查优化产线-v20) | 论文产线 / Prompt + Skill | 经管实证论文十阶段路由、L0–L4 验收门、1,193 条精读规则与 36 组认证用例 | [源码](projects/paper-write-check-line-v2) · [ZIP](releases/paper-write-check-line-v2-20261230.zip) |
+| 08 | [论文任务台 v1.1](#08-论文任务台-v11) | 论文工作台 | 薄路由 + 13 张单环节任务卡 + 公共铁律 + 状态账本；117 条路由用例、20 项测试 | [源码](projects/paper-taskdesk) · [ZIP](releases/paper-taskdesk-v1.1-20261230.zip) |
 
 ![六级冲刺台](assets/cards/card-01-cet6.png)
 ![期末复习资料整理](assets/cards/card-02-exam.png)
@@ -27,6 +29,8 @@
 ![唯一·一首歌](assets/cards/card-04-songwall.png)
 ![beautify-web-pdf](assets/cards/card-05-beautify.png)
 ![论文提示词库](assets/cards/card-06-skills.png)
+![论文写作检查优化产线](assets/cards/card-07-paper-line.png)
+![论文任务台](assets/cards/card-08-taskdesk.png)
 
 ---
 
@@ -172,6 +176,35 @@ python scripts/examctl.py audit --dir "./workspace/demo-review"
 
 ---
 
+## 07 论文写作检查优化产线 v2.0
+
+> 面向经管实证论文的「写作 · 检查 · 优化」产品化产线：主提示词、1,193 条规则库、可安装技能包与 36 组认证用例。
+
+![论文写作检查优化产线](assets/cards/card-07-paper-line.png)
+
+- **主提示词**：485 行、约 29,000 字，把流程拆成 P0–P9 十阶段（接单路由 → 只读盘点 → 问题价值 → 识别设计 → 数据复现 → 写作结构 → 语言精修 → 表图版式 → 审计复检 → 投稿交付），配 L0–L4 五级验收门与门禁六态。
+- **规则库**：1,193 条精读发现（new 739 / refine 447 / fix 7），按 11 类组织并带来源编号；另附每包价值前三（270 条）速读版与完整审计统计。
+- **可安装技能**：`projects/paper-write-check-line-v2/04_技能包_paper-write-check-line-v2/` 含 `SKILL.md`（内嵌完整 v2.0 提示词）、权限声明、36 组用例与对应响应。
+- **认证记录**：体系A 提示词认证 100/100（PASS）；体系B 技能认证 36/36 用例通过；Gold Set 36 例 READY（FAR 0.0 / CAR 1.0）；交付指纹 `56a4314db598`。技能包 39 个文件与 manifest 逐文件一致。
+- **怎么用**：把 `01_主提示词_论文写作检查优化产线_v2.0.md` 整段粘贴给 AI，末尾补「本轮对象 + 本轮目标」；查细则看 `02_规则库_v2.0/`；固定调用则安装 `04_技能包_paper-write-check-line-v2/`。详见 `00_使用说明_先读我.md`。
+- **公开版边界**：本机路径、姓名学号示例与个人论文举例已改为占位或方法表述；不公开原始会话、完整本地技能目录与插件缓存路径。技能包目录未改动，manifest 39/39 复核通过。完整 ZIP：[paper-write-check-line-v2-20261230.zip](releases/paper-write-check-line-v2-20261230.zip)。
+
+---
+
+## 08 论文任务台 v1.1
+
+> 把论文全流程拆成「薄路由 + 单环节任务卡 + 公共铁律 + 状态账本」的提示词工作台，一次只让 AI 专注一个环节。
+
+![论文任务台](assets/cards/card-08-taskdesk.png)
+
+- **13 张单环节任务卡**：P01 选题与文献 → P13 通俗解释；每卡内嵌最小公共铁律、输入/输出、停止条件与「最新 Skill 接线」，未安装外部 Skill 时卡内步骤仍可独立完成。
+- **薄路由与状态**：`01_环节路由.md` + `04_工具/route.py` 只选环节、不执行；`03_状态与模板/` 提供可跨轮交接的状态账本，避免依赖聊天记忆。
+- **确定性工具与测试**：结构校验、数字/引文不变量检查、Skill 引用核对、清单与打包脚本；117 条路由用例、20 项单元/反向测试全部通过（`validate_taskdesk.py` 0 error / 0 warning）。
+- **版本与校准**：v1.1（2026-12-30），按 2026-12-29 核心技能包（48 个核心技能，econ-paper 套件 v1.54、共享铁律 v3.15）校准；任务台仍是「人类可直接调用的前台单卡」，不替换套件。
+- **公开版边界**：不公开真实论文片段、真实稿件读数与本地审计记录；仅保留构造的受控试点样例，路径统一为 `python` / 相对路径 / `%USERPROFILE%`，并重跑 20 项测试通过。完整 ZIP：[paper-taskdesk-v1.1-20261230.zip](releases/paper-taskdesk-v1.1-20261230.zip)。
+
+---
+
 ## 发布边界与隐私
 
 这份仓库是按「可以公开」重新打包的版本，不是本机文件夹的原样拷贝：
@@ -186,6 +219,8 @@ python scripts/examctl.py audit --dir "./workspace/demo-review"
 | `exam-review-booklet` v1.3.1 | 在 v1.3 基础上做全面自检，本地测试夹具含测试校名 | 公开副本沿用 v1.3 脱敏口径（测试校名「示例大学」、工作区占位路径），全量文本 LF 归一；重算 87 条 `SHA256SUMS.txt`，解压与 Git blob 双向核对通过，32/32 自检通过、隐私词扫描 0 命中；本地原包未动 |
 | `beautify-web-pdf` v1.2 | 原 ZIP 含本机技能目录示例、本机 Python 路径与一处校园路线示例 | 公开副本已改为 `~/.qoder-cn/skills/academic_niceslides`、`python` 与通用路线名；本地原始 ZIP 未动 |
 | 校园歌墙宣传 | 5.0MB | 仅含公开分享用 PNG 与文案；文案中的站点与联系邮箱为站点公开联系渠道 |
+| `论文写作检查优化产线` v2.0 | 本机会话/路径、姓名学号示例、技能包构建目录 | 公开版：本机路径改为 `%USERPROFILE%` / 占位，姓名学号与个人论文举例改为通用表述；技能包 39 个文件原样保留并通过 manifest 校验；原始会话、完整本地技能目录与插件缓存路径不随包分发；重算 95 条 `SHA256SUMS.txt` |
+| `论文任务台` v1.1 | 含真实论文片段、稿件文件名/哈希、本机路径与内部回访报告 | 公开版：路径统一为 `python` / 相对路径 / `%USERPROFILE%`；移除 `试点_真实论文/`、`_src_历史_v1.0/` 与 3 份含真实论文读数的内部报告；仅保留受控构造样例并重跑 20 项测试通过；重算 `SHA256SUMS.txt`（42 条）并重建公开 ZIP |
 
 **没有上传**的东西：GitHub token / 任何密钥、本机课程原件、个人成绩与申请材料、聊天记录、CET6 的 `research/corpus` 个人作文与笔记、论文未发表数据与稿件、完整 `Desktop/skill` 原始目录。
 
@@ -215,3 +250,4 @@ python scripts/examctl.py audit --dir "./workspace/demo-review"
 | 2026-12-26 | `exam-review-booklet` 升级至 v1.3.0：新增 `crossmap.py` / `crossmap_core.py`（资料→章节→节→块→原子五层、同科多资料登记与章节映射、11 维/7 层、横向与纵向对比块、逐项对比与覆盖矩阵）；`pipeline.py` 默认加 crossmap 阶段、`examctl` 加 `crossmap` 子命令；新增示例表与 `references/28`；公开副本脱敏后 87 条校验和、30/30 自检通过；替换 v1.3.0 ZIP 与主页作品卡 |
 | 2026-12-26 | `exam-review-booklet` 升级至 v1.3.1（最后一版全面自检）：修复自动 `AUTO-xx` 覆盖手工登记、多源文件页码交错、手工切章串节、`\v`/`\f` 软换行混入章节名、`norm_label` 误剥数字与空键归并、输出目录过度限制等问题；`materials_map` 口径对齐并加 `content_blocks`；新增 `test_crossmap_edges` 与 `test_doc_contract` 永久闸（32/32 自检）；重算 87 条 LF 校验和与 v1.3.1 ZIP，同步作品卡与主页 |
 | 2026-12-28 | 个人主页与仓库设置优化：修正 banner「22/22 自检」为 32/32；主页补齐 canonical、OG/Twitter 1200×630 分享图、JSON-LD、站点图标、manifest、sitemap、robots、404 页、跳转主内容、图片尺寸与懒加载；页脚接入 hits.sh 访问计数（无第三方脚本、无 Cookie）；新建个人 Profile README、补充资料与仓库 topics |
+| 2026-12-30 | 新增作品 07「论文写作检查优化产线 v2.0」与作品 08「论文任务台 v1.1」：公开版脱敏（路径 / 姓名学号 / 真实论文片段）、校验和与 ZIP；主页与 README 升级为八件作品，重制 8 张作品卡、Banner 与 OG 封面，更新作品入口与 JSON-LD；Profile README 同步 |

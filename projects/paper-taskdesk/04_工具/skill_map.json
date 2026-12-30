@@ -1,0 +1,98 @@
+{
+  "schema": "paper-taskdesk.skill_map.v1",
+  "baseline": {
+    "core_bundle": "核心技能包_20261229",
+    "suite_version": "v1.54",
+    "iron_law_version": "v3.15",
+    "converged_date": "2026-12-29",
+    "verified_date": "2026-12-30"
+  },
+  "cards": {
+    "P01": {
+      "primary": ["econ-paper-topic"],
+      "support": ["lit-research-kit", "paper-search", "paper-reader"],
+      "gates": ["lit_matrix_lint"],
+      "note": "先检索最近邻再出候选；致命缺陷六型任一生死项直接停；v1.54 选题五维权重只用于排序。"
+    },
+    "P02": {
+      "primary": ["econ-paper-design"],
+      "support": ["econ-paper-graph"],
+      "gates": ["design_positioning_lint", "cluster_guard"],
+      "note": "先判变异来源再选估计量；卡住时用命题图找断链；处理簇判定写入设计卡。"
+    },
+    "P03": {
+      "primary": ["econ-paper-data"],
+      "support": ["econometrics", "stata"],
+      "gates": ["cluster_guard", "sample_flow_lint", "metric_consistency_gate", "ai_input_guard"],
+      "note": "键交集与 _merge 分布实测；指标效度先行；回归前过 cluster_guard；受限数据原件不进入对话。"
+    },
+    "P04": {
+      "primary": ["econ-paper-draft"],
+      "support": [],
+      "gates": ["narrative_contract_lint", "section_function_map_lint", "skeleton_map_lint"],
+      "note": "叙事合同九字段＋七段骨架＋章节功能图＋假设—表图映射；倒排写作；摘要四段式。"
+    },
+    "P05": {
+      "primary": ["econ-paper-audit"],
+      "support": ["paper-clinic", "paper-review-kit", "econ-paper-graph"],
+      "gates": ["hallucination_gate", "number_diff", "structure_scan", "reverse_outline_lint", "exhibit_lint", "ref_numbering_lint"],
+      "note": "只诊断不改稿；D 编号与脚本输出是候选不是结论；论证链层断回 P02 并用命题图。"
+    },
+    "P06": {
+      "primary": ["econ-paper-polish", "deai-master"],
+      "support": ["cn-deai-polish"],
+      "gates": ["language_polish_scan", "terminology_gate", "shorthand_lint", "frame_repeat_scan", "minimal_edit_check", "number_diff", "title_lint"],
+      "note": "论文正文走 econ-paper-polish（deai-master 为底层引擎）；非论文文本走 cn-deai-polish；先术语与报告单位再改句子。"
+    },
+    "P07": {
+      "primary": ["econ-paper-results"],
+      "support": [],
+      "gates": ["table_integrity_lint", "figure_integrity_lint", "exhibit_lint"],
+      "note": "脚本+结果文件+种子，不手打不粘截图；一图一主张；表注首句结论。"
+    },
+    "P08": {
+      "primary": ["econ-paper-typeset"],
+      "support": ["docx-format-normalize", "pdfkit-py"],
+      "gates": ["layout_lint", "final_gate", "docx_math_lint"],
+      "note": "LaTeX（xelatex）优先；降级须写明；内容零改动；阅读译本 G5/G9 记 N/A。"
+    },
+    "P09": {
+      "primary": ["econ-paper-audit"],
+      "support": ["paper-review-kit", "paper-clinic"],
+      "gates": ["final_gate", "submission_pack_check", "hallucination_gate", "gate_summary", "reproduction_contract_gate", "scorecard_check", "deference_check", "check_selfcheck_report", "sensitivity_matrix_check"],
+      "note": "96 项自检、八路模拟评审、对抗五问先打分、防守型敏感性矩阵；评分 v3.6（38/10/28/24＋价值下限封顶）；机械门最高只到 READY_FOR_AUTHOR_REVIEW。"
+    },
+    "P10": {
+      "primary": ["econ-paper-submit"],
+      "support": ["paper-review-kit", "mono-elsevier-review"],
+      "gates": ["venue_evidence_gate", "venue_limits_check", "venue_risk_gate", "submission_pack_check"],
+      "note": "一手证据门；冲稳保三档；投稿包四件套；作者本人提交。"
+    },
+    "P11": {
+      "primary": ["econ-paper-submit"],
+      "support": ["paper-review-kit", "mono-elsevier-review"],
+      "gates": ["number_diff"],
+      "note": "意见三态核验与举证；改稿四件套留痕；响应信四段；作者本人发送。"
+    },
+    "P12": {
+      "primary": ["econ-paper-present"],
+      "support": ["academic-deck-studio", "academic_niceslides"],
+      "gates": ["slide_lint"],
+      "note": "学术幻灯片优先 academic_niceslides；标题是断言、一页一证据、facts.json；作者本人现场答辩。"
+    },
+    "P13": {
+      "primary": ["econ-paper-explain"],
+      "support": [],
+      "gates": ["explain_lint"],
+      "note": "400–700 字五问式＋十维薄弱点 P0/P1/P2＋开放问题三件套＋只做三件事；只解释不改稿。"
+    }
+  },
+  "out_of_scope": {
+    "course-report-studio": "课程报告 / 作业 / 学习材料 / 复习册（不属于论文 13 卡）",
+    "cn-deai-polish": "非论文文本（心得 / 汇报 / 邮件 / 公众号）去 AI 味；论文正文仍走 P06",
+    "paper-goal": "跨会话目标台账；任务台状态卡可与其 _goals/<slug>/ 并用",
+    "academic-deck-studio": "PPT / 信息图 / 海报总控；P12 在学术答辩场景调用",
+    "paper-review-kit": "投稿外援（选刊 / 引文 / 模拟审稿）；P05/P09/P10/P11 外援",
+    "lit-research-kit": "文献检索 / 精读 / 深度调研；P01 外援"
+  }
+}

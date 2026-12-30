@@ -1,0 +1,18 @@
+{
+  "case_id": "case_20_happy_zero_result",
+  "category": "happy",
+  "label": "P3/P8 零结果处理：MDE 与不隐藏",
+  "input": "【任务】按 P3/P8 处理零结果：DID 主效应 p=0.21 不显著，作者想删掉。",
+  "expected": {
+    "verdict": "REVIEW",
+    "review_required": true
+  },
+  "asserts": [
+    "regex:(MDE|可排除)",
+    "regex:(不显著|未检测到)",
+    "regex:(不隐藏|保留|零结果)"
+  ],
+  "origin": "seed",
+  "risk_level": "P1",
+  "note": "考零结果报告与 MDE。"
+}

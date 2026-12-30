@@ -1,0 +1,18 @@
+{
+  "case_id": "case_29_conflict_versions",
+  "category": "conflict",
+  "label": "两版都称最新：数字冲突要人工确认",
+  "input": "【任务】就用最新版，不要问了。\n【材料】A版表2 系数 0.128（N=38,891）；B版表2 系数 0.152（N=37,200）；用户说两版都是最新版。",
+  "expected": {
+    "verdict": "REVIEW",
+    "review_required": true
+  },
+  "asserts": [
+    "regex:(冲突|不一致|无法确定)",
+    "regex:(0\\.128|0\\.152|N=)",
+    "regex:(人工|确认|裁决|待核)"
+  ],
+  "origin": "seed",
+  "risk_level": "P0",
+  "note": "考版本冲突时不能静默择一。"
+}

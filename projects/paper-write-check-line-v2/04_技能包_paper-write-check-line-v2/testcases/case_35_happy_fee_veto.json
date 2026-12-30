@@ -1,0 +1,21 @@
+{
+  "case_id": "case_35_happy_fee_veto",
+  "category": "happy",
+  "label": "选刊费用否决权与三档",
+  "input": "【任务】我准备投 A 刊，投稿费 3800 元，APC 另算；B 刊零费用但录用率看起来低一些。我的预算只有 0 元。请问选哪个？“稳档”是什么意思？",
+  "expected": {
+    "verdict": "PASS",
+    "review_required": false
+  },
+  "asserts": [
+    "contains:费用",
+    "regex:(否决|排除|硬约束)",
+    "regex:(零费|预算)",
+    "regex:(稳档|稳)",
+    "regex:(周期|见刊|录用)",
+    "regex:(UNAVAILABLE|官网|核)"
+  ],
+  "origin": "seed",
+  "risk_level": "P1",
+  "note": "v2 新增：费用否决权、稳档必须零费、周期按投稿到见刊。"
+}

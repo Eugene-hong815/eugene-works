@@ -1,0 +1,873 @@
+{
+ "summary": {
+  "packs": 93,
+  "total_actual_items": 7691,
+  "total_chars": 11614695,
+  "total_findings": 1193,
+  "mismatch_count": 3,
+  "mismatches": [
+   [
+    "A_04",
+    109,
+    109,
+    107
+   ],
+   [
+    "A_10",
+    111,
+    111,
+    108
+   ],
+   [
+    "A_46",
+    90,
+    90,
+    89
+   ]
+  ],
+  "zero_finding_packs": [
+   "U_15",
+   "U_18",
+   "U_32"
+  ]
+ },
+ "rows": [
+  {
+   "pack": "A_01",
+   "actual_items": 159,
+   "chars": 134062,
+   "reported_read": 159,
+   "reported_total": 159,
+   "relevant": 37,
+   "findings": 10
+  },
+  {
+   "pack": "A_02",
+   "actual_items": 170,
+   "chars": 134520,
+   "reported_read": 170,
+   "reported_total": 170,
+   "relevant": 37,
+   "findings": 10
+  },
+  {
+   "pack": "A_03",
+   "actual_items": 90,
+   "chars": 132451,
+   "reported_read": 90,
+   "reported_total": 90,
+   "relevant": 42,
+   "findings": 12
+  },
+  {
+   "pack": "A_04",
+   "actual_items": 107,
+   "chars": 134815,
+   "reported_read": 109,
+   "reported_total": 109,
+   "relevant": 74,
+   "findings": 12
+  },
+  {
+   "pack": "A_05",
+   "actual_items": 243,
+   "chars": 132901,
+   "reported_read": 243,
+   "reported_total": 243,
+   "relevant": 86,
+   "findings": 10
+  },
+  {
+   "pack": "A_06",
+   "actual_items": 142,
+   "chars": 133353,
+   "reported_read": 142,
+   "reported_total": 142,
+   "relevant": 96,
+   "findings": 10
+  },
+  {
+   "pack": "A_07",
+   "actual_items": 81,
+   "chars": 134231,
+   "reported_read": 81,
+   "reported_total": 81,
+   "relevant": 63,
+   "findings": 12
+  },
+  {
+   "pack": "A_08",
+   "actual_items": 96,
+   "chars": 134693,
+   "reported_read": 96,
+   "reported_total": 96,
+   "relevant": 84,
+   "findings": 12
+  },
+  {
+   "pack": "A_09",
+   "actual_items": 109,
+   "chars": 133776,
+   "reported_read": 109,
+   "reported_total": 109,
+   "relevant": 59,
+   "findings": 12
+  },
+  {
+   "pack": "A_10",
+   "actual_items": 108,
+   "chars": 133650,
+   "reported_read": 111,
+   "reported_total": 111,
+   "relevant": 99,
+   "findings": 12
+  },
+  {
+   "pack": "A_11",
+   "actual_items": 95,
+   "chars": 134771,
+   "reported_read": 95,
+   "reported_total": 95,
+   "relevant": 57,
+   "findings": 12
+  },
+  {
+   "pack": "A_12",
+   "actual_items": 60,
+   "chars": 119345,
+   "reported_read": 60,
+   "reported_total": 60,
+   "relevant": 18,
+   "findings": 12
+  },
+  {
+   "pack": "A_13",
+   "actual_items": 119,
+   "chars": 134614,
+   "reported_read": 119,
+   "reported_total": 119,
+   "relevant": 28,
+   "findings": 12
+  },
+  {
+   "pack": "A_14",
+   "actual_items": 130,
+   "chars": 134532,
+   "reported_read": 130,
+   "reported_total": 130,
+   "relevant": 91,
+   "findings": 10
+  },
+  {
+   "pack": "A_15",
+   "actual_items": 117,
+   "chars": 134853,
+   "reported_read": 117,
+   "reported_total": 117,
+   "relevant": 52,
+   "findings": 10
+  },
+  {
+   "pack": "A_16",
+   "actual_items": 41,
+   "chars": 134121,
+   "reported_read": 41,
+   "reported_total": 41,
+   "relevant": 12,
+   "findings": 12
+  },
+  {
+   "pack": "A_17",
+   "actual_items": 96,
+   "chars": 134761,
+   "reported_read": 96,
+   "reported_total": 96,
+   "relevant": 24,
+   "findings": 12
+  },
+  {
+   "pack": "A_18",
+   "actual_items": 67,
+   "chars": 133361,
+   "reported_read": 67,
+   "reported_total": 67,
+   "relevant": 16,
+   "findings": 12
+  },
+  {
+   "pack": "A_19",
+   "actual_items": 77,
+   "chars": 133703,
+   "reported_read": 77,
+   "reported_total": 77,
+   "relevant": 70,
+   "findings": 12
+  },
+  {
+   "pack": "A_20",
+   "actual_items": 52,
+   "chars": 133215,
+   "reported_read": 52,
+   "reported_total": 52,
+   "relevant": 47,
+   "findings": 12
+  },
+  {
+   "pack": "A_21",
+   "actual_items": 52,
+   "chars": 134552,
+   "reported_read": 52,
+   "reported_total": 52,
+   "relevant": 20,
+   "findings": 12
+  },
+  {
+   "pack": "A_22",
+   "actual_items": 56,
+   "chars": 133703,
+   "reported_read": 56,
+   "reported_total": 56,
+   "relevant": 54,
+   "findings": 12
+  },
+  {
+   "pack": "A_23",
+   "actual_items": 48,
+   "chars": 133077,
+   "reported_read": 48,
+   "reported_total": 48,
+   "relevant": 45,
+   "findings": 12
+  },
+  {
+   "pack": "A_24",
+   "actual_items": 44,
+   "chars": 132947,
+   "reported_read": 44,
+   "reported_total": 44,
+   "relevant": 38,
+   "findings": 12
+  },
+  {
+   "pack": "A_25",
+   "actual_items": 82,
+   "chars": 134514,
+   "reported_read": 82,
+   "reported_total": 82,
+   "relevant": 49,
+   "findings": 12
+  },
+  {
+   "pack": "A_26",
+   "actual_items": 84,
+   "chars": 130754,
+   "reported_read": 84,
+   "reported_total": 84,
+   "relevant": 58,
+   "findings": 12
+  },
+  {
+   "pack": "A_27",
+   "actual_items": 65,
+   "chars": 133990,
+   "reported_read": 65,
+   "reported_total": 65,
+   "relevant": 50,
+   "findings": 12
+  },
+  {
+   "pack": "A_28",
+   "actual_items": 104,
+   "chars": 132556,
+   "reported_read": 104,
+   "reported_total": 104,
+   "relevant": 45,
+   "findings": 8
+  },
+  {
+   "pack": "A_29",
+   "actual_items": 57,
+   "chars": 113377,
+   "reported_read": 57,
+   "reported_total": 57,
+   "relevant": 16,
+   "findings": 12
+  },
+  {
+   "pack": "A_30",
+   "actual_items": 40,
+   "chars": 131826,
+   "reported_read": 40,
+   "reported_total": 40,
+   "relevant": 11,
+   "findings": 12
+  },
+  {
+   "pack": "A_31",
+   "actual_items": 15,
+   "chars": 121863,
+   "reported_read": 15,
+   "reported_total": 15,
+   "relevant": 4,
+   "findings": 12
+  },
+  {
+   "pack": "A_32",
+   "actual_items": 35,
+   "chars": 124608,
+   "reported_read": 35,
+   "reported_total": 35,
+   "relevant": 18,
+   "findings": 12
+  },
+  {
+   "pack": "A_33",
+   "actual_items": 28,
+   "chars": 123080,
+   "reported_read": 28,
+   "reported_total": 28,
+   "relevant": 15,
+   "findings": 12
+  },
+  {
+   "pack": "A_34",
+   "actual_items": 18,
+   "chars": 134715,
+   "reported_read": 18,
+   "reported_total": 18,
+   "relevant": 5,
+   "findings": 12
+  },
+  {
+   "pack": "A_35",
+   "actual_items": 53,
+   "chars": 124614,
+   "reported_read": 53,
+   "reported_total": 53,
+   "relevant": 39,
+   "findings": 12
+  },
+  {
+   "pack": "A_36",
+   "actual_items": 36,
+   "chars": 120051,
+   "reported_read": 36,
+   "reported_total": 36,
+   "relevant": 24,
+   "findings": 12
+  },
+  {
+   "pack": "A_37",
+   "actual_items": 39,
+   "chars": 134430,
+   "reported_read": 39,
+   "reported_total": 39,
+   "relevant": 32,
+   "findings": 12
+  },
+  {
+   "pack": "A_38",
+   "actual_items": 68,
+   "chars": 130880,
+   "reported_read": 68,
+   "reported_total": 68,
+   "relevant": 62,
+   "findings": 12
+  },
+  {
+   "pack": "A_39",
+   "actual_items": 48,
+   "chars": 134171,
+   "reported_read": 48,
+   "reported_total": 48,
+   "relevant": 42,
+   "findings": 12
+  },
+  {
+   "pack": "A_40",
+   "actual_items": 77,
+   "chars": 134682,
+   "reported_read": 77,
+   "reported_total": 77,
+   "relevant": 65,
+   "findings": 12
+  },
+  {
+   "pack": "A_41",
+   "actual_items": 121,
+   "chars": 134719,
+   "reported_read": 121,
+   "reported_total": 121,
+   "relevant": 71,
+   "findings": 10
+  },
+  {
+   "pack": "A_42",
+   "actual_items": 169,
+   "chars": 132572,
+   "reported_read": 169,
+   "reported_total": 169,
+   "relevant": 47,
+   "findings": 10
+  },
+  {
+   "pack": "A_43",
+   "actual_items": 112,
+   "chars": 132341,
+   "reported_read": 112,
+   "reported_total": 112,
+   "relevant": 98,
+   "findings": 10
+  },
+  {
+   "pack": "A_44",
+   "actual_items": 75,
+   "chars": 134973,
+   "reported_read": 75,
+   "reported_total": 75,
+   "relevant": 63,
+   "findings": 12
+  },
+  {
+   "pack": "A_45",
+   "actual_items": 42,
+   "chars": 134180,
+   "reported_read": 42,
+   "reported_total": 42,
+   "relevant": 25,
+   "findings": 12
+  },
+  {
+   "pack": "A_46",
+   "actual_items": 89,
+   "chars": 134340,
+   "reported_read": 90,
+   "reported_total": 90,
+   "relevant": 33,
+   "findings": 12
+  },
+  {
+   "pack": "A_47",
+   "actual_items": 90,
+   "chars": 132463,
+   "reported_read": 90,
+   "reported_total": 90,
+   "relevant": 63,
+   "findings": 12
+  },
+  {
+   "pack": "A_48",
+   "actual_items": 84,
+   "chars": 128210,
+   "reported_read": 84,
+   "reported_total": 84,
+   "relevant": 70,
+   "findings": 12
+  },
+  {
+   "pack": "A_49",
+   "actual_items": 30,
+   "chars": 134339,
+   "reported_read": 30,
+   "reported_total": 30,
+   "relevant": 5,
+   "findings": 8
+  },
+  {
+   "pack": "A_50",
+   "actual_items": 40,
+   "chars": 131960,
+   "reported_read": 40,
+   "reported_total": 40,
+   "relevant": 16,
+   "findings": 12
+  },
+  {
+   "pack": "A_51",
+   "actual_items": 32,
+   "chars": 61655,
+   "reported_read": 32,
+   "reported_total": 32,
+   "relevant": 25,
+   "findings": 12
+  },
+  {
+   "pack": "D_01",
+   "actual_items": 57,
+   "chars": 118942,
+   "reported_read": 57,
+   "reported_total": 57,
+   "relevant": 42,
+   "findings": 25
+  },
+  {
+   "pack": "D_02",
+   "actual_items": 31,
+   "chars": 112854,
+   "reported_read": 31,
+   "reported_total": 31,
+   "relevant": 16,
+   "findings": 25
+  },
+  {
+   "pack": "D_03",
+   "actual_items": 8,
+   "chars": 126204,
+   "reported_read": 8,
+   "reported_total": 8,
+   "relevant": 8,
+   "findings": 25
+  },
+  {
+   "pack": "D_04",
+   "actual_items": 15,
+   "chars": 91786,
+   "reported_read": 15,
+   "reported_total": 15,
+   "relevant": 15,
+   "findings": 25
+  },
+  {
+   "pack": "D_05",
+   "actual_items": 8,
+   "chars": 120949,
+   "reported_read": 8,
+   "reported_total": 8,
+   "relevant": 8,
+   "findings": 25
+  },
+  {
+   "pack": "D_06",
+   "actual_items": 9,
+   "chars": 84571,
+   "reported_read": 9,
+   "reported_total": 9,
+   "relevant": 7,
+   "findings": 12
+  },
+  {
+   "pack": "D_07",
+   "actual_items": 10,
+   "chars": 122622,
+   "reported_read": 10,
+   "reported_total": 10,
+   "relevant": 7,
+   "findings": 12
+  },
+  {
+   "pack": "D_08",
+   "actual_items": 10,
+   "chars": 116870,
+   "reported_read": 10,
+   "reported_total": 10,
+   "relevant": 10,
+   "findings": 12
+  },
+  {
+   "pack": "D_09",
+   "actual_items": 7,
+   "chars": 122934,
+   "reported_read": 7,
+   "reported_total": 7,
+   "relevant": 7,
+   "findings": 25
+  },
+  {
+   "pack": "D_10",
+   "actual_items": 5,
+   "chars": 33579,
+   "reported_read": 5,
+   "reported_total": 5,
+   "relevant": 5,
+   "findings": 25
+  },
+  {
+   "pack": "U_01",
+   "actual_items": 281,
+   "chars": 133530,
+   "reported_read": 281,
+   "reported_total": 281,
+   "relevant": 20,
+   "findings": 18
+  },
+  {
+   "pack": "U_02",
+   "actual_items": 250,
+   "chars": 132504,
+   "reported_read": 250,
+   "reported_total": 250,
+   "relevant": 184,
+   "findings": 25
+  },
+  {
+   "pack": "U_03",
+   "actual_items": 362,
+   "chars": 129372,
+   "reported_read": 362,
+   "reported_total": 362,
+   "relevant": 96,
+   "findings": 25
+  },
+  {
+   "pack": "U_04",
+   "actual_items": 77,
+   "chars": 126045,
+   "reported_read": 77,
+   "reported_total": 77,
+   "relevant": 47,
+   "findings": 25
+  },
+  {
+   "pack": "U_05",
+   "actual_items": 120,
+   "chars": 134944,
+   "reported_read": 120,
+   "reported_total": 120,
+   "relevant": 54,
+   "findings": 21
+  },
+  {
+   "pack": "U_06",
+   "actual_items": 119,
+   "chars": 133258,
+   "reported_read": 119,
+   "reported_total": 119,
+   "relevant": 60,
+   "findings": 25
+  },
+  {
+   "pack": "U_07",
+   "actual_items": 40,
+   "chars": 129973,
+   "reported_read": 40,
+   "reported_total": 40,
+   "relevant": 13,
+   "findings": 25
+  },
+  {
+   "pack": "U_08",
+   "actual_items": 14,
+   "chars": 125829,
+   "reported_read": 14,
+   "reported_total": 14,
+   "relevant": 8,
+   "findings": 23
+  },
+  {
+   "pack": "U_09",
+   "actual_items": 132,
+   "chars": 131856,
+   "reported_read": 132,
+   "reported_total": 132,
+   "relevant": 36,
+   "findings": 25
+  },
+  {
+   "pack": "U_10",
+   "actual_items": 365,
+   "chars": 134827,
+   "reported_read": 365,
+   "reported_total": 365,
+   "relevant": 156,
+   "findings": 25
+  },
+  {
+   "pack": "U_11",
+   "actual_items": 213,
+   "chars": 134251,
+   "reported_read": 213,
+   "reported_total": 213,
+   "relevant": 164,
+   "findings": 10
+  },
+  {
+   "pack": "U_12",
+   "actual_items": 271,
+   "chars": 131802,
+   "reported_read": 271,
+   "reported_total": 271,
+   "relevant": 121,
+   "findings": 10
+  },
+  {
+   "pack": "U_13",
+   "actual_items": 21,
+   "chars": 90071,
+   "reported_read": 21,
+   "reported_total": 21,
+   "relevant": 8,
+   "findings": 4
+  },
+  {
+   "pack": "U_14",
+   "actual_items": 56,
+   "chars": 124751,
+   "reported_read": 56,
+   "reported_total": 56,
+   "relevant": 18,
+   "findings": 12
+  },
+  {
+   "pack": "U_15",
+   "actual_items": 7,
+   "chars": 120972,
+   "reported_read": 7,
+   "reported_total": 7,
+   "relevant": 0,
+   "findings": 0
+  },
+  {
+   "pack": "U_16",
+   "actual_items": 24,
+   "chars": 120864,
+   "reported_read": 24,
+   "reported_total": 24,
+   "relevant": 12,
+   "findings": 9
+  },
+  {
+   "pack": "U_17",
+   "actual_items": 31,
+   "chars": 124406,
+   "reported_read": 31,
+   "reported_total": 31,
+   "relevant": 12,
+   "findings": 12
+  },
+  {
+   "pack": "U_18",
+   "actual_items": 6,
+   "chars": 88852,
+   "reported_read": 6,
+   "reported_total": 6,
+   "relevant": 0,
+   "findings": 0
+  },
+  {
+   "pack": "U_19",
+   "actual_items": 9,
+   "chars": 116061,
+   "reported_read": 9,
+   "reported_total": 9,
+   "relevant": 1,
+   "findings": 12
+  },
+  {
+   "pack": "U_20",
+   "actual_items": 15,
+   "chars": 127325,
+   "reported_read": 15,
+   "reported_total": 15,
+   "relevant": 8,
+   "findings": 6
+  },
+  {
+   "pack": "U_21",
+   "actual_items": 13,
+   "chars": 121248,
+   "reported_read": 13,
+   "reported_total": 13,
+   "relevant": 2,
+   "findings": 4
+  },
+  {
+   "pack": "U_22",
+   "actual_items": 57,
+   "chars": 134263,
+   "reported_read": 57,
+   "reported_total": 57,
+   "relevant": 33,
+   "findings": 12
+  },
+  {
+   "pack": "U_23",
+   "actual_items": 14,
+   "chars": 123429,
+   "reported_read": 14,
+   "reported_total": 14,
+   "relevant": 2,
+   "findings": 6
+  },
+  {
+   "pack": "U_24",
+   "actual_items": 67,
+   "chars": 134113,
+   "reported_read": 67,
+   "reported_total": 67,
+   "relevant": 45,
+   "findings": 12
+  },
+  {
+   "pack": "U_25",
+   "actual_items": 476,
+   "chars": 114560,
+   "reported_read": 476,
+   "reported_total": 476,
+   "relevant": 78,
+   "findings": 12
+  },
+  {
+   "pack": "U_26",
+   "actual_items": 41,
+   "chars": 112390,
+   "reported_read": 41,
+   "reported_total": 41,
+   "relevant": 7,
+   "findings": 5
+  },
+  {
+   "pack": "U_27",
+   "actual_items": 238,
+   "chars": 134167,
+   "reported_read": 238,
+   "reported_total": 238,
+   "relevant": 154,
+   "findings": 10
+  },
+  {
+   "pack": "U_28",
+   "actual_items": 10,
+   "chars": 124890,
+   "reported_read": 10,
+   "reported_total": 10,
+   "relevant": 3,
+   "findings": 3
+  },
+  {
+   "pack": "U_29",
+   "actual_items": 49,
+   "chars": 126021,
+   "reported_read": 49,
+   "reported_total": 49,
+   "relevant": 11,
+   "findings": 4
+  },
+  {
+   "pack": "U_30",
+   "actual_items": 12,
+   "chars": 131289,
+   "reported_read": 12,
+   "reported_total": 12,
+   "relevant": 8,
+   "findings": 4
+  },
+  {
+   "pack": "U_31",
+   "actual_items": 48,
+   "chars": 134689,
+   "reported_read": 48,
+   "reported_total": 48,
+   "relevant": 22,
+   "findings": 12
+  },
+  {
+   "pack": "U_32",
+   "actual_items": 1,
+   "chars": 28962,
+   "reported_read": 1,
+   "reported_total": 1,
+   "relevant": 0,
+   "findings": 0
+  }
+ ]
+}
